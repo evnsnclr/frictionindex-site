@@ -1,0 +1,699 @@
+{
+ "id": "att_mc_us_ai_cyber_headlines",
+ "title": "US headlines naming AI and cyber",
+ "subtitle": "English-language stories per month in Media Cloud's 'United States - National' online news collection whose headline names AI ('AI' or 'artificial intelligence') and a cybersecurity or hacking term (cyberattack, cyber attack, cybersecurity, cybercrime, hacker, hacking, hacked, ransomware, malware, phishing; 'Cyber Monday' and 'Cyber Week' excluded); each copy of a syndicated story counts",
+ "stage": "attention",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "English-language stories in Media Cloud's 'United States - National' online news collection",
+ "measure_kind": "count",
+ "denominator": "all English-language stories in the collection that month",
+ "default_view": "share",
+ "geo": "US",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "number",
+  "decimals": 0
+ },
+ "points": [
+  {
+   "t": "2017-01-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 581110
+  },
+  {
+   "t": "2017-02-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 522004
+  },
+  {
+   "t": "2017-03-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 584867
+  },
+  {
+   "t": "2017-04-01",
+   "v": 0,
+   "segment": "legacy ingest",
+   "n": 523071
+  },
+  {
+   "t": "2017-05-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 564556
+  },
+  {
+   "t": "2017-06-01",
+   "v": 17,
+   "segment": "legacy ingest",
+   "n": 536340
+  },
+  {
+   "t": "2017-07-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 515592
+  },
+  {
+   "t": "2017-08-01",
+   "v": 4,
+   "segment": "legacy ingest",
+   "n": 491652
+  },
+  {
+   "t": "2017-09-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 362997
+  },
+  {
+   "t": "2017-10-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 416469
+  },
+  {
+   "t": "2017-11-01",
+   "v": 0,
+   "segment": "legacy ingest",
+   "n": 465515
+  },
+  {
+   "t": "2017-12-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 503367
+  },
+  {
+   "t": "2018-01-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 598381
+  },
+  {
+   "t": "2018-02-01",
+   "v": 17,
+   "segment": "legacy ingest",
+   "n": 541240
+  },
+  {
+   "t": "2018-03-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 562559
+  },
+  {
+   "t": "2018-04-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 358274
+  },
+  {
+   "t": "2018-05-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 526275
+  },
+  {
+   "t": "2018-06-01",
+   "v": 7,
+   "segment": "legacy ingest",
+   "n": 536304
+  },
+  {
+   "t": "2018-07-01",
+   "v": 4,
+   "segment": "legacy ingest",
+   "n": 521883
+  },
+  {
+   "t": "2018-08-01",
+   "v": 11,
+   "segment": "legacy ingest",
+   "n": 540219
+  },
+  {
+   "t": "2018-09-01",
+   "v": 0,
+   "segment": "legacy ingest",
+   "n": 227270
+  },
+  {
+   "t": "2018-10-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 464114
+  },
+  {
+   "t": "2018-11-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 174378
+  },
+  {
+   "t": "2018-12-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 427954
+  },
+  {
+   "t": "2019-01-01",
+   "v": 9,
+   "segment": "legacy ingest",
+   "n": 484282
+  },
+  {
+   "t": "2019-02-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 447304
+  },
+  {
+   "t": "2019-03-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 494663
+  },
+  {
+   "t": "2019-04-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 635028
+  },
+  {
+   "t": "2019-05-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 546522
+  },
+  {
+   "t": "2019-06-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 468415
+  },
+  {
+   "t": "2019-07-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 463494
+  },
+  {
+   "t": "2019-08-01",
+   "v": 4,
+   "segment": "legacy ingest",
+   "n": 450429
+  },
+  {
+   "t": "2019-09-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 455044
+  },
+  {
+   "t": "2019-10-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 472284
+  },
+  {
+   "t": "2019-11-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 441136
+  },
+  {
+   "t": "2019-12-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 419278
+  },
+  {
+   "t": "2020-01-01",
+   "v": 7,
+   "segment": "legacy ingest",
+   "n": 472696
+  },
+  {
+   "t": "2020-02-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 437005
+  },
+  {
+   "t": "2020-03-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 485145
+  },
+  {
+   "t": "2020-04-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 428268
+  },
+  {
+   "t": "2020-05-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 405506
+  },
+  {
+   "t": "2020-06-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 385507
+  },
+  {
+   "t": "2020-07-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 333747
+  },
+  {
+   "t": "2020-08-01",
+   "v": 4,
+   "segment": "legacy ingest",
+   "n": 325328
+  },
+  {
+   "t": "2020-09-01",
+   "v": 4,
+   "segment": "legacy ingest",
+   "n": 356644
+  },
+  {
+   "t": "2020-10-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 361740
+  },
+  {
+   "t": "2020-11-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 315631
+  },
+  {
+   "t": "2020-12-01",
+   "v": 4,
+   "segment": "legacy ingest",
+   "n": 305347
+  },
+  {
+   "t": "2021-01-01",
+   "v": 5,
+   "segment": "legacy ingest",
+   "n": 299206
+  },
+  {
+   "t": "2021-02-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 280527
+  },
+  {
+   "t": "2021-03-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 336037
+  },
+  {
+   "t": "2021-04-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 284452
+  },
+  {
+   "t": "2021-05-01",
+   "v": 1,
+   "segment": "legacy ingest",
+   "n": 298870
+  },
+  {
+   "t": "2021-06-01",
+   "v": 7,
+   "segment": "legacy ingest",
+   "n": 298100
+  },
+  {
+   "t": "2021-07-01",
+   "v": 9,
+   "segment": "legacy ingest",
+   "n": 292081
+  },
+  {
+   "t": "2021-08-01",
+   "v": 2,
+   "segment": "legacy ingest",
+   "n": 271449
+  },
+  {
+   "t": "2021-09-01",
+   "v": 4,
+   "segment": "legacy ingest",
+   "n": 291813
+  },
+  {
+   "t": "2021-10-01",
+   "v": 4,
+   "segment": "legacy ingest",
+   "n": 291309
+  },
+  {
+   "t": "2021-11-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 258381
+  },
+  {
+   "t": "2021-12-01",
+   "v": 3,
+   "segment": "legacy ingest",
+   "n": 250418
+  },
+  {
+   "t": "2022-01-01",
+   "v": 0,
+   "n": 242542
+  },
+  {
+   "t": "2022-02-01",
+   "v": 2,
+   "n": 224299
+  },
+  {
+   "t": "2022-03-01",
+   "v": 1,
+   "n": 268408
+  },
+  {
+   "t": "2022-04-01",
+   "v": 4,
+   "n": 191349
+  },
+  {
+   "t": "2022-05-01",
+   "v": 2,
+   "n": 251186
+  },
+  {
+   "t": "2022-06-01",
+   "v": 3,
+   "n": 289094
+  },
+  {
+   "t": "2022-07-01",
+   "v": 2,
+   "n": 274184
+  },
+  {
+   "t": "2022-08-01",
+   "v": 1,
+   "n": 291765
+  },
+  {
+   "t": "2022-09-01",
+   "v": 1,
+   "n": 296247
+  },
+  {
+   "t": "2022-10-01",
+   "v": 2,
+   "n": 308670
+  },
+  {
+   "t": "2022-11-01",
+   "v": 4,
+   "n": 306695
+  },
+  {
+   "t": "2022-12-01",
+   "v": 5,
+   "n": 273303
+  },
+  {
+   "t": "2023-01-01",
+   "v": 5,
+   "n": 284469
+  },
+  {
+   "t": "2023-02-01",
+   "v": 13,
+   "n": 267296
+  },
+  {
+   "t": "2023-03-01",
+   "v": 24,
+   "n": 300076
+  },
+  {
+   "t": "2023-04-01",
+   "v": 10,
+   "n": 271812
+  },
+  {
+   "t": "2023-05-01",
+   "v": 36,
+   "n": 289428
+  },
+  {
+   "t": "2023-06-01",
+   "v": 15,
+   "n": 274267
+  },
+  {
+   "t": "2023-07-01",
+   "v": 17,
+   "n": 260772
+  },
+  {
+   "t": "2023-08-01",
+   "v": 44,
+   "n": 271516
+  },
+  {
+   "t": "2023-09-01",
+   "v": 23,
+   "n": 248521
+  },
+  {
+   "t": "2023-10-01",
+   "v": 20,
+   "n": 239649
+  },
+  {
+   "t": "2023-11-01",
+   "v": 25,
+   "n": 243049
+  },
+  {
+   "t": "2023-12-01",
+   "v": 7,
+   "n": 191378
+  },
+  {
+   "t": "2024-01-01",
+   "v": 18,
+   "n": 203621
+  },
+  {
+   "t": "2024-02-01",
+   "v": 25,
+   "n": 205361
+  },
+  {
+   "t": "2024-03-01",
+   "v": 27,
+   "n": 210989
+  },
+  {
+   "t": "2024-04-01",
+   "v": 22,
+   "n": 212295
+  },
+  {
+   "t": "2024-05-01",
+   "v": 26,
+   "n": 230448
+  },
+  {
+   "t": "2024-06-01",
+   "v": 19,
+   "n": 212157
+  },
+  {
+   "t": "2024-07-01",
+   "v": 21,
+   "n": 225005
+  },
+  {
+   "t": "2024-08-01",
+   "v": 31,
+   "n": 231985
+  },
+  {
+   "t": "2024-09-01",
+   "v": 13,
+   "n": 279819
+  },
+  {
+   "t": "2024-10-01",
+   "v": 30,
+   "n": 305756
+  },
+  {
+   "t": "2024-11-01",
+   "v": 21,
+   "n": 309693
+  },
+  {
+   "t": "2024-12-01",
+   "v": 17,
+   "n": 286114
+  },
+  {
+   "t": "2025-01-01",
+   "v": 30,
+   "n": 321810
+  },
+  {
+   "t": "2025-02-01",
+   "v": 33,
+   "n": 298447
+  },
+  {
+   "t": "2025-03-01",
+   "v": 29,
+   "n": 336251
+  },
+  {
+   "t": "2025-04-01",
+   "v": 41,
+   "n": 338913
+  },
+  {
+   "t": "2025-05-01",
+   "v": 29,
+   "n": 336358
+  },
+  {
+   "t": "2025-06-01",
+   "v": 31,
+   "n": 315502
+  },
+  {
+   "t": "2025-07-01",
+   "v": 29,
+   "n": 325649
+  },
+  {
+   "t": "2025-08-01",
+   "v": 41,
+   "n": 308407
+  },
+  {
+   "t": "2025-09-01",
+   "v": 43,
+   "n": 345064
+  },
+  {
+   "t": "2025-10-01",
+   "v": 58,
+   "n": 358122
+  },
+  {
+   "t": "2025-11-01",
+   "v": 62,
+   "n": 331376
+  },
+  {
+   "t": "2025-12-01",
+   "v": 24,
+   "n": 300888
+  },
+  {
+   "t": "2026-01-01",
+   "v": 22,
+   "n": 308544
+  },
+  {
+   "t": "2026-02-01",
+   "v": 33,
+   "n": 278621
+  },
+  {
+   "t": "2026-03-01",
+   "v": 36,
+   "n": 315679
+  },
+  {
+   "t": "2026-04-01",
+   "v": 59,
+   "n": 330889
+  },
+  {
+   "t": "2026-05-01",
+   "v": 88,
+   "n": 327094
+  },
+  {
+   "t": "2026-06-01",
+   "v": 96,
+   "n": 301081
+  },
+  {
+   "t": "2026-07-01",
+   "v": 136,
+   "n": 261932
+  },
+  {
+   "t": "2026-08-01",
+   "v": 139,
+   "n": 257270
+  },
+  {
+   "t": "2026-09-01",
+   "v": 78,
+   "n": 267020
+  },
+  {
+   "t": "2026-10-01",
+   "v": 91,
+   "n": 259854
+  },
+  {
+   "t": "2026-11-01",
+   "v": 127,
+   "n": 248969
+  },
+  {
+   "t": "2026-12-01",
+   "v": 173,
+   "partial": true,
+   "n": 130740
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2022-01-01"
+  }
+ ],
+ "data_through": "2026-12-17",
+ "source": {
+  "name": "Media Cloud, United States national online news collection",
+  "url": "https://search.mediacloud.org/",
+  "license": "Counts from Media Cloud under its terms of use; article texts belong to their publishers",
+  "attribution": "Media Cloud (mediacloud.org)",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "continuous ingest; full history re-read each run; current month partial",
+ "pipeline": "pipelines/mediacloud_ai_cyber_headlines.py",
+ "updated": "2026-12-18"
+}

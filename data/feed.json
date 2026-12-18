@@ -1,0 +1,508 @@
+{
+ "id": "feed",
+ "title": "What changed",
+ "n": 26,
+ "items": [
+  {
+   "date": "2026-12-18",
+   "from": 135,
+   "id": "imp_court_ai_fabrications_us",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 1,
+   "t": "2026-03-01",
+   "to": 136,
+   "title": "US rulings on AI hallucinations: Mar 2026 revised from 135 to 136",
+   "series_title": "US rulings on AI hallucinations",
+   "stage": "impact",
+   "chain": true,
+   "uid": "urn:uuid:f1c72f83-1647-5310-b2fa-ebe21a98cca0"
+  },
+  {
+   "date": "2026-12-18",
+   "from": 1009,
+   "id": "exp_hf_lerobot_models",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 4,
+   "t": "2025-10-01",
+   "to": 1006,
+   "title": "New LeRobot models: Oct 2025 revised from 1,009 to 1,006; 4 periods revised",
+   "series_title": "New LeRobot models",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:ce900fef-0847-5369-9971-1f90b3bf623c"
+  },
+  {
+   "date": "2026-12-18",
+   "from": 2689,
+   "id": "exp_hf_lerobot_datasets",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 4,
+   "t": "2025-10-01",
+   "to": 2684,
+   "title": "New LeRobot datasets: Oct 2025 revised from 2,689 to 2,684; 4 periods revised",
+   "series_title": "New LeRobot datasets",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:b6428c88-35df-59a1-af88-21c5db39da9e"
+  },
+  {
+   "date": "2026-12-18",
+   "from": 24620,
+   "id": "exp_github_llm_genai_repos",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 30,
+   "t": "2026-11-01",
+   "to": 24659,
+   "title": "New GitHub repos tagged LLM/GenAI: Nov 2026 revised from 24.6k to 24.7k; 30 periods revised",
+   "series_title": "New GitHub repos tagged LLM/GenAI",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:c6a271cd-64fc-5c9f-a7a4-337919a3668b"
+  },
+  {
+   "date": "2026-12-18",
+   "from": 828,
+   "id": "ctx_stackoverflow_questions",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 2,
+   "t": "2026-10-01",
+   "to": 826,
+   "title": "New Stack Overflow questions: Oct 2026 revised from 828 to 826; 2 periods revised",
+   "series_title": "New Stack Overflow questions",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:fd11074f-c0a4-5a57-9a83-fb665f62d4a5"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 168.35,
+   "id": "tl_eci_frontier",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 33,
+   "rebase": true,
+   "t": "2026-10-01",
+   "to": 168.71,
+   "title": "AI capability frontier: history revised (33 periods changed)",
+   "series_title": "AI capability frontier",
+   "stage": "timeline",
+   "chain": true,
+   "uid": "urn:uuid:e1dc84f7-655e-5c44-9098-e0d960861d87"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 52.5,
+   "id": "sen_so_dev_ai_favorable",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 3,
+   "rebase": true,
+   "t": "2025-05-29",
+   "to": 68.9,
+   "title": "US developers favorable to AI tools: history revised (3 periods changed)",
+   "series_title": "US developers favorable to AI tools",
+   "stage": "sentiment",
+   "chain": true,
+   "uid": "urn:uuid:1be0b405-c5a7-544b-a90a-35831970b1e9"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 0.26,
+   "id": "resp_meetings_mentioning_datacenters",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 123,
+   "rebase": true,
+   "t": "2015-08-01",
+   "to": 0.18,
+   "title": "Local meetings mentioning data centers: history revised (123 periods changed)",
+   "series_title": "Local meetings mentioning data centers",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:3355b21d-cc03-57fa-a59e-525d5ecda74e"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "resp_local_dc_moratoria_adopted",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 59,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "2018-02-01",
+   "to": 1,
+   "title": "Local data center moratoria adopted: history revised (59 earlier periods added)",
+   "series_title": "Local data center moratoria adopted",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:64c17d3b-8c40-5ea8-a60d-9c27412541e0"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "law_state_ai_bills_introduced",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 108,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "2010-01-01",
+   "to": 0,
+   "title": "State bills naming AI, introduced: history revised (108 earlier periods added)",
+   "series_title": "State bills naming AI, introduced",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:ad9234bd-cdac-56a1-a6c5-5c2e70d94fee"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "law_state_ai_bills_enacted",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 9,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "2010-01-01",
+   "to": 0,
+   "title": "State bills naming AI, enacted: history revised (9 earlier periods added)",
+   "series_title": "State bills naming AI, enacted",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:9b067692-cae8-588b-9bc6-d773773ec29e"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "law_federal_ai_bills",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 288,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "1993-01-01",
+   "to": 0,
+   "title": "Federal bills mentioning AI: history revised (288 earlier periods added)",
+   "series_title": "Federal bills mentioning AI",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:4a51e106-bb21-5aec-b714-4ca8a88645a9"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 1199,
+   "id": "imp_lobbying_reports_naming_ai",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 40,
+   "n_revised": 34,
+   "rebase": true,
+   "t": "2026-04-01",
+   "to": 1869,
+   "title": "Federal lobbying reports naming AI: history revised (34 periods changed, 40 earlier periods added)",
+   "series_title": "Federal lobbying reports naming AI",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:b92b8aa7-3c69-564a-8f13-1cabac6ae1d4"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "imp_federal_register_ai_docs",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 288,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "1994-01-01",
+   "to": 0,
+   "title": "Federal Register documents naming AI: history revised (288 earlier periods added)",
+   "series_title": "Federal Register documents naming AI",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:a73d8907-9650-542d-8530-78b0314a8668"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 94,
+   "id": "imp_court_ai_fabrications_us",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-09-01",
+   "t_from": "2026-08-01",
+   "to": 79,
+   "title": "US rulings on AI hallucinations: 79 (Sep 2026), −15 vs Aug 2026",
+   "series_title": "US rulings on AI hallucinations",
+   "stage": "impact",
+   "chain": true,
+   "uid": "urn:uuid:429cba9b-f59b-5678-90de-5e802a557e43"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 27.9,
+   "id": "exp_btos_genai_staff",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-11-16",
+   "t_from": "2026-11-02",
+   "to": 27.8,
+   "title": "Firms whose staff use generative AI: 27.8% (Nov 16, 2026), −0.1 pp vs Nov 2, 2026",
+   "series_title": "Firms whose staff use generative AI",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:fba3d905-a286-5326-82cc-da2c7d2abf6b"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 24.6,
+   "id": "exp_btos_ai_use",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-11-16",
+   "t_from": "2026-11-02",
+   "to": 24.7,
+   "title": "Firms using AI: 24.7% (Nov 16, 2026), +0.1 pp vs Nov 2, 2026",
+   "series_title": "Firms using AI",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:20ef5efe-d3cf-5c4e-923f-a4b1ba9872c4"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 28.3,
+   "id": "exp_btos_ai_expect",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-11-16",
+   "t_from": "2026-11-02",
+   "to": 29.0,
+   "title": "Firms expecting to use AI in 6 months: 29.0% (Nov 16, 2026), +0.7 pp vs Nov 2, 2026",
+   "series_title": "Firms expecting to use AI in 6 months",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:69a06096-8196-52aa-ae3f-130c221aea5b"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 731,
+   "id": "ctx_stackoverflow_questions",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 2,
+   "t": "2026-11-01",
+   "to": 726,
+   "title": "New Stack Overflow questions: Nov 2026 revised from 731 to 726; 2 periods revised",
+   "series_title": "New Stack Overflow questions",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:f92f9b24-e0da-59f3-a2c7-e56d1c0e5d44"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "ctx_residential_electricity_price",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 240,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "1990-01-01",
+   "to": 7.17,
+   "title": "US residential electricity price: history revised (240 earlier periods added)",
+   "series_title": "US residential electricity price",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:3ac6d42e-d92a-50d4-9f7a-db455ad0995a"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "ctx_osm_alpr_mapped_us_ohsome",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 34,
+   "n_revised": 0,
+   "t": "2014-02-01",
+   "to": 1,
+   "title": "US plate readers on OpenStreetMap: 34 earlier periods added, from Feb 2014",
+   "series_title": "US plate readers on OpenStreetMap",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:78408266-e00e-54ff-afd5-d12cca8cc2f2"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "ctx_nhtsa_ads_crash_reports",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 48,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "2021-07-01",
+   "to": 12,
+   "title": "Automated-driving crash reports: history revised (48 earlier periods added)",
+   "series_title": "Automated-driving crash reports",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:3076cb00-86b8-5b5d-b50f-5772beac5c6b"
+  },
+  {
+   "date": "2026-12-17",
+   "from": 0.246,
+   "id": "att_openalex_ai_ethics_works",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 36,
+   "n_revised": 2,
+   "rebase": true,
+   "t": "2024-01-01",
+   "to": 0.247,
+   "title": "US research on AI ethics: history revised (2 periods changed, 36 earlier periods added)",
+   "series_title": "US research on AI ethics",
+   "stage": "attention",
+   "chain": true,
+   "uid": "urn:uuid:18f4c9e2-8397-5663-8d34-221004ffc21e"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "att_mc_flock_camera_damage_articles",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 261,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "2017-01-02",
+   "to": 0,
+   "title": "Flock camera damage/removal news: history revised (261 earlier periods added)",
+   "series_title": "Flock camera damage/removal news",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:af0f607a-22e5-5824-8b7e-72034a95bcbb"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "att_mc_datacenter_protest_articles",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 261,
+   "n_revised": 0,
+   "rebase": true,
+   "t": "2017-01-02",
+   "to": 1,
+   "title": "Data center protest/moratorium news: history revised (261 earlier periods added)",
+   "series_title": "Data center protest/moratorium news",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:2e8d9cd9-afe4-5e9b-a87b-ffc46417535d"
+  },
+  {
+   "date": "2026-12-17",
+   "from": null,
+   "id": "att_hn_ai_stories",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_added": 95,
+   "n_revised": 0,
+   "t": "2007-02-01",
+   "to": 3,
+   "title": "'AI' in Hacker News titles: 95 earlier periods added, from Feb 2007",
+   "series_title": "'AI' in Hacker News titles",
+   "stage": "attention",
+   "chain": true,
+   "uid": "urn:uuid:82f7c551-c14a-5e7f-a074-bb79fb37a300"
+  }
+ ],
+ "inputs": [
+  "att_hn_ai_stories",
+  "att_mc_datacenter_protest_articles",
+  "att_mc_flock_camera_damage_articles",
+  "att_openalex_ai_ethics_works",
+  "ctx_nhtsa_ads_crash_reports",
+  "ctx_osm_alpr_mapped_us_ohsome",
+  "ctx_residential_electricity_price",
+  "ctx_stackoverflow_questions",
+  "exp_btos_ai_expect",
+  "exp_btos_ai_use",
+  "exp_btos_genai_staff",
+  "exp_github_llm_genai_repos",
+  "exp_hf_lerobot_datasets",
+  "exp_hf_lerobot_models",
+  "imp_court_ai_fabrications_us",
+  "imp_federal_register_ai_docs",
+  "imp_lobbying_reports_naming_ai",
+  "law_federal_ai_bills",
+  "law_state_ai_bills_enacted",
+  "law_state_ai_bills_introduced",
+  "resp_local_dc_moratoria_adopted",
+  "resp_meetings_mentioning_datacenters",
+  "sen_so_dev_ai_favorable",
+  "tl_eci_frontier"
+ ],
+ "pipeline": "pipelines/m_build_feed.py",
+ "updated": "2026-12-18"
+}

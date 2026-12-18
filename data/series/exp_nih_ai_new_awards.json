@@ -1,0 +1,174 @@
+{
+ "id": "exp_nih_ai_new_awards",
+ "title": "New NIH awards naming AI",
+ "subtitle": "New (Type 1) NIH extramural awards per fiscal year whose project title or abstract contains \"artificial intelligence\"; distinct core projects (multi-component awards counted once), intramural projects excluded; NIH-generated thesaurus terms not searched; second line: title or abstract naming only 'super intelligence'",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "new (Type 1) NIH extramural awards",
+ "measure_kind": "count",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_alt",
+   "label": "Reworded only: names 'super intelligence' or 'superintelligence' but not 'artificial intelligence'",
+   "kind": "alt"
+  }
+ ],
+ "points": [
+  {
+   "t": "2000-01-01",
+   "v": 4,
+   "v_alt": 0
+  },
+  {
+   "t": "2001-01-01",
+   "v": 6,
+   "v_alt": 0
+  },
+  {
+   "t": "2002-01-01",
+   "v": 3,
+   "v_alt": 0
+  },
+  {
+   "t": "2003-01-01",
+   "v": 4,
+   "v_alt": 0
+  },
+  {
+   "t": "2004-01-01",
+   "v": 5,
+   "v_alt": 0
+  },
+  {
+   "t": "2005-01-01",
+   "v": 2,
+   "v_alt": 0
+  },
+  {
+   "t": "2006-01-01",
+   "v": 6,
+   "v_alt": 0
+  },
+  {
+   "t": "2007-01-01",
+   "v": 3,
+   "v_alt": 0
+  },
+  {
+   "t": "2008-01-01",
+   "v": 1,
+   "v_alt": 0
+  },
+  {
+   "t": "2009-01-01",
+   "v": 5,
+   "v_alt": 0
+  },
+  {
+   "t": "2010-01-01",
+   "v": 3,
+   "v_alt": 0
+  },
+  {
+   "t": "2011-01-01",
+   "v": 5,
+   "v_alt": 0
+  },
+  {
+   "t": "2012-01-01",
+   "v": 5,
+   "v_alt": 0
+  },
+  {
+   "t": "2013-01-01",
+   "v": 3,
+   "v_alt": 0
+  },
+  {
+   "t": "2014-01-01",
+   "v": 4,
+   "v_alt": 0
+  },
+  {
+   "t": "2015-01-01",
+   "v": 9,
+   "v_alt": 0
+  },
+  {
+   "t": "2016-01-01",
+   "v": 10,
+   "v_alt": 0
+  },
+  {
+   "t": "2017-01-01",
+   "v": 9,
+   "v_alt": 0
+  },
+  {
+   "t": "2018-01-01",
+   "v": 28,
+   "v_alt": 0
+  },
+  {
+   "t": "2019-01-01",
+   "v": 55,
+   "v_alt": 0
+  },
+  {
+   "t": "2020-01-01",
+   "v": 92,
+   "v_alt": 0
+  },
+  {
+   "t": "2021-01-01",
+   "v": 149,
+   "v_alt": 0
+  },
+  {
+   "t": "2022-01-01",
+   "v": 203,
+   "v_alt": 0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 190,
+   "v_alt": 0
+  },
+  {
+   "t": "2024-01-01",
+   "v": 272,
+   "v_alt": 0
+  },
+  {
+   "t": "2025-01-01",
+   "v": 294,
+   "v_alt": 0
+  },
+  {
+   "t": "2026-01-01",
+   "v": 383,
+   "partial": true,
+   "v_alt": 0
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "National Institutes of Health, NIH RePORTER",
+  "url": "https://api.reporter.nih.gov/",
+  "license": "US federal government data, public domain (17 U.S.C. 105); NIH RePORTER terms of use ask for attribution to NIH RePORTER (https://report.nih.gov/faqs)",
+  "attribution": "NIH RePORTER",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "RePORTER is updated weekly; the current fiscal year and any fiscal year that ended less than 120 days before retrieval are partial",
+ "pipeline": "pipelines/api_nih_reporter_ai.py",
+ "updated": "2026-12-18"
+}

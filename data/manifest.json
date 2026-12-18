@@ -1,0 +1,2839 @@
+{
+ "generated": "2026-12-18",
+ "rule": "deployable data = project files + overlay + live registry series + live extras + vintages of live series + derived files of pipelines/m_*.py; everything else under data/ is never deployed",
+ "root_files": [
+  "NOTICES",
+  "LICENSE",
+  "LICENSE-DATA.md",
+  "datapackage.json"
+ ],
+ "files": [
+  {
+   "path": "data/CONTRACT.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 27189,
+   "sha256": "00e20625c68b92c3c3cfb710b21df36ca8ad50f31cf3cafa7af520fcba208a03"
+  },
+  {
+   "path": "data/analysis/intl_us_rank.json",
+   "kind": "derived",
+   "licence": [
+    "IMF-Copyright-and-Usage",
+    "MIT",
+    "CC-BY",
+    "CC-BY-4.0",
+    "CC-BY-SA-4.0"
+   ],
+   "bytes": 8760,
+   "sha256": "e99a545eeabe2a33a4b4169ddc4cd33e9d419d0a421d04ada487996c2dea8ae8"
+  },
+  {
+   "path": "data/analysis/movers.json",
+   "kind": "derived",
+   "licence": [
+    "CC-BY-4.0",
+    "CC0-1.0",
+    "CC-BY-NC-4.0",
+    "US-Government-Work",
+    "upstream-terms",
+    "ODbL-1.0",
+    "CC-BY-SA-4.0",
+    "CC-BY",
+    "CC-BY-SA"
+   ],
+   "bytes": 109194,
+   "sha256": "5f2204ff0d6def2c00812ed8846a62d2ced07707f910bc6fc157f24dad4b35b6"
+  },
+  {
+   "path": "data/analysis/release_window_tally.json",
+   "kind": "derived",
+   "licence": [
+    "upstream-terms",
+    "CC0-1.0"
+   ],
+   "bytes": 4601,
+   "sha256": "53456b145ef82fe3b892f31dfde94977dcdd2d83105c6fbcaf346d5af64edc3c"
+  },
+  {
+   "path": "data/analysis/release_windows.json",
+   "kind": "windows",
+   "licence": [
+    "upstream-terms",
+    "CC0-1.0"
+   ],
+   "bytes": 192607,
+   "id": "release_windows",
+   "sha256": "85b7d18082c18cb6468195bec02d0cf1e1f32d9050d4adb161c9ce9676b1918e"
+  },
+  {
+   "path": "data/extras.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 22405,
+   "sha256": "72ec7729a3827a301073189fe4c834a4a255ad2879554c568933244b67d60b97"
+  },
+  {
+   "path": "data/feed.json",
+   "kind": "derived",
+   "licence": [
+    "upstream-terms",
+    "CC0-1.0",
+    "US-Government-Work",
+    "ODbL-1.0",
+    "CC-BY-4.0"
+   ],
+   "bytes": 13176,
+   "sha256": "bfc407c63ee32f8ee346fc86b22af12434a903629fd45b1da33630dd86fcb88d"
+  },
+  {
+   "path": "data/geo/geo_anthropic_aui_states.json",
+   "kind": "geo",
+   "licence": [
+    "CC-BY"
+   ],
+   "bytes": 36897,
+   "id": "geo_anthropic_aui_states",
+   "sha256": "a7cab4ce5ed1571345c54bf1e6f84df1037fda8db461052b876a393134245baa"
+  },
+  {
+   "path": "data/geo/geo_ccc_ai_protests_12m.json",
+   "kind": "geo",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3559,
+   "id": "geo_ccc_ai_protests_12m",
+   "sha256": "2a9a8640ae1805ae41bc499ad59dffb80de134d80fddef6bf29d2a746ef7a2c4"
+  },
+  {
+   "path": "data/geo/geo_ccc_ai_protests_all.json",
+   "kind": "geo",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3572,
+   "id": "geo_ccc_ai_protests_all",
+   "sha256": "4b4ffba36a7643f962e439a98924ecc0459f373d9516dba2324476461ab4836a"
+  },
+  {
+   "path": "data/geo/geo_ccc_dc_protests_12m.json",
+   "kind": "geo",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3408,
+   "id": "geo_ccc_dc_protests_12m",
+   "sha256": "4803b7ba3364c51b758b96eb4b0da141bbe537991de07899477f6f9d3c66a01b"
+  },
+  {
+   "path": "data/geo/geo_ccc_dc_protests_all.json",
+   "kind": "geo",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3453,
+   "id": "geo_ccc_dc_protests_all",
+   "sha256": "96662e097e4c0d29f2e7949d3f921081c0b95d8deb17912d5b8f6434cf2d28db"
+  },
+  {
+   "path": "data/geo/geo_dc_moratoria_adopted_all.json",
+   "kind": "geo",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 3278,
+   "id": "geo_dc_moratoria_adopted_all",
+   "sha256": "bdcea3475fbef84f898fc441697cffe7e2e214efc2af9f06c8dfe21ba087c3cd"
+  },
+  {
+   "path": "data/geo/geo_dc_moratoria_adopted_ytd.json",
+   "kind": "geo",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 3308,
+   "id": "geo_dc_moratoria_adopted_ytd",
+   "sha256": "9dcb6c70e8d348b69b9f315bcea7864a4b87221e776f2ac7afc89014c825199c"
+  },
+  {
+   "path": "data/geo/geo_meetings_datacenters_12m.json",
+   "kind": "geo",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3315,
+   "id": "geo_meetings_datacenters_12m",
+   "sha256": "65ee0e328c358111b1f63006e66d0f5a5f098429de2254f5c7d8c610497d9c27"
+  },
+  {
+   "path": "data/geo/geo_meetings_datacenters_all.json",
+   "kind": "geo",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3368,
+   "id": "geo_meetings_datacenters_all",
+   "sha256": "b5e5147b508687607b3c8cf88de39c13d94ec23facae609da4314c5a397cdb99"
+  },
+  {
+   "path": "data/geo/geo_ms_ai_user_share_states.json",
+   "kind": "geo",
+   "licence": [
+    "MIT"
+   ],
+   "bytes": 1763,
+   "id": "geo_ms_ai_user_share_states",
+   "sha256": "7824a19e05435f5bf8b24fae6db488f83efa2b40d0788a3ad0d83bc02ea5b918"
+  },
+  {
+   "path": "data/geo/geo_state_ai_bills_introduced_all.json",
+   "kind": "geo",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 3236,
+   "id": "geo_state_ai_bills_introduced_all",
+   "sha256": "c75db7fd785a937ad39fb7696df75f2a40755a384ed1a697db64f3159e03c783"
+  },
+  {
+   "path": "data/geo/geo_state_ai_bills_introduced_ytd.json",
+   "kind": "geo",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 3289,
+   "id": "geo_state_ai_bills_introduced_ytd",
+   "sha256": "59f2094cfff181757fbda3652a298033aed07910874e1d723913ab48ee5b1e38"
+  },
+  {
+   "path": "data/intl/intl_anthropic_aui.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY"
+   ],
+   "bytes": 387061,
+   "id": "intl_anthropic_aui",
+   "sha256": "67c6d71063844ddcc0c391fa7e8c0b7efa1f90b3f61522fe0aeb0ca99a274da9"
+  },
+  {
+   "path": "data/intl/intl_ca_business_ai_use.json",
+   "kind": "intl_series",
+   "licence": [
+    "StatCan-Open-Licence"
+   ],
+   "bytes": 1289,
+   "id": "intl_ca_business_ai_use",
+   "sha256": "a77a71e053d340a7cef5cb1faf0a4376d4db1ca15a0fc1a3275e498da691e064"
+  },
+  {
+   "path": "data/intl/intl_epoch_ai_dc_power_non_us.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 35384,
+   "id": "intl_epoch_ai_dc_power_non_us",
+   "sha256": "f6c3706bbe0c06539fc7a38e2a016fa4aa7be0a0d7a90247e59c3c6344753056"
+  },
+  {
+   "path": "data/intl/intl_eu_datacentre_electricity_share.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 8215,
+   "id": "intl_eu_datacentre_electricity_share",
+   "sha256": "854ae3f57130a6acdcc6bbebd7f14c3dbe8c00a8db3f8fcc3841c750a15011fe"
+  },
+  {
+   "path": "data/intl/intl_eurostat_ent_ai.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 24184,
+   "id": "intl_eurostat_ent_ai",
+   "sha256": "b089dc82566af5c939b33f4cdae3396645838cac4c37cd2abc971a0aa909fc1e"
+  },
+  {
+   "path": "data/intl/intl_gov_releases_naming_ai.json",
+   "kind": "intl_compare",
+   "licence": [
+    "Canada-Crown-Copyright-NC"
+   ],
+   "bytes": 13440,
+   "id": "intl_gov_releases_naming_ai",
+   "sha256": "f8887b6b98a39e162911d98fab523cc5ccf3209e9e401a5fff9173ae7cfb70f9"
+  },
+  {
+   "path": "data/intl/intl_ie_datacentre_electricity_share.json",
+   "kind": "intl_series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 4825,
+   "id": "intl_ie_datacentre_electricity_share",
+   "sha256": "8f10f54be3ed79f9eb77f8af1b654b12aff61fb039eb8ea2ec25cda38ef54224"
+  },
+  {
+   "path": "data/intl/intl_imf_aiax_postings.json",
+   "kind": "intl_compare",
+   "licence": [
+    "IMF-Copyright-and-Usage"
+   ],
+   "bytes": 234300,
+   "id": "intl_imf_aiax_postings",
+   "sha256": "59f2e54fc544bc77f8c49be5daec23e1cff88dcb19ef2fa7ed9fa05b7dceb9d8"
+  },
+  {
+   "path": "data/intl/intl_imf_aipi.json",
+   "kind": "intl_cross_section",
+   "licence": [
+    "IMF-Copyright-and-Usage"
+   ],
+   "bytes": 20120,
+   "id": "intl_imf_aipi",
+   "sha256": "f85eeb0cf87ff22cbdd51446c315d8be04c4ca02b5675b4dd629b284b771dae0"
+  },
+  {
+   "path": "data/intl/intl_ms_ai_diffusion.json",
+   "kind": "intl_compare",
+   "licence": [
+    "MIT"
+   ],
+   "bytes": 64677,
+   "id": "intl_ms_ai_diffusion",
+   "sha256": "f6bd094b1aef256fb4023ed3f43a66b4fc92cfe91cb31af2f889481039f62248"
+  },
+  {
+   "path": "data/intl/intl_oecd_business_ai.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 13313,
+   "id": "intl_oecd_business_ai",
+   "sha256": "ab83787f0cabbc173817dffc14ad5dfcc277a866cd210a24502faa7391950d97"
+  },
+  {
+   "path": "data/intl/intl_oecd_individuals_genai.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 5545,
+   "id": "intl_oecd_individuals_genai",
+   "sha256": "10381bc4a03d5e396aac98e949341f4ccc6682a8a3bea4ae0a99f7f0e9310f40"
+  },
+  {
+   "path": "data/intl/intl_uk_spoken_contributions_ai.json",
+   "kind": "intl_series",
+   "licence": [
+    "OPL-3.0"
+   ],
+   "bytes": 17759,
+   "id": "intl_uk_spoken_contributions_ai",
+   "sha256": "4e01f9c92a2a9c8c6984e7018dea2cc730aeb5838761c22dbba5dfa939c7056c"
+  },
+  {
+   "path": "data/intl/intl_uk_written_questions_ai.json",
+   "kind": "intl_series",
+   "licence": [
+    "OPL-3.0"
+   ],
+   "bytes": 10568,
+   "id": "intl_uk_written_questions_ai",
+   "sha256": "43e843649b2a8f910632b5b30d98e864b6641c8c990e2653e4ebac582936d272"
+  },
+  {
+   "path": "data/intl/intl_wiki_ai_views_by_language.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 112649,
+   "id": "intl_wiki_ai_views_by_language",
+   "sha256": "954c1d1f68f78a1b4e55f5895967004c3c4ca2d9e44d8ff5836dd476c40a443f"
+  },
+  {
+   "path": "data/intl/intl_wrp_ai_help_harm_2021.json",
+   "kind": "intl_cross_section",
+   "licence": [
+    "CC-BY-SA-4.0"
+   ],
+   "bytes": 8864,
+   "id": "intl_wrp_ai_help_harm_2021",
+   "sha256": "27238b9a06642906410da6d1603cebfdaa632a007cd5d35882412c8c622f9716"
+  },
+  {
+   "path": "data/items/resp_ca_cyber_centre_ai_items.json",
+   "kind": "items",
+   "licence": [
+    "Canada-Crown-Copyright-NC"
+   ],
+   "bytes": 8653,
+   "id": "resp_ca_cyber_centre_ai_items",
+   "sha256": "edd6c6a2870f0b193c6e260d3b5915824f31271ea7f1e5068ce1096c19ddf500"
+  },
+  {
+   "path": "data/items/resp_cyber_agency_ai_items.json",
+   "kind": "items",
+   "licence": [
+    "US-Government-Work",
+    "OGL-UK-3.0",
+    "CC-BY-4.0"
+   ],
+   "bytes": 8732,
+   "id": "resp_cyber_agency_ai_items",
+   "sha256": "03d0abbf053440a89c2f1230f65c07fa7c19c003ee7c7f9c9b182e84aa29f83e"
+  },
+  {
+   "path": "data/mix/mix_ccc_ai_protest_categories_by_year.json",
+   "kind": "mix",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3305,
+   "id": "mix_ccc_ai_protest_categories_by_year",
+   "sha256": "d63f54420c2994a50870f519868e753aa7c45970f6d88e1957002283b30e4fb7"
+  },
+  {
+   "path": "data/mix/mix_dc_moratoria_duration_kind.json",
+   "kind": "mix",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1359,
+   "id": "mix_dc_moratoria_duration_kind",
+   "sha256": "739c679784d504941a8576f85dbae40e8516d1a58ab6be05be623a23c56f040b"
+  },
+  {
+   "path": "data/mix/mix_dc_moratoria_jurisdiction_type.json",
+   "kind": "mix",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1526,
+   "id": "mix_dc_moratoria_jurisdiction_type",
+   "sha256": "6416a4859032a427d0b9ddbb27f58686b03162628c1ff6caff8942537f5a9062"
+  },
+  {
+   "path": "data/mix/mix_dc_moratoria_status.json",
+   "kind": "mix",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1481,
+   "id": "mix_dc_moratoria_status",
+   "sha256": "b7350cc903a62297a52805ade02bd4e9ec69cf767338b16a7e1640b9b4a3656c"
+  },
+  {
+   "path": "data/overlays/releases.json",
+   "kind": "overlay",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 9392,
+   "sha256": "6807dd74c6d105c8440302d38e6fcc5a08013570bafb27ab88e524c3ce0ad9ad"
+  },
+  {
+   "path": "data/qa.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 764442,
+   "sha256": "659b216c180b05bd7dc80aec1390ae3ee027b7374cad62aa63016e753a975254"
+  },
+  {
+   "path": "data/registry.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 66145,
+   "sha256": "e8f17a45b588bd059909bb0d685b7a217f502de60d10f9d15727e50b052fb31c"
+  },
+  {
+   "path": "data/series/att_beigebook_districts_naming_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 5547,
+   "id": "att_beigebook_districts_naming_ai",
+   "sha256": "d8840a819aa2e637510afd3dda5381c2d7735e0077e251855a1764265b6c2e25"
+  },
+  {
+   "path": "data/series/att_hn_ai_stories.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 14797,
+   "id": "att_hn_ai_stories",
+   "sha256": "9b40c45ce960b9d00585e2f3de2b63dd47313917f4f661e21722a67ff72d54fb"
+  },
+  {
+   "path": "data/series/att_mc_datacenter_protest_articles.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 38770,
+   "id": "att_mc_datacenter_protest_articles",
+   "sha256": "82155c44fc4c56fa39ed96e8e4b212ac88b2d67462a702a8a6cb53e03c9591ab"
+  },
+  {
+   "path": "data/series/att_mc_flock_camera_damage_articles.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 38714,
+   "id": "att_mc_flock_camera_damage_articles",
+   "sha256": "f5f4b9c5f086d78c08491cf32be0dc534a0e4a42a533977a56746233b116723c"
+  },
+  {
+   "path": "data/series/att_mc_us_ai_cyber_headlines.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 10266,
+   "id": "att_mc_us_ai_cyber_headlines",
+   "sha256": "c9c7cf5d242b9e3615d4cda40eb1ac3b03e5a771ab5d645b375eada2aa56b03c"
+  },
+  {
+   "path": "data/series/att_openalex_ai_ethics_works.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 4132,
+   "id": "att_openalex_ai_ethics_works",
+   "sha256": "2cb75cd372f2705f19fe59bc8d93a45d80ff88b0af807b408e8c03158178dbbd"
+  },
+  {
+   "path": "data/series/att_wiki_ai_labs_views.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 24082,
+   "id": "att_wiki_ai_labs_views",
+   "sha256": "3bb6a8163bafe650009f9e6197e822c8b44009fb9783be41466ff58b7d403a4a"
+  },
+  {
+   "path": "data/series/ccc_datacenter_protests.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 4884,
+   "id": "ccc_datacenter_protests",
+   "sha256": "51b8460a3afcd999664028e812279a5ac45c6f85bb77afd64d88c42a630a18d6"
+  },
+  {
+   "path": "data/series/ccc_protests_dc_av_camera_only.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 5032,
+   "id": "ccc_protests_dc_av_camera_only",
+   "sha256": "39764a9a7f8b93345d85f7e9405ea0d8860a74c5b458176bc83bf5b77cdcae16"
+  },
+  {
+   "path": "data/series/ccc_protests_naming_ai.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 4885,
+   "id": "ccc_protests_naming_ai",
+   "sha256": "369d3f4ec85c86c9877dd8abc554f93f3ab336b7f21cca208851ddd5efc7803e"
+  },
+  {
+   "path": "data/series/ctx_eto_us_ai_investment.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-NC-4.0"
+   ],
+   "bytes": 1803,
+   "id": "ctx_eto_us_ai_investment",
+   "sha256": "805d04273e7b26570746dfc6f1ed247babb0229ca430a1767b8a1d69fc03dc8b"
+  },
+  {
+   "path": "data/series/ctx_eto_us_share_ai_investment.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-NC-4.0"
+   ],
+   "bytes": 2072,
+   "id": "ctx_eto_us_share_ai_investment",
+   "sha256": "c9223c04732e6a8d05ecb9d2870734ef4cfdf3e74e0e0807e4f8769aafdce322"
+  },
+  {
+   "path": "data/series/ctx_nhtsa_ads_crash_reports.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 6289,
+   "id": "ctx_nhtsa_ads_crash_reports",
+   "sha256": "0f391d31ba5100082b5c8d762a5f38c8dbc65438d0780033d60257d1d69b2d64"
+  },
+  {
+   "path": "data/series/ctx_osm_alpr_mapped_us_ohsome.json",
+   "kind": "series",
+   "licence": [
+    "ODbL-1.0"
+   ],
+   "bytes": 7732,
+   "id": "ctx_osm_alpr_mapped_us_ohsome",
+   "sha256": "b8c1264b41219e948923b78c8b480a1631026fa22d70517549b93f50979d0de7"
+  },
+  {
+   "path": "data/series/ctx_residential_electricity_price.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 20919,
+   "id": "ctx_residential_electricity_price",
+   "sha256": "0098bd7452e7f619677d0f54e0b33b60c27755b7afc8c8aa47bd3cdd7de74d62"
+  },
+  {
+   "path": "data/series/ctx_sec_top10_capex.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2296,
+   "id": "ctx_sec_top10_capex",
+   "sha256": "02061947ef4e90f59d050021af6b78bc94458cb34d00013d38477aaa43ff4c95"
+  },
+  {
+   "path": "data/series/ctx_sgo_fatal_crashes.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1869,
+   "id": "ctx_sgo_fatal_crashes",
+   "sha256": "a36ed50dcb7c60d8eb5181de666a02ca0ac135962d8fcc64e8590076bdf6e582"
+  },
+  {
+   "path": "data/series/ctx_stackoverflow_questions.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 11138,
+   "id": "ctx_stackoverflow_questions",
+   "sha256": "62c14438b3a1086cc04ad87eef3c3b1f04b0b46d153f00c7b283e2cc65262a03"
+  },
+  {
+   "path": "data/series/exp_btos_ai_expect.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 12806,
+   "id": "exp_btos_ai_expect",
+   "sha256": "a6dae520ceef6435477ce574bdba9214fbbec1383558b6f7eaec6ac570aa3945"
+  },
+  {
+   "path": "data/series/exp_btos_ai_use.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 12779,
+   "id": "exp_btos_ai_use",
+   "sha256": "d5cbc3dcaa8d9a4abb26438d9f87688023fc0b4bcacfe7c829b6c43d96ce0034"
+  },
+  {
+   "path": "data/series/exp_btos_genai_staff.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1661,
+   "id": "exp_btos_genai_staff",
+   "sha256": "bdd8d274132c73f018d6eb551eb92260a74974ae155c474de93d119edf6d7d56"
+  },
+  {
+   "path": "data/series/exp_cn_ai_writer_notes.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 12362,
+   "id": "exp_cn_ai_writer_notes",
+   "sha256": "0994df0bbb498ecb142c159e4d9c4542e0241ee0d2713aebbadf37e63e287af7"
+  },
+  {
+   "path": "data/series/exp_epoch_arxiv_llm_ack_share.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 3882,
+   "id": "exp_epoch_arxiv_llm_ack_share",
+   "sha256": "39fd1c37bff95c8cb8f859334dc4b49f0b23a60ebbb62cffdda7fc4b750837ae"
+  },
+  {
+   "path": "data/series/exp_exempt_orgs_naming_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1784,
+   "id": "exp_exempt_orgs_naming_ai",
+   "sha256": "28b1b6225d7968d29545214c5c68b142d5429bd96f1c04d52a71c3009600e231"
+  },
+  {
+   "path": "data/series/exp_github_llm_genai_repos.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 4642,
+   "id": "exp_github_llm_genai_repos",
+   "sha256": "0e9e4ea4ffe59a5688a665ccdc20132d6148136dd23330f9f18e9daf505aff31"
+  },
+  {
+   "path": "data/series/exp_hf_lerobot_datasets.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 3388,
+   "id": "exp_hf_lerobot_datasets",
+   "sha256": "c8444aeacf73b15f6fb8d378add222cee2b76edc2a164feaa1b525ed9bbd4f8e"
+  },
+  {
+   "path": "data/series/exp_hf_lerobot_models.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 3043,
+   "id": "exp_hf_lerobot_models",
+   "sha256": "88ff66f1d43b640b43e2e7e5cf23e04aa2f1ed7a53039d18eff7d2f0aa5ff7a4"
+  },
+  {
+   "path": "data/series/exp_indeed_ai_postings_share_us.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 6442,
+   "id": "exp_indeed_ai_postings_share_us",
+   "sha256": "e107f00326373cb8fa011362bb50330c695f45f5749226ae067d0a7a66b5c35c"
+  },
+  {
+   "path": "data/series/exp_ipeds_ai_degrees.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2086,
+   "id": "exp_ipeds_ai_degrees",
+   "sha256": "f8adf67542af10fbef1b1b30ee4ef18e3fce741ba49f3bbfcff0cbbf39ea6b5c"
+  },
+  {
+   "path": "data/series/exp_nih_ai_new_awards.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2987,
+   "id": "exp_nih_ai_new_awards",
+   "sha256": "6409ec5fa6157777b51bde045ad79a76993251f212f7b96e3bf8199df2736a2f"
+  },
+  {
+   "path": "data/series/exp_npm_ai_sdk_downloads.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 12668,
+   "id": "exp_npm_ai_sdk_downloads",
+   "sha256": "b619fcffeae197d79ff98ae6a87efb01bda2f238f5d41a4c7fd9d0dffb07a176"
+  },
+  {
+   "path": "data/series/exp_nsf_ai_awards.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 23991,
+   "id": "exp_nsf_ai_awards",
+   "sha256": "aa13e5e1b069c472d4cfd93a6cc4572bee8017e2ee7e79fdb5e27472e10eef66"
+  },
+  {
+   "path": "data/series/exp_rps_genai_adults.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 2030,
+   "id": "exp_rps_genai_adults",
+   "sha256": "a18e185783c67cd053173301a9c19f681ec1533ed07be91c1b1fdb6285802f5d"
+  },
+  {
+   "path": "data/series/exp_sec_10k_naming_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2998,
+   "id": "exp_sec_10k_naming_ai",
+   "sha256": "ec8f872b9e577c8676fcf2a2c4fcbd7915fa08bab4f66a2e03551963dbe27ecc"
+  },
+  {
+   "path": "data/series/exp_sec_8k_naming_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 6654,
+   "id": "exp_sec_8k_naming_ai",
+   "sha256": "4cf99b8d72e0ddf3b39eb4a97158687c61d9206d75a06f2c2b5c65550018c619"
+  },
+  {
+   "path": "data/series/exp_sec_s1_naming_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2993,
+   "id": "exp_sec_s1_naming_ai",
+   "sha256": "2cbe8c8af888d7adb2bc4284b76ad30c6ac2c054c5c55a46c8107d21071a9e66"
+  },
+  {
+   "path": "data/series/exp_shed_genai_at_work.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1750,
+   "id": "exp_shed_genai_at_work",
+   "sha256": "6b5674fcf80122f4c325e02eb248697dbfcb1c8bf2dd9698b2fec83bd908ada9"
+  },
+  {
+   "path": "data/series/exp_so_dev_ai_use.json",
+   "kind": "series",
+   "licence": [
+    "ODbL-1.0"
+   ],
+   "bytes": 1259,
+   "id": "exp_so_dev_ai_use",
+   "sha256": "5213820a793c9062e7dbcc5a8d44c9269cebd6075510e9d7744c45637d13eaa4"
+  },
+  {
+   "path": "data/series/exp_state_business_names_ai.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 14367,
+   "id": "exp_state_business_names_ai",
+   "sha256": "e1aaa2a4bc605e2533453bfba249fed70bbcfa666e5e43183fd8a266d5a73f84"
+  },
+  {
+   "path": "data/series/exp_usaspending_ai_awards.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 18059,
+   "id": "exp_usaspending_ai_awards",
+   "sha256": "0e393c3a23ad83a2b10927e648599e2a4741df314dcc67d2de5cac099cd7bf31"
+  },
+  {
+   "path": "data/series/imp_aiid_incidents.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-SA"
+   ],
+   "bytes": 10127,
+   "id": "imp_aiid_incidents",
+   "sha256": "6ee6c08db18aae4980063f32aec632a7505ddf21149851f59a8d565689231d38"
+  },
+  {
+   "path": "data/series/imp_court_ai_fabrications_us.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 3058,
+   "id": "imp_court_ai_fabrications_us",
+   "sha256": "283e919e55eaea931e959bdbace3fc0c3b2672745664d0fe87df85b45d04f344"
+  },
+  {
+   "path": "data/series/imp_epoch_ipsos_ai_job_tasks.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 2301,
+   "id": "imp_epoch_ipsos_ai_job_tasks",
+   "sha256": "ccbddf6477a07ecea534c33d6ed14bf67c86a82eb848c70c740625d220325bc5"
+  },
+  {
+   "path": "data/series/imp_fda_ai_devices.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2418,
+   "id": "imp_fda_ai_devices",
+   "sha256": "d6d09f4f27361e2f4cf8ec9c15223ae1a2a377aed23d886dd3e5742ce39ba1fd"
+  },
+  {
+   "path": "data/series/imp_federal_register_ai_docs.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 29277,
+   "id": "imp_federal_register_ai_docs",
+   "sha256": "62715ee924ebf16404847cafc103f341b76db80c563aa0273dcbdbfefe34e77a"
+  },
+  {
+   "path": "data/series/imp_lobbying_reports_naming_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 7098,
+   "id": "imp_lobbying_reports_naming_ai",
+   "sha256": "4bfd85dbe2338f19516f4d7ba1e5890d10a6b956852d4130a2bc826045576abd"
+  },
+  {
+   "path": "data/series/imp_nvd_ai_cves.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 7301,
+   "id": "imp_nvd_ai_cves",
+   "sha256": "2b3634366217a0cd8691ca6fba621da342d57247c0a1c805b06579615327db81"
+  },
+  {
+   "path": "data/series/law_federal_ai_bills.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 29596,
+   "id": "law_federal_ai_bills",
+   "sha256": "ba3565cb5b461b79e58408a5434041ddb35e0edfb1d004ccade4716d297db03f"
+  },
+  {
+   "path": "data/series/law_federal_ai_bills_title.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 8115,
+   "id": "law_federal_ai_bills_title",
+   "sha256": "566e7330f4283c4b0219df12ff30e798a0a9f6783f4528ed780c58ff08568a72"
+  },
+  {
+   "path": "data/series/law_state_ai_bills_enacted.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 2249,
+   "id": "law_state_ai_bills_enacted",
+   "sha256": "77e45b01aeea68b687d29ee61e8e24ac3839d48e17b91909d6914b335e9b5898"
+  },
+  {
+   "path": "data/series/law_state_ai_bills_introduced.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 13843,
+   "id": "law_state_ai_bills_introduced",
+   "sha256": "87f07a5c7d0753de842581ea553cbd587aae7c32a9f8fa3d15f24fb333ed81f4"
+  },
+  {
+   "path": "data/series/resp_agora_us_federal_ai_enacted.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-NC-4.0"
+   ],
+   "bytes": 1897,
+   "id": "resp_agora_us_federal_ai_enacted",
+   "sha256": "ae0fda648067c0f84744116a98291c67749c3f7ec6f7eeac310155b164371958"
+  },
+  {
+   "path": "data/series/resp_cn_notes_name_ai_media.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 14018,
+   "id": "resp_cn_notes_name_ai_media",
+   "sha256": "b57ebcdf2204db7e787703849019c6b5ed5153f18d969713d2abce40cbb0804c"
+  },
+  {
+   "path": "data/series/resp_congress_hearings_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 6948,
+   "id": "resp_congress_hearings_ai",
+   "sha256": "919f82c2baf7de68ebcd4cf02d0461d88b0b0bd9fbcc8647e80b5bfc9f2c10cc"
+  },
+  {
+   "path": "data/series/resp_crec_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 14401,
+   "id": "resp_crec_ai",
+   "sha256": "889db0493bb048ada3628ec1e1b67d32db25090ffccb0ae9cc3a5a1ed58ab100"
+  },
+  {
+   "path": "data/series/resp_labor_actions_ai.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 2420,
+   "id": "resp_labor_actions_ai",
+   "sha256": "e4a6044c58449c50d34e3bd8d278fc8d1340fb46f61f9f99923a04bcd801cd1b"
+  },
+  {
+   "path": "data/series/resp_local_dc_moratoria_adopted.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 8349,
+   "id": "resp_local_dc_moratoria_adopted",
+   "sha256": "d37fcd4d80607462dfd1454f127c0bc1d01db645b3e593ebdaf4ab85fa4281ca"
+  },
+  {
+   "path": "data/series/resp_meetings_mentioning_datacenters.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 14950,
+   "id": "resp_meetings_mentioning_datacenters",
+   "sha256": "ed0f49cb9b7b1f50673ade895540273d8ae1850963c42fbfc553f804dfa5360e"
+  },
+  {
+   "path": "data/series/resp_news_sites_blocking_ai_crawlers.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 2963,
+   "id": "resp_news_sites_blocking_ai_crawlers",
+   "sha256": "7bb670d0622bc83bed406a6fe9a6685418308f46e1faf4c010dba99c5de8f9de"
+  },
+  {
+   "path": "data/series/resp_news_sites_blocking_gptbot.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 2802,
+   "id": "resp_news_sites_blocking_gptbot",
+   "sha256": "79d97388059f4d9fbf5a9cd6c5910cc0204e564d047ccb24d9828df6715507ed"
+  },
+  {
+   "path": "data/series/resp_presdocs_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 16488,
+   "id": "resp_presdocs_ai",
+   "sha256": "0098d188b49162bde3f7f44e866f3edf6c1305f9df8b9d03d1a10c60f5ca065f"
+  },
+  {
+   "path": "data/series/resp_regs_ai_dockets.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 6756,
+   "id": "resp_regs_ai_dockets",
+   "sha256": "9a0434aaaf35e9e9393d1ffae5757244ef681509c517bc388b92c2129be30aeb"
+  },
+  {
+   "path": "data/series/resp_spp_student_ai_policy.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1669,
+   "id": "resp_spp_student_ai_policy",
+   "sha256": "9d1a5d885dd96be0168bd56cc040163ad8f8f69a07deaedbb4d4371d20cae100"
+  },
+  {
+   "path": "data/series/resp_us_cyber_agency_docs_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 12149,
+   "id": "resp_us_cyber_agency_docs_ai",
+   "sha256": "a64c045ff909d0537c8d0bfd25bfa41569696024cdada2ce72b25759dbe65770"
+  },
+  {
+   "path": "data/series/resp_wiki_g15_llm_deletions.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-SA-4.0"
+   ],
+   "bytes": 2165,
+   "id": "resp_wiki_g15_llm_deletions",
+   "sha256": "793a3fdc2d9e950fa2f232d868ce334c68b9be5f84bda2a01f371b9c846dfc31"
+  },
+  {
+   "path": "data/series/resp_wiki_llmprod_deletions.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-SA-4.0"
+   ],
+   "bytes": 1638,
+   "id": "resp_wiki_llmprod_deletions",
+   "sha256": "2cb869119dedfc46db9c869e98d53f8f65414ac82bc9988126fad2d02a1646b7"
+  },
+  {
+   "path": "data/series/sen_ai_daily_support_ai.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY"
+   ],
+   "bytes": 5392,
+   "id": "sen_ai_daily_support_ai",
+   "sha256": "cecc4d37968cab5bd9d01632030824608c071e935b0c9031e337c5e91994dea0"
+  },
+  {
+   "path": "data/series/sen_epoch_ipsos_ai_concerned.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1967,
+   "id": "sen_epoch_ipsos_ai_concerned",
+   "sha256": "f0d5eb7581a4ebeadd09784e0958b371ef9f11ea8e74880e373ac117ffcf21ca"
+  },
+  {
+   "path": "data/series/sen_naiom_ai_confidence.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 1726,
+   "id": "sen_naiom_ai_confidence",
+   "sha256": "879ab24ebe11c589b0b9b3f519f30a7c32fbb5ca714c258c346b019b4e6273bf"
+  },
+  {
+   "path": "data/series/sen_naiom_ai_worried.json",
+   "kind": "series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 2682,
+   "id": "sen_naiom_ai_worried",
+   "sha256": "0bc4cd1cbed9fd4a291220c555e506eee050c569238716a9978d79cdcd149b7f"
+  },
+  {
+   "path": "data/series/sen_shed_ai_replace_job_worry.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1882,
+   "id": "sen_shed_ai_replace_job_worry",
+   "sha256": "2272218f935347f3c240d10c12af00502143c8b510f539f4f10d0dc60c6b84aa"
+  },
+  {
+   "path": "data/series/sen_so_dev_ai_favorable.json",
+   "kind": "series",
+   "licence": [
+    "ODbL-1.0"
+   ],
+   "bytes": 1301,
+   "id": "sen_so_dev_ai_favorable",
+   "sha256": "e116ab627c6558526ba92a41e313794e526bf19f164a701877f390d21490412e"
+  },
+  {
+   "path": "data/series/sen_spp_leaders_favor_student_ai.json",
+   "kind": "series",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1810,
+   "id": "sen_spp_leaders_favor_student_ai",
+   "sha256": "675f5dde5ce47592adb3e73dc383a0a5070a7a23fd47630708ece19e6ce3ffce"
+  },
+  {
+   "path": "data/series/sen_uva_local_ai_datacenter_oppose.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 1392,
+   "id": "sen_uva_local_ai_datacenter_oppose",
+   "sha256": "f71e9c9b44bb4d278f0c623d724c8c203f882de54e4114c40f7425db76e418a0"
+  },
+  {
+   "path": "data/series/tl_ai_chip_sales_h100e.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1845,
+   "id": "tl_ai_chip_sales_h100e",
+   "sha256": "7902b62109187fca5149f36473b6340beeb3c99e5a2f66d76cebd1c62e2f5569"
+  },
+  {
+   "path": "data/series/tl_arxiv_ai_ml_nlp_share.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 7553,
+   "id": "tl_arxiv_ai_ml_nlp_share",
+   "sha256": "24aa30f98e3868814ef10bfcfbe97aa514292b171546983092aa64759221f2af"
+  },
+  {
+   "path": "data/series/tl_eci_frontier.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 3211,
+   "id": "tl_eci_frontier",
+   "sha256": "5edc0b89a84ad783ea9882d5d3c22d701d5839661168fa81974f55bf8b2d804b"
+  },
+  {
+   "path": "data/series/tl_eci_open_gap.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 3759,
+   "id": "tl_eci_open_gap",
+   "sha256": "95763e66d4c0cef7583b36e47347ee9433fedda55865e875360c8e18dccdbfa6"
+  },
+  {
+   "path": "data/series/tl_eci_open_lag_months.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 2916,
+   "id": "tl_eci_open_lag_months",
+   "sha256": "47c7339825f1d7ba80328a6d29a6f9e3f6fc76c755171b846fde8fb6c54bb782"
+  },
+  {
+   "path": "data/series/tl_epoch_large_scale_models_cum.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 5628,
+   "id": "tl_epoch_large_scale_models_cum",
+   "sha256": "3423f92e1d787ca2d67119b6e49241c78c55dc44ddc4bfb9584b48d8aa3fc6a5"
+  },
+  {
+   "path": "data/series/tl_epoch_us_ai_dc_power_mw.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 5066,
+   "id": "tl_epoch_us_ai_dc_power_mw",
+   "sha256": "890188679aaba2be93ff4edb05e3f5048bfb886b76926811c7e98b8a37c36e5f"
+  },
+  {
+   "path": "data/series/tl_eto_us_llm_articles.json",
+   "kind": "series",
+   "licence": [
+    "CC-BY-NC-4.0"
+   ],
+   "bytes": 1718,
+   "id": "tl_eto_us_llm_articles",
+   "sha256": "871dd8e4a4fc1d94fa16e31617608f44f14f1220e08a4ccc7b72610f8dd2ff53"
+  },
+  {
+   "path": "data/series/tl_robot_papers_ai_share.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 2350,
+   "id": "tl_robot_papers_ai_share",
+   "sha256": "628ce6c313b63aa0690ca96ef37a94f4108f25a0825aa344def2c806241aa35d"
+  },
+  {
+   "path": "data/series/wiki_agi_views.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 7159,
+   "id": "wiki_agi_views",
+   "sha256": "4a7298958e7f91af0a86c7a1b29b22bb80a93c23d76cf07fa1245d98f526a2f8"
+  },
+  {
+   "path": "data/series/wiki_ai_risk_views.json",
+   "kind": "series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 6872,
+   "id": "wiki_ai_risk_views",
+   "sha256": "e8df59f63ddc9ccf13fb73f57c5b6610a3f602351ddc94aca51932ee8d0a77a4"
+  },
+  {
+   "path": "data/site.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 601,
+   "sha256": "4331ff1bcde27f8a2af9ec7e726adb172724a5409f04660c8f13a591fc2a984f"
+  },
+  {
+   "path": "data/states/AK.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20558,
+   "sha256": "f161bc9a726299d1dff7e885e193368ab29266602b05d7bd8bee473f9ab0660d"
+  },
+  {
+   "path": "data/states/AL.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20589,
+   "sha256": "56b0c05ce8b402dd002da78b304c0ade076fe27dcdc6cfe28a07d884fc2e297b"
+  },
+  {
+   "path": "data/states/AR.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20562,
+   "sha256": "d4205c194c80d5374a769ba22eba4864f008044909a730171ad4551aaa7c254a"
+  },
+  {
+   "path": "data/states/AZ.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20602,
+   "sha256": "a407a7da2964048b4e593050564607f8530a97d6b730f443d00d0778647b2f21"
+  },
+  {
+   "path": "data/states/CA.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20702,
+   "sha256": "bdd56ea30c3eb9d53801aa06adfdc423942db9df163a02ccf1464062e6c608dd"
+  },
+  {
+   "path": "data/states/CO.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20600,
+   "sha256": "085ef0868bf938777ace33adb488a589d040dee9c5e0d20f680ee8a6f69e7822"
+  },
+  {
+   "path": "data/states/CT.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20563,
+   "sha256": "132fa109750de57006e08ae627f0563164d634b0f7080091b85e3a454bfd2886"
+  },
+  {
+   "path": "data/states/DC.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 14923,
+   "sha256": "fc92b9da55a85a8ea0bbd2473dc2b96b82d7ec1ba6cc2b5992b20c9338b0f520"
+  },
+  {
+   "path": "data/states/DE.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20562,
+   "sha256": "75bcaa1fbbf7e30cb802ea3ee5be41f59b50baeccd591cb636c3b8552f773908"
+  },
+  {
+   "path": "data/states/FL.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20463,
+   "sha256": "7fd218f14edbda3d921e60273a4e6ec5ea8ff0c9f5baffb11de4a2cec1687576"
+  },
+  {
+   "path": "data/states/GA.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20576,
+   "sha256": "44aa340aae1b2afcbcfd7520629413cf25448521fca06a77a2e69abbcf66f94b"
+  },
+  {
+   "path": "data/states/HI.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20525,
+   "sha256": "2c3733cfb7c11e6bd7cc483859d75427135f84c7207ac7623b12333d71c5d3ba"
+  },
+  {
+   "path": "data/states/IA.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20579,
+   "sha256": "a2743a630bc9eb961f33f4f234e0fcc602a5a41f655e455b0963fffc8d7dd87f"
+  },
+  {
+   "path": "data/states/ID.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20592,
+   "sha256": "0aeb3823dd06fca7598630f024f3efaecae26c8b0df95d5acb008f445e4df6ef"
+  },
+  {
+   "path": "data/states/IL.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20578,
+   "sha256": "d189462f17329acb10876ff31f073a23f078a1943246fb6b200671f52b193915"
+  },
+  {
+   "path": "data/states/IN.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20538,
+   "sha256": "ef2dcb39c71ad8f39575ceed1e5091fe870332979f411bb633424f02f90f25a8"
+  },
+  {
+   "path": "data/states/KS.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20461,
+   "sha256": "18aa2a6385c04cca24794c04778ff26b1a3e0fdf174bb3d17a1c98c6bf207e85"
+  },
+  {
+   "path": "data/states/KY.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20455,
+   "sha256": "5c733548c240c2b29e73c5416c68d6f3a0f560ee52db1bfad95c910b13c1368c"
+  },
+  {
+   "path": "data/states/LA.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20506,
+   "sha256": "d020d087f2854917580767c1edf5187eebfc6cd40c82003c6a69cb24514c9c56"
+  },
+  {
+   "path": "data/states/MA.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20593,
+   "sha256": "47ec4c203832c6e7147788d52597898aae11f19d2fb6665ad122911b990ed02e"
+  },
+  {
+   "path": "data/states/MD.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20527,
+   "sha256": "79d13c79f3a777cf253fc4098282e0eb79f2edcf381a11c9bf777630eb499493"
+  },
+  {
+   "path": "data/states/ME.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20525,
+   "sha256": "220b73f807b114fe7bded3dcd7c0704f4a147ab8d1f9d335351b1cb624ae31db"
+  },
+  {
+   "path": "data/states/MI.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20634,
+   "sha256": "41a91a4c9a22e7a1682b0392787d092b887b5efbe1bb96d36d231b317d2411fa"
+  },
+  {
+   "path": "data/states/MN.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20647,
+   "sha256": "5095d01fdd0bb3f8f2c80afeb634559617643e83b255efc507e34fa080c8ccd9"
+  },
+  {
+   "path": "data/states/MO.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20578,
+   "sha256": "9486898294720589ae76b5e1800318d7d80a6b3040ba2b267535b98612583ef4"
+  },
+  {
+   "path": "data/states/MS.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20518,
+   "sha256": "03b2bb979854247fe88d2e3cd260274c4d8e907dac5df0e5b091a16fc6d4c477"
+  },
+  {
+   "path": "data/states/MT.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20524,
+   "sha256": "5b441bc412ee556ef4c48eba1a5c9a13453142c45661e250e991e4e426e2b7ed"
+  },
+  {
+   "path": "data/states/NC.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20699,
+   "sha256": "666875987e7783732b4ab4af6952f467e647329bddb62423c2ecc1721a3cce7f"
+  },
+  {
+   "path": "data/states/ND.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20508,
+   "sha256": "668b0a84875fb8ffb92062077b13a37a9f2e3db73246c0507b07baccca50af9e"
+  },
+  {
+   "path": "data/states/NE.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20605,
+   "sha256": "2fb58187e8acd43ca5fb1d5cd72d0ee504a4a131088df6f5ecd0d1e38b719d50"
+  },
+  {
+   "path": "data/states/NH.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20635,
+   "sha256": "c6c827d0373a6a875e5030aa600cc9f8c97df58a63e7fbf48eb9bfdc5163272c"
+  },
+  {
+   "path": "data/states/NJ.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20662,
+   "sha256": "5dd7c8dc3ecdfd119b6d93a804b2d537ea401bfe88642c512dca22175ae410e5"
+  },
+  {
+   "path": "data/states/NM.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20534,
+   "sha256": "53e8fe37bce9fb8119e2731fb98ab5dfe4ec3f3761d163e7aced57849bf0d95d"
+  },
+  {
+   "path": "data/states/NV.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20511,
+   "sha256": "eea45b3d494070726422e302487290d5624c113e34b51de4c3249579e61df5a0"
+  },
+  {
+   "path": "data/states/NY.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20576,
+   "sha256": "a182d316a4f08e9186ce7de728c48ffc98c8b2dcf40a5c058dd19979619955bb"
+  },
+  {
+   "path": "data/states/OH.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20709,
+   "sha256": "17011322317b27115ae24c449c27c4f71b585bf866dec4cc5dc0b1fb74fbd038"
+  },
+  {
+   "path": "data/states/OK.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20598,
+   "sha256": "d4dcf503868951f988f5036fb92599d2cd10f20ea360052df3cff7f27ac6f29e"
+  },
+  {
+   "path": "data/states/OR.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20645,
+   "sha256": "227cc09f0493c6d738dd244395f343598416c3b884ec854b95c601c82f136814"
+  },
+  {
+   "path": "data/states/PA.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20576,
+   "sha256": "5a01a0e43aed870ab85aad98b82851d07cdbe11c87d977856281802e6a3c623f"
+  },
+  {
+   "path": "data/states/RI.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20583,
+   "sha256": "818fc295e03f6ff27ed8a48ec6af90c7a2e3a3c83ddeb1f13cc3ebdd6d0bfd8b"
+  },
+  {
+   "path": "data/states/SC.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20597,
+   "sha256": "f38347b04b961dc2f6941d90fad84c48d9be2790d9a1150679c2ff08bdd27b80"
+  },
+  {
+   "path": "data/states/SD.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20625,
+   "sha256": "28eab6d5719fd38d5e3d2094d0ee24b244992ae61b0650df3d06562500dba7bb"
+  },
+  {
+   "path": "data/states/TN.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20615,
+   "sha256": "322afe1b58cf6fb54f8c8f6ea11e247a2bc7c723106eb0f14d0f8e2b3958f575"
+  },
+  {
+   "path": "data/states/TX.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20652,
+   "sha256": "686e25702423953a286f9cb2a70458f3ef40cdf1a18e30742ae680438a187c18"
+  },
+  {
+   "path": "data/states/UT.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20583,
+   "sha256": "1908ec14355f60ddf13d5c8a1f4a3a888b65b437cab66f7b2a5cac75879a500a"
+  },
+  {
+   "path": "data/states/VA.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20574,
+   "sha256": "ba80e6ce920f400df5c329c0ecae66407c1a87867bad114c7f01de7ff9a47992"
+  },
+  {
+   "path": "data/states/VT.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20622,
+   "sha256": "2153abac6fa0f45fe5115bf34aa826ce3fcdba9ba6df7647672dd7fb0c724ff3"
+  },
+  {
+   "path": "data/states/WA.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20573,
+   "sha256": "903683bb51ed339a0ded931abad171bf3291771e56fa58f0685052df76862377"
+  },
+  {
+   "path": "data/states/WI.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20510,
+   "sha256": "1bd951a105e8cc48eb8c40924b4d84ea5a4cef29f2064a682de6236f9e3b99c6"
+  },
+  {
+   "path": "data/states/WV.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20531,
+   "sha256": "f3cf9171fe8daaf9232c166d043e6714034cec08a40f57071ceb8789b9d428a3"
+  },
+  {
+   "path": "data/states/WY.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 20541,
+   "sha256": "06fd3671e8d8285343380407213c48dbf3e84cf0ce023d5bfae4657ee9e52cee"
+  },
+  {
+   "path": "data/states/index.json",
+   "kind": "derived",
+   "licence": [
+    "CC0-1.0",
+    "CC-BY",
+    "CC-BY-4.0",
+    "MIT"
+   ],
+   "bytes": 13804,
+   "sha256": "2817db7543055a7ef6f9de92d22c53873b50b77dfe063d0d1029c331944c6914"
+  },
+  {
+   "path": "data/status.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 58122,
+   "sha256": "b79a525aaf5f0243cd7f6083bafcbc7be8b89e222b205622f9961a1cf7129245"
+  },
+  {
+   "path": "data/vintages/att_beigebook_districts_naming_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2226,
+   "id": "att_beigebook_districts_naming_ai",
+   "sha256": "2dc1159b3726ac2112746e4358509e67ec03e6bb8f5f721931139bd992072135"
+  },
+  {
+   "path": "data/vintages/att_hn_ai_stories/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 11376,
+   "id": "att_hn_ai_stories",
+   "sha256": "e15c2c8ee0843d2109e3d6c242343391844b5fbd17669d3947833ac5746788cf"
+  },
+  {
+   "path": "data/vintages/att_mc_datacenter_protest_articles/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 26734,
+   "id": "att_mc_datacenter_protest_articles",
+   "sha256": "2202d1dcbfd4624d894c710fb402757b5af33c5faacd5cf88997be578c11427e"
+  },
+  {
+   "path": "data/vintages/att_mc_flock_camera_damage_articles/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 26596,
+   "id": "att_mc_flock_camera_damage_articles",
+   "sha256": "63f8b498a3052aa19faa758d34cbf5badf94b58b445fc6e38308c2c15c8ccb85"
+  },
+  {
+   "path": "data/vintages/att_mc_us_ai_cyber_headlines/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 5004,
+   "id": "att_mc_us_ai_cyber_headlines",
+   "sha256": "00b9c89a218f04c5efafc0e376026c8e8f07bf26e6000f36dca7478978083112"
+  },
+  {
+   "path": "data/vintages/att_openalex_ai_ethics_works/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 5401,
+   "id": "att_openalex_ai_ethics_works",
+   "sha256": "bb3680998382cd49282d5f0e5ef5ffb62dc93ac9c02b4a51e573e422764ff8ef"
+  },
+  {
+   "path": "data/vintages/att_wiki_ai_labs_views/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3493,
+   "id": "att_wiki_ai_labs_views",
+   "sha256": "4e11d1557e23b1319d5e78a138b5e705f2cbf16b829ffc5e7baa1ae8d86070c7"
+  },
+  {
+   "path": "data/vintages/ccc_datacenter_protests/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3749,
+   "id": "ccc_datacenter_protests",
+   "sha256": "36b66df878e830e0f7a7e1d3790e6400398a298ebd3c8c65cf05fd36fc2007fe"
+  },
+  {
+   "path": "data/vintages/ccc_protests_dc_av_camera_only/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 1967,
+   "id": "ccc_protests_dc_av_camera_only",
+   "sha256": "ad019f5158861aa08e82ee70b7a1b1e476b94a5270ef77b0eb3f284ae6385ee2"
+  },
+  {
+   "path": "data/vintages/ccc_protests_naming_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 1968,
+   "id": "ccc_protests_naming_ai",
+   "sha256": "795e2dfad97a30bbe9d8ceafc10058e8d6027c48734d63cbf9671745837b8a90"
+  },
+  {
+   "path": "data/vintages/ctx_eto_us_ai_investment/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-NC-4.0"
+   ],
+   "bytes": 407,
+   "id": "ctx_eto_us_ai_investment",
+   "sha256": "3ffb6e2d826c9fff973980ccdea750c6223bb0b82e722ea1094d4beedf1ddea3"
+  },
+  {
+   "path": "data/vintages/ctx_eto_us_share_ai_investment/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-NC-4.0"
+   ],
+   "bytes": 497,
+   "id": "ctx_eto_us_share_ai_investment",
+   "sha256": "9a5cead6e18948b23b9c665474d52a10bc2738b06b5d739a1074804cfefca390"
+  },
+  {
+   "path": "data/vintages/ctx_nhtsa_ads_crash_reports/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 3399,
+   "id": "ctx_nhtsa_ads_crash_reports",
+   "sha256": "8c673cc0414006c820303d8ea056ebd010314f779eb8b32263eeadece749b0f6"
+  },
+  {
+   "path": "data/vintages/ctx_osm_alpr_mapped_us_ohsome/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "ODbL-1.0"
+   ],
+   "bytes": 4079,
+   "id": "ctx_osm_alpr_mapped_us_ohsome",
+   "sha256": "bea2dba3d46e30c1b32903e9adda46abd9c82c0b6688cdcc03dc9e99f3e35769"
+  },
+  {
+   "path": "data/vintages/ctx_residential_electricity_price/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 10661,
+   "id": "ctx_residential_electricity_price",
+   "sha256": "f9e5d9486aab3473ac85cceba13419eb32a23b5711bd6df3e160ec38f11d27c1"
+  },
+  {
+   "path": "data/vintages/ctx_sec_top10_capex/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 564,
+   "id": "ctx_sec_top10_capex",
+   "sha256": "8ae154fae67266e74b0581b48e07bc438ffb7ec455a28a9366fb11b79e6809c4"
+  },
+  {
+   "path": "data/vintages/ctx_sgo_fatal_crashes/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 294,
+   "id": "ctx_sgo_fatal_crashes",
+   "sha256": "75e79979431bf7130c7cf21692872c5bd93f142271551c8b9ca68770446d6545"
+  },
+  {
+   "path": "data/vintages/ctx_stackoverflow_questions/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 6113,
+   "id": "ctx_stackoverflow_questions",
+   "sha256": "f71c8f2e255d652081aa7a9c48da37b22f3d8937fa6b8dc13e2e83ab45977ad9"
+  },
+  {
+   "path": "data/vintages/exp_btos_ai_expect/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 8046,
+   "id": "exp_btos_ai_expect",
+   "sha256": "744b5e32a861e307064644325d66869ee9677d296e87ff2f9b5b36175ec34e6d"
+  },
+  {
+   "path": "data/vintages/exp_btos_ai_use/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 8032,
+   "id": "exp_btos_ai_use",
+   "sha256": "43e125bac8aabb46a0c9948fbd44aa5becf2ebb4800aabdd2e9a054293cc87aa"
+  },
+  {
+   "path": "data/vintages/exp_btos_genai_staff/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 705,
+   "id": "exp_btos_genai_staff",
+   "sha256": "c8e90f4d9fae13dae4cc11df0f9fcfa4665dafe54ff3d3683b61958e624d6c10"
+  },
+  {
+   "path": "data/vintages/exp_cn_ai_writer_notes/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 12109,
+   "id": "exp_cn_ai_writer_notes",
+   "sha256": "15411d16198d7b74e1ff0facb24f7ac9bd6b9464185315d2b21da431729f699a"
+  },
+  {
+   "path": "data/vintages/exp_epoch_arxiv_llm_ack_share/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1637,
+   "id": "exp_epoch_arxiv_llm_ack_share",
+   "sha256": "e94e2c862e71cc5c5c8d6d30e2ebdf9be46001b0ce42340ccd590a75d5af2843"
+  },
+  {
+   "path": "data/vintages/exp_exempt_orgs_naming_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 424,
+   "id": "exp_exempt_orgs_naming_ai",
+   "sha256": "28c77cbdbb69ccd80af265f429cd6647424b708a3f1b5f9a675115be5aa9deaf"
+  },
+  {
+   "path": "data/vintages/exp_github_llm_genai_repos/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 3712,
+   "id": "exp_github_llm_genai_repos",
+   "sha256": "61358a59868787d690d98ab25929c3492b3d78627a46c606da1b137e233193fc"
+  },
+  {
+   "path": "data/vintages/exp_hf_lerobot_datasets/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 1416,
+   "id": "exp_hf_lerobot_datasets",
+   "sha256": "84f507e3ac3adec1406746e4615251f68689b9be96b653439d2192a24550b4c1"
+  },
+  {
+   "path": "data/vintages/exp_hf_lerobot_models/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 1273,
+   "id": "exp_hf_lerobot_models",
+   "sha256": "34041623d9a65177f71b1e798b0105238975bfe6044e45154f22c89ac63b979c"
+  },
+  {
+   "path": "data/vintages/exp_indeed_ai_postings_share_us/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 2982,
+   "id": "exp_indeed_ai_postings_share_us",
+   "sha256": "8625a1d6fca02b202ca3758d16cd8376fe283e7317e0ad8fafe587fe3d10d5b4"
+  },
+  {
+   "path": "data/vintages/exp_ipeds_ai_degrees/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 540,
+   "id": "exp_ipeds_ai_degrees",
+   "sha256": "9ff0e54655b556864ad2482f5006fe08324bbe3ad171b4bd0e85ea0adddafe58"
+  },
+  {
+   "path": "data/vintages/exp_nih_ai_new_awards/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 706,
+   "id": "exp_nih_ai_new_awards",
+   "sha256": "bd4dc12ef7d2f6702fb5247e3ae33a5efb66f650b02571b06bd31ddbd91e8e3d"
+  },
+  {
+   "path": "data/vintages/exp_npm_ai_sdk_downloads/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 5073,
+   "id": "exp_npm_ai_sdk_downloads",
+   "sha256": "fb3628a1647f89b08d09c0a6abd05c4b80182d1c1432d45804c8ff9a621f99db"
+  },
+  {
+   "path": "data/vintages/exp_nsf_ai_awards/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 9408,
+   "id": "exp_nsf_ai_awards",
+   "sha256": "66226c8ddeed380d91d58a03a746c346bb5300f028b0c190c973b0de7da809af"
+  },
+  {
+   "path": "data/vintages/exp_rps_genai_adults/2024.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 208,
+   "id": "exp_rps_genai_adults",
+   "sha256": "8211c7f718ff54395f887ac896ab3fc5cdea848179a6ad9e711c445379466813"
+  },
+  {
+   "path": "data/vintages/exp_rps_genai_adults/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 629,
+   "id": "exp_rps_genai_adults",
+   "sha256": "ed3b37f6869d4014497195c6ebcfcfc7e75ecc7023238297bcbf2af84e235237"
+  },
+  {
+   "path": "data/vintages/exp_sec_10k_naming_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1271,
+   "id": "exp_sec_10k_naming_ai",
+   "sha256": "d98551f71cb3d03a9d24083c0288ab33a2a04116ce47f621b05d55b39319fba5"
+  },
+  {
+   "path": "data/vintages/exp_sec_8k_naming_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 3377,
+   "id": "exp_sec_8k_naming_ai",
+   "sha256": "3ccc3139824883b493a7cd0d55b7f72bb20168d73d3c7d8fe0d71e5ce10addee"
+  },
+  {
+   "path": "data/vintages/exp_sec_s1_naming_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 1438,
+   "id": "exp_sec_s1_naming_ai",
+   "sha256": "72d9e54bbb097b127fddc186b708c87377fdb63b715bdf2a882312be644e0de6"
+  },
+  {
+   "path": "data/vintages/exp_shed_genai_at_work/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 280,
+   "id": "exp_shed_genai_at_work",
+   "sha256": "5b4785db45566fff7480e7edf09ee91d959b9af6e1e5d95b60392ccee4580a1f"
+  },
+  {
+   "path": "data/vintages/exp_so_dev_ai_use/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "ODbL-1.0"
+   ],
+   "bytes": 340,
+   "id": "exp_so_dev_ai_use",
+   "sha256": "e152cdf61fd6febb7cf25ee3add8b13b1ba03e9dc2bcb8887ea52b9b722dcaeb"
+  },
+  {
+   "path": "data/vintages/exp_state_business_names_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 4694,
+   "id": "exp_state_business_names_ai",
+   "sha256": "30863450aa0391172e7781dd14b4cf5dcbb6c1c75992afefad7049a2a1211b2f"
+  },
+  {
+   "path": "data/vintages/exp_usaspending_ai_awards/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 7640,
+   "id": "exp_usaspending_ai_awards",
+   "sha256": "c92c56eb6a14e770b749b441d20686865dd2604ad3a55f70a1b6cfb56a402e7d"
+  },
+  {
+   "path": "data/vintages/imp_aiid_incidents/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-SA"
+   ],
+   "bytes": 3138,
+   "id": "imp_aiid_incidents",
+   "sha256": "6bf0606ae028c97dc149b382016b8c54812de8b730e5f5e69a7892ebdf244bdd"
+  },
+  {
+   "path": "data/vintages/imp_court_ai_fabrications_us/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1423,
+   "id": "imp_court_ai_fabrications_us",
+   "sha256": "6746bab311ce96c50f05119d982b1cf021a2c2a4332cc1e27dd046dd1ad79a8a"
+  },
+  {
+   "path": "data/vintages/imp_epoch_ipsos_ai_job_tasks/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 209,
+   "id": "imp_epoch_ipsos_ai_job_tasks",
+   "sha256": "0b98eef0a3d499ada8269a1e5545f7afe578b6cb56b11a407f57561599724919"
+  },
+  {
+   "path": "data/vintages/imp_fda_ai_devices/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 824,
+   "id": "imp_fda_ai_devices",
+   "sha256": "5f1dfc04bd2d31ddb750b925a3472f8e816da6bbfcb970b5d5f4a54b49092649"
+  },
+  {
+   "path": "data/vintages/imp_federal_register_ai_docs/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 14056,
+   "id": "imp_federal_register_ai_docs",
+   "sha256": "57631a01c9af406f09a7e699568eda75cda76fec2aceea6063a56c21e8567f0c"
+  },
+  {
+   "path": "data/vintages/imp_lobbying_reports_naming_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 3614,
+   "id": "imp_lobbying_reports_naming_ai",
+   "sha256": "90f7046702ac5ae2d5729396cac591b1aa728f9a55efe587b5cc8a2f6f4fcbd4"
+  },
+  {
+   "path": "data/vintages/imp_nvd_ai_cves/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 3601,
+   "id": "imp_nvd_ai_cves",
+   "sha256": "8973efefb6a415e2783e1cf44d4d855a05a1e5ea37071242739dc96cda424e7f"
+  },
+  {
+   "path": "data/vintages/index.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 20076,
+   "sha256": "783c39e8b9ef30c092ac28001366c4e4faa18bde901f952ffc3a4bd7888015a3"
+  },
+  {
+   "path": "data/vintages/law_federal_ai_bills/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 14449,
+   "id": "law_federal_ai_bills",
+   "sha256": "4bdf27629e0e6f781323dc7ca9830e7a1d8277b59beed682c18477c1e33e5cea"
+  },
+  {
+   "path": "data/vintages/law_federal_ai_bills_title/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2947,
+   "id": "law_federal_ai_bills_title",
+   "sha256": "fafd827e47afcd03baed959d2b6eab44dc748335c4c8d52112d3f88c70cf54a6"
+  },
+  {
+   "path": "data/vintages/law_state_ai_bills_enacted/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 665,
+   "id": "law_state_ai_bills_enacted",
+   "sha256": "92aa2ba26f1a997cfd3b598f460048cae3ed202ae63d2c4f20b63f0492cfabbd"
+  },
+  {
+   "path": "data/vintages/law_state_ai_bills_introduced/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 4824,
+   "id": "law_state_ai_bills_introduced",
+   "sha256": "7aeeac51a5a0e42128cfe570fb0b89dea8b4e8d488c49b7a40936abc9002b640"
+  },
+  {
+   "path": "data/vintages/resp_agora_us_federal_ai_enacted/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-NC-4.0"
+   ],
+   "bytes": 356,
+   "id": "resp_agora_us_federal_ai_enacted",
+   "sha256": "6a74954c58da5775ce1bc2f317273d05ce5e30614798b43859c05999c31193cb"
+  },
+  {
+   "path": "data/vintages/resp_cn_notes_name_ai_media/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 12187,
+   "id": "resp_cn_notes_name_ai_media",
+   "sha256": "b00c0bda3b15909b0e3097fe8416f998a65d1f542392097a158c9aa0a90239b8"
+  },
+  {
+   "path": "data/vintages/resp_congress_hearings_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 6695,
+   "id": "resp_congress_hearings_ai",
+   "sha256": "8515ff6df6c76461656354ebe44fed179e11de9b050cd36829a426572da669c6"
+  },
+  {
+   "path": "data/vintages/resp_crec_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 5651,
+   "id": "resp_crec_ai",
+   "sha256": "b1d0ab63a03b3429ce80b16f893a732926d822a82eed71a2aae60720217c6745"
+  },
+  {
+   "path": "data/vintages/resp_labor_actions_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 457,
+   "id": "resp_labor_actions_ai",
+   "sha256": "6313623da35f6059e265a1d564a0b6aabba6ab93874e9235b1f4392a728d80b1"
+  },
+  {
+   "path": "data/vintages/resp_local_dc_moratoria_adopted/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 2469,
+   "id": "resp_local_dc_moratoria_adopted",
+   "sha256": "0038d7a912b765b9065810c5f738656a895e357e7ad7bfae4fc0ef7f91f4b242"
+  },
+  {
+   "path": "data/vintages/resp_meetings_mentioning_datacenters/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 18830,
+   "id": "resp_meetings_mentioning_datacenters",
+   "sha256": "ff3f6ee61039adf8dfcef20281c4e44b4974df3239a9e1c37fa06f2bb3274cfd"
+  },
+  {
+   "path": "data/vintages/resp_news_sites_blocking_ai_crawlers/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 2083,
+   "id": "resp_news_sites_blocking_ai_crawlers",
+   "sha256": "9e2c4f9593ca73e223ed2607a7d80fe0ce16b6684e233e6265fa7579dda4ab04"
+  },
+  {
+   "path": "data/vintages/resp_news_sites_blocking_gptbot/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 2083,
+   "id": "resp_news_sites_blocking_gptbot",
+   "sha256": "35f4ee2a7046c0096e4709885c07c05f05a8226d6518e32d89733f269d1b2027"
+  },
+  {
+   "path": "data/vintages/resp_presdocs_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 5793,
+   "id": "resp_presdocs_ai",
+   "sha256": "20c1b7b4eba9485f4748b0e31f5819312b82be3c09dc01a23676f66f61959505"
+  },
+  {
+   "path": "data/vintages/resp_regs_ai_dockets/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 2342,
+   "id": "resp_regs_ai_dockets",
+   "sha256": "a789f69558bb8f0fbb3790020241a287424919fed759369f3847b89fe59fd7db"
+  },
+  {
+   "path": "data/vintages/resp_spp_student_ai_policy/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 280,
+   "id": "resp_spp_student_ai_policy",
+   "sha256": "29a32bd6c888ae29425619595a6fb62fc5335dfd7f81108b6e6de64187642eee"
+  },
+  {
+   "path": "data/vintages/resp_us_cyber_agency_docs_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 5448,
+   "id": "resp_us_cyber_agency_docs_ai",
+   "sha256": "ac7b11d0a1f729750872f5cc87d3b058ae0f3410e70eb18a6f6ca270d19d9870"
+  },
+  {
+   "path": "data/vintages/resp_wiki_g15_llm_deletions/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-SA-4.0"
+   ],
+   "bytes": 1036,
+   "id": "resp_wiki_g15_llm_deletions",
+   "sha256": "695a0c4bc249f4b9da651cfefaf69d616cc31c64a428237e812192a7c8005b26"
+  },
+  {
+   "path": "data/vintages/resp_wiki_llmprod_deletions/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-SA-4.0"
+   ],
+   "bytes": 812,
+   "id": "resp_wiki_llmprod_deletions",
+   "sha256": "6006fdd118fea8ea694fe13bada0d1552785a0b18bae716a7c861fa25e999a7c"
+  },
+  {
+   "path": "data/vintages/sen_ai_daily_support_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY"
+   ],
+   "bytes": 1232,
+   "id": "sen_ai_daily_support_ai",
+   "sha256": "463cc9a294b942255205896ead4c064f2c479fa2d3fa7967bd97db027a340210"
+  },
+  {
+   "path": "data/vintages/sen_epoch_ipsos_ai_concerned/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 208,
+   "id": "sen_epoch_ipsos_ai_concerned",
+   "sha256": "63fe79edc3dd86dc6f9316ca8de24eb6c703365a11a7d829002f93298de9ab92"
+  },
+  {
+   "path": "data/vintages/sen_naiom_ai_confidence/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 241,
+   "id": "sen_naiom_ai_confidence",
+   "sha256": "4a06ab71130b412135d0a0a86fcc90cdbe5536c65a969de648b5a2bba8239170"
+  },
+  {
+   "path": "data/vintages/sen_naiom_ai_worried/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 241,
+   "id": "sen_naiom_ai_worried",
+   "sha256": "7964b60853600dd8f9d9c0f89968bebc90987119d6f211757d3ff07ffee870ef"
+  },
+  {
+   "path": "data/vintages/sen_shed_ai_replace_job_worry/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 281,
+   "id": "sen_shed_ai_replace_job_worry",
+   "sha256": "b9de751af2d381029a9a8de5bab406fdaa078ccb4a885bcc5b63c47dc5e1d00e"
+  },
+  {
+   "path": "data/vintages/sen_so_dev_ai_favorable/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "ODbL-1.0"
+   ],
+   "bytes": 634,
+   "id": "sen_so_dev_ai_favorable",
+   "sha256": "4c1361f613ccf54de237c7cb0d075d3417f290610dc87c9425a7b4e299be70ef"
+  },
+  {
+   "path": "data/vintages/sen_spp_leaders_favor_student_ai/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "US-Government-Work"
+   ],
+   "bytes": 291,
+   "id": "sen_spp_leaders_favor_student_ai",
+   "sha256": "b391c16cea9bf444a01bdf7dc241268c909fc64f24cb84cb9175d42765c927e9"
+  },
+  {
+   "path": "data/vintages/sen_uva_local_ai_datacenter_oppose/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 176,
+   "id": "sen_uva_local_ai_datacenter_oppose",
+   "sha256": "94648958c8a4dd57d7c48fe7893581cbb1448c0ef68717d92dd85a6a66ca3844"
+  },
+  {
+   "path": "data/vintages/tl_ai_chip_sales_h100e/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 528,
+   "id": "tl_ai_chip_sales_h100e",
+   "sha256": "988795e7c790b0a07f31f5017075ad3dd7c130f4eb3329b2959c9198aa0a393b"
+  },
+  {
+   "path": "data/vintages/tl_arxiv_ai_ml_nlp_share/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 4090,
+   "id": "tl_arxiv_ai_ml_nlp_share",
+   "sha256": "408dc86a20b39cde0766915e64260cd0aea82c86280f2474cd25181792e40c47"
+  },
+  {
+   "path": "data/vintages/tl_eci_frontier/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 2334,
+   "id": "tl_eci_frontier",
+   "sha256": "745908b16ac7fb0ea37c4182fbe452b58310a78c2466ed22f21dbed879558ebf"
+  },
+  {
+   "path": "data/vintages/tl_eci_open_gap/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1506,
+   "id": "tl_eci_open_gap",
+   "sha256": "fae4aac4f96da8512683342adcaf0919e749eb848f5c855a49756032305a6154"
+  },
+  {
+   "path": "data/vintages/tl_eci_open_lag_months/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 1025,
+   "id": "tl_eci_open_lag_months",
+   "sha256": "2c7ba98025aed873d419e1d1c55cc8cab6bf704a26faebb8ba23f416c83213f4"
+  },
+  {
+   "path": "data/vintages/tl_epoch_large_scale_models_cum/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 2567,
+   "id": "tl_epoch_large_scale_models_cum",
+   "sha256": "98799dfc75a6732da61c0a2f06e263a94b6394a8b9c463841ba63798ff4ce09f"
+  },
+  {
+   "path": "data/vintages/tl_epoch_us_ai_dc_power_mw/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 2178,
+   "id": "tl_epoch_us_ai_dc_power_mw",
+   "sha256": "ef4d9191f11b36c467f4a8a0fa815056ffc525b019d5f39841b0ccf282d6460a"
+  },
+  {
+   "path": "data/vintages/tl_eto_us_llm_articles/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC-BY-NC-4.0"
+   ],
+   "bytes": 377,
+   "id": "tl_eto_us_llm_articles",
+   "sha256": "bad994ce856ae6c31c4fd4c7a907410afa69ab3ff9a7559116974a8f2084704e"
+  },
+  {
+   "path": "data/vintages/tl_robot_papers_ai_share/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 547,
+   "id": "tl_robot_papers_ai_share",
+   "sha256": "55ac87b95e077d66eed1c91b0e7f733e0baa0b5e9207f888b665b258abec7a6c"
+  },
+  {
+   "path": "data/vintages/wiki_agi_views/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3455,
+   "id": "wiki_agi_views",
+   "sha256": "98e5d412b7039ea18c2e53652befd112e86dd143ee19b02b0ac1b1d56e4454d3"
+  },
+  {
+   "path": "data/vintages/wiki_ai_risk_views/2026.jsonl",
+   "kind": "vintage",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 3233,
+   "id": "wiki_ai_risk_views",
+   "sha256": "ee110606e98cc7a1054b334c7ee2a863ed04477c54d14ab49465aabce02602a1"
+  }
+ ],
+ "counts": {
+  "derived": 56,
+  "geo": 12,
+  "intl_compare": 10,
+  "intl_cross_section": 2,
+  "intl_series": 4,
+  "items": 2,
+  "mix": 4,
+  "overlay": 1,
+  "project": 7,
+  "series": 85,
+  "vintage": 86,
+  "windows": 1
+ },
+ "pipeline": "pipelines/build_site_manifest.py"
+}

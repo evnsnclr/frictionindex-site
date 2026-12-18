@@ -1,0 +1,877 @@
+{
+ "id": "resp_meetings_mentioning_datacenters",
+ "title": "Local meetings mentioning data centers",
+ "subtitle": "Percent of US local-government meetings (LocalView, recorded on YouTube) uploaded that month whose caption transcript mentions 'data center', 'data centre' or 'server farm'",
+ "stage": "context",
+ "tier": "A",
+ "chain": false,
+ "names_ai": false,
+ "population": "US local-government meetings recorded on YouTube (LocalView)",
+ "measure_kind": "share",
+ "denominator": "meetings with a transcript file uploaded that month",
+ "geo": "US",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": ""
+ },
+ "points": [
+  {
+   "t": "2015-01-01",
+   "v": 0.29,
+   "segment": "LocalView transcripts",
+   "n": 1035
+  },
+  {
+   "t": "2015-02-01",
+   "v": 0.55,
+   "segment": "LocalView transcripts",
+   "n": 1094
+  },
+  {
+   "t": "2015-03-01",
+   "v": 0.35,
+   "segment": "LocalView transcripts",
+   "n": 1156
+  },
+  {
+   "t": "2015-04-01",
+   "v": 0.55,
+   "segment": "LocalView transcripts",
+   "n": 1097
+  },
+  {
+   "t": "2015-05-01",
+   "v": 0.17,
+   "segment": "LocalView transcripts",
+   "n": 1163
+  },
+  {
+   "t": "2015-06-01",
+   "v": 0.09,
+   "segment": "LocalView transcripts",
+   "n": 1127
+  },
+  {
+   "t": "2015-07-01",
+   "v": 0.17,
+   "segment": "LocalView transcripts",
+   "n": 1184
+  },
+  {
+   "t": "2015-08-01",
+   "v": 0.18,
+   "segment": "LocalView transcripts",
+   "n": 1095
+  },
+  {
+   "t": "2015-09-01",
+   "v": 0.09,
+   "segment": "LocalView transcripts",
+   "n": 1174
+  },
+  {
+   "t": "2015-10-01",
+   "v": 0.17,
+   "segment": "LocalView transcripts",
+   "n": 1194
+  },
+  {
+   "t": "2015-11-01",
+   "v": 0.18,
+   "segment": "LocalView transcripts",
+   "n": 1139
+  },
+  {
+   "t": "2015-12-01",
+   "v": 0.08,
+   "segment": "LocalView transcripts",
+   "n": 1214
+  },
+  {
+   "t": "2016-01-01",
+   "v": 0.26,
+   "segment": "LocalView transcripts",
+   "n": 1165
+  },
+  {
+   "t": "2016-02-01",
+   "v": 0.08,
+   "segment": "LocalView transcripts",
+   "n": 1274
+  },
+  {
+   "t": "2016-03-01",
+   "v": 0.13,
+   "segment": "LocalView transcripts",
+   "n": 1592
+  },
+  {
+   "t": "2016-04-01",
+   "v": 0.08,
+   "segment": "LocalView transcripts",
+   "n": 1303
+  },
+  {
+   "t": "2016-05-01",
+   "v": 0.2,
+   "segment": "LocalView transcripts",
+   "n": 1495
+  },
+  {
+   "t": "2016-06-01",
+   "v": 0.29,
+   "segment": "LocalView transcripts",
+   "n": 1378
+  },
+  {
+   "t": "2016-07-01",
+   "v": 0.54,
+   "segment": "LocalView transcripts",
+   "n": 1102
+  },
+  {
+   "t": "2016-08-01",
+   "v": 0.54,
+   "segment": "LocalView transcripts",
+   "n": 1861
+  },
+  {
+   "t": "2016-09-01",
+   "v": 0.15,
+   "segment": "LocalView transcripts",
+   "n": 1308
+  },
+  {
+   "t": "2016-10-01",
+   "v": 0.07,
+   "segment": "LocalView transcripts",
+   "n": 1385
+  },
+  {
+   "t": "2016-11-01",
+   "v": 0.16,
+   "segment": "LocalView transcripts",
+   "n": 1269
+  },
+  {
+   "t": "2016-12-01",
+   "v": 0.17,
+   "segment": "LocalView transcripts",
+   "n": 1204
+  },
+  {
+   "t": "2017-01-01",
+   "v": 0.14,
+   "segment": "LocalView transcripts",
+   "n": 1474
+  },
+  {
+   "t": "2017-02-01",
+   "v": 0.29,
+   "segment": "LocalView transcripts",
+   "n": 1401
+  },
+  {
+   "t": "2017-03-01",
+   "v": 0.19,
+   "segment": "LocalView transcripts",
+   "n": 1578
+  },
+  {
+   "t": "2017-04-01",
+   "v": 0.11,
+   "segment": "LocalView transcripts",
+   "n": 1805
+  },
+  {
+   "t": "2017-05-01",
+   "v": 0.56,
+   "segment": "LocalView transcripts",
+   "n": 1612
+  },
+  {
+   "t": "2017-06-01",
+   "v": 0.83,
+   "segment": "LocalView transcripts",
+   "n": 1684
+  },
+  {
+   "t": "2017-07-01",
+   "v": 1.04,
+   "segment": "LocalView transcripts",
+   "n": 1828
+  },
+  {
+   "t": "2017-08-01",
+   "v": 0.7,
+   "segment": "LocalView transcripts",
+   "n": 1849
+  },
+  {
+   "t": "2017-09-01",
+   "v": 0.42,
+   "segment": "LocalView transcripts",
+   "n": 1651
+  },
+  {
+   "t": "2017-10-01",
+   "v": 0.46,
+   "segment": "LocalView transcripts",
+   "n": 1740
+  },
+  {
+   "t": "2017-11-01",
+   "v": 0.6,
+   "segment": "LocalView transcripts",
+   "n": 1498
+  },
+  {
+   "t": "2017-12-01",
+   "v": 0.37,
+   "segment": "LocalView transcripts",
+   "n": 1363
+  },
+  {
+   "t": "2018-01-01",
+   "v": 0.69,
+   "segment": "LocalView transcripts",
+   "n": 1733
+  },
+  {
+   "t": "2018-02-01",
+   "v": 0.41,
+   "segment": "LocalView transcripts",
+   "n": 1712
+  },
+  {
+   "t": "2018-03-01",
+   "v": 0.65,
+   "segment": "LocalView transcripts",
+   "n": 1987
+  },
+  {
+   "t": "2018-04-01",
+   "v": 0.8,
+   "segment": "LocalView transcripts",
+   "n": 2134
+  },
+  {
+   "t": "2018-05-01",
+   "v": 0.91,
+   "segment": "LocalView transcripts",
+   "n": 2077
+  },
+  {
+   "t": "2018-06-01",
+   "v": 0.6,
+   "segment": "LocalView transcripts",
+   "n": 2011
+  },
+  {
+   "t": "2018-07-01",
+   "v": 0.44,
+   "segment": "LocalView transcripts",
+   "n": 1838
+  },
+  {
+   "t": "2018-08-01",
+   "v": 0.81,
+   "segment": "LocalView transcripts",
+   "n": 1859
+  },
+  {
+   "t": "2018-09-01",
+   "v": 0.36,
+   "segment": "LocalView transcripts",
+   "n": 1967
+  },
+  {
+   "t": "2018-10-01",
+   "v": 0.82,
+   "segment": "LocalView transcripts",
+   "n": 1958
+  },
+  {
+   "t": "2018-11-01",
+   "v": 1.0,
+   "segment": "LocalView transcripts",
+   "n": 1708
+  },
+  {
+   "t": "2018-12-01",
+   "v": 0.72,
+   "segment": "LocalView transcripts",
+   "n": 1670
+  },
+  {
+   "t": "2019-01-01",
+   "v": 0.64,
+   "segment": "LocalView transcripts",
+   "n": 1868
+  },
+  {
+   "t": "2019-02-01",
+   "v": 0.47,
+   "segment": "LocalView transcripts",
+   "n": 1934
+  },
+  {
+   "t": "2019-03-01",
+   "v": 0.87,
+   "segment": "LocalView transcripts",
+   "n": 2078
+  },
+  {
+   "t": "2019-04-01",
+   "v": 0.48,
+   "segment": "LocalView transcripts",
+   "n": 2100
+  },
+  {
+   "t": "2019-05-01",
+   "v": 0.64,
+   "segment": "LocalView transcripts",
+   "n": 2200
+  },
+  {
+   "t": "2019-06-01",
+   "v": 0.35,
+   "segment": "LocalView transcripts",
+   "n": 1980
+  },
+  {
+   "t": "2019-07-01",
+   "v": 0.53,
+   "segment": "LocalView transcripts",
+   "n": 1686
+  },
+  {
+   "t": "2019-08-01",
+   "v": 0.16,
+   "segment": "LocalView transcripts",
+   "n": 1829
+  },
+  {
+   "t": "2019-09-01",
+   "v": 0.51,
+   "segment": "LocalView transcripts",
+   "n": 1956
+  },
+  {
+   "t": "2019-10-01",
+   "v": 0.62,
+   "segment": "LocalView transcripts",
+   "n": 2103
+  },
+  {
+   "t": "2019-11-01",
+   "v": 0.78,
+   "segment": "LocalView transcripts",
+   "n": 2185
+  },
+  {
+   "t": "2019-12-01",
+   "v": 0.54,
+   "segment": "LocalView transcripts",
+   "n": 1845
+  },
+  {
+   "t": "2020-01-01",
+   "v": 0.37,
+   "segment": "LocalView transcripts",
+   "n": 3221
+  },
+  {
+   "t": "2020-02-01",
+   "v": 0.26,
+   "segment": "LocalView transcripts",
+   "n": 2336
+  },
+  {
+   "t": "2020-03-01",
+   "v": 0.27,
+   "segment": "LocalView transcripts",
+   "n": 1854
+  },
+  {
+   "t": "2020-04-01",
+   "v": 0.64,
+   "segment": "LocalView transcripts",
+   "n": 1716
+  },
+  {
+   "t": "2020-05-01",
+   "v": 0.24,
+   "segment": "LocalView transcripts",
+   "n": 2104
+  },
+  {
+   "t": "2020-06-01",
+   "v": 0.34,
+   "segment": "LocalView transcripts",
+   "n": 2328
+  },
+  {
+   "t": "2020-07-01",
+   "v": 0.44,
+   "segment": "LocalView transcripts",
+   "n": 2033
+  },
+  {
+   "t": "2020-08-01",
+   "v": 0.48,
+   "segment": "LocalView transcripts",
+   "n": 2080
+  },
+  {
+   "t": "2020-09-01",
+   "v": 0.54,
+   "segment": "LocalView transcripts",
+   "n": 2215
+  },
+  {
+   "t": "2020-10-01",
+   "v": 0.67,
+   "segment": "LocalView transcripts",
+   "n": 2247
+  },
+  {
+   "t": "2020-11-01",
+   "v": 0.54,
+   "segment": "LocalView transcripts",
+   "n": 2036
+  },
+  {
+   "t": "2020-12-01",
+   "v": 0.66,
+   "segment": "LocalView transcripts",
+   "n": 1963
+  },
+  {
+   "t": "2021-01-01",
+   "v": 0.71,
+   "segment": "LocalView transcripts",
+   "n": 2250
+  },
+  {
+   "t": "2021-02-01",
+   "v": 0.52,
+   "segment": "LocalView transcripts",
+   "n": 2287
+  },
+  {
+   "t": "2021-03-01",
+   "v": 1.01,
+   "segment": "LocalView transcripts",
+   "n": 2685
+  },
+  {
+   "t": "2021-04-01",
+   "v": 0.73,
+   "segment": "LocalView transcripts",
+   "n": 2730
+  },
+  {
+   "t": "2021-05-01",
+   "v": 0.62,
+   "segment": "LocalView transcripts",
+   "n": 2409
+  },
+  {
+   "t": "2021-06-01",
+   "v": 0.87,
+   "segment": "LocalView transcripts",
+   "n": 2410
+  },
+  {
+   "t": "2021-07-01",
+   "v": 0.51,
+   "segment": "LocalView transcripts",
+   "n": 1956
+  },
+  {
+   "t": "2021-08-01",
+   "v": 0.48,
+   "segment": "LocalView transcripts",
+   "n": 2312
+  },
+  {
+   "t": "2021-09-01",
+   "v": 0.5,
+   "segment": "LocalView transcripts",
+   "n": 2215
+  },
+  {
+   "t": "2021-10-01",
+   "v": 0.71,
+   "segment": "LocalView transcripts",
+   "n": 2249
+  },
+  {
+   "t": "2021-11-01",
+   "v": 0.76,
+   "segment": "LocalView transcripts",
+   "n": 2102
+  },
+  {
+   "t": "2021-12-01",
+   "v": 0.62,
+   "segment": "LocalView transcripts",
+   "n": 1776
+  },
+  {
+   "t": "2022-01-01",
+   "v": 0.53,
+   "segment": "LocalView transcripts",
+   "n": 2271
+  },
+  {
+   "t": "2022-02-01",
+   "v": 0.75,
+   "segment": "LocalView transcripts",
+   "n": 2257
+  },
+  {
+   "t": "2022-03-01",
+   "v": 0.66,
+   "segment": "LocalView transcripts",
+   "n": 2566
+  },
+  {
+   "t": "2022-04-01",
+   "v": 0.57,
+   "segment": "LocalView transcripts",
+   "n": 2296
+  },
+  {
+   "t": "2022-05-01",
+   "v": 1.08,
+   "segment": "LocalView transcripts",
+   "n": 2406
+  },
+  {
+   "t": "2022-06-01",
+   "v": 0.87,
+   "segment": "LocalView transcripts",
+   "n": 2287
+  },
+  {
+   "t": "2022-07-01",
+   "v": 0.77,
+   "segment": "LocalView transcripts",
+   "n": 1960
+  },
+  {
+   "t": "2022-08-01",
+   "v": 0.78,
+   "segment": "LocalView transcripts",
+   "n": 2171
+  },
+  {
+   "t": "2022-09-01",
+   "v": 0.56,
+   "segment": "LocalView transcripts",
+   "n": 2156
+  },
+  {
+   "t": "2022-10-01",
+   "v": 0.68,
+   "segment": "LocalView transcripts",
+   "n": 2195
+  },
+  {
+   "t": "2022-11-01",
+   "v": 0.79,
+   "segment": "LocalView transcripts",
+   "n": 2140
+  },
+  {
+   "t": "2022-12-01",
+   "v": 0.54,
+   "segment": "LocalView transcripts",
+   "n": 1844
+  },
+  {
+   "t": "2023-01-01",
+   "v": 0.77,
+   "segment": "LocalView transcripts",
+   "n": 2215
+  },
+  {
+   "t": "2023-02-01",
+   "v": 0.69,
+   "segment": "LocalView transcripts",
+   "n": 2185
+  },
+  {
+   "t": "2023-03-01",
+   "v": 0.62,
+   "segment": "LocalView transcripts",
+   "n": 2576
+  },
+  {
+   "t": "2023-04-01",
+   "v": 0.69,
+   "segment": "LocalView transcripts",
+   "n": 2304
+  },
+  {
+   "t": "2023-05-01",
+   "v": 0.84,
+   "segment": "LocalView transcripts",
+   "n": 2395
+  },
+  {
+   "t": "2023-06-01",
+   "v": 0.78,
+   "segment": "LocalView transcripts",
+   "n": 2315
+  },
+  {
+   "t": "2023-07-01",
+   "v": 0.53,
+   "segment": "LocalView transcripts",
+   "n": 1891
+  },
+  {
+   "t": "2023-08-01",
+   "v": 1.05,
+   "segment": "LocalView transcripts",
+   "n": 2088
+  },
+  {
+   "t": "2023-09-01",
+   "v": 0.99,
+   "segment": "LocalView transcripts",
+   "n": 2229
+  },
+  {
+   "t": "2023-10-01",
+   "v": 0.99,
+   "segment": "LocalView transcripts",
+   "n": 2315
+  },
+  {
+   "t": "2023-11-01",
+   "v": 0.37,
+   "segment": "LocalView transcripts",
+   "n": 2168
+  },
+  {
+   "t": "2023-12-01",
+   "v": 0.86,
+   "segment": "LocalView transcripts",
+   "n": 1860
+  },
+  {
+   "t": "2024-01-01",
+   "v": 0.89,
+   "segment": "LocalView transcripts",
+   "n": 2249
+  },
+  {
+   "t": "2024-02-01",
+   "v": 0.6,
+   "segment": "LocalView transcripts",
+   "n": 2347
+  },
+  {
+   "t": "2024-03-01",
+   "v": 1.03,
+   "segment": "LocalView transcripts",
+   "n": 2325
+  },
+  {
+   "t": "2024-04-01",
+   "v": 1.05,
+   "segment": "LocalView transcripts",
+   "n": 2370
+  },
+  {
+   "t": "2024-05-01",
+   "v": 1.44,
+   "segment": "LocalView transcripts",
+   "n": 2565
+  },
+  {
+   "t": "2024-06-01",
+   "v": 1.27,
+   "segment": "LocalView transcripts",
+   "n": 2436
+  },
+  {
+   "t": "2024-07-01",
+   "v": 1.12,
+   "segment": "LocalView transcripts",
+   "n": 2058
+  },
+  {
+   "t": "2024-08-01",
+   "v": 1.46,
+   "segment": "LocalView transcripts",
+   "n": 2123
+  },
+  {
+   "t": "2024-09-01",
+   "v": 1.46,
+   "segment": "LocalView transcripts",
+   "n": 2332
+  },
+  {
+   "t": "2024-10-01",
+   "v": 1.85,
+   "segment": "LocalView transcripts",
+   "n": 2541
+  },
+  {
+   "t": "2024-11-01",
+   "v": 1.67,
+   "segment": "LocalView transcripts",
+   "n": 2221
+  },
+  {
+   "t": "2024-12-01",
+   "v": 2.15,
+   "segment": "LocalView transcripts",
+   "n": 1904
+  },
+  {
+   "t": "2025-01-01",
+   "v": 2.46,
+   "segment": "LocalView transcripts",
+   "n": 2361
+  },
+  {
+   "t": "2025-02-01",
+   "v": 2.4,
+   "segment": "LocalView transcripts",
+   "n": 2537
+  },
+  {
+   "t": "2025-03-01",
+   "v": 2.33,
+   "segment": "LocalView transcripts",
+   "n": 2442
+  },
+  {
+   "t": "2025-04-01",
+   "v": 2.04,
+   "segment": "LocalView transcripts",
+   "n": 2948
+  },
+  {
+   "t": "2025-05-01",
+   "v": 2.88,
+   "segment": "LocalView transcripts",
+   "n": 2572
+  },
+  {
+   "t": "2025-06-01",
+   "v": 1.84,
+   "segment": "LocalView transcripts",
+   "n": 2395
+  },
+  {
+   "t": "2025-07-01",
+   "v": 2.51,
+   "segment": "LocalView transcripts",
+   "n": 2309
+  },
+  {
+   "t": "2025-08-01",
+   "v": 3.83,
+   "segment": "LocalView transcripts",
+   "n": 2298
+  },
+  {
+   "t": "2025-09-01",
+   "v": 4.72,
+   "segment": "LocalView transcripts",
+   "n": 2310
+  },
+  {
+   "t": "2025-10-01",
+   "v": 4.8,
+   "segment": "LocalView transcripts",
+   "n": 2520
+  },
+  {
+   "t": "2025-11-01",
+   "v": 4.17,
+   "segment": "LocalView transcripts",
+   "n": 2325
+  },
+  {
+   "t": "2025-12-01",
+   "v": 4.12,
+   "segment": "LocalView transcripts",
+   "n": 2257
+  },
+  {
+   "t": "2026-01-01",
+   "v": 6.41,
+   "segment": "LocalView transcripts",
+   "n": 2324
+  },
+  {
+   "t": "2026-02-01",
+   "v": 6.76,
+   "segment": "LocalView transcripts",
+   "n": 2485
+  },
+  {
+   "t": "2026-03-01",
+   "v": 7.38,
+   "segment": "LocalView transcripts",
+   "n": 2493
+  },
+  {
+   "t": "2026-04-01",
+   "v": 7.73,
+   "segment": "LocalView transcripts",
+   "n": 2510
+  },
+  {
+   "t": "2026-05-01",
+   "v": 10.01,
+   "segment": "LocalView transcripts",
+   "n": 2568
+  },
+  {
+   "t": "2026-06-01",
+   "v": 13.23,
+   "segment": "researchers' replication data",
+   "n": 2486
+  },
+  {
+   "t": "2026-07-01",
+   "v": 11.6,
+   "partial": true,
+   "segment": "researchers' replication data",
+   "n": 1827
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2026-06-01"
+  }
+ ],
+ "ai_named_share": {
+  "v": null,
+  "n": null,
+  "basis": "not computed: the transcript scan flags only data center terms"
+ },
+ "source": {
+  "name": "LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko",
+  "url": "https://doi.org/10.7910/DVN/NJTBEM",
+  "license": "CC0 1.0 (Harvard Dataverse dataset license)",
+  "attribution": "LocalView, Barari, Simko & Reece (doi:10.7910/DVN/NJTBEM)",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "weekly Dataverse versions (Mondays, since 2026-07-21); upstream keeps data about six months behind the present, so the newest month is always partial",
+ "pipeline": "pipelines/full_localview_datacenters.py",
+ "updated": "2026-12-18"
+}

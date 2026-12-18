@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Friction Index">
+<defs><pattern id="fav-dots" width="3" height="3" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="1" height="1" fill="#777"/></pattern></defs>
+<rect width="32" height="32" fill="#fff"/>
+<path d="M3 23 L9 18 L14 20 L20 11 L25 13 L29 5 L29 29 L3 29 Z" fill="url(#fav-dots)"/>
+<path d="M3 23 L9 18 L14 20 L20 11 L25 13 L29 5" fill="none" stroke="#000" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="2" x2="30" y1="29.5" y2="29.5" stroke="#000" stroke-width="1.2"/>
+</svg>

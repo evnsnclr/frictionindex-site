@@ -1,0 +1,196 @@
+{
+ "id": "resp_ca_cyber_centre_ai_items",
+ "title": "Latest Canadian cyber agency publications naming AI",
+ "subtitle": "The 20 most recent publications of the Canadian Centre for Cyber Security whose title names AI (artificial intelligence, AI, LLM, large language model, machine learning, prompt injection, deepfake or super intelligence), and its guidance and assessment pages mainly about AI",
+ "stage": "response",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "publications of the Canadian Centre for Cyber Security",
+ "measure_kind": "list",
+ "publishers": [
+  {
+   "key": "Cyber Centre",
+   "name": "Canadian Centre for Cyber Security",
+   "country": "CA",
+   "hosts": [
+    "www.cyber.gc.ca"
+   ],
+   "url": "https://www.cyber.gc.ca/en/alerts-advisories",
+   "license": "Crown copyright, non-commercial use",
+   "attribution": "Canadian Centre for Cyber Security, Communications Security Establishment Canada"
+  }
+ ],
+ "items": [
+  {
+   "date": "2026-12-05",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats",
+   "url": "https://www.cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-11-21",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Cyber threat actors increasingly use automated and AI-enabled tools in cyber attacks",
+   "url": "https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-increasingly-use-automated-ai-enabled-tools-cyber-attacks",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-11-05",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "National Cyber Threat Assessment 2027-2028",
+   "url": "https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2027-2028",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-10-26",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Managing security risks in vibe coding",
+   "url": "https://www.cyber.gc.ca/en/guidance/managing-security-risks-vibe-coding-itsm60043",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-10-25",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Cyber threat bulletin: Agentic artificial intelligence is accelerating cyber attacks",
+   "url": "https://www.cyber.gc.ca/en/guidance/cyber-threat-bulletin-agentic-artificial-intelligence-accelerating-cyber-attacks",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-10-08",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Managing AI token consumption for operational resilience",
+   "url": "https://www.cyber.gc.ca/en/guidance/managing-ai-token-consumption-operational-resilience-itsm00125",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-10-08",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "How the Canadian Centre for Cyber Security uses frontier AI to accelerate malware reverse engineering",
+   "url": "https://www.cyber.gc.ca/en/guidance/canadian-centre-cyber-security-uses-frontier-ai-accelerate-malware-reverse-engineering",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-09-08",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Cyber threat actors use artificial intelligence in an active global campaign to disrupt internet-exposed programmable logic controllers",
+   "url": "https://www.cyber.gc.ca/en/news-events/cyber-threat-actors-use-artificial-intelligence-active-global-campaign-disrupt-internet-exposed-programmable-logic-controllers",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-08-07",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Joint guidance on opportunities for artificial intelligence in cyber defence",
+   "url": "https://www.cyber.gc.ca/en/news-events/joint-guidance-opportunities-artificial-intelligence-cyber-defence",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-07-30",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "How the Canadian Centre for Cyber Security used frontier AI to accelerate detection engineering",
+   "url": "https://www.cyber.gc.ca/en/guidance/canadian-centre-cyber-security-used-frontier-ai-accelerate-detection-engineering",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-07-21",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Careful adoption of agentic AI",
+   "url": "https://www.cyber.gc.ca/en/guidance/careful-adoption-agentic-ai",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-07-14",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Securely deploying AI at the network edge",
+   "url": "https://www.cyber.gc.ca/en/guidance/securely-deploying-ai-network-edge-itsp80101",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-06-25",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Statement from the Canadian Centre for Cyber Security on frontier artificial intelligence models and their impact on cyber security",
+   "url": "https://www.cyber.gc.ca/en/news-events/statement-canadian-centre-cyber-security-frontier-artificial-intelligence-models-their-impact-cyber-security",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-06-01",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Five Eyes cyber security agencies statement on the AI shift in cyber risk: why leaders must act now",
+   "url": "https://www.cyber.gc.ca/en/news-events/five-eyes-cyber-security-agencies-statement-ai-shift-cyber-risk-why-leaders-must-act-now",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-04-30",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Joint guidance on the careful adoption of agentic artificial intelligence services",
+   "url": "https://www.cyber.gc.ca/en/news-events/joint-guidance-careful-adoption-agentic-artificial-intelligence-services",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-04-11",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Frontier artificial intelligence",
+   "url": "https://www.cyber.gc.ca/en/guidance/frontier-artificial-intelligence-itsap10050",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-03-03",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Top 10 artificial intelligence security actions: A primer",
+   "url": "https://www.cyber.gc.ca/en/guidance/top-10-artificial-intelligence-security-actions-primer-itsap10049",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2026-02-20",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Joint guidance on supply chain risks and mitigations for artificial intelligence and machine learning",
+   "url": "https://www.cyber.gc.ca/en/news-events/joint-guidance-supply-chain-risks-mitigations-artificial-intelligence-machine-learning",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2025-10-06",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Joint guidance on principles for the secure integration of artificial intelligence in operational technology",
+   "url": "https://www.cyber.gc.ca/en/news-events/joint-guidance-principles-secure-integration-artificial-intelligence-operational-technology",
+   "license": "Crown copyright, non-commercial use"
+  },
+  {
+   "date": "2025-03-06",
+   "publisher": "Cyber Centre",
+   "country": "CA",
+   "title": "Cyber Threats to Canada's Democratic Process: 2025 Update",
+   "url": "https://www.cyber.gc.ca/en/guidance/cyber-threats-canadas-democratic-process-2025-update",
+   "license": "Crown copyright, non-commercial use"
+  }
+ ],
+ "source": {
+  "name": "Canadian Centre for Cyber Security",
+  "url": "https://www.cyber.gc.ca/en/alerts-advisories",
+  "license": "Crown copyright, non-commercial use (Government of Canada terms, canada.ca, linked from cyber.gc.ca: reproduction for non-commercial purposes with attribution; commercial redistribution needs written permission)",
+  "attribution": "Canadian Centre for Cyber Security, Communications Security Establishment Canada",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "weekly; agencies publish several times a week",
+ "pipeline": "pipelines/cyber_agency_ai_items.py",
+ "updated": "2026-12-18"
+}

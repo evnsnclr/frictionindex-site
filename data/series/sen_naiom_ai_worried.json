@@ -1,0 +1,96 @@
+{
+ "id": "sen_naiom_ai_worried",
+ "title": "Worried about AI",
+ "subtitle": "% of US adults rating \"Worried\" 7 or higher on a scale from 1 to 10, among those who answered, when asked \"How well do each of the following terms describe your feelings or emotions about AI (artificial intelligence)? Please answer on a scale from 1 to 10, where 1 is 'Does not describe my feelings at all' and 10 is 'Describes my feelings very well'.\"; each wave is a new national online sample of about 5,000 adults, filled to quotas (not a random sample) and weighted; point date = last day of the survey; every other word asked in all waves is another line",
+ "stage": "sentiment",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US adults (national online sample filled to quotas, with oversamples; not a random sample; weighted)",
+ "measure_kind": "survey_share",
+ "denominator": "people surveyed nationally in the wave (not weighted)",
+ "geo": "US",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_interested",
+   "label": "Interested",
+   "kind": "component"
+  },
+  {
+   "key": "v_excited",
+   "label": "Excited",
+   "kind": "component"
+  },
+  {
+   "key": "v_optimistic",
+   "label": "Optimistic",
+   "kind": "component"
+  },
+  {
+   "key": "v_scared",
+   "label": "Scared",
+   "kind": "component"
+  },
+  {
+   "key": "v_angry",
+   "label": "Angry",
+   "kind": "component"
+  }
+ ],
+ "line_label": "Worried",
+ "points": [
+  {
+   "t": "2024-11-08",
+   "v": 48.34,
+   "n": 4767,
+   "v_interested": 40.37,
+   "v_excited": 32.5,
+   "v_optimistic": 34.43,
+   "v_scared": 36.25,
+   "v_angry": 19.36
+  },
+  {
+   "t": "2025-08-18",
+   "v": 48.79,
+   "n": 5139,
+   "v_interested": 41.24,
+   "v_excited": 35.29,
+   "v_optimistic": 35.84,
+   "v_scared": 39.16,
+   "v_angry": 24.68
+  },
+  {
+   "t": "2026-08-01",
+   "v": 49.88,
+   "n": 5154,
+   "v_interested": 40.34,
+   "v_excited": 35.7,
+   "v_optimistic": 35.83,
+   "v_scared": 39.16,
+   "v_angry": 29.81
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2026-08-01"
+  }
+ ],
+ "data_through": "2026-08-01",
+ "source": {
+  "name": "National AI Opinion Monitor (Rutgers University)",
+  "url": "https://naiom.net/",
+  "license": "No licence stated; the project says: \"You may reproduce our figures and findings with credit to the National AI Opinion Monitor, Rutgers University.\"",
+  "attribution": "National AI Opinion Monitor, Rutgers University. https://naiom.net",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "monthly; new waves are discovered from the project's own list of waves",
+ "pipeline": "pipelines/naiom_ai_opinion.py",
+ "updated": "2026-12-18"
+}

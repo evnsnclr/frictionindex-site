@@ -1,0 +1,207 @@
+{
+ "id": "imp_court_ai_fabrications_us",
+ "title": "US rulings on AI hallucinations",
+ "subtitle": "US court decisions per month (by decision date) that address hallucinated content in a filing, as logged in the AI Hallucination Cases database (US cases; entries marked 'Alleged' excluded)",
+ "stage": "impact",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US court decisions logged in the AI Hallucination Cases database",
+ "measure_kind": "count",
+ "geo": "US",
+ "cadence": "monthly",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "points": [
+  {
+   "t": "2023-06-01",
+   "v": 2
+  },
+  {
+   "t": "2023-07-01",
+   "v": 1
+  },
+  {
+   "t": "2023-08-01",
+   "v": 0
+  },
+  {
+   "t": "2023-09-01",
+   "v": 2
+  },
+  {
+   "t": "2023-10-01",
+   "v": 2
+  },
+  {
+   "t": "2023-11-01",
+   "v": 4
+  },
+  {
+   "t": "2023-12-01",
+   "v": 0
+  },
+  {
+   "t": "2024-01-01",
+   "v": 2
+  },
+  {
+   "t": "2024-02-01",
+   "v": 2
+  },
+  {
+   "t": "2024-03-01",
+   "v": 3
+  },
+  {
+   "t": "2024-04-01",
+   "v": 3
+  },
+  {
+   "t": "2024-05-01",
+   "v": 2
+  },
+  {
+   "t": "2024-06-01",
+   "v": 0
+  },
+  {
+   "t": "2024-07-01",
+   "v": 4
+  },
+  {
+   "t": "2024-08-01",
+   "v": 4
+  },
+  {
+   "t": "2024-09-01",
+   "v": 3
+  },
+  {
+   "t": "2024-10-01",
+   "v": 5
+  },
+  {
+   "t": "2024-11-01",
+   "v": 5
+  },
+  {
+   "t": "2024-12-01",
+   "v": 5
+  },
+  {
+   "t": "2025-01-01",
+   "v": 10
+  },
+  {
+   "t": "2025-02-01",
+   "v": 6
+  },
+  {
+   "t": "2025-03-01",
+   "v": 16
+  },
+  {
+   "t": "2025-04-01",
+   "v": 17
+  },
+  {
+   "t": "2025-05-01",
+   "v": 27
+  },
+  {
+   "t": "2025-06-01",
+   "v": 25
+  },
+  {
+   "t": "2025-07-01",
+   "v": 53
+  },
+  {
+   "t": "2025-08-01",
+   "v": 47
+  },
+  {
+   "t": "2025-09-01",
+   "v": 64
+  },
+  {
+   "t": "2025-10-01",
+   "v": 81
+  },
+  {
+   "t": "2025-11-01",
+   "v": 82
+  },
+  {
+   "t": "2025-12-01",
+   "v": 101
+  },
+  {
+   "t": "2026-01-01",
+   "v": 92
+  },
+  {
+   "t": "2026-02-01",
+   "v": 96
+  },
+  {
+   "t": "2026-03-01",
+   "v": 136
+  },
+  {
+   "t": "2026-04-01",
+   "v": 103
+  },
+  {
+   "t": "2026-05-01",
+   "v": 110
+  },
+  {
+   "t": "2026-06-01",
+   "v": 95
+  },
+  {
+   "t": "2026-07-01",
+   "v": 95
+  },
+  {
+   "t": "2026-08-01",
+   "v": 94
+  },
+  {
+   "t": "2026-09-01",
+   "v": 79
+  },
+  {
+   "t": "2026-10-01",
+   "v": 58,
+   "partial": true
+  },
+  {
+   "t": "2026-11-01",
+   "v": 49,
+   "partial": true
+  },
+  {
+   "t": "2026-12-01",
+   "v": 26,
+   "partial": true
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "AI Hallucination Cases database (Damien Charlotin)",
+  "url": "https://www.damiencharlotin.com/hallucinations/",
+  "license": "CC BY 4.0 (stated on the database page and in damiencharlotin.com/llms.txt)",
+  "attribution": "AI Hallucination Cases Database, Damien Charlotin, https://www.damiencharlotin.com/hallucinations/",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "daily; months within the measured 95th-percentile logging lag (68 days) of the latest decision are partial",
+ "pipeline": "pipelines/full_hallucination_cases.py",
+ "updated": "2026-12-18"
+}

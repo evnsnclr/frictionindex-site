@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://evnsnclr.github.io/frictionindex-site/">
+  <title>Friction Index: what changed</title>
+  <id>urn:uuid:fd85933a-c2c6-51be-a204-ee7cbdc661c3</id>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <author><name>Evan Smith</name></author>
+  <link rel="self" href="https://evnsnclr.github.io/frictionindex-site/feed.xml"/>
+  <link rel="alternate" href="https://evnsnclr.github.io/frictionindex-site/"/>
+  <generator>pipelines/m_build_feed.py</generator>
+  <entry>
+    <title>US rulings on AI hallucinations: Mar 2026 revised from 135 to 136</title>
+    <id>urn:uuid:f1c72f83-1647-5310-b2fa-ebe21a98cca0</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=imp_court_ai_fabrications_us"/>
+    <category term="revision"/>
+    <summary>US rulings on AI hallucinations: Mar 2026 revised from 135 to 136</summary>
+  </entry>
+  <entry>
+    <title>New LeRobot models: Oct 2025 revised from 1,009 to 1,006; 4 periods revised</title>
+    <id>urn:uuid:ce900fef-0847-5369-9971-1f90b3bf623c</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=exp_hf_lerobot_models"/>
+    <category term="revision"/>
+    <summary>New LeRobot models: Oct 2025 revised from 1,009 to 1,006; 4 periods revised</summary>
+  </entry>
+  <entry>
+    <title>New LeRobot datasets: Oct 2025 revised from 2,689 to 2,684; 4 periods revised</title>
+    <id>urn:uuid:b6428c88-35df-59a1-af88-21c5db39da9e</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=exp_hf_lerobot_datasets"/>
+    <category term="revision"/>
+    <summary>New LeRobot datasets: Oct 2025 revised from 2,689 to 2,684; 4 periods revised</summary>
+  </entry>
+  <entry>
+    <title>New GitHub repos tagged LLM/GenAI: Nov 2026 revised from 24.6k to 24.7k; 30 periods revised</title>
+    <id>urn:uuid:c6a271cd-64fc-5c9f-a7a4-337919a3668b</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=exp_github_llm_genai_repos"/>
+    <category term="revision"/>
+    <summary>New GitHub repos tagged LLM/GenAI: Nov 2026 revised from 24.6k to 24.7k; 30 periods revised</summary>
+  </entry>
+  <entry>
+    <title>New Stack Overflow questions: Oct 2026 revised from 828 to 826; 2 periods revised</title>
+    <id>urn:uuid:fd11074f-c0a4-5a57-9a83-fb665f62d4a5</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=ctx_stackoverflow_questions"/>
+    <category term="revision"/>
+    <summary>New Stack Overflow questions: Oct 2026 revised from 828 to 826; 2 periods revised</summary>
+  </entry>
+  <entry>
+    <title>US rulings on AI hallucinations: 79 (Sep 2026), −15 vs Aug 2026</title>
+    <id>urn:uuid:429cba9b-f59b-5678-90de-5e802a557e43</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=imp_court_ai_fabrications_us"/>
+    <category term="new_point"/>
+    <summary>US rulings on AI hallucinations: 79 (Sep 2026), −15 vs Aug 2026</summary>
+  </entry>
+  <entry>
+    <title>Firms whose staff use generative AI: 27.8% (Nov 16, 2026), −0.1 pp vs Nov 2, 2026</title>
+    <id>urn:uuid:fba3d905-a286-5326-82cc-da2c7d2abf6b</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=exp_btos_genai_staff"/>
+    <category term="new_point"/>
+    <summary>Firms whose staff use generative AI: 27.8% (Nov 16, 2026), −0.1 pp vs Nov 2, 2026</summary>
+  </entry>
+  <entry>
+    <title>Firms using AI: 24.7% (Nov 16, 2026), +0.1 pp vs Nov 2, 2026</title>
+    <id>urn:uuid:20ef5efe-d3cf-5c4e-923f-a4b1ba9872c4</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=exp_btos_ai_use"/>
+    <category term="new_point"/>
+    <summary>Firms using AI: 24.7% (Nov 16, 2026), +0.1 pp vs Nov 2, 2026</summary>
+  </entry>
+  <entry>
+    <title>Firms expecting to use AI in 6 months: 29.0% (Nov 16, 2026), +0.7 pp vs Nov 2, 2026</title>
+    <id>urn:uuid:69a06096-8196-52aa-ae3f-130c221aea5b</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=exp_btos_ai_expect"/>
+    <category term="new_point"/>
+    <summary>Firms expecting to use AI in 6 months: 29.0% (Nov 16, 2026), +0.7 pp vs Nov 2, 2026</summary>
+  </entry>
+  <entry>
+    <title>New Stack Overflow questions: Nov 2026 revised from 731 to 726; 2 periods revised</title>
+    <id>urn:uuid:f92f9b24-e0da-59f3-a2c7-e56d1c0e5d44</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=ctx_stackoverflow_questions"/>
+    <category term="revision"/>
+    <summary>New Stack Overflow questions: Nov 2026 revised from 731 to 726; 2 periods revised</summary>
+  </entry>
+  <entry>
+    <title>US plate readers on OpenStreetMap: 34 earlier periods added, from Feb 2014</title>
+    <id>urn:uuid:78408266-e00e-54ff-afd5-d12cca8cc2f2</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=ctx_osm_alpr_mapped_us_ohsome"/>
+    <category term="revision"/>
+    <summary>US plate readers on OpenStreetMap: 34 earlier periods added, from Feb 2014</summary>
+  </entry>
+  <entry>
+    <title>14 series: history revised (AI capability frontier, Automated-driving crash reports, Data center protest/moratorium news, Federal Register documents naming AI, Federal bills mentioning AI, Federal lobbying reports naming AI, Flock camera damage/removal news, Local data center moratoria adopted, Local meetings mentioning data centers, State bills naming AI, enacted, State bills naming AI, introduced, US developers favorable to AI tools, US research on AI ethics, US residential electricity price)</title>
+    <id>urn:uuid:798223de-ead8-55e7-9b09-c1cf84439358</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/changes.html"/>
+    <category term="revision"/>
+    <summary>14 series: history revised (AI capability frontier, Automated-driving crash reports, Data center protest/moratorium news, Federal Register documents naming AI, Federal bills mentioning AI, Federal lobbying reports naming AI, Flock camera damage/removal news, Local data center moratoria adopted, Local meetings mentioning data centers, State bills naming AI, enacted, State bills naming AI, introduced, US developers favorable to AI tools, US research on AI ethics, US residential electricity price)</summary>
+  </entry>
+  <entry>
+    <title>'AI' in Hacker News titles: 95 earlier periods added, from Feb 2007</title>
+    <id>urn:uuid:82f7c551-c14a-5e7f-a074-bb79fb37a300</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link href="https://evnsnclr.github.io/frictionindex-site/series.html?id=att_hn_ai_stories"/>
+    <category term="revision"/>
+    <summary>'AI' in Hacker News titles: 95 earlier periods added, from Feb 2007</summary>
+  </entry>
+</feed>

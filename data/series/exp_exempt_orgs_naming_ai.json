@@ -1,0 +1,79 @@
+{
+ "id": "exp_exempt_orgs_naming_ai",
+ "title": "New AI-named nonprofits",
+ "subtitle": "Organizations on the IRS Exempt Organizations Business Master File whose name contains 'AI' as a separate word or 'artificial intelligence', by year of IRS exemption ruling",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "tax-exempt organizations currently recognized by the IRS, by ruling year",
+ "measure_kind": "count",
+ "denominator": "all organizations on the IRS exempt organizations file with an exemption ruling that year",
+ "default_view": "share",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0
+ },
+ "points": [
+  {
+   "t": "2018-01-01",
+   "v": 9,
+   "n": 46615
+  },
+  {
+   "t": "2019-01-01",
+   "v": 5,
+   "n": 58035
+  },
+  {
+   "t": "2020-01-01",
+   "v": 12,
+   "n": 49309
+  },
+  {
+   "t": "2021-01-01",
+   "v": 9,
+   "n": 53677
+  },
+  {
+   "t": "2022-01-01",
+   "v": 15,
+   "n": 77059
+  },
+  {
+   "t": "2023-01-01",
+   "v": 26,
+   "n": 76200
+  },
+  {
+   "t": "2024-01-01",
+   "v": 103,
+   "n": 106825
+  },
+  {
+   "t": "2025-01-01",
+   "v": 165,
+   "n": 120936
+  },
+  {
+   "t": "2026-01-01",
+   "v": 191,
+   "partial": true,
+   "n": 111941
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-12-07",
+ "source": {
+  "name": "Internal Revenue Service, Exempt Organizations Business Master File",
+  "url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
+  "license": "US federal government work (public domain, 17 U.S.C. 105)",
+  "attribution": "Internal Revenue Service",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "IRS refreshes the file monthly; the current year is partial",
+ "pipeline": "pipelines/irs_exempt_orgs_ai.py",
+ "updated": "2026-12-18"
+}

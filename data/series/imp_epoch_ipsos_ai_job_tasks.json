@@ -1,0 +1,82 @@
+{
+ "id": "imp_epoch_ipsos_ai_job_tasks",
+ "title": "AI does some job tasks",
+ "subtitle": "% of employed US adults (select all that apply) choosing \"AI now does parts of my job that I used to do myself\" in answer to \"Which, if any, of the following changes has AI made to the tasks you do in your job in the past 6 months (i.e., since May 2026)? Please select all that apply.\"; Ipsos KnowledgePanel (probability-based panel), weighted to US Census benchmarks; every other response is a second line",
+ "stage": "impact",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "employed US adults (Ipsos KnowledgePanel, probability-based panel, weighted)",
+ "measure_kind": "survey_share",
+ "denominator": "employed US adults asked the question (unweighted respondents)",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_new_tasks",
+   "label": "I now do new tasks using AI that were not part of my job before",
+   "kind": "component"
+  },
+  {
+   "key": "v_handoff",
+   "label": "AI now does tasks that I or my team used to hand off to a contractor or coworker",
+   "kind": "component"
+  },
+  {
+   "key": "v_none",
+   "label": "None of these",
+   "kind": "component"
+  },
+  {
+   "key": "v_not_sure",
+   "label": "Not sure",
+   "kind": "component"
+  },
+  {
+   "key": "v_no_answer",
+   "label": "No answer (selected no option)",
+   "kind": "component"
+  }
+ ],
+ "points": [
+  {
+   "t": "2026-10-09",
+   "v": 17.93,
+   "n": 1291,
+   "se": 1.07,
+   "v_new_tasks": 10.67,
+   "v_handoff": 5.49,
+   "v_none": 58.75,
+   "v_not_sure": 13.96,
+   "v_no_answer": 0.83
+  },
+  {
+   "t": "2026-11-13",
+   "v": 19.04,
+   "n": 1298,
+   "se": 1.09,
+   "v_new_tasks": 11.94,
+   "v_handoff": 5.83,
+   "v_none": 59.32,
+   "v_not_sure": 11.04,
+   "v_no_answer": 0.71
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-11-15",
+ "source": {
+  "name": "Epoch AI with Ipsos (KnowledgePanel), Polling on AI usage",
+  "url": "https://epoch.ai/data/polling",
+  "license": "CC BY 4.0",
+  "attribution": "Epoch AI, in collaboration with Ipsos",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "monthly; new waves are discovered from the dataset selector",
+ "pipeline": "pipelines/b1_epoch_ipsos_polling.py",
+ "updated": "2026-12-18"
+}
