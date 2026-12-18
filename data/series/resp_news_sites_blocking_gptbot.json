@@ -1,0 +1,139 @@
+{
+ "id": "resp_news_sites_blocking_gptbot",
+ "title": "News sites blocking GPTBot",
+ "subtitle": "% of 200 high-traffic US news sites whose robots.txt names GPTBot in a group with 'Disallow: /'",
+ "stage": "response",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "200 high-traffic US news sites",
+ "measure_kind": "share",
+ "denominator": "sites whose robots.txt answered HTTP 200",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": ""
+ },
+ "points": [
+  {
+   "t": "2023-01-01",
+   "v": 0.0,
+   "segment": "Common Crawl archive",
+   "n": 185
+  },
+  {
+   "t": "2023-05-01",
+   "v": 0.0,
+   "segment": "Common Crawl archive",
+   "n": 177
+  },
+  {
+   "t": "2023-09-01",
+   "v": 54.5,
+   "segment": "Common Crawl archive",
+   "n": 176
+  },
+  {
+   "t": "2023-11-01",
+   "v": 60.6,
+   "segment": "Common Crawl archive",
+   "n": 180
+  },
+  {
+   "t": "2024-02-01",
+   "v": 63.4,
+   "segment": "Common Crawl archive",
+   "n": 172
+  },
+  {
+   "t": "2024-04-01",
+   "v": 64.4,
+   "segment": "Common Crawl archive",
+   "n": 174
+  },
+  {
+   "t": "2024-07-01",
+   "v": 58.3,
+   "segment": "Common Crawl archive",
+   "n": 163
+  },
+  {
+   "t": "2024-10-01",
+   "v": 57.6,
+   "segment": "Common Crawl archive",
+   "n": 158
+  },
+  {
+   "t": "2025-01-01",
+   "v": 58.7,
+   "segment": "Common Crawl archive",
+   "n": 155
+  },
+  {
+   "t": "2025-04-01",
+   "v": 56.3,
+   "segment": "Common Crawl archive",
+   "n": 158
+  },
+  {
+   "t": "2025-07-01",
+   "v": 58.0,
+   "segment": "Common Crawl archive",
+   "n": 157
+  },
+  {
+   "t": "2025-10-01",
+   "v": 52.0,
+   "segment": "Common Crawl archive",
+   "n": 123
+  },
+  {
+   "t": "2026-01-01",
+   "v": 61.0,
+   "segment": "Common Crawl archive",
+   "n": 146
+  },
+  {
+   "t": "2026-04-01",
+   "v": 60.4,
+   "segment": "Common Crawl archive",
+   "n": 144
+  },
+  {
+   "t": "2026-07-01",
+   "v": 57.0,
+   "segment": "Common Crawl archive",
+   "n": 128
+  },
+  {
+   "t": "2026-10-01",
+   "v": 59.7,
+   "segment": "Common Crawl archive",
+   "n": 124
+  },
+  {
+   "t": "2026-12-01",
+   "v": 57.5,
+   "partial": true,
+   "segment": "checked directly",
+   "n": 160
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2026-12-01"
+  }
+ ],
+ "source": {
+  "name": "Own monthly checks of robots.txt and Common Crawl robots.txt captures (history)",
+  "url": "https://commoncrawl.org/",
+  "license": "Derived statistics; Common Crawl Terms of Use (crawled content remains its owners')",
+  "attribution": "Common Crawl; domain list from Wikidata (CC0) and the Tranco list",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "robots.txt checked directly each run, one point per month (accumulating since 2026-12-01); history from Common Crawl, one crawl per quarter since 2023",
+ "pipeline": "pipelines/news_robots_ai.py",
+ "updated": "2026-12-18"
+}

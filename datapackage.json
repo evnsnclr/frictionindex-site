@@ -1,0 +1,5423 @@
+{
+ "profile": "data-package",
+ "name": "friction-index",
+ "title": "Friction Index",
+ "version": "0.3.0",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "project compilation"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Friction Index contributors",
+   "role": "author"
+  }
+ ],
+ "resources": [
+  {
+   "name": "tl-eci-frontier",
+   "path": "data/series/tl_eci_frontier.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI capability frontier (Epoch ECI)",
+   "description": "Highest Epoch Capabilities Index score among AI models released by each month's end (index; Claude 3.5 Sonnet = 130, GPT-5 = 150)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, Capabilities & benchmarking",
+     "path": "https://epoch.ai/data/benchmark_data.zip"
+    }
+   ]
+  },
+  {
+   "name": "tl-epoch-large-scale-models-cum",
+   "path": "data/series/tl_epoch_large_scale_models_cum.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI models over 10^23 FLOP",
+   "description": "Cumulative count of models on Epoch AI's large-scale list (training compute > 10^23 FLOP, known or estimated), by publication month, worldwide",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, Data on AI models",
+     "path": "https://epoch.ai/data/ai-models"
+    }
+   ]
+  },
+  {
+   "name": "tl-epoch-us-ai-dc-power-mw",
+   "path": "data/series/tl_epoch_us_ai_dc_power_mw.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Tracked US AI data center power",
+   "description": "Sum of estimated facility power (MW) at US AI data centers in Epoch AI's satellite-tracked set, latest observation by month end",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, AI data centers",
+     "path": "https://epoch.ai/data/ai-data-centers"
+    }
+   ]
+  },
+  {
+   "name": "tl-arxiv-ai-ml-nlp-share",
+   "path": "data/series/tl_arxiv_ai_ml_nlp_share.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI, ML, NLP arXiv papers",
+   "description": "% of new arXiv submissions listed (primary or cross-list) in arXiv's Artificial Intelligence, Machine Learning or Computation and Language category, worldwide",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "arXiv metadata CC0 1.0 (arXiv API terms of use)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "arXiv listings and submission statistics",
+     "path": "https://arxiv.org/stats/monthly_submissions"
+    }
+   ]
+  },
+  {
+   "name": "tl-eto-us-llm-articles",
+   "path": "data/series/tl_eto_us_llm_articles.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US research articles on LLMs",
+   "description": "Scholarly articles per year with US-affiliated authors that ETO classifies in the field 'Large language models' (ETO's Merged Academic Corpus, mostly English-language sources)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "title": "CC BY-NC 4.0 (Zenodo/DataCite rights); ETO general terms of use",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Emerging Technology Observatory (CSET, Georgetown University), Country AI Activity Metrics",
+     "path": "https://doi.org/10.5281/zenodo.13984221"
+    }
+   ]
+  },
+  {
+   "name": "exp-btos-ai-use",
+   "path": "data/series/exp_btos_ai_use.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Firms using AI (Census BTOS)",
+   "description": "% of US employer businesses answering Yes: used AI in any business function in the prior two weeks (biweekly)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work (not subject to US copyright, 17 U.S.C. 105); Census asks users to cite 'U.S. Census Bureau' as the source (https://www.census.gov/about/policies/citation.html)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS), national estimates",
+     "path": "https://www.census.gov/hfp/btos/data_downloads"
+    }
+   ]
+  },
+  {
+   "name": "exp-btos-ai-expect",
+   "path": "data/series/exp_btos_ai_expect.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Firms expecting to use AI in 6 months",
+   "description": "% of US employer businesses answering Yes: expect to use AI in any business function during the next six months",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work (not subject to US copyright, 17 U.S.C. 105); Census asks users to cite 'U.S. Census Bureau' as the source (https://www.census.gov/about/policies/citation.html)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS), national estimates",
+     "path": "https://www.census.gov/hfp/btos/data_downloads"
+    }
+   ]
+  },
+  {
+   "name": "exp-btos-genai-staff",
+   "path": "data/series/exp_btos_genai_staff.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Firms whose staff use generative AI",
+   "description": "% of US employer businesses answering Yes: employees used generative AI for work tasks in the prior two weeks",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work (not subject to US copyright, 17 U.S.C. 105); Census asks users to cite 'U.S. Census Bureau' as the source (https://www.census.gov/about/policies/citation.html)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS), national estimates",
+     "path": "https://www.census.gov/hfp/btos/data_downloads"
+    }
+   ]
+  },
+  {
+   "name": "exp-rps-genai-adults",
+   "path": "data/series/exp_rps_genai_adults.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Adults 18-64 using generative AI",
+   "description": "% of US adults aged 18-64 who use generative AI for any purpose, at work or outside work (Real-Time Population Survey)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Copyrighted, citation required (FRED tags the mirrored series 'Copyrighted: Citation Required'; the site is (c) President and Fellows of Harvard College). Only the published aggregate shares are republished here, with attribution."
+    }
+   ],
+   "sources": [
+    {
+     "title": "GenAI Adoption Tracker (Bick, Blandin, Deming; Harvard Project on Workforce), Real-Time Population Survey",
+     "path": "https://www.genaiadoptiontracker.com/"
+    }
+   ]
+  },
+  {
+   "name": "exp-so-dev-ai-use",
+   "path": "data/series/exp_so_dev_ai_use.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US developers using AI tools",
+   "description": "% of US Stack Overflow survey respondents who say they currently use AI tools (of those answering)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "ODbL-1.0",
+     "title": "ODbL 1.0 (database) / DbCL 1.0 (contents); aggregates only are published here",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Stack Overflow Annual Developer Survey (public response data)",
+     "path": "https://survey.stackoverflow.co/"
+    }
+   ]
+  },
+  {
+   "name": "exp-shed-genai-at-work",
+   "path": "data/series/exp_shed_genai_at_work.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Workers who used generative AI at work",
+   "description": "% of US adults who worked last month answering \"Yes\" to \"Did you use Generative AI at your job last month?\" (AI results seen in search engines not counted); Federal Reserve survey of household finances (SHED), weighted; the other answer is a second line",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Public domain: 'information on Board's website is in the public domain and may be copied and distributed without permission' (federalreserve.gov/disclaimer.htm); cite the Board as source",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Federal Reserve Board, Survey of Household Economics and Decisionmaking (SHED), public use data",
+     "path": "https://www.federalreserve.gov/consumerscommunities/shed_data.htm"
+    }
+   ]
+  },
+  {
+   "name": "exp-indeed-ai-postings-share-us",
+   "path": "data/series/exp_indeed_ai_postings_share_us.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US job postings mentioning AI terms",
+   "description": "% of US Indeed job postings containing AI-related terms (Hiring Lab list, e.g. \"artificial intelligence\", \"machine learning\", \"data science\"), monthly mean of Hiring Lab's 7-day average",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Indeed Hiring Lab, AI Tracker",
+     "path": "https://github.com/hiring-lab/ai-tracker"
+    }
+   ]
+  },
+  {
+   "name": "exp-epoch-arxiv-llm-ack-share",
+   "path": "data/series/exp_epoch_arxiv_llm_ack_share.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "arXiv preprints acknowledging LLM use",
+   "description": "% of arXiv math, physics and statistics preprints whose text acknowledges using a large language model (Epoch AI LLM-assisted classification), worldwide",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, AI use in research",
+     "path": "https://epoch.ai/data/ai-research-use"
+    }
+   ]
+  },
+  {
+   "name": "exp-npm-ai-sdk-downloads",
+   "path": "data/series/exp_npm_ai_sdk_downloads.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "npm downloads: AI provider JS SDKs",
+   "description": "Monthly downloads of the npm packages \"openai\", \"@anthropic-ai/sdk\" and \"@google/genai\" from the npm registry, summed, with one line per package (all versions; includes CI and mirror fetches; global)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "npm public download-count data; npm Open-Source Terms (docs.npmjs.com/policies/open-source-terms)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "npm, registry download counts",
+     "path": "https://github.com/npm/registry/blob/main/docs/download-counts.md"
+    }
+   ]
+  },
+  {
+   "name": "exp-github-llm-genai-repos",
+   "path": "data/series/exp_github_llm_genai_repos.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "New GitHub repos tagged LLM/GenAI",
+   "description": "Public GitHub repositories created each month with topic \"llm\" or \"generative-ai\", counted on the run date, worldwide",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "GitHub API Terms (GitHub Terms of Service, API section); counts only, no repository content stored"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GitHub, repository search",
+     "path": "https://docs.github.com/en/rest/search/search#search-repositories"
+    }
+   ]
+  },
+  {
+   "name": "exp-cn-ai-writer-notes",
+   "path": "data/series/exp_cn_ai_writer_notes.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Community Notes written by AI",
+   "description": "Community Notes on X created each month by accounts in X's AI Note Writer program (AI systems that draft notes); share of all notes created that month, all languages",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Community Notes public data released by X Corp. for anyone to analyze (no data license stated; the repository code is Apache-2.0). Only monthly counts derived here are republished; note text and identifiers are not."
+    }
+   ],
+   "sources": [
+    {
+     "title": "X Community Notes public data",
+     "path": "https://github.com/twitter/communitynotes/blob/main/documentation/under-the-hood/download-data.md"
+    }
+   ]
+  },
+  {
+   "name": "exp-usaspending-ai-awards",
+   "path": "data/series/exp_usaspending_ai_awards.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "New federal awards mentioning AI",
+   "description": "New US federal prime awards (contracts, grants and other assistance) signed per month whose award description contains \"artificial intelligence\"; second line: descriptions naming only 'super intelligence'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government data, public domain (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "USAspending.gov (US Department of the Treasury, Bureau of the Fiscal Service)",
+     "path": "https://api.usaspending.gov/docs/endpoints"
+    }
+   ]
+  },
+  {
+   "name": "exp-nsf-ai-awards",
+   "path": "data/series/exp_nsf_ai_awards.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "NSF awards naming AI",
+   "description": "National Science Foundation awards per month of award date whose title, abstract or NSF program name contains the phrase \"artificial intelligence\"; records using only NSF's replacement term \"super intelligence\" are the second line",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government data, public domain (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US National Science Foundation, Award Search",
+     "path": "https://www.research.gov/common/webapi/awardapisearch-v1.htm"
+    }
+   ]
+  },
+  {
+   "name": "exp-nih-ai-new-awards",
+   "path": "data/series/exp_nih_ai_new_awards.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "New NIH awards naming AI",
+   "description": "New (Type 1) NIH extramural awards per fiscal year whose project title or abstract contains \"artificial intelligence\"; distinct core projects (multi-component awards counted once), intramural projects excluded; NIH-generated thesaurus terms not searched; second line: title or abstract naming only 'super intelligence'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government data, public domain (17 U.S.C. 105); NIH RePORTER terms of use ask for attribution to NIH RePORTER (https://report.nih.gov/faqs)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "National Institutes of Health, NIH RePORTER",
+     "path": "https://api.reporter.nih.gov/"
+    }
+   ]
+  },
+  {
+   "name": "exp-ipeds-ai-degrees",
+   "path": "data/series/exp_ipeds_ai_degrees.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Degrees awarded in AI",
+   "description": "Degrees and certificates awarded per academic year (July-June, labeled by ending year) in the federal program classification \"Artificial Intelligence\", first major, all award levels, US postsecondary institutions (IPEDS Completions)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government data, public domain (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "National Center for Education Statistics, IPEDS Completions survey",
+     "path": "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx"
+    }
+   ]
+  },
+  {
+   "name": "imp-court-ai-fabrications-us",
+   "path": "data/series/imp_court_ai_fabrications_us.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US rulings on AI hallucinations",
+   "description": "US court decisions per month (by decision date) that address hallucinated content in a filing, as logged in the AI Hallucination Cases database (US cases; entries marked 'Alleged' excluded)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (stated on the database page and in damiencharlotin.com/llms.txt)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "AI Hallucination Cases database (Damien Charlotin)",
+     "path": "https://www.damiencharlotin.com/hallucinations/"
+    }
+   ]
+  },
+  {
+   "name": "imp-fda-ai-devices",
+   "path": "data/series/imp_fda_ai_devices.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "FDA-authorized AI medical devices",
+   "description": "Medical devices per calendar year (by date of final FDA decision) on FDA's list of AI-enabled (now 'SI-enabled') devices authorized for US marketing",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work; public domain in the US (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Food and Drug Administration, List of Super Intelligence-Enabled (formerly Artificial Intelligence-Enabled) Medical Devices",
+     "path": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices"
+    }
+   ]
+  },
+  {
+   "name": "sen-so-dev-ai-favorable",
+   "path": "data/series/sen_so_dev_ai_favorable.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US developers favorable to AI tools",
+   "description": "% of US Stack Overflow survey respondents using AI tools who say they are favorable toward using them at work",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "ODbL-1.0",
+     "title": "ODbL 1.0 (database) / DbCL 1.0 (contents); aggregates only are published here",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Stack Overflow Annual Developer Survey (public response data)",
+     "path": "https://survey.stackoverflow.co/"
+    }
+   ]
+  },
+  {
+   "name": "sen-uva-local-ai-datacenter-oppose",
+   "path": "data/series/sen_uva_local_ai_datacenter_oppose.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Oppose a new local AI data center",
+   "description": "% of US adults strongly or somewhat opposing \"the construction of a new data center in your local area to support artificial intelligence, or AI, technology\" (five-point scale; middle answer 15.9%, counted in the base); online survey fielded June 7–8, 2026, unweighted; single wave; favor 18.3%",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Harvard Dataverse dataset license)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "University of Virginia National Security Data and Policy Institute, Data Center Opinions - Cost OF Support (Harvard Dataverse)",
+     "path": "https://doi.org/10.7910/DVN/I6WCYN"
+    }
+   ]
+  },
+  {
+   "name": "sen-shed-ai-replace-job-worry",
+   "path": "data/series/sen_shed_ai_replace_job_worry.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Workers worried AI will replace their job",
+   "description": "% of US adults who worked last month answering \"Agree\" to \"I am worried about AI replacing my job\"; Federal Reserve survey of household finances (SHED), weighted; every other answer is a second line",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Public domain: 'information on Board's website is in the public domain and may be copied and distributed without permission' (federalreserve.gov/disclaimer.htm); cite the Board as source",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Federal Reserve Board, Survey of Household Economics and Decisionmaking (SHED), public use data",
+     "path": "https://www.federalreserve.gov/consumerscommunities/shed_data.htm"
+    }
+   ]
+  },
+  {
+   "name": "sen-spp-leaders-favor-student-ai",
+   "path": "data/series/sen_spp_leaders_favor_student_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "School leaders favoring student AI use",
+   "description": "% of US public school leaders answering \"Favorable\" (very or somewhat) to \"How favorable or unfavorable is your view of your students using AI for their education?\"; US Education Department school survey (NCES School Pulse Panel), weighted; every other answer is a second line",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work (not subject to US copyright, 17 U.S.C. 105); cite NCES School Pulse Panel",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "National Center for Education Statistics, School Pulse Panel",
+     "path": "https://nces.ed.gov/surveys/spp/results.asp"
+    }
+   ]
+  },
+  {
+   "name": "att-hn-ai-stories",
+   "path": "data/series/att_hn_ai_stories.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "'AI' in Hacker News titles",
+   "description": "Stories submitted to Hacker News per month whose title contains the word AI (exact word, title only)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "No explicit data license; free public search service provided by Algolia for Hacker News (Y Combinator). Counts only; no story content is republished."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hacker News Search by Algolia",
+     "path": "https://hn.algolia.com/api"
+    }
+   ]
+  },
+  {
+   "name": "wiki-agi-views",
+   "path": "data/series/wiki_agi_views.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Wikipedia views: AGI article",
+   "description": "Monthly user page views of the English Wikipedia article 'Artificial general intelligence'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (per https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikimedia Foundation, Wikipedia pageviews",
+     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/monthly/"
+    }
+   ]
+  },
+  {
+   "name": "wiki-ai-risk-views",
+   "path": "data/series/wiki_ai_risk_views.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Wikipedia views: AI existential risk",
+   "description": "Monthly user page views of the English Wikipedia article 'Existential risk from artificial intelligence' (incl. former title)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (per https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikimedia Foundation, Wikipedia pageviews",
+     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/monthly/"
+    }
+   ]
+  },
+  {
+   "name": "att-openalex-ai-ethics-works",
+   "path": "data/series/att_openalex_ai_ethics_works.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US research on AI ethics",
+   "description": "Percent of US-authored journal articles, conference papers, book chapters and reviews per publication year whose OpenAlex primary topic is 'Ethics and Social Impacts of AI'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (OpenAlex data)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OpenAlex (OurResearch)",
+     "path": "https://api.openalex.org/works?filter=primary_topic.id:T10883,authorships.countries:US,type:article|conference-paper|book-chapter|review&group_by=publication_year"
+    }
+   ]
+  },
+  {
+   "name": "att-beigebook-districts-naming-ai",
+   "path": "data/series/att_beigebook_districts_naming_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Fed district reports naming AI",
+   "description": "Of the 12 regional Federal Reserve Bank reports on local business conditions in each Beige Book (8 a year), how many contain 'artificial intelligence' or 'AI'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Public domain: 'information on Board's website is in the public domain and may be copied and distributed without permission'; cite the Board as source",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Board of Governors of the Federal Reserve System, Beige Book",
+     "path": "https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm"
+    }
+   ]
+  },
+  {
+   "name": "law-state-ai-bills-introduced",
+   "path": "data/series/law_state_ai_bills_introduced.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "State bills naming AI, introduced",
+   "description": "Bills introduced per month in the 50 state legislatures whose title or description names artificial intelligence (found by a full-text search for \"artificial intelligence\", then a title and description filter)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (as stated by LegiScan; not verified, legiscan.com refuses scripted requests)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LegiScan",
+     "path": "https://legiscan.com/legiscan"
+    }
+   ]
+  },
+  {
+   "name": "law-state-ai-bills-enacted",
+   "path": "data/series/law_state_ai_bills_enacted.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "State bills naming AI, enacted",
+   "description": "Bills naming artificial intelligence in title or description that reached LegiScan status 'Passed' (enacted) per calendar year, 50 states",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (as stated by LegiScan; not verified, legiscan.com refuses scripted requests)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LegiScan",
+     "path": "https://legiscan.com/legiscan"
+    }
+   ]
+  },
+  {
+   "name": "law-federal-ai-bills",
+   "path": "data/series/law_federal_ai_bills.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Federal bills mentioning AI",
+   "description": "Bills and resolutions introduced in Congress per month whose introduced text contains \"artificial intelligence\"; from the 103rd Congress (1993); second line: texts naming only 'super intelligence'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Works of the US federal government (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Government Publishing Office, GovInfo Congressional Bills",
+     "path": "https://api.govinfo.gov/docs/"
+    }
+   ]
+  },
+  {
+   "name": "law-federal-ai-bills-title",
+   "path": "data/series/law_federal_ai_bills_title.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Federal bills, AI in title",
+   "description": "Bills and resolutions introduced in Congress per month whose official title or bill-level short title contains \"artificial intelligence\", one count per bill, dated by its introduced text (a match only in the short title of a component part is excluded)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Works of the US federal government (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Government Publishing Office, GovInfo Congressional Bills",
+     "path": "https://api.govinfo.gov/docs/"
+    }
+   ]
+  },
+  {
+   "name": "resp-congress-hearings-ai",
+   "path": "data/series/resp_congress_hearings_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Congressional hearings mentioning AI",
+   "description": "% of published US congressional hearing transcripts, by hearing quarter, whose text contains \"artificial intelligence\"; second line: those whose title names AI",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Works of the US federal government (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Government Publishing Office, GovInfo Congressional Hearings",
+     "path": "https://api.govinfo.gov/docs/"
+    }
+   ]
+  },
+  {
+   "name": "resp-crec-ai",
+   "path": "data/series/resp_crec_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Congressional Record mentioning AI",
+   "description": "% of Congressional Record (daily edition) items, by issue month, whose text contains \"artificial intelligence\"; includes procedural listings (bill titles, cosponsors, amendment text)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Works of the US federal government (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Government Publishing Office, GovInfo Congressional Record",
+     "path": "https://api.govinfo.gov/docs/"
+    }
+   ]
+  },
+  {
+   "name": "resp-regs-ai-dockets",
+   "path": "data/series/resp_regs_ai_dockets.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Federal dockets, comments naming AI",
+   "description": "Distinct Regulations.gov dockets per month (by posting date) with at least one public comment matching the search term \"artificial intelligence\"; second line: dockets reached only by comments naming 'super intelligence'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government data; comments are public submissions",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Regulations.gov (GSA eRulemaking Program)",
+     "path": "https://open.gsa.gov/api/regulationsgov/"
+    }
+   ]
+  },
+  {
+   "name": "imp-federal-register-ai-docs",
+   "path": "data/series/imp_federal_register_ai_docs.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Federal Register documents naming AI",
+   "description": "Documents published in the Federal Register per month whose text contains the phrase 'artificial intelligence'; second line: documents naming only 'super intelligence' or 'superintelligence'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Works of the U.S. federal government (17 U.S.C. 105; not copyrighted). FederalRegister.gov is not the official legal edition of the Federal Register.",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "FederalRegister.gov (Office of the Federal Register, National Archives and Records Administration)",
+     "path": "https://www.federalregister.gov/api/v1/documents/facets/monthly.json"
+    }
+   ]
+  },
+  {
+   "name": "resp-agora-us-federal-ai-enacted",
+   "path": "data/series/resp_agora_us_federal_ai_enacted.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US federal AI policies enacted",
+   "description": "Documents in ETO's AGORA collection (laws, NDAA provisions, executive orders, agency rules and policies) issued by US federal authorities whose most recent activity is 'Enacted', by year of that activity; records later marked defunct (e.g. revoked orders) not counted; 55 enacted federal records whose name and text never name AI excluded; one law can contribute several provisions",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "title": "CC BY-NC 4.0 (Zenodo/DataCite rights); ETO general terms of use",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Emerging Technology Observatory (CSET, Georgetown University), AGORA",
+     "path": "https://doi.org/10.5281/zenodo.13883066"
+    }
+   ]
+  },
+  {
+   "name": "imp-lobbying-reports-naming-ai",
+   "path": "data/series/imp_lobbying_reports_naming_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Federal lobbying reports naming AI",
+   "description": "Quarterly LD-2 lobbying reports (quarterly and termination reports) whose specific-issues text matches the LDA.gov search '\"artificial intelligence\" OR AI'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Data retrieved from LDA.gov on 2026-12-18. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LDA.gov, Lobbying Disclosure Act filings (U.S. Senate Office of Public Records)",
+     "path": "https://lda.gov/api/v1/filings/"
+    }
+   ]
+  },
+  {
+   "name": "ccc-protests-naming-ai",
+   "path": "data/series/ccc_protests_naming_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Protests whose claims name AI",
+   "description": "In-person US protest events per month whose CCC title, organizations, targets or claims summary name AI (artificial intelligence, AI, AGI, superintelligence, an AI lab, ChatGPT, PauseAI, StopAI)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "Phase 3: CC0 1.0; Phase 2: CC0 1.0 (as shown in Dataverse metadata)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+     "path": "https://doi.org/10.7910/DVN/RI9JFU"
+    }
+   ]
+  },
+  {
+   "name": "resp-news-sites-blocking-ai-crawlers",
+   "path": "data/series/resp_news_sites_blocking_ai_crawlers.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "News sites blocking AI crawlers",
+   "description": "% of 200 high-traffic US news sites whose robots.txt names any of GPTBot, ChatGPT-User, OAI-SearchBot, ClaudeBot, anthropic-ai, Google-Extended, CCBot, PerplexityBot, Bytespider, Applebot-Extended, meta-externalagent in a group with 'Disallow: /'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Derived statistics; Common Crawl Terms of Use (crawled content remains its owners')"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Own monthly checks of robots.txt and Common Crawl robots.txt captures (history)",
+     "path": "https://commoncrawl.org/"
+    }
+   ]
+  },
+  {
+   "name": "resp-news-sites-blocking-gptbot",
+   "path": "data/series/resp_news_sites_blocking_gptbot.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "News sites blocking GPTBot",
+   "description": "% of 200 high-traffic US news sites whose robots.txt names GPTBot in a group with 'Disallow: /'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Derived statistics; Common Crawl Terms of Use (crawled content remains its owners')"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Own monthly checks of robots.txt and Common Crawl robots.txt captures (history)",
+     "path": "https://commoncrawl.org/"
+    }
+   ]
+  },
+  {
+   "name": "resp-wiki-g15-llm-deletions",
+   "path": "data/series/resp_wiki_g15_llm_deletions.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Wikipedia LLM speedy deletions",
+   "description": "English Wikipedia article deletions per month whose log comment cites speedy-deletion criterion G15 (LLM-generated pages), excluding follow-on deletions of dependent pages",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "title": "Wikimedia Terms of Use; Wikipedia content CC BY-SA 4.0; counts derived from public log metadata",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "English Wikipedia, deletion log",
+     "path": "https://en.wikipedia.org/wiki/Wikipedia:Criteria_for_speedy_deletion#G15"
+    }
+   ]
+  },
+  {
+   "name": "resp-wiki-llmprod-deletions",
+   "path": "data/series/resp_wiki_llmprod_deletions.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Wikipedia deletions via LLMPROD",
+   "description": "English Wikipedia article deletions per month whose log comment names an expired LLMPROD (proposed deletion as presumed AI-generated content)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "title": "Wikimedia Terms of Use; Wikipedia content CC BY-SA 4.0; counts derived from public log metadata",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "English Wikipedia, deletion log",
+     "path": "https://en.wikipedia.org/wiki/Wikipedia:LLMPROD"
+    }
+   ]
+  },
+  {
+   "name": "resp-spp-student-ai-policy",
+   "path": "data/series/resp_spp_student_ai_policy.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Schools with a written student AI policy",
+   "description": "% of US public schools whose leader answered \"Yes\" to \"Does your school or district have a written policy on students' use of AI in school?\"; US Education Department school survey (NCES School Pulse Panel), weighted; every other answer is a second line",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work (not subject to US copyright, 17 U.S.C. 105); cite NCES School Pulse Panel",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "National Center for Education Statistics, School Pulse Panel",
+     "path": "https://nces.ed.gov/surveys/spp/results.asp"
+    }
+   ]
+  },
+  {
+   "name": "resp-cn-notes-name-ai-media",
+   "path": "data/series/resp_cn_notes_name_ai_media.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Community Notes on AI-made media",
+   "description": "Community Notes created per month whose text names AI-generated, AI-made or deepfake content (including notes saying content is not AI-generated); share of all notes, all languages; second line: the part written by AI note writers",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Community Notes public data released by X Corp. for anyone to analyze (no data license stated; the repository code is Apache-2.0). Only monthly counts derived here are republished; note text and identifiers are not."
+    }
+   ],
+   "sources": [
+    {
+     "title": "X Community Notes public data",
+     "path": "https://github.com/twitter/communitynotes/blob/main/documentation/under-the-hood/download-data.md"
+    }
+   ]
+  },
+  {
+   "name": "ctx-residential-electricity-price",
+   "path": "data/series/ctx_residential_electricity_price.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US residential electricity price",
+   "description": "Average US residential retail electricity price, cents per kWh, monthly, nominal: revenue divided by sales, 50 states and DC",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Public domain (U.S. government work); EIA asks users to acknowledge EIA as the source with the publication date (https://www.eia.gov/about/copyrights_reuse.php)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "U.S. Energy Information Administration, Form EIA-861M sales and revenue data",
+     "path": "https://www.eia.gov/electricity/data/eia861m/"
+    }
+   ]
+  },
+  {
+   "name": "ccc-protests-dc-av-camera-only",
+   "path": "data/series/ccc_protests_dc_av_camera_only.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center, robotaxi or camera protests",
+   "description": "In-person US protest events per month matched only by data center, hyperscale, robotaxi or camera (Flock, license-plate reader, facial recognition) terms, with no AI term in CCC's coded text",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "Phase 3: CC0 1.0; Phase 2: CC0 1.0 (as shown in Dataverse metadata)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+     "path": "https://doi.org/10.7910/DVN/RI9JFU"
+    }
+   ]
+  },
+  {
+   "name": "ccc-datacenter-protests",
+   "path": "data/series/ccc_datacenter_protests.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center protests",
+   "description": "In-person US protest events per month whose CCC claims oppose a data center",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "Phase 3: CC0 1.0; Phase 2: CC0 1.0 (as shown in Dataverse metadata)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+     "path": "https://doi.org/10.7910/DVN/RI9JFU"
+    }
+   ]
+  },
+  {
+   "name": "resp-meetings-mentioning-datacenters",
+   "path": "data/series/resp_meetings_mentioning_datacenters.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Local meetings mentioning data centers",
+   "description": "Percent of US local-government meetings (LocalView, recorded on YouTube) uploaded that month whose caption transcript mentions 'data center', 'data centre' or 'server farm'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Harvard Dataverse dataset license)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko",
+     "path": "https://doi.org/10.7910/DVN/NJTBEM"
+    }
+   ]
+  },
+  {
+   "name": "resp-local-dc-moratoria-adopted",
+   "path": "data/series/resp_local_dc_moratoria_adopted.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Local data center moratoria adopted",
+   "description": "US local moratoria and similar pauses whose recorded sectors include data centers, counted by month of adoption (status active, extended, replaced, expired or rescinded; 1,101 data center records, 1,036 adopted, 1,006 with a month-precision date)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC-BY-4.0 (data); MIT (code)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
+     "path": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13"
+    }
+   ]
+  },
+  {
+   "name": "ctx-stackoverflow-questions",
+   "path": "data/series/ctx_stackoverflow_questions.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "New Stack Overflow questions",
+   "description": "Questions created on stackoverflow.com per calendar month (UTC) that still exist today",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Stack Exchange API terms of use (https://stackoverflow.com/legal/api-terms-of-use): applications must visibly credit the Stack Exchange Network as the source; aggregate counts only, no post content"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Stack Exchange, Stack Overflow questions",
+     "path": "https://api.stackexchange.com/docs/questions"
+    }
+   ]
+  },
+  {
+   "name": "ctx-nhtsa-ads-crash-reports",
+   "path": "data/series/ctx_nhtsa_ads_crash_reports.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Automated-driving crash reports",
+   "description": "Distinct crashes involving a vehicle with an Automated Driving System, reported under NHTSA's Standing General Order 2021-01 (all versions of the order), by month of crash",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "U.S. government work (public domain)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "National Highway Traffic Safety Administration, Standing General Order crash reports",
+     "path": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting"
+    }
+   ]
+  },
+  {
+   "name": "ctx-osm-alpr-mapped-us-ohsome",
+   "path": "data/series/ctx_osm_alpr_mapped_us_ohsome.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US plate readers on OpenStreetMap",
+   "description": "Automated license-plate reader (ALPR) cameras mapped in OpenStreetMap inside the US, count at end of month",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "ODbL-1.0",
+     "title": "OpenStreetMap data: ODbL 1.0",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OpenStreetMap, via ohsome (HeiGIT)",
+     "path": "https://docs.ohsome.org/ohsome-api/v2/"
+    }
+   ]
+  },
+  {
+   "name": "att-mc-datacenter-protest-articles",
+   "path": "data/series/att_mc_datacenter_protest_articles.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center protest/moratorium news",
+   "description": "Stories per week in Media Cloud's 'United States - National' collection matching the query \"data center\" AND (protest OR moratorium)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Counts from Media Cloud under its terms of use; article texts belong to their publishers"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Media Cloud (online news search)",
+     "path": "https://search.mediacloud.org/"
+    }
+   ]
+  },
+  {
+   "name": "att-mc-flock-camera-damage-articles",
+   "path": "data/series/att_mc_flock_camera_damage_articles.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Flock camera damage/removal news",
+   "description": "Stories per week in Media Cloud's 'United States - National' collection matching the query \"Flock camera\" AND (vandalized OR destroyed OR removed)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Counts from Media Cloud under its terms of use; article texts belong to their publishers"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Media Cloud (online news search)",
+     "path": "https://search.mediacloud.org/"
+    }
+   ]
+  },
+  {
+   "name": "ctx-eto-us-ai-investment",
+   "path": "data/series/ctx_eto_us_ai_investment.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Disclosed US private AI investment",
+   "description": "US$ billions (nominal) of disclosed equity investment per year into privately held AI companies located in the US (ETO's broad definition of AI companies, all fields), as aggregated by ETO from Crunchbase",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "title": "CC BY-NC 4.0 (Zenodo/DataCite rights); ETO general terms of use",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Emerging Technology Observatory (CSET, Georgetown University), Country AI Activity Metrics",
+     "path": "https://doi.org/10.5281/zenodo.13984221"
+    }
+   ]
+  },
+  {
+   "name": "ctx-eto-us-share-ai-investment",
+   "path": "data/series/ctx_eto_us_share_ai_investment.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US share, disclosed AI investment",
+   "description": "% of disclosed equity investment into privately held AI companies worldwide (all countries in ETO's table, including unassigned) that went to US-located companies; deals listed in Crunchbase only",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "title": "CC BY-NC 4.0 (Zenodo/DataCite rights); ETO general terms of use",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Emerging Technology Observatory (CSET, Georgetown University), Country AI Activity Metrics",
+     "path": "https://doi.org/10.5281/zenodo.13984221"
+    }
+   ]
+  },
+  {
+   "name": "ctx-sgo-fatal-crashes",
+   "path": "data/series/ctx_sgo_fatal_crashes.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Driver-assist crashes, fatality alleged",
+   "description": "Distinct crashes reported to NHTSA under Standing General Order 2021-01 per incident year in which a fatality is alleged, vehicles with Level 2 driver assistance (ADAS) or an automated driving system (ADS)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "U.S. government work (public domain)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "National Highway Traffic Safety Administration, Standing General Order crash reports",
+     "path": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting"
+    }
+   ]
+  },
+  {
+   "name": "ctx-sec-top10-capex",
+   "path": "data/series/ctx_sec_top10_capex.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Top 10 SEC filers' capex",
+   "description": "Sum of annual payments to acquire property, plant and equipment (US$ billion) reported in SEC filings by the ten filers with the largest such payments in 2025; fiscal years matched to calendar years by the SEC",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Public domain (US government work; EDGAR filings are public records); SEC fair-access policy: declared User-Agent, at most 10 requests/second",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Securities and Exchange Commission, EDGAR financial data",
+     "path": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces"
+    }
+   ]
+  },
+  {
+   "name": "exp-hf-lerobot-datasets",
+   "path": "data/series/exp_hf_lerobot_datasets.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "New LeRobot datasets",
+   "description": "Public Hugging Face Hub datasets tagged 'LeRobot' (Hugging Face's robot-learning library), counted by repository creation month; repositories since deleted or made private are not counted",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Hugging Face Hub terms of service; repository metadata (ids, creation dates) only"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hugging Face Hub",
+     "path": "https://huggingface.co/datasets?other=LeRobot"
+    }
+   ]
+  },
+  {
+   "name": "exp-hf-lerobot-models",
+   "path": "data/series/exp_hf_lerobot_models.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "New LeRobot models",
+   "description": "Public Hugging Face Hub models tagged 'lerobot' (Hugging Face's robot-learning library), counted by repository creation month; repositories since deleted or made private are not counted",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Hugging Face Hub terms of service; repository metadata (ids, creation dates) only"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hugging Face Hub",
+     "path": "https://huggingface.co/models?other=lerobot"
+    }
+   ]
+  },
+  {
+   "name": "exp-sec-10k-naming-ai",
+   "path": "data/series/exp_sec_10k_naming_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "10-K annual reports naming AI",
+   "description": "Form 10-K filings (amendments excluded) whose text, including exhibits, contains 'artificial intelligence', per quarter of filing date",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Public domain (US government work; EDGAR filings are public records); SEC fair-access policy: declared User-Agent, at most 10 requests/second",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Securities and Exchange Commission, EDGAR",
+     "path": "https://www.sec.gov/edgar/search/"
+    }
+   ]
+  },
+  {
+   "name": "exp-sec-8k-naming-ai",
+   "path": "data/series/exp_sec_8k_naming_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "8-K current reports naming AI",
+   "description": "Form 8-K filings (amendments excluded) whose text, including exhibits such as press releases, contains 'artificial intelligence', per month of filing date",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Public domain (US government work; EDGAR filings are public records); SEC fair-access policy: declared User-Agent, at most 10 requests/second",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Securities and Exchange Commission, EDGAR",
+     "path": "https://www.sec.gov/edgar/search/"
+    }
+   ]
+  },
+  {
+   "name": "exp-sec-s1-naming-ai",
+   "path": "data/series/exp_sec_s1_naming_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "S-1 registration statements naming AI",
+   "description": "Form S-1 registration statements (amendments excluded) whose text contains 'artificial intelligence', per quarter of filing date",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Public domain (US government work; EDGAR filings are public records); SEC fair-access policy: declared User-Agent, at most 10 requests/second",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Securities and Exchange Commission, EDGAR",
+     "path": "https://www.sec.gov/edgar/search/"
+    }
+   ]
+  },
+  {
+   "name": "exp-state-business-names-ai",
+   "path": "data/series/exp_state_business_names_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "New AI-named firms, two states",
+   "description": "Business entities formed or registered per month in Colorado and Connecticut whose registered name contains 'AI' as a separate word or 'artificial intelligence'",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Public Domain (both datasets' metadata); Colorado data terms require this disclaimer: \"The data made available here has been modified for use from its original source, which is the State of Colorado. THE STATE OF COLORADO MAKES NO REPRESENTATIONS OR WARRANTY AS TO THE COMPLETENESS, ACCURACY, TIMELINESS, OR CONTENT OF ANY DATA MADE AVAILABLE THROUGH THIS SITE. THE STATE OF COLORADO EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the Web feed is being used at one's own risk.\""
+    }
+   ],
+   "sources": [
+    {
+     "title": "Colorado Department of State; Connecticut Secretary of the State",
+     "path": "https://data.colorado.gov/Business/Business-Entities-in-Colorado/4ykn-tg5h"
+    }
+   ]
+  },
+  {
+   "name": "exp-exempt-orgs-naming-ai",
+   "path": "data/series/exp_exempt_orgs_naming_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "New AI-named nonprofits",
+   "description": "Organizations on the IRS Exempt Organizations Business Master File whose name contains 'AI' as a separate word or 'artificial intelligence', by year of IRS exemption ruling",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work (public domain, 17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Internal Revenue Service, Exempt Organizations Business Master File",
+     "path": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
+    }
+   ]
+  },
+  {
+   "name": "att-wiki-ai-labs-views",
+   "path": "data/series/att_wiki_ai_labs_views.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Wikipedia views: top AI labs",
+   "description": "Monthly English Wikipedia pageviews (users; article plus its redirects) of the five most-viewed articles of the last 12 months in Wikipedia's category of AI laboratories, summed",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Wikimedia Analytics API access policy)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikimedia Foundation, Wikipedia pageviews",
+     "path": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/"
+    }
+   ]
+  },
+  {
+   "name": "tl-eci-open-gap",
+   "path": "data/series/tl_eci_open_gap.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Gap: closed vs open-weights AI",
+   "description": "Highest Epoch Capabilities Index (ECI) among closed-weights models minus highest among open-weights models released by month end, in ECI points",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, Capabilities & benchmarking",
+     "path": "https://epoch.ai/benchmarks"
+    }
+   ]
+  },
+  {
+   "name": "tl-eci-open-lag-months",
+   "path": "data/series/tl_eci_open_lag_months.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Months open-weights AI trails closed",
+   "description": "For the highest-ECI open-weights model released by month end: months from the first closed-weights model with an equal or higher ECI to that open model's release (0 if none)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, Capabilities & benchmarking",
+     "path": "https://epoch.ai/benchmarks"
+    }
+   ]
+  },
+  {
+   "name": "tl-ai-chip-sales-h100e",
+   "path": "data/series/tl_ai_chip_sales_h100e.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI chip sales, in H100-equivalents",
+   "description": "Epoch AI median estimate of AI accelerator compute sold per quarter, summed over chip types and expressed in Nvidia H100-equivalents, worldwide",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, AI chip sales",
+     "path": "https://epoch.ai/data/ai-chip-sales"
+    }
+   ]
+  },
+  {
+   "name": "tl-robot-papers-ai-share",
+   "path": "data/series/tl_robot_papers_ai_share.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Robotics papers naming AI models",
+   "description": "Percent of works with an abstract and 'robot' (stemmed) in the title whose title or abstract names embodied AI, vision-language-action, large language model or foundation model, worldwide",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (OpenAlex data)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OpenAlex (OurResearch)",
+     "path": "https://api.openalex.org/works?filter=title.search%3Arobot%2Chas_abstract%3Atrue%2Ctitle_and_abstract.search%3A%28%22embodied+AI%22+OR+%22embodied+artificial+intelligence%22+OR+%22vision-language-action%22+OR+%22large+language+model%22+OR+%22foundation+model%22%29+NOT+%22robotic+process+automation%22&group_by=publication_year"
+    }
+   ]
+  },
+  {
+   "name": "sen-epoch-ipsos-ai-concerned",
+   "path": "data/series/sen_epoch_ipsos_ai_concerned.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI: more concerned than excited",
+   "description": "% of US adults choosing \"More concerned than excited\" in answer to \"Overall, would you say the increased use of artificial intelligence (AI) in daily life makes you feel...?\"; Ipsos KnowledgePanel (probability-based panel), weighted to US Census benchmarks; every other response is a second line",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI with Ipsos (KnowledgePanel), Polling on AI usage",
+     "path": "https://epoch.ai/data/polling"
+    }
+   ]
+  },
+  {
+   "name": "sen-ai-daily-support-ai",
+   "path": "data/series/sen_ai_daily_support_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Support further AI development",
+   "description": "% of answers that agree (somewhat agree, agree or strongly agree, on a seven-point scale from strongly disagree to strongly agree) with the statement \"I support further development of artificial intelligence.\"; US adults in an online opt-in sample, about 11 new people a day, pooled by calendar month, not weighted; other lines: neither, and disagree",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY",
+     "title": "CC BY, version not stated (the publisher: \"free for anyone to use under a Creative Commons Attribution license\")",
+     "path": "https://creativecommons.org/licenses/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "AI Daily (Jason Jeffrey Jones Productions)",
+     "path": "https://jasonjones.ninja/social-science-dashboard-inator/jjjp-ai-daily-dashboard/"
+    }
+   ]
+  },
+  {
+   "name": "sen-naiom-ai-worried",
+   "path": "data/series/sen_naiom_ai_worried.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Worried about AI",
+   "description": "% of US adults rating \"Worried\" 7 or higher on a scale from 1 to 10, among those who answered, when asked \"How well do each of the following terms describe your feelings or emotions about AI (artificial intelligence)? Please answer on a scale from 1 to 10, where 1 is 'Does not describe my feelings at all' and 10 is 'Describes my feelings very well'.\"; each wave is a new national online sample of about 5,000 adults, filled to quotas (not a random sample) and weighted; point date = last day of the survey; every other word asked in all waves is another line",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "No licence stated; the project says: \"You may reproduce our figures and findings with credit to the National AI Opinion Monitor, Rutgers University.\""
+    }
+   ],
+   "sources": [
+    {
+     "title": "National AI Opinion Monitor (Rutgers University)",
+     "path": "https://naiom.net/"
+    }
+   ]
+  },
+  {
+   "name": "sen-naiom-ai-confidence",
+   "path": "data/series/sen_naiom_ai_confidence.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Confident AI serves the public",
+   "description": "% of US adults \"confident\" in artificial intelligence: those answering a fair amount or a great deal when asked \"How much confidence, if any, do you have in each of the following to act in the best interest of the public?\" about artificial intelligence; each wave is a new national online sample of about 5,000 adults, filled to quotas (not a random sample) and weighted; point date = last day of the survey",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "No licence stated; the project says: \"You may reproduce our figures and findings with credit to the National AI Opinion Monitor, Rutgers University.\""
+    }
+   ],
+   "sources": [
+    {
+     "title": "National AI Opinion Monitor (Rutgers University)",
+     "path": "https://naiom.net/"
+    }
+   ]
+  },
+  {
+   "name": "imp-epoch-ipsos-ai-job-tasks",
+   "path": "data/series/imp_epoch_ipsos_ai_job_tasks.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI does some job tasks",
+   "description": "% of employed US adults (select all that apply) choosing \"AI now does parts of my job that I used to do myself\" in answer to \"Which, if any, of the following changes has AI made to the tasks you do in your job in the past 6 months (i.e., since May 2026)? Please select all that apply.\"; Ipsos KnowledgePanel (probability-based panel), weighted to US Census benchmarks; every other response is a second line",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI with Ipsos (KnowledgePanel), Polling on AI usage",
+     "path": "https://epoch.ai/data/polling"
+    }
+   ]
+  },
+  {
+   "name": "imp-nvd-ai-cves",
+   "path": "data/series/imp_nvd_ai_cves.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI software security flaws",
+   "description": "CVE records published in the NVD per month whose English description contains 'artificial intelligence', 'large language model(s)', 'LLM(s)', 'prompt injection' or 'machine learning', excluding Linux kernel fix records",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "US-Government-Work (NIST); CVE records (c) MITRE, CVE Terms of Use permit reproduction with attribution. This product uses data from the NVD API but is not endorsed or certified by the NVD."
+    }
+   ],
+   "sources": [
+    {
+     "title": "NIST, National Vulnerability Database",
+     "path": "https://nvd.nist.gov/developers/vulnerabilities"
+    }
+   ]
+  },
+  {
+   "name": "resp-us-cyber-agency-docs-ai",
+   "path": "data/series/resp_us_cyber_agency_docs_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US cyber agency publications naming AI",
+   "description": "CISA advisories, alerts and news items and FBI IC3 public service announcements per month whose title names AI (artificial intelligence, AI, LLM, large language model, machine learning, prompt injection, deepfake or super intelligence)",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work (public domain, 17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CISA advisories and news; FBI IC3 public service announcements",
+     "path": "https://www.cisa.gov/news-events/cybersecurity-advisories"
+    }
+   ]
+  },
+  {
+   "name": "resp-presdocs-ai",
+   "path": "data/series/resp_presdocs_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Presidential documents naming AI",
+   "description": "Documents in the Compilation of Presidential Documents (remarks, speeches, statements, interviews, executive orders, proclamations, messages), by document date, whose text contains \"artificial intelligence\"; second line: those whose title names AI",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "Works of the US federal government (17 U.S.C. 105)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ],
+   "sources": [
+    {
+     "title": "US Government Publishing Office, Compilation of Presidential Documents",
+     "path": "https://api.govinfo.gov/docs/"
+    }
+   ]
+  },
+  {
+   "name": "att-mc-us-ai-cyber-headlines",
+   "path": "data/series/att_mc_us_ai_cyber_headlines.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "US headlines naming AI and cyber",
+   "description": "English-language stories per month in Media Cloud's 'United States - National' online news collection whose headline names AI ('AI' or 'artificial intelligence') and a cybersecurity or hacking term (cyberattack, cyber attack, cybersecurity, cybercrime, hacker, hacking, hacked, ransomware, malware, phishing; 'Cyber Monday' and 'Cyber Week' excluded); each copy of a syndicated story counts",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Counts from Media Cloud under its terms of use; article texts belong to their publishers"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Media Cloud, United States national online news collection",
+     "path": "https://search.mediacloud.org/"
+    }
+   ]
+  },
+  {
+   "name": "imp-aiid-incidents",
+   "path": "data/series/imp_aiid_incidents.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Incidents in the AI Incident Database",
+   "description": "Incidents in the AI Incident Database per month of the date the harm occurred, worldwide; second line: those its editors class as caused by malicious actors or misuse",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-SA",
+     "title": "CC BY-SA, share-alike (version not stated; AI Incident Database Terms of Use, Data License: incidents and classifications collections)",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Responsible AI Collaborative, AI Incident Database",
+     "path": "https://incidentdatabase.ai/research/snapshots/"
+    }
+   ]
+  },
+  {
+   "name": "resp-labor-actions-ai",
+   "path": "data/series/resp_labor_actions_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Strikes and labor protests naming AI",
+   "description": "US strikes and labor protests per quarter, by start date, with a stated worker demand that names AI (\"artificial intelligence\" or \"AI\"), from the first quarter the tracker recorded one; second line: strikes only",
+   "profile": "friction-index-series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "No licence stated; the tracker asks to be cited as: Kallas, J., Iyer, D. K., & Friedman, E. (2024). \"Labor Action Tracker.\" Cornell University ILR School & University of Illinois LER School"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Labor Action Tracker (Cornell University ILR School and University of Illinois LER School)",
+     "path": "https://striketracker.ilr.cornell.edu/"
+    }
+   ]
+  },
+  {
+   "name": "geo-ms-ai-user-share-states",
+   "path": "data/geo/geo_ms_ai_user_share_states.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Generative-AI users by state (Microsoft est.)",
+   "description": "Estimated % of working-age residents who used a generative-AI product, Q1 2026 (Microsoft AI Diffusion US small-area model from telemetry; not comparable with the country figures)",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "MIT",
+     "title": "MIT (stated in the source repository)",
+     "path": "https://opensource.org/license/mit"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Microsoft AI Economy Institute, AI Diffusion US data",
+     "path": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/US/State_Rankings_2026Q1.csv"
+    }
+   ]
+  },
+  {
+   "name": "geo-anthropic-aui-states",
+   "path": "data/geo/geo_anthropic_aui_states.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Claude use per capita by state (Anthropic)",
+   "description": "Anthropic Usage Index by US state, 2026-10: state's share of sampled, located Claude.ai sessions divided by its share of the working-age (15-64, 2024) population of that month's published states; 1.0 = proportional; not comparable with the country index; one company's product only",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC-BY",
+     "title": "CC BY (the dataset's release notes: 'Data released under CC-BY'); its Hugging Face page lists MIT",
+     "path": "https://creativecommons.org/licenses/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Anthropic Economic Index",
+     "path": "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+    }
+   ]
+  },
+  {
+   "name": "geo-state-ai-bills-introduced-ytd",
+   "path": "data/geo/geo_state_ai_bills_introduced_ytd.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "State bills naming AI, by state, 2026",
+   "description": "Count of bills introduced in each state legislature whose title or description contains \"artificial intelligence\" or the word \"AI\", or whose LegiScan subject names artificial intelligence (found by a full-text search for \"artificial intelligence\", then that filter; bills only, not resolutions), by earliest history date, Jan 2026 to 18 Dec 2026; rates per million residents",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (as stated by LegiScan)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LegiScan",
+     "path": "https://legiscan.com/legiscan"
+    }
+   ]
+  },
+  {
+   "name": "geo-state-ai-bills-introduced-all",
+   "path": "data/geo/geo_state_ai_bills_introduced_all.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "State bills naming AI, by state, since 2019",
+   "description": "Count of bills introduced in each state legislature whose title or description contains \"artificial intelligence\" or the word \"AI\", or whose LegiScan subject names artificial intelligence (found by a full-text search for \"artificial intelligence\", then that filter; bills only, not resolutions), by earliest history date, Jan 2019 to 18 Dec 2026; rates per million residents",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (as stated by LegiScan)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LegiScan",
+     "path": "https://legiscan.com/legiscan"
+    }
+   ]
+  },
+  {
+   "name": "geo-ccc-ai-protests-12m",
+   "path": "data/geo/geo_ccc_ai_protests_12m.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Protests naming AI, data centers, robotaxis or AI surveillance by state, 12 months",
+   "description": "Count of in-person US protest events whose CCC claims mention AI, data centers, AI labs, robotaxis or AI surveillance, Jun 2025 to 31 May 2026 (last event date in the CCC data); rates per million residents",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+     "path": "https://doi.org/10.7910/DVN/RI9JFU"
+    }
+   ]
+  },
+  {
+   "name": "geo-ccc-ai-protests-all",
+   "path": "data/geo/geo_ccc_ai_protests_all.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Protests naming AI, data centers, robotaxis or AI surveillance by state, since 2021",
+   "description": "Count of in-person US protest events whose CCC claims mention AI, data centers, AI labs, robotaxis or AI surveillance, Jan 2021 to 31 May 2026 (last event date in the CCC data); rates per million residents",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+     "path": "https://doi.org/10.7910/DVN/RI9JFU"
+    }
+   ]
+  },
+  {
+   "name": "geo-ccc-dc-protests-12m",
+   "path": "data/geo/geo_ccc_dc_protests_12m.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center protests by state, 12 months",
+   "description": "Count of in-person US protest events opposing a data center (CCC claims), Jun 2025 to 31 May 2026 (last event date in the CCC data); rates per million residents",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+     "path": "https://doi.org/10.7910/DVN/RI9JFU"
+    }
+   ]
+  },
+  {
+   "name": "geo-ccc-dc-protests-all",
+   "path": "data/geo/geo_ccc_dc_protests_all.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center protests by state, since 2021",
+   "description": "Count of in-person US protest events opposing a data center (CCC claims), Jan 2021 to 31 May 2026 (last event date in the CCC data); rates per million residents",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+     "path": "https://doi.org/10.7910/DVN/RI9JFU"
+    }
+   ]
+  },
+  {
+   "name": "geo-dc-moratoria-adopted-ytd",
+   "path": "data/geo/geo_dc_moratoria_adopted_ytd.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Local data center restrictions adopted, 2026",
+   "description": "Count of local moratoria and similar pauses whose recorded sectors include data centers, with status active, extended, replaced, expired or rescinded and a month-precision adoption date, adopted Jan 2026 to research cutoff 07 Nov 2026; rates per million residents",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC-BY-4.0 (data); MIT (code)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
+     "path": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13"
+    }
+   ]
+  },
+  {
+   "name": "geo-dc-moratoria-adopted-all",
+   "path": "data/geo/geo_dc_moratoria_adopted_all.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Local data center restrictions adopted",
+   "description": "Count of local moratoria and similar pauses whose recorded sectors include data centers, with status active, extended, replaced, expired or rescinded and a month-precision adoption date, adopted Feb 2018 to research cutoff 07 Nov 2026; rates per million residents",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC-BY-4.0 (data); MIT (code)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
+     "path": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13"
+    }
+   ]
+  },
+  {
+   "name": "geo-meetings-datacenters-12m",
+   "path": "data/geo/geo_meetings_datacenters_12m.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Meetings naming data centers, 12 months",
+   "description": "Percent of US local-government meetings (LocalView, recorded on YouTube) uploaded Aug 2025 to 27 Jul 2026 whose caption transcript mentions 'data center', 'data centre' or 'server farm'; state of the first listed locality; states with fewer than 50 meetings not shown",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Harvard Dataverse dataset license)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rauh, Reece & Simko, replication data (Harvard Dataverse)",
+     "path": "https://doi.org/10.7910/DVN/8GTN9H"
+    }
+   ]
+  },
+  {
+   "name": "geo-meetings-datacenters-all",
+   "path": "data/geo/geo_meetings_datacenters_all.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Meetings naming data centers, since 2015",
+   "description": "Percent of US local-government meetings (LocalView, recorded on YouTube) uploaded Jan 2015 to 27 Jul 2026 whose caption transcript mentions 'data center', 'data centre' or 'server farm'; state of the first listed locality; states with fewer than 50 meetings not shown",
+   "profile": "friction-index-geo-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Harvard Dataverse dataset license)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rauh, Reece & Simko, replication data (Harvard Dataverse)",
+     "path": "https://doi.org/10.7910/DVN/8GTN9H"
+    }
+   ]
+  },
+  {
+   "name": "mix-ccc-ai-protest-categories-by-year",
+   "path": "data/mix/mix_ccc_ai_protest_categories_by_year.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Protests naming AI, data centers, robotaxis or AI surveillance, by target, per year",
+   "description": "Count of in-person US protest events whose CCC claims mention AI, data centers, AI labs, robotaxis or AI surveillance, per calendar year by target category (one category per event), Jan 2021 to 31 May 2026",
+   "profile": "friction-index-mix-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+     "path": "https://doi.org/10.7910/DVN/RI9JFU"
+    }
+   ]
+  },
+  {
+   "name": "mix-dc-moratoria-status",
+   "path": "data/mix/mix_dc_moratoria_status.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Local data center restrictions by status",
+   "description": "Local inventory records whose sectors include data centers, by status (research cutoff 2026-11-07)",
+   "profile": "friction-index-mix-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC-BY-4.0 (data); MIT (code)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
+     "path": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13"
+    }
+   ]
+  },
+  {
+   "name": "mix-dc-moratoria-jurisdiction-type",
+   "path": "data/mix/mix_dc_moratoria_jurisdiction_type.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center restrictions adopted, by gov type",
+   "description": "Adopted (active, extended, replaced, expired or rescinded) local records whose sectors include data centers, by type of government",
+   "profile": "friction-index-mix-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC-BY-4.0 (data); MIT (code)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
+     "path": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13"
+    }
+   ]
+  },
+  {
+   "name": "mix-dc-moratoria-duration-kind",
+   "path": "data/mix/mix_dc_moratoria_duration_kind.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center restrictions adopted, by term",
+   "description": "Adopted local records whose sectors include data centers, by kind of term",
+   "profile": "friction-index-mix-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC-BY-4.0 (data); MIT (code)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
+     "path": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13"
+    }
+   ]
+  },
+  {
+   "name": "release-windows",
+   "path": "data/analysis/release_windows.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Attention around flagship AI releases",
+   "description": "Daily values from 14 days before to 14 days after each flagship AI release (day 0 = release date, UTC), indexed so the mean of the 14 days before is 100 (tone: difference from that mean); the percentile ranks the change over the two weeks from release against 1,000 random dates in the same calendar month and weekday, more than 28 days from any flagship release",
+   "profile": "friction-index-windows-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "No explicit data license; free public search service. Counts only."
+    },
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (Wikimedia pageview data)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hacker News Search by Algolia",
+     "path": "https://hn.algolia.com/api"
+    },
+    {
+     "title": "Wikimedia Foundation, Wikipedia pageviews (daily)",
+     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026121700"
+    },
+    {
+     "title": "Wikimedia Foundation, Wikipedia pageviews (daily)",
+     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026121700"
+    }
+   ]
+  },
+  {
+   "name": "intl-imf-aiax-postings",
+   "path": "data/intl/intl_imf_aiax_postings.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Emerging-AI skills in job postings (IMF)",
+   "description": "IMF AI Adoption Index, \"Share of Emerging AI\" (percent): prevalence of emerging-AI skills in online job postings, all occupations, monthly 2023-01 to 2026-04 (Lightcast postings)",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "IMF-Copyright-and-Usage",
+     "title": "IMF Copyright and Usage, Data Usage section: reuse permitted with attribution to the IMF",
+     "path": "https://www.imf.org/en/About/copyright-and-terms"
+    }
+   ],
+   "sources": [
+    {
+     "title": "International Monetary Fund, AI Adoption Index",
+     "path": "https://data.imf.org/en/datasets/IMF.STA:WPAIAX"
+    }
+   ]
+  },
+  {
+   "name": "intl-ms-ai-diffusion",
+   "path": "data/intl/intl_ms_ai_diffusion.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "People using generative AI (Microsoft est.)",
+   "description": "Estimated % of working-age population that used a generative-AI product in the period (Microsoft AI Diffusion; modeled from Microsoft telemetry adjusted for device/OS share, internet penetration and population); half-years 2025, quarters from 2026",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "MIT",
+     "title": "MIT (stated in the source repository)",
+     "path": "https://opensource.org/license/mit"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Microsoft AI Economy Institute, AI Diffusion Report data",
+     "path": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/AI_Diffusion_Q22026_Update.csv"
+    }
+   ]
+  },
+  {
+   "name": "intl-anthropic-aui",
+   "path": "data/intl/intl_anthropic_aui.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Claude use per capita (Anthropic AUI)",
+   "description": "Anthropic Usage Index: country's share of sampled, located Claude.ai chat/Cowork sessions (fixed hourly sample) divided by its share of the working-age (15-64, 2024) population of that month's published countries; 1.0 = proportional; monthly 2024-04 to 2026-10; one company's product only",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY",
+     "title": "CC BY (the dataset's release notes: 'Data released under CC-BY'); its Hugging Face page lists MIT",
+     "path": "https://creativecommons.org/licenses/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Anthropic Economic Index",
+     "path": "https://huggingface.co/datasets/Anthropic/EconomicIndex"
+    }
+   ]
+  },
+  {
+   "name": "intl-eurostat-ent-ai",
+   "path": "data/intl/intl_eurostat_ent_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Enterprises using AI, Europe (Eurostat)",
+   "description": "% of enterprises with 10+ persons employed using at least one AI technology (Eurostat survey; all activities except agriculture, mining and finance), survey years 2021-2026; technology list widened in 2025",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Eurostat copyright notice and free re-use of data)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eurostat, Enterprises using AI technologies, by type of AI technology and size class",
+     "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table"
+    }
+   ]
+  },
+  {
+   "name": "intl-oecd-business-ai",
+   "path": "data/intl/intl_oecd_business_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Businesses using AI (OECD)",
+   "description": "% of businesses with 10+ employees using artificial intelligence (OECD ICT Access and Usage by Businesses, all activities); national surveys, wording and years differ by country",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (OECD terms and conditions)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OECD, ICT Access and Usage database",
+     "path": "https://data-explorer.oecd.org/"
+    }
+   ]
+  },
+  {
+   "name": "intl-oecd-individuals-genai",
+   "path": "data/intl/intl_oecd_individuals_genai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Adults using generative AI tools (OECD)",
+   "description": "% of individuals aged 16-74 who used generative-AI tools in the last 3 months (OECD ICT Access and Usage by Individuals); EU data from the Eurostat survey, others national surveys",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (OECD terms and conditions)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OECD, ICT Access and Usage database",
+     "path": "https://data-explorer.oecd.org/"
+    }
+   ]
+  },
+  {
+   "name": "intl-ca-business-ai-use",
+   "path": "data/intl/intl_ca_business_ai_use.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Canadian businesses using AI (StatCan)",
+   "description": "% of Canadian businesses answering Yes: used AI in producing goods or delivering services over the last 12 months (Canadian Survey on Business Conditions, second-quarter survey, all industries)",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "StatCan-Open-Licence",
+     "title": "Statistics Canada Open Licence",
+     "path": "https://www.statcan.gc.ca/en/terms-conditions/open-licence"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Statistics Canada, Canadian Survey on Business Conditions",
+     "path": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701"
+    }
+   ]
+  },
+  {
+   "name": "intl-wrp-ai-help-harm-2021",
+   "path": "data/intl/intl_wrp_ai_help_harm_2021.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI will mostly help (World Risk Poll)",
+   "description": "% of adults answering 'mostly help' to: Do you think artificial intelligence will mostly HELP or mostly HARM people in this country in the next 20 years? (LRF World Risk Poll 2021, Gallup fieldwork; weighted, base all respondents)",
+   "profile": "friction-index-intl_cross_section-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "title": "CC BY-SA 4.0 (stated in the source repository); derived figures must be shared under the same licence",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lloyd's Register Foundation, World Risk Poll 2021",
+     "path": "https://github.com/lrfoundation/world_risk_poll_data/releases/tag/2021"
+    }
+   ]
+  },
+  {
+   "name": "intl-wiki-ai-views-by-language",
+   "path": "data/intl/intl_wiki_ai_views_by_language.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Wikipedia AI article views by language",
+   "description": "Views of each edition's \"Artificial intelligence\" article per million user pageviews of that edition, monthly; by language edition, not by country",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 (pageview data, AQS access policy; Wikidata)",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wikimedia Foundation, Wikipedia pageviews and Wikidata",
+     "path": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/"
+    }
+   ]
+  },
+  {
+   "name": "intl-uk-written-questions-ai",
+   "path": "data/intl/intl_uk_written_questions_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "UK written questions naming AI",
+   "description": "% of UK Parliament written questions (Commons and Lords) tabled each month whose question, subject heading or answer contains the phrase \"artificial intelligence\"",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "OPL-3.0",
+     "title": "Open Parliament Licence v3.0",
+     "path": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "UK Parliament, Written questions, answers and statements",
+     "path": "https://questions-statements-api.parliament.uk/index.html"
+    }
+   ]
+  },
+  {
+   "name": "intl-imf-aipi",
+   "path": "data/intl/intl_imf_aipi.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI Preparedness Index (IMF)",
+   "description": "IMF AI Preparedness Index, 2023 data, 0 (least) to 1 (most prepared): sum of four sub-indices, each scored 0 to 0.25 (digital infrastructure; innovation and economic integration; human capital and labor-market policies; regulation and ethics), built from existing cross-country indicators",
+   "profile": "friction-index-intl_cross_section-v1",
+   "licenses": [
+    {
+     "name": "IMF-Copyright-and-Usage",
+     "title": "IMF Copyright and Usage, Data Usage section: reuse permitted with attribution to the IMF",
+     "path": "https://www.imf.org/en/About/copyright-and-terms"
+    }
+   ],
+   "sources": [
+    {
+     "title": "International Monetary Fund, AI Preparedness Index",
+     "path": "https://www.imf.org/external/datamapper/AI_PI@AIPI/"
+    }
+   ]
+  },
+  {
+   "name": "intl-epoch-ai-dc-power-non-us",
+   "path": "data/intl/intl_epoch_ai_dc_power_non_us.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI data center power outside the US",
+   "description": "Sum of estimated facility power (MW) at AI data centers outside the US in Epoch AI's satellite-tracked set, by country, latest milestone by month end",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Epoch AI licensing note in the dataset download)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, AI data centers",
+     "path": "https://epoch.ai/data/ai-data-centers"
+    }
+   ]
+  },
+  {
+   "name": "intl-eu-datacentre-electricity-share",
+   "path": "data/intl/intl_eu_datacentre_electricity_share.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center electricity share, Europe",
+   "description": "Data center electricity consumption as % of final electricity consumption, per country and year",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (Eurostat copyright notice and free re-use of data)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eurostat, data centres' electricity consumption and electricity balances",
+     "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table"
+    }
+   ]
+  },
+  {
+   "name": "intl-ie-datacentre-electricity-share",
+   "path": "data/intl/intl_ie_datacentre_electricity_share.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Data center electricity share, Ireland",
+   "description": "Data center metered electricity consumption as % of all metered electricity consumption in Ireland, per quarter",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 (CSO copyright policy: statistical information licensed under Creative Commons Attribution 4.0)",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Central Statistics Office Ireland, Data Centres Metered Electricity Consumption",
+     "path": "https://data.cso.ie/table/MEC02"
+    }
+   ]
+  },
+  {
+   "name": "intl-uk-spoken-contributions-ai",
+   "path": "data/intl/intl_uk_spoken_contributions_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "UK spoken contributions naming AI",
+   "description": "% of spoken contributions in the UK House of Commons and House of Lords (Hansard, including Westminster Hall, Grand Committee and bill and general committees) each month whose text contains \"artificial intelligence\"; second line, from 2017: those matching the search term \"AI\"",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "OPL-3.0",
+     "title": "Open Parliament Licence v3.0",
+     "path": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "UK Parliament, Hansard",
+     "path": "https://hansard-api.parliament.uk/swagger/ui/index"
+    }
+   ]
+  },
+  {
+   "name": "intl-gov-releases-naming-ai",
+   "path": "data/intl/intl_gov_releases_naming_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Government news and speeches naming AI",
+   "description": "% of government news releases, speeches and statements published each quarter whose title or summary contains \"artificial intelligence\" or the word \"AI\". UK: GOV.UK news stories, press releases, speeches and statements of all departments; Canada: Government of Canada news releases, speeches and statements; EU: European Commission press releases, speeches and statements",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "Canada-Crown-Copyright-NC",
+     "title": "Crown copyright, non-commercial use for the Canada line (canada.ca terms: reproduction for non-commercial purposes); UK line: Open Government Licence v3.0; EU line: CC BY 4.0 (European Union)",
+     "path": "https://www.canada.ca/en/transparency/terms.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GOV.UK; Government of Canada news; European Commission Press Corner",
+     "path": "https://www.gov.uk/api/search.json"
+    }
+   ]
+  },
+  {
+   "name": "resp-cyber-agency-ai-items",
+   "path": "data/items/resp_cyber_agency_ai_items.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Latest cyber agency publications naming AI",
+   "description": "The 20 most recent publications of CISA, the FBI's IC3 and the UK and New Zealand national cyber security centres whose title names AI (artificial intelligence, AI, LLM, large language model, machine learning, prompt injection, deepfake or super intelligence)",
+   "profile": "friction-index-items-v1",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "title": "US federal government work (public domain)",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    },
+    {
+     "name": "OGL-UK-3.0",
+     "title": "Open Government Licence v3.0",
+     "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cybersecurity and Infrastructure Security Agency",
+     "path": "https://www.cisa.gov/news-events/cybersecurity-advisories"
+    },
+    {
+     "title": "FBI Internet Crime Complaint Center",
+     "path": "https://www.ic3.gov/PSA"
+    },
+    {
+     "title": "National Cyber Security Centre (UK)",
+     "path": "https://www.ncsc.gov.uk/"
+    },
+    {
+     "title": "National Cyber Security Centre (New Zealand)",
+     "path": "https://www.ncsc.govt.nz/"
+    }
+   ]
+  },
+  {
+   "name": "resp-ca-cyber-centre-ai-items",
+   "path": "data/items/resp_ca_cyber_centre_ai_items.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Latest Canadian cyber agency publications naming AI",
+   "description": "The 20 most recent publications of the Canadian Centre for Cyber Security whose title names AI (artificial intelligence, AI, LLM, large language model, machine learning, prompt injection, deepfake or super intelligence), and its guidance and assessment pages mainly about AI",
+   "profile": "friction-index-items-v1",
+   "licenses": [
+    {
+     "name": "Canada-Crown-Copyright-NC",
+     "title": "Crown copyright, non-commercial use",
+     "path": "https://www.canada.ca/en/transparency/terms.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Canadian Centre for Cyber Security",
+     "path": "https://www.cyber.gc.ca/en/alerts-advisories"
+    }
+   ]
+  },
+  {
+   "name": "overlay-releases",
+   "path": "data/overlays/releases.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI model release overlay",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/",
+     "title": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Epoch AI, 'Data on AI models' (frontier and notable model CSVs)",
+     "path": "https://epoch.ai/data/ai-models"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_eci_frontier-2026.jsonl",
+   "path": "data/vintages/tl_eci_frontier/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_eci_frontier",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_epoch_large_scale_models_cum-2026.jsonl",
+   "path": "data/vintages/tl_epoch_large_scale_models_cum/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_epoch_large_scale_models_cum",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_epoch_us_ai_dc_power_mw-2026.jsonl",
+   "path": "data/vintages/tl_epoch_us_ai_dc_power_mw/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_epoch_us_ai_dc_power_mw",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_arxiv_ai_ml_nlp_share-2026.jsonl",
+   "path": "data/vintages/tl_arxiv_ai_ml_nlp_share/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_arxiv_ai_ml_nlp_share",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_eto_us_llm_articles-2026.jsonl",
+   "path": "data/vintages/tl_eto_us_llm_articles/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_eto_us_llm_articles",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_btos_ai_use-2026.jsonl",
+   "path": "data/vintages/exp_btos_ai_use/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_btos_ai_use",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_btos_ai_expect-2026.jsonl",
+   "path": "data/vintages/exp_btos_ai_expect/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_btos_ai_expect",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_btos_genai_staff-2026.jsonl",
+   "path": "data/vintages/exp_btos_genai_staff/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_btos_genai_staff",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_rps_genai_adults-2024.jsonl",
+   "path": "data/vintages/exp_rps_genai_adults/2024.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_rps_genai_adults",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_rps_genai_adults-2026.jsonl",
+   "path": "data/vintages/exp_rps_genai_adults/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_rps_genai_adults",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_so_dev_ai_use-2026.jsonl",
+   "path": "data/vintages/exp_so_dev_ai_use/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_so_dev_ai_use",
+   "licenses": [
+    {
+     "name": "ODbL-1.0",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_shed_genai_at_work-2026.jsonl",
+   "path": "data/vintages/exp_shed_genai_at_work/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_shed_genai_at_work",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_indeed_ai_postings_share_us-2026.jsonl",
+   "path": "data/vintages/exp_indeed_ai_postings_share_us/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_indeed_ai_postings_share_us",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_epoch_arxiv_llm_ack_share-2026.jsonl",
+   "path": "data/vintages/exp_epoch_arxiv_llm_ack_share/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_epoch_arxiv_llm_ack_share",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_npm_ai_sdk_downloads-2026.jsonl",
+   "path": "data/vintages/exp_npm_ai_sdk_downloads/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_npm_ai_sdk_downloads",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_github_llm_genai_repos-2026.jsonl",
+   "path": "data/vintages/exp_github_llm_genai_repos/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_github_llm_genai_repos",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_cn_ai_writer_notes-2026.jsonl",
+   "path": "data/vintages/exp_cn_ai_writer_notes/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_cn_ai_writer_notes",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_usaspending_ai_awards-2026.jsonl",
+   "path": "data/vintages/exp_usaspending_ai_awards/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_usaspending_ai_awards",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_nsf_ai_awards-2026.jsonl",
+   "path": "data/vintages/exp_nsf_ai_awards/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_nsf_ai_awards",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_nih_ai_new_awards-2026.jsonl",
+   "path": "data/vintages/exp_nih_ai_new_awards/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_nih_ai_new_awards",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_ipeds_ai_degrees-2026.jsonl",
+   "path": "data/vintages/exp_ipeds_ai_degrees/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_ipeds_ai_degrees",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-imp_court_ai_fabrications_us-2026.jsonl",
+   "path": "data/vintages/imp_court_ai_fabrications_us/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of imp_court_ai_fabrications_us",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-imp_fda_ai_devices-2026.jsonl",
+   "path": "data/vintages/imp_fda_ai_devices/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of imp_fda_ai_devices",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-sen_so_dev_ai_favorable-2026.jsonl",
+   "path": "data/vintages/sen_so_dev_ai_favorable/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of sen_so_dev_ai_favorable",
+   "licenses": [
+    {
+     "name": "ODbL-1.0",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-sen_uva_local_ai_datacenter_oppose-2026.jsonl",
+   "path": "data/vintages/sen_uva_local_ai_datacenter_oppose/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of sen_uva_local_ai_datacenter_oppose",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-sen_shed_ai_replace_job_worry-2026.jsonl",
+   "path": "data/vintages/sen_shed_ai_replace_job_worry/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of sen_shed_ai_replace_job_worry",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-sen_spp_leaders_favor_student_ai-2026.jsonl",
+   "path": "data/vintages/sen_spp_leaders_favor_student_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of sen_spp_leaders_favor_student_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-att_hn_ai_stories-2026.jsonl",
+   "path": "data/vintages/att_hn_ai_stories/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of att_hn_ai_stories",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-wiki_agi_views-2026.jsonl",
+   "path": "data/vintages/wiki_agi_views/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of wiki_agi_views",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-wiki_ai_risk_views-2026.jsonl",
+   "path": "data/vintages/wiki_ai_risk_views/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of wiki_ai_risk_views",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-att_openalex_ai_ethics_works-2026.jsonl",
+   "path": "data/vintages/att_openalex_ai_ethics_works/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of att_openalex_ai_ethics_works",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-att_beigebook_districts_naming_ai-2026.jsonl",
+   "path": "data/vintages/att_beigebook_districts_naming_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of att_beigebook_districts_naming_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-law_state_ai_bills_introduced-2026.jsonl",
+   "path": "data/vintages/law_state_ai_bills_introduced/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of law_state_ai_bills_introduced",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-law_state_ai_bills_enacted-2026.jsonl",
+   "path": "data/vintages/law_state_ai_bills_enacted/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of law_state_ai_bills_enacted",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-law_federal_ai_bills-2026.jsonl",
+   "path": "data/vintages/law_federal_ai_bills/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of law_federal_ai_bills",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-law_federal_ai_bills_title-2026.jsonl",
+   "path": "data/vintages/law_federal_ai_bills_title/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of law_federal_ai_bills_title",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_congress_hearings_ai-2026.jsonl",
+   "path": "data/vintages/resp_congress_hearings_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_congress_hearings_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_crec_ai-2026.jsonl",
+   "path": "data/vintages/resp_crec_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_crec_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_regs_ai_dockets-2026.jsonl",
+   "path": "data/vintages/resp_regs_ai_dockets/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_regs_ai_dockets",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-imp_federal_register_ai_docs-2026.jsonl",
+   "path": "data/vintages/imp_federal_register_ai_docs/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of imp_federal_register_ai_docs",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_agora_us_federal_ai_enacted-2026.jsonl",
+   "path": "data/vintages/resp_agora_us_federal_ai_enacted/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_agora_us_federal_ai_enacted",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-imp_lobbying_reports_naming_ai-2026.jsonl",
+   "path": "data/vintages/imp_lobbying_reports_naming_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of imp_lobbying_reports_naming_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ccc_protests_naming_ai-2026.jsonl",
+   "path": "data/vintages/ccc_protests_naming_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ccc_protests_naming_ai",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_news_sites_blocking_ai_crawlers-2026.jsonl",
+   "path": "data/vintages/resp_news_sites_blocking_ai_crawlers/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_news_sites_blocking_ai_crawlers",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_news_sites_blocking_gptbot-2026.jsonl",
+   "path": "data/vintages/resp_news_sites_blocking_gptbot/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_news_sites_blocking_gptbot",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_wiki_g15_llm_deletions-2026.jsonl",
+   "path": "data/vintages/resp_wiki_g15_llm_deletions/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_wiki_g15_llm_deletions",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_wiki_llmprod_deletions-2026.jsonl",
+   "path": "data/vintages/resp_wiki_llmprod_deletions/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_wiki_llmprod_deletions",
+   "licenses": [
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_spp_student_ai_policy-2026.jsonl",
+   "path": "data/vintages/resp_spp_student_ai_policy/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_spp_student_ai_policy",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_cn_notes_name_ai_media-2026.jsonl",
+   "path": "data/vintages/resp_cn_notes_name_ai_media/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_cn_notes_name_ai_media",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ctx_residential_electricity_price-2026.jsonl",
+   "path": "data/vintages/ctx_residential_electricity_price/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ctx_residential_electricity_price",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ccc_protests_dc_av_camera_only-2026.jsonl",
+   "path": "data/vintages/ccc_protests_dc_av_camera_only/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ccc_protests_dc_av_camera_only",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ccc_datacenter_protests-2026.jsonl",
+   "path": "data/vintages/ccc_datacenter_protests/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ccc_datacenter_protests",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_meetings_mentioning_datacenters-2026.jsonl",
+   "path": "data/vintages/resp_meetings_mentioning_datacenters/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_meetings_mentioning_datacenters",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_local_dc_moratoria_adopted-2026.jsonl",
+   "path": "data/vintages/resp_local_dc_moratoria_adopted/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_local_dc_moratoria_adopted",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ctx_stackoverflow_questions-2026.jsonl",
+   "path": "data/vintages/ctx_stackoverflow_questions/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ctx_stackoverflow_questions",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ctx_nhtsa_ads_crash_reports-2026.jsonl",
+   "path": "data/vintages/ctx_nhtsa_ads_crash_reports/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ctx_nhtsa_ads_crash_reports",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ctx_osm_alpr_mapped_us_ohsome-2026.jsonl",
+   "path": "data/vintages/ctx_osm_alpr_mapped_us_ohsome/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ctx_osm_alpr_mapped_us_ohsome",
+   "licenses": [
+    {
+     "name": "ODbL-1.0",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-att_mc_datacenter_protest_articles-2026.jsonl",
+   "path": "data/vintages/att_mc_datacenter_protest_articles/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of att_mc_datacenter_protest_articles",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-att_mc_flock_camera_damage_articles-2026.jsonl",
+   "path": "data/vintages/att_mc_flock_camera_damage_articles/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of att_mc_flock_camera_damage_articles",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ctx_eto_us_ai_investment-2026.jsonl",
+   "path": "data/vintages/ctx_eto_us_ai_investment/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ctx_eto_us_ai_investment",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ctx_eto_us_share_ai_investment-2026.jsonl",
+   "path": "data/vintages/ctx_eto_us_share_ai_investment/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ctx_eto_us_share_ai_investment",
+   "licenses": [
+    {
+     "name": "CC-BY-NC-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ctx_sgo_fatal_crashes-2026.jsonl",
+   "path": "data/vintages/ctx_sgo_fatal_crashes/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ctx_sgo_fatal_crashes",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-ctx_sec_top10_capex-2026.jsonl",
+   "path": "data/vintages/ctx_sec_top10_capex/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of ctx_sec_top10_capex",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_hf_lerobot_datasets-2026.jsonl",
+   "path": "data/vintages/exp_hf_lerobot_datasets/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_hf_lerobot_datasets",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_hf_lerobot_models-2026.jsonl",
+   "path": "data/vintages/exp_hf_lerobot_models/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_hf_lerobot_models",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_sec_10k_naming_ai-2026.jsonl",
+   "path": "data/vintages/exp_sec_10k_naming_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_sec_10k_naming_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_sec_8k_naming_ai-2026.jsonl",
+   "path": "data/vintages/exp_sec_8k_naming_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_sec_8k_naming_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_sec_s1_naming_ai-2026.jsonl",
+   "path": "data/vintages/exp_sec_s1_naming_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_sec_s1_naming_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_state_business_names_ai-2026.jsonl",
+   "path": "data/vintages/exp_state_business_names_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_state_business_names_ai",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-exp_exempt_orgs_naming_ai-2026.jsonl",
+   "path": "data/vintages/exp_exempt_orgs_naming_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of exp_exempt_orgs_naming_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-att_wiki_ai_labs_views-2026.jsonl",
+   "path": "data/vintages/att_wiki_ai_labs_views/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of att_wiki_ai_labs_views",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_eci_open_gap-2026.jsonl",
+   "path": "data/vintages/tl_eci_open_gap/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_eci_open_gap",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_eci_open_lag_months-2026.jsonl",
+   "path": "data/vintages/tl_eci_open_lag_months/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_eci_open_lag_months",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_ai_chip_sales_h100e-2026.jsonl",
+   "path": "data/vintages/tl_ai_chip_sales_h100e/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_ai_chip_sales_h100e",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-tl_robot_papers_ai_share-2026.jsonl",
+   "path": "data/vintages/tl_robot_papers_ai_share/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of tl_robot_papers_ai_share",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-sen_epoch_ipsos_ai_concerned-2026.jsonl",
+   "path": "data/vintages/sen_epoch_ipsos_ai_concerned/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of sen_epoch_ipsos_ai_concerned",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-sen_ai_daily_support_ai-2026.jsonl",
+   "path": "data/vintages/sen_ai_daily_support_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of sen_ai_daily_support_ai",
+   "licenses": [
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-sen_naiom_ai_worried-2026.jsonl",
+   "path": "data/vintages/sen_naiom_ai_worried/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of sen_naiom_ai_worried",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-sen_naiom_ai_confidence-2026.jsonl",
+   "path": "data/vintages/sen_naiom_ai_confidence/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of sen_naiom_ai_confidence",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-imp_epoch_ipsos_ai_job_tasks-2026.jsonl",
+   "path": "data/vintages/imp_epoch_ipsos_ai_job_tasks/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of imp_epoch_ipsos_ai_job_tasks",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-imp_nvd_ai_cves-2026.jsonl",
+   "path": "data/vintages/imp_nvd_ai_cves/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of imp_nvd_ai_cves",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_us_cyber_agency_docs_ai-2026.jsonl",
+   "path": "data/vintages/resp_us_cyber_agency_docs_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_us_cyber_agency_docs_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_presdocs_ai-2026.jsonl",
+   "path": "data/vintages/resp_presdocs_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_presdocs_ai",
+   "licenses": [
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "vintages-att_mc_us_ai_cyber_headlines-2026.jsonl",
+   "path": "data/vintages/att_mc_us_ai_cyber_headlines/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of att_mc_us_ai_cyber_headlines",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "vintages-imp_aiid_incidents-2026.jsonl",
+   "path": "data/vintages/imp_aiid_incidents/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of imp_aiid_incidents",
+   "licenses": [
+    {
+     "name": "CC-BY-SA",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "vintages-resp_labor_actions_ai-2026.jsonl",
+   "path": "data/vintages/resp_labor_actions_ai/2026.jsonl",
+   "format": "jsonl",
+   "encoding": "utf-8",
+   "title": "vintage of resp_labor_actions_ai",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    }
+   ]
+  },
+  {
+   "name": "analysis-movers.json",
+   "path": "data/analysis/movers.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY-NC-4.0",
+     "path": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    },
+    {
+     "name": "upstream-terms"
+    },
+    {
+     "name": "ODbL-1.0",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-SA",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "analysis-release_window_tally.json",
+   "path": "data/analysis/release_window_tally.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    },
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ]
+  },
+  {
+   "name": "analysis-intl_us_rank.json",
+   "path": "data/analysis/intl_us_rank.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "IMF-Copyright-and-Usage",
+     "path": "https://www.imf.org/en/About/copyright-and-terms"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "CC-BY-SA-4.0",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "feed.json",
+   "path": "data/feed.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "upstream-terms"
+    },
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "US-Government-Work",
+     "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    },
+    {
+     "name": "ODbL-1.0",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "states-ak.json",
+   "path": "data/states/AK.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-al.json",
+   "path": "data/states/AL.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ar.json",
+   "path": "data/states/AR.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-az.json",
+   "path": "data/states/AZ.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ca.json",
+   "path": "data/states/CA.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-co.json",
+   "path": "data/states/CO.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ct.json",
+   "path": "data/states/CT.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-dc.json",
+   "path": "data/states/DC.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-de.json",
+   "path": "data/states/DE.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-fl.json",
+   "path": "data/states/FL.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ga.json",
+   "path": "data/states/GA.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-hi.json",
+   "path": "data/states/HI.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ia.json",
+   "path": "data/states/IA.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-id.json",
+   "path": "data/states/ID.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-il.json",
+   "path": "data/states/IL.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-in.json",
+   "path": "data/states/IN.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ks.json",
+   "path": "data/states/KS.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ky.json",
+   "path": "data/states/KY.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-la.json",
+   "path": "data/states/LA.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ma.json",
+   "path": "data/states/MA.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-md.json",
+   "path": "data/states/MD.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-me.json",
+   "path": "data/states/ME.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-mi.json",
+   "path": "data/states/MI.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-mn.json",
+   "path": "data/states/MN.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-mo.json",
+   "path": "data/states/MO.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ms.json",
+   "path": "data/states/MS.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-mt.json",
+   "path": "data/states/MT.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-nc.json",
+   "path": "data/states/NC.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-nd.json",
+   "path": "data/states/ND.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ne.json",
+   "path": "data/states/NE.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-nh.json",
+   "path": "data/states/NH.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-nj.json",
+   "path": "data/states/NJ.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-nm.json",
+   "path": "data/states/NM.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-nv.json",
+   "path": "data/states/NV.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ny.json",
+   "path": "data/states/NY.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-oh.json",
+   "path": "data/states/OH.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ok.json",
+   "path": "data/states/OK.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-or.json",
+   "path": "data/states/OR.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-pa.json",
+   "path": "data/states/PA.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ri.json",
+   "path": "data/states/RI.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-sc.json",
+   "path": "data/states/SC.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-sd.json",
+   "path": "data/states/SD.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-tn.json",
+   "path": "data/states/TN.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-tx.json",
+   "path": "data/states/TX.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-ut.json",
+   "path": "data/states/UT.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-va.json",
+   "path": "data/states/VA.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-vt.json",
+   "path": "data/states/VT.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-wa.json",
+   "path": "data/states/WA.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-wi.json",
+   "path": "data/states/WI.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-wv.json",
+   "path": "data/states/WV.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-wy.json",
+   "path": "data/states/WY.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "states-index.json",
+   "path": "data/states/index.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "derived",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+     "name": "CC-BY",
+     "path": "https://creativecommons.org/licenses/"
+    },
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+     "name": "MIT",
+     "path": "https://opensource.org/license/mit"
+    }
+   ]
+  },
+  {
+   "name": "registry",
+   "path": "data/registry.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Series registry",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "extras",
+   "path": "data/extras.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Geo, mix, release-window and international file registry",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "contract",
+   "path": "data/CONTRACT.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Published file contract",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "status",
+   "path": "data/status.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Pipeline status",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "qa",
+   "path": "data/qa.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Automated quality checks",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "site",
+   "path": "data/site.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Site identity and generated series counts",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "manifest",
+   "path": "data/manifest.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Deployable data allow-list with licences and sha256",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  }
+ ]
+}

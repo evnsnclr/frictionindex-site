@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>About · Friction Index</title>
+<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="about">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+  </nav>
+</header>
+<hr class="rule">
+<main id="main">
+  <h1 class="page-title">About</h1>
+  <p id="site-desc" class="prose"></p>
+  <p id="maintainer"></p>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+  <h2 class="section-label" id="chain-h">Stages</h2>
+  <ol id="chain-list" class="stage-list" aria-labelledby="chain-h"></ol>
+  <details class="more" id="sources">
+    <summary id="src-sum">Sources</summary>
+    <ul class="plain-list" id="src-list"></ul>
+  </details>
+  <details class="more" id="licences">
+    <summary id="lic-sum">Licenses</summary>
+    <ul class="plain-list" id="lic-list"></ul>
+    <p class="small"><a href="LICENSE-DATA.md">Data license</a> · <a href="NOTICES">Notices</a> · <a href="LICENSE">Code license</a> · <a href="CITATION.cff">How to cite</a></p>
+  </details>
+</main>
+
+<hr class="rule">
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<script src="assets/chart.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/about.js"></script>
+</body>
+</html>

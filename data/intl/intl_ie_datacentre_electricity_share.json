@@ -1,0 +1,303 @@
+{
+ "id": "intl_ie_datacentre_electricity_share",
+ "title": "Data center electricity share, Ireland",
+ "subtitle": "Data center metered electricity consumption as % of all metered electricity consumption in Ireland, per quarter",
+ "stage": "context",
+ "tier": "A",
+ "chain": false,
+ "names_ai": false,
+ "population": "metered electricity consumption in Ireland (CSO, from network operator meter data)",
+ "measure_kind": "share",
+ "denominator": "all metered electricity consumption in the quarter (GWh)",
+ "geo": "IE",
+ "cadence": "quarterly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2015-01-01",
+   "v": 4.43,
+   "n": 6565.0,
+   "count": 291.0
+  },
+  {
+   "t": "2015-04-01",
+   "v": 5.0,
+   "n": 6086.0,
+   "count": 304.0
+  },
+  {
+   "t": "2015-07-01",
+   "v": 5.46,
+   "n": 5783.0,
+   "count": 316.0
+  },
+  {
+   "t": "2015-10-01",
+   "v": 5.34,
+   "n": 6165.0,
+   "count": 329.0
+  },
+  {
+   "t": "2016-01-01",
+   "v": 5.13,
+   "n": 6651.0,
+   "count": 341.0
+  },
+  {
+   "t": "2016-04-01",
+   "v": 5.58,
+   "n": 6471.0,
+   "count": 361.0
+  },
+  {
+   "t": "2016-07-01",
+   "v": 6.51,
+   "n": 5926.0,
+   "count": 386.0
+  },
+  {
+   "t": "2016-10-01",
+   "v": 6.26,
+   "n": 6307.0,
+   "count": 395.0
+  },
+  {
+   "t": "2017-01-01",
+   "v": 5.93,
+   "n": 6867.0,
+   "count": 407.0
+  },
+  {
+   "t": "2017-04-01",
+   "v": 6.74,
+   "n": 6429.0,
+   "count": 433.0
+  },
+  {
+   "t": "2017-07-01",
+   "v": 7.54,
+   "n": 5969.0,
+   "count": 450.0
+  },
+  {
+   "t": "2017-10-01",
+   "v": 7.31,
+   "n": 6461.0,
+   "count": 472.0
+  },
+  {
+   "t": "2018-01-01",
+   "v": 6.92,
+   "n": 7097.0,
+   "count": 491.0
+  },
+  {
+   "t": "2018-04-01",
+   "v": 7.7,
+   "n": 6845.0,
+   "count": 527.0
+  },
+  {
+   "t": "2018-07-01",
+   "v": 9.28,
+   "n": 6187.0,
+   "count": 574.0
+  },
+  {
+   "t": "2018-10-01",
+   "v": 8.95,
+   "n": 6601.0,
+   "count": 591.0
+  },
+  {
+   "t": "2019-01-01",
+   "v": 8.11,
+   "n": 7128.0,
+   "count": 578.0
+  },
+  {
+   "t": "2019-04-01",
+   "v": 9.47,
+   "n": 6349.0,
+   "count": 601.0
+  },
+  {
+   "t": "2019-07-01",
+   "v": 10.13,
+   "n": 6299.0,
+   "count": 638.0
+  },
+  {
+   "t": "2019-10-01",
+   "v": 9.99,
+   "n": 6728.0,
+   "count": 672.0
+  },
+  {
+   "t": "2020-01-01",
+   "v": 9.34,
+   "n": 7399.0,
+   "count": 691.0
+  },
+  {
+   "t": "2020-04-01",
+   "v": 11.23,
+   "n": 6429.0,
+   "count": 722.0
+  },
+  {
+   "t": "2020-07-01",
+   "v": 12.0,
+   "n": 6381.0,
+   "count": 766.0
+  },
+  {
+   "t": "2020-10-01",
+   "v": 12.44,
+   "n": 6847.0,
+   "count": 852.0
+  },
+  {
+   "t": "2021-01-01",
+   "v": 12.55,
+   "n": 7347.0,
+   "count": 922.0
+  },
+  {
+   "t": "2021-04-01",
+   "v": 13.67,
+   "n": 7222.0,
+   "count": 987.0
+  },
+  {
+   "t": "2021-07-01",
+   "v": 15.27,
+   "n": 6779.0,
+   "count": 1035.0
+  },
+  {
+   "t": "2021-10-01",
+   "v": 14.93,
+   "n": 7158.0,
+   "count": 1069.0
+  },
+  {
+   "t": "2022-01-01",
+   "v": 15.22,
+   "n": 7847.0,
+   "count": 1194.0
+  },
+  {
+   "t": "2022-04-01",
+   "v": 17.11,
+   "n": 7524.0,
+   "count": 1287.0
+  },
+  {
+   "t": "2022-07-01",
+   "v": 18.95,
+   "n": 7050.0,
+   "count": 1336.0
+  },
+  {
+   "t": "2022-10-01",
+   "v": 19.68,
+   "n": 7404.0,
+   "count": 1457.0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 18.62,
+   "n": 8038.0,
+   "count": 1497.0
+  },
+  {
+   "t": "2023-04-01",
+   "v": 20.17,
+   "n": 7706.0,
+   "count": 1554.0
+  },
+  {
+   "t": "2023-07-01",
+   "v": 22.77,
+   "n": 7136.0,
+   "count": 1625.0
+  },
+  {
+   "t": "2023-10-01",
+   "v": 21.59,
+   "n": 7701.0,
+   "count": 1663.0
+  },
+  {
+   "t": "2024-01-01",
+   "v": 19.87,
+   "n": 8348.0,
+   "count": 1659.0
+  },
+  {
+   "t": "2024-04-01",
+   "v": 21.32,
+   "n": 7935.0,
+   "count": 1692.0
+  },
+  {
+   "t": "2024-07-01",
+   "v": 23.87,
+   "n": 7513.0,
+   "count": 1793.0
+  },
+  {
+   "t": "2024-10-01",
+   "v": 22.57,
+   "n": 8108.0,
+   "count": 1830.0
+  },
+  {
+   "t": "2025-01-01",
+   "v": 20.92,
+   "n": 8706.0,
+   "count": 1821.0
+  },
+  {
+   "t": "2025-04-01",
+   "v": 23.31,
+   "n": 8127.0,
+   "count": 1894.0
+  },
+  {
+   "t": "2025-07-01",
+   "v": 25.29,
+   "n": 7734.0,
+   "count": 1956.0
+  },
+  {
+   "t": "2025-10-01",
+   "v": 23.65,
+   "n": 8420.0,
+   "count": 1991.0
+  }
+ ],
+ "breaks": [],
+ "data_through": "2025-12-31",
+ "ai_named_share": {
+  "v": null,
+  "n": null,
+  "basis": "the CSO category is data centers; AI is not named"
+ },
+ "source": {
+  "name": "Central Statistics Office Ireland, Data Centres Metered Electricity Consumption",
+  "url": "https://data.cso.ie/table/MEC02",
+  "license": "CC BY 4.0 (CSO copyright policy: statistical information licensed under Creative Commons Attribution 4.0)",
+  "attribution": "Central Statistics Office, Ireland",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "annual release (table updated 2026-07-07)",
+ "pipeline": "pipelines/cso_ie_datacentre_electricity.py",
+ "updated": "2026-12-18"
+}

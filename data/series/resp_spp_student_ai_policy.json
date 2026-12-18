@@ -1,0 +1,51 @@
+{
+ "id": "resp_spp_student_ai_policy",
+ "title": "Schools with a written student AI policy",
+ "subtitle": "% of US public schools whose leader answered \"Yes\" to \"Does your school or district have a written policy on students' use of AI in school?\"; US Education Department school survey (NCES School Pulse Panel), weighted; every other answer is a second line",
+ "stage": "response",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US public schools (K-12, 50 states and DC), as reported by a school leader; NCES School Pulse Panel",
+ "measure_kind": "survey_share",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 0,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_no",
+   "label": "No",
+   "kind": "component"
+  },
+  {
+   "key": "v_don_t_know",
+   "label": "Don't know",
+   "kind": "component"
+  }
+ ],
+ "points": [
+  {
+   "t": "2024-12-01",
+   "v": 31.0,
+   "segment": "AI4a: Does your school or district have a written policy on students' use of AI in school)? (answer 'Yes')",
+   "se": 1.2,
+   "v_no": 49.0,
+   "v_don_t_know": 20.0
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "National Center for Education Statistics, School Pulse Panel",
+  "url": "https://nces.ed.gov/surveys/spp/results.asp",
+  "license": "US federal government work (not subject to US copyright, 17 U.S.C. 105); cite NCES School Pulse Panel",
+  "attribution": "U.S. Department of Education, IES, NCES, School Pulse Panel",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "monthly SPP collections; AI items asked in some months only; tables appear 1-3 months later",
+ "pipeline": "pipelines/spp_ai.py",
+ "updated": "2026-12-18"
+}

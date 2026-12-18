@@ -1,0 +1,125 @@
+{
+ "id": "law_state_ai_bills_enacted",
+ "title": "State bills naming AI, enacted",
+ "subtitle": "Bills naming artificial intelligence in title or description that reached LegiScan status 'Passed' (enacted) per calendar year, 50 states",
+ "stage": "response",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "bills enacted in the 50 state legislatures (LegiScan)",
+ "measure_kind": "count",
+ "geo": "US",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_fulltext",
+   "label": "Full-text match: the phrase anywhere in the bill text",
+   "kind": "component"
+  }
+ ],
+ "points": [
+  {
+   "t": "2010-01-01",
+   "v": 0,
+   "v_fulltext": 0
+  },
+  {
+   "t": "2011-01-01",
+   "v": 0,
+   "v_fulltext": 2
+  },
+  {
+   "t": "2012-01-01",
+   "v": 0,
+   "v_fulltext": 0
+  },
+  {
+   "t": "2013-01-01",
+   "v": 0,
+   "v_fulltext": 2
+  },
+  {
+   "t": "2014-01-01",
+   "v": 0,
+   "v_fulltext": 1
+  },
+  {
+   "t": "2015-01-01",
+   "v": 0,
+   "v_fulltext": 2
+  },
+  {
+   "t": "2016-01-01",
+   "v": 0,
+   "v_fulltext": 0
+  },
+  {
+   "t": "2017-01-01",
+   "v": 0,
+   "v_fulltext": 1
+  },
+  {
+   "t": "2018-01-01",
+   "v": 1,
+   "v_fulltext": 8
+  },
+  {
+   "t": "2019-01-01",
+   "v": 3,
+   "v_fulltext": 12
+  },
+  {
+   "t": "2020-01-01",
+   "v": 2,
+   "v_fulltext": 8
+  },
+  {
+   "t": "2021-01-01",
+   "v": 2,
+   "v_fulltext": 17
+  },
+  {
+   "t": "2022-01-01",
+   "v": 4,
+   "v_fulltext": 28
+  },
+  {
+   "t": "2023-01-01",
+   "v": 5,
+   "v_fulltext": 48
+  },
+  {
+   "t": "2024-01-01",
+   "v": 44,
+   "v_fulltext": 115
+  },
+  {
+   "t": "2025-01-01",
+   "v": 65,
+   "v_fulltext": 179
+  },
+  {
+   "t": "2026-01-01",
+   "v": 84,
+   "partial": true,
+   "v_fulltext": 252
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "LegiScan",
+  "url": "https://legiscan.com/legiscan",
+  "license": "CC BY 4.0 (as stated by LegiScan; not verified, legiscan.com refuses scripted requests)",
+  "attribution": "Legislative data from LegiScan (legiscan.com), CC BY 4.0",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "LegiScan status updates within days of governor action; final counts settle after sessions end",
+ "pipeline": "pipelines/full_legiscan_ai_bills.py",
+ "updated": "2026-12-18"
+}

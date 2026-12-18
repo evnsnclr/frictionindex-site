@@ -1,0 +1,594 @@
+{
+ "id": "exp_npm_ai_sdk_downloads",
+ "title": "npm downloads: AI provider JS SDKs",
+ "subtitle": "Monthly downloads of the npm packages \"openai\", \"@anthropic-ai/sdk\" and \"@google/genai\" from the npm registry, summed, with one line per package (all versions; includes CI and mirror fetches; global)",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "downloads from the npm registry, worldwide (includes CI and mirror fetches)",
+ "measure_kind": "count",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "compact",
+  "decimals": 1,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_openai",
+   "label": "openai",
+   "kind": "component"
+  },
+  {
+   "key": "v_anthropic_sdk",
+   "label": "@anthropic-ai/sdk",
+   "kind": "component"
+  },
+  {
+   "key": "v_google_genai",
+   "label": "@google/genai",
+   "kind": "component"
+  }
+ ],
+ "points": [
+  {
+   "t": "2020-07-01",
+   "v": 72,
+   "segment": "sum of openai",
+   "v_openai": 72
+  },
+  {
+   "t": "2020-08-01",
+   "v": 19,
+   "segment": "sum of openai",
+   "v_openai": 19
+  },
+  {
+   "t": "2020-09-01",
+   "v": 8,
+   "segment": "sum of openai",
+   "v_openai": 8
+  },
+  {
+   "t": "2020-10-01",
+   "v": 14,
+   "segment": "sum of openai",
+   "v_openai": 14
+  },
+  {
+   "t": "2020-11-01",
+   "v": 8,
+   "segment": "sum of openai",
+   "v_openai": 8
+  },
+  {
+   "t": "2020-12-01",
+   "v": 9,
+   "segment": "sum of openai",
+   "v_openai": 9
+  },
+  {
+   "t": "2021-01-01",
+   "v": 9,
+   "segment": "sum of openai",
+   "v_openai": 9
+  },
+  {
+   "t": "2021-02-01",
+   "v": 12,
+   "segment": "sum of openai",
+   "v_openai": 12
+  },
+  {
+   "t": "2021-03-01",
+   "v": 16,
+   "segment": "sum of openai",
+   "v_openai": 16
+  },
+  {
+   "t": "2021-04-01",
+   "v": 10,
+   "segment": "sum of openai",
+   "v_openai": 10
+  },
+  {
+   "t": "2021-05-01",
+   "v": 9,
+   "segment": "sum of openai",
+   "v_openai": 9
+  },
+  {
+   "t": "2021-06-01",
+   "v": 36,
+   "segment": "sum of openai",
+   "v_openai": 36
+  },
+  {
+   "t": "2021-07-01",
+   "v": 88,
+   "segment": "sum of openai",
+   "v_openai": 88
+  },
+  {
+   "t": "2021-08-01",
+   "v": 337,
+   "segment": "sum of openai",
+   "v_openai": 337
+  },
+  {
+   "t": "2021-09-01",
+   "v": 312,
+   "segment": "sum of openai",
+   "v_openai": 312
+  },
+  {
+   "t": "2021-10-01",
+   "v": 571,
+   "segment": "sum of openai",
+   "v_openai": 571
+  },
+  {
+   "t": "2021-11-01",
+   "v": 813,
+   "segment": "sum of openai",
+   "v_openai": 813
+  },
+  {
+   "t": "2021-12-01",
+   "v": 1047,
+   "segment": "sum of openai",
+   "v_openai": 1047
+  },
+  {
+   "t": "2022-01-01",
+   "v": 2797,
+   "segment": "sum of openai",
+   "v_openai": 2797
+  },
+  {
+   "t": "2022-02-01",
+   "v": 8912,
+   "segment": "sum of openai",
+   "v_openai": 8912
+  },
+  {
+   "t": "2022-03-01",
+   "v": 11685,
+   "segment": "sum of openai",
+   "v_openai": 11685
+  },
+  {
+   "t": "2022-04-01",
+   "v": 16029,
+   "segment": "sum of openai",
+   "v_openai": 16029
+  },
+  {
+   "t": "2022-05-01",
+   "v": 24021,
+   "segment": "sum of openai",
+   "v_openai": 24021
+  },
+  {
+   "t": "2022-06-01",
+   "v": 26345,
+   "segment": "sum of openai",
+   "v_openai": 26345
+  },
+  {
+   "t": "2022-07-01",
+   "v": 32182,
+   "segment": "sum of openai",
+   "v_openai": 32182
+  },
+  {
+   "t": "2022-08-01",
+   "v": 38551,
+   "segment": "sum of openai",
+   "v_openai": 38551
+  },
+  {
+   "t": "2022-09-01",
+   "v": 45882,
+   "segment": "sum of openai",
+   "v_openai": 45882
+  },
+  {
+   "t": "2022-10-01",
+   "v": 65438,
+   "segment": "sum of openai",
+   "v_openai": 65438
+  },
+  {
+   "t": "2022-11-01",
+   "v": 129811,
+   "segment": "sum of openai",
+   "v_openai": 129811
+  },
+  {
+   "t": "2022-12-01",
+   "v": 255299,
+   "segment": "sum of openai",
+   "v_openai": 255299
+  },
+  {
+   "t": "2023-01-01",
+   "v": 572369,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 572272,
+   "v_anthropic_sdk": 97
+  },
+  {
+   "t": "2023-02-01",
+   "v": 812909,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 811981,
+   "v_anthropic_sdk": 928
+  },
+  {
+   "t": "2023-03-01",
+   "v": 1599635,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 1542131,
+   "v_anthropic_sdk": 57504
+  },
+  {
+   "t": "2023-04-01",
+   "v": 2319338,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 2123759,
+   "v_anthropic_sdk": 195579
+  },
+  {
+   "t": "2023-05-01",
+   "v": 3075023,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 2778296,
+   "v_anthropic_sdk": 296727
+  },
+  {
+   "t": "2023-06-01",
+   "v": 3815202,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 3347939,
+   "v_anthropic_sdk": 467263
+  },
+  {
+   "t": "2023-07-01",
+   "v": 5024375,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 4198199,
+   "v_anthropic_sdk": 826176
+  },
+  {
+   "t": "2023-08-01",
+   "v": 5896611,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 4922733,
+   "v_anthropic_sdk": 973878
+  },
+  {
+   "t": "2023-09-01",
+   "v": 5516595,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 4617028,
+   "v_anthropic_sdk": 899567
+  },
+  {
+   "t": "2023-10-01",
+   "v": 6270965,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 5195285,
+   "v_anthropic_sdk": 1075680
+  },
+  {
+   "t": "2023-11-01",
+   "v": 6333766,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 5245821,
+   "v_anthropic_sdk": 1087945
+  },
+  {
+   "t": "2023-12-01",
+   "v": 6015207,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 4953010,
+   "v_anthropic_sdk": 1062197
+  },
+  {
+   "t": "2024-01-01",
+   "v": 7506882,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 6170496,
+   "v_anthropic_sdk": 1336386
+  },
+  {
+   "t": "2024-02-01",
+   "v": 7733013,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 6397798,
+   "v_anthropic_sdk": 1335215
+  },
+  {
+   "t": "2024-03-01",
+   "v": 8779197,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 7033718,
+   "v_anthropic_sdk": 1745479
+  },
+  {
+   "t": "2024-04-01",
+   "v": 9669658,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 7335940,
+   "v_anthropic_sdk": 2333718
+  },
+  {
+   "t": "2024-05-01",
+   "v": 10438053,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 7917804,
+   "v_anthropic_sdk": 2520249
+  },
+  {
+   "t": "2024-06-01",
+   "v": 10397393,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 8085677,
+   "v_anthropic_sdk": 2311716
+  },
+  {
+   "t": "2024-07-01",
+   "v": 11036028,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 8859641,
+   "v_anthropic_sdk": 2176387
+  },
+  {
+   "t": "2024-08-01",
+   "v": 11886183,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 9602251,
+   "v_anthropic_sdk": 2283932
+  },
+  {
+   "t": "2024-09-01",
+   "v": 11867690,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 9497667,
+   "v_anthropic_sdk": 2370023
+  },
+  {
+   "t": "2024-10-01",
+   "v": 12863453,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 10234118,
+   "v_anthropic_sdk": 2629335
+  },
+  {
+   "t": "2024-11-01",
+   "v": 12338711,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 9797902,
+   "v_anthropic_sdk": 2540809
+  },
+  {
+   "t": "2024-12-01",
+   "v": 12065432,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 9447815,
+   "v_anthropic_sdk": 2617617
+  },
+  {
+   "t": "2025-01-01",
+   "v": 14459151,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 11238328,
+   "v_anthropic_sdk": 3220823
+  },
+  {
+   "t": "2025-02-01",
+   "v": 16706044,
+   "segment": "sum of openai, @anthropic-ai/sdk",
+   "v_openai": 12786152,
+   "v_anthropic_sdk": 3919892
+  },
+  {
+   "t": "2025-03-01",
+   "v": 19590539,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 14907178,
+   "v_anthropic_sdk": 4659479,
+   "v_google_genai": 23882
+  },
+  {
+   "t": "2025-04-01",
+   "v": 21806566,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 16319367,
+   "v_anthropic_sdk": 5160732,
+   "v_google_genai": 326467
+  },
+  {
+   "t": "2025-05-01",
+   "v": 24512263,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 17764861,
+   "v_anthropic_sdk": 5923485,
+   "v_google_genai": 823917
+  },
+  {
+   "t": "2025-06-01",
+   "v": 29753837,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 20356038,
+   "v_anthropic_sdk": 7484293,
+   "v_google_genai": 1913506
+  },
+  {
+   "t": "2025-07-01",
+   "v": 35202897,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 23283790,
+   "v_anthropic_sdk": 8410174,
+   "v_google_genai": 3508933
+  },
+  {
+   "t": "2025-08-01",
+   "v": 40262408,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 26508088,
+   "v_anthropic_sdk": 9386947,
+   "v_google_genai": 4367373
+  },
+  {
+   "t": "2025-09-01",
+   "v": 45384632,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 28571807,
+   "v_anthropic_sdk": 9816552,
+   "v_google_genai": 6996273
+  },
+  {
+   "t": "2025-10-01",
+   "v": 52438912,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 32838066,
+   "v_anthropic_sdk": 11560875,
+   "v_google_genai": 8039971
+  },
+  {
+   "t": "2025-11-01",
+   "v": 51475841,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 31705142,
+   "v_anthropic_sdk": 11884122,
+   "v_google_genai": 7886577
+  },
+  {
+   "t": "2025-12-01",
+   "v": 57568606,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 33952403,
+   "v_anthropic_sdk": 13301274,
+   "v_google_genai": 10314929
+  },
+  {
+   "t": "2026-01-01",
+   "v": 75133563,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 42229601,
+   "v_anthropic_sdk": 17226666,
+   "v_google_genai": 15677296
+  },
+  {
+   "t": "2026-02-01",
+   "v": 98259912,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 50093720,
+   "v_anthropic_sdk": 24055363,
+   "v_google_genai": 24110829
+  },
+  {
+   "t": "2026-03-01",
+   "v": 153124741,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 71409136,
+   "v_anthropic_sdk": 40746913,
+   "v_google_genai": 40968692
+  },
+  {
+   "t": "2026-04-01",
+   "v": 186401284,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 78839300,
+   "v_anthropic_sdk": 63810977,
+   "v_google_genai": 43751007
+  },
+  {
+   "t": "2026-05-01",
+   "v": 231221256,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 95235004,
+   "v_anthropic_sdk": 85366234,
+   "v_google_genai": 50620018
+  },
+  {
+   "t": "2026-06-01",
+   "v": 280415376,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 112026248,
+   "v_anthropic_sdk": 101069782,
+   "v_google_genai": 67319346
+  },
+  {
+   "t": "2026-07-01",
+   "v": 324511839,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 132614937,
+   "v_anthropic_sdk": 119715133,
+   "v_google_genai": 72181769
+  },
+  {
+   "t": "2026-08-01",
+   "v": 391214444,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 153514147,
+   "v_anthropic_sdk": 148116129,
+   "v_google_genai": 89584168
+  },
+  {
+   "t": "2026-09-01",
+   "v": 495172990,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 190006944,
+   "v_anthropic_sdk": 192526865,
+   "v_google_genai": 112639181
+  },
+  {
+   "t": "2026-10-01",
+   "v": 628109085,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 236162714,
+   "v_anthropic_sdk": 260703609,
+   "v_google_genai": 131242762
+  },
+  {
+   "t": "2026-11-01",
+   "v": 690812303,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 251793976,
+   "v_anthropic_sdk": 300751660,
+   "v_google_genai": 138266667
+  },
+  {
+   "t": "2026-12-01",
+   "v": 447132139,
+   "partial": true,
+   "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
+   "v_openai": 161398590,
+   "v_anthropic_sdk": 195043296,
+   "v_google_genai": 90690253
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2023-01-01"
+  },
+  {
+   "t": "2025-03-01"
+  }
+ ],
+ "source": {
+  "name": "npm, registry download counts",
+  "url": "https://github.com/npm/registry/blob/main/docs/download-counts.md",
+  "license": "npm public download-count data; npm Open-Source Terms (docs.npmjs.com/policies/open-source-terms)",
+  "attribution": "npm, Inc. (GitHub)",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "daily counts, about one day lag; current month partial",
+ "pipeline": "pipelines/npm_ai_sdk_downloads.py",
+ "updated": "2026-12-18"
+}

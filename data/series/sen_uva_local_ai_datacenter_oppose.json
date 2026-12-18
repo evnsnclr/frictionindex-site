@@ -1,0 +1,37 @@
+{
+ "id": "sen_uva_local_ai_datacenter_oppose",
+ "title": "Oppose a new local AI data center",
+ "subtitle": "% of US adults strongly or somewhat opposing \"the construction of a new data center in your local area to support artificial intelligence, or AI, technology\" (five-point scale; middle answer 15.9%, counted in the base); online survey fielded June 7–8, 2026, unweighted; single wave; favor 18.3%",
+ "stage": "sentiment",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US adults (one survey wave)",
+ "measure_kind": "survey_share",
+ "denominator": "respondents",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2026-06-07",
+   "v": 65.8,
+   "n": 3234
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "University of Virginia National Security Data and Policy Institute, Data Center Opinions - Cost OF Support (Harvard Dataverse)",
+  "url": "https://doi.org/10.7910/DVN/I6WCYN",
+  "license": "CC0 1.0 (Harvard Dataverse dataset license)",
+  "attribution": "University of Virginia National Security Data and Policy Institute; deposited on Harvard Dataverse",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "one survey wave so far; pipeline re-reads the deposit and will need a new PID per future wave",
+ "pipeline": "pipelines/acad_uva_dc_opinion.py",
+ "updated": "2026-12-18"
+}

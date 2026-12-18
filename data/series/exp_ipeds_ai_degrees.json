@@ -1,0 +1,103 @@
+{
+ "id": "exp_ipeds_ai_degrees",
+ "title": "Degrees awarded in AI",
+ "subtitle": "Degrees and certificates awarded per academic year (July-June, labeled by ending year) in the federal program classification \"Artificial Intelligence\", first major, all award levels, US postsecondary institutions (IPEDS Completions)",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "degrees and certificates awarded by US postsecondary institutions (IPEDS)",
+ "measure_kind": "count",
+ "denominator": "institutions reporting",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "points": [
+  {
+   "t": "2011-01-01",
+   "v": 80,
+   "n": 7
+  },
+  {
+   "t": "2012-01-01",
+   "v": 98,
+   "n": 9
+  },
+  {
+   "t": "2013-01-01",
+   "v": 104,
+   "n": 9
+  },
+  {
+   "t": "2014-01-01",
+   "v": 151,
+   "n": 9
+  },
+  {
+   "t": "2015-01-01",
+   "v": 167,
+   "n": 11
+  },
+  {
+   "t": "2016-01-01",
+   "v": 162,
+   "n": 12
+  },
+  {
+   "t": "2017-01-01",
+   "v": 211,
+   "n": 16
+  },
+  {
+   "t": "2018-01-01",
+   "v": 246,
+   "n": 18
+  },
+  {
+   "t": "2019-01-01",
+   "v": 325,
+   "n": 22
+  },
+  {
+   "t": "2020-01-01",
+   "v": 389,
+   "n": 33
+  },
+  {
+   "t": "2021-01-01",
+   "v": 517,
+   "n": 56
+  },
+  {
+   "t": "2022-01-01",
+   "v": 712,
+   "n": 74
+  },
+  {
+   "t": "2023-01-01",
+   "v": 1264,
+   "n": 92
+  },
+  {
+   "t": "2024-01-01",
+   "v": 1616,
+   "partial": true,
+   "n": 125
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "National Center for Education Statistics, IPEDS Completions survey",
+  "url": "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx",
+  "license": "US federal government data, public domain (17 U.S.C. 105)",
+  "attribution": "U.S. Department of Education, National Center for Education Statistics, IPEDS",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "NCES releases provisional completions about 18 months after the academic year ends and revised files a year later; years without a revised file are partial",
+ "pipeline": "pipelines/api_ipeds_ai_degrees.py",
+ "updated": "2026-12-18"
+}
