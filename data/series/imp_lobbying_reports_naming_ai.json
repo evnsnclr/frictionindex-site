@@ -1,0 +1,492 @@
+{
+ "id": "imp_lobbying_reports_naming_ai",
+ "title": "Federal lobbying reports naming AI",
+ "subtitle": "Quarterly LD-2 lobbying reports (quarterly and termination reports) whose specific-issues text matches the LDA.gov search '\"artificial intelligence\" OR AI'",
+ "stage": "response",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "quarterly LD-2 lobbying reports (quarterly and termination reports)",
+ "measure_kind": "count",
+ "denominator": "all such reports that quarter",
+ "default_view": "share",
+ "geo": "US",
+ "cadence": "quarterly",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_alt",
+   "label": "Reworded only: names 'super intelligence' or 'superintelligence' but not 'artificial intelligence'",
+   "kind": "alt"
+  }
+ ],
+ "points": [
+  {
+   "t": "2008-01-01",
+   "v": 2,
+   "n": 17463,
+   "v_alt": 0
+  },
+  {
+   "t": "2008-04-01",
+   "v": 1,
+   "n": 17726,
+   "v_alt": 0
+  },
+  {
+   "t": "2008-07-01",
+   "v": 1,
+   "n": 17528,
+   "v_alt": 0
+  },
+  {
+   "t": "2008-10-01",
+   "v": 1,
+   "n": 16766,
+   "v_alt": 0
+  },
+  {
+   "t": "2009-01-01",
+   "v": 1,
+   "n": 17619,
+   "v_alt": 0
+  },
+  {
+   "t": "2009-04-01",
+   "v": 0,
+   "n": 17974,
+   "v_alt": 0
+  },
+  {
+   "t": "2009-07-01",
+   "v": 1,
+   "n": 17923,
+   "v_alt": 0
+  },
+  {
+   "t": "2009-10-01",
+   "v": 0,
+   "n": 17739,
+   "v_alt": 0
+  },
+  {
+   "t": "2010-01-01",
+   "v": 0,
+   "n": 18021,
+   "v_alt": 0
+  },
+  {
+   "t": "2010-04-01",
+   "v": 0,
+   "n": 18014,
+   "v_alt": 0
+  },
+  {
+   "t": "2010-07-01",
+   "v": 0,
+   "n": 17525,
+   "v_alt": 0
+  },
+  {
+   "t": "2010-10-01",
+   "v": 0,
+   "n": 16988,
+   "v_alt": 0
+  },
+  {
+   "t": "2011-01-01",
+   "v": 0,
+   "n": 16462,
+   "v_alt": 0
+  },
+  {
+   "t": "2011-04-01",
+   "v": 0,
+   "n": 16348,
+   "v_alt": 0
+  },
+  {
+   "t": "2011-07-01",
+   "v": 0,
+   "n": 15850,
+   "v_alt": 0
+  },
+  {
+   "t": "2011-10-01",
+   "v": 0,
+   "n": 15559,
+   "v_alt": 0
+  },
+  {
+   "t": "2012-01-01",
+   "v": 0,
+   "n": 15322,
+   "v_alt": 0
+  },
+  {
+   "t": "2012-04-01",
+   "v": 0,
+   "n": 15302,
+   "v_alt": 0
+  },
+  {
+   "t": "2012-07-01",
+   "v": 0,
+   "n": 14779,
+   "v_alt": 0
+  },
+  {
+   "t": "2012-10-01",
+   "v": 0,
+   "n": 14428,
+   "v_alt": 0
+  },
+  {
+   "t": "2013-01-01",
+   "v": 0,
+   "n": 14599,
+   "v_alt": 0
+  },
+  {
+   "t": "2013-04-01",
+   "v": 1,
+   "n": 14709,
+   "v_alt": 0
+  },
+  {
+   "t": "2013-07-01",
+   "v": 1,
+   "n": 14561,
+   "v_alt": 0
+  },
+  {
+   "t": "2013-10-01",
+   "v": 1,
+   "n": 14423,
+   "v_alt": 0
+  },
+  {
+   "t": "2014-01-01",
+   "v": 1,
+   "n": 14447,
+   "v_alt": 0
+  },
+  {
+   "t": "2014-04-01",
+   "v": 1,
+   "n": 14368,
+   "v_alt": 0
+  },
+  {
+   "t": "2014-07-01",
+   "v": 1,
+   "n": 14028,
+   "v_alt": 0
+  },
+  {
+   "t": "2014-10-01",
+   "v": 0,
+   "n": 13692,
+   "v_alt": 0
+  },
+  {
+   "t": "2015-01-01",
+   "v": 0,
+   "n": 13944,
+   "v_alt": 0
+  },
+  {
+   "t": "2015-04-01",
+   "v": 0,
+   "n": 14260,
+   "v_alt": 0
+  },
+  {
+   "t": "2015-07-01",
+   "v": 0,
+   "n": 14142,
+   "v_alt": 0
+  },
+  {
+   "t": "2015-10-01",
+   "v": 1,
+   "n": 14225,
+   "v_alt": 0
+  },
+  {
+   "t": "2016-01-01",
+   "v": 2,
+   "n": 13961,
+   "v_alt": 0
+  },
+  {
+   "t": "2016-04-01",
+   "v": 3,
+   "n": 14197,
+   "v_alt": 0
+  },
+  {
+   "t": "2016-07-01",
+   "v": 5,
+   "n": 13955,
+   "v_alt": 0
+  },
+  {
+   "t": "2016-10-01",
+   "v": 10,
+   "n": 13778,
+   "v_alt": 0
+  },
+  {
+   "t": "2017-01-01",
+   "v": 18,
+   "n": 14257,
+   "v_alt": 0
+  },
+  {
+   "t": "2017-04-01",
+   "v": 22,
+   "n": 14713,
+   "v_alt": 0
+  },
+  {
+   "t": "2017-07-01",
+   "v": 33,
+   "n": 14907,
+   "v_alt": 0
+  },
+  {
+   "t": "2017-10-01",
+   "v": 41,
+   "n": 15264,
+   "v_alt": 0
+  },
+  {
+   "t": "2018-01-01",
+   "v": 60,
+   "n": 15117,
+   "v_alt": 0
+  },
+  {
+   "t": "2018-04-01",
+   "v": 80,
+   "n": 15315,
+   "v_alt": 0
+  },
+  {
+   "t": "2018-07-01",
+   "v": 96,
+   "n": 15319,
+   "v_alt": 0
+  },
+  {
+   "t": "2018-10-01",
+   "v": 101,
+   "n": 15232,
+   "v_alt": 0
+  },
+  {
+   "t": "2019-01-01",
+   "v": 105,
+   "n": 15234,
+   "v_alt": 0
+  },
+  {
+   "t": "2019-04-01",
+   "v": 139,
+   "n": 15462,
+   "v_alt": 0
+  },
+  {
+   "t": "2019-07-01",
+   "v": 149,
+   "n": 15562,
+   "v_alt": 0
+  },
+  {
+   "t": "2019-10-01",
+   "v": 155,
+   "n": 15619,
+   "v_alt": 0
+  },
+  {
+   "t": "2020-01-01",
+   "v": 201,
+   "n": 15941,
+   "v_alt": 0
+  },
+  {
+   "t": "2020-04-01",
+   "v": 202,
+   "n": 16559,
+   "v_alt": 0
+  },
+  {
+   "t": "2020-07-01",
+   "v": 228,
+   "n": 16415,
+   "v_alt": 0
+  },
+  {
+   "t": "2020-10-01",
+   "v": 210,
+   "n": 16247,
+   "v_alt": 0
+  },
+  {
+   "t": "2021-01-01",
+   "v": 167,
+   "n": 16616,
+   "v_alt": 0
+  },
+  {
+   "t": "2021-04-01",
+   "v": 194,
+   "n": 17540,
+   "v_alt": 0
+  },
+  {
+   "t": "2021-07-01",
+   "v": 216,
+   "n": 17972,
+   "v_alt": 0
+  },
+  {
+   "t": "2021-10-01",
+   "v": 219,
+   "n": 18154,
+   "v_alt": 0
+  },
+  {
+   "t": "2022-01-01",
+   "v": 242,
+   "n": 18385,
+   "v_alt": 0
+  },
+  {
+   "t": "2022-04-01",
+   "v": 244,
+   "n": 18742,
+   "v_alt": 0
+  },
+  {
+   "t": "2022-07-01",
+   "v": 242,
+   "n": 18646,
+   "v_alt": 0
+  },
+  {
+   "t": "2022-10-01",
+   "v": 242,
+   "n": 18703,
+   "v_alt": 0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 275,
+   "n": 18655,
+   "v_alt": 0
+  },
+  {
+   "t": "2023-04-01",
+   "v": 462,
+   "n": 18872,
+   "v_alt": 0
+  },
+  {
+   "t": "2023-07-01",
+   "v": 727,
+   "n": 18907,
+   "v_alt": 0
+  },
+  {
+   "t": "2023-10-01",
+   "v": 906,
+   "n": 19005,
+   "v_alt": 0
+  },
+  {
+   "t": "2024-01-01",
+   "v": 1081,
+   "n": 19393,
+   "v_alt": 0
+  },
+  {
+   "t": "2024-04-01",
+   "v": 1174,
+   "n": 19518,
+   "v_alt": 0
+  },
+  {
+   "t": "2024-07-01",
+   "v": 1230,
+   "n": 19348,
+   "v_alt": 0
+  },
+  {
+   "t": "2024-10-01",
+   "v": 1231,
+   "n": 19467,
+   "v_alt": 0
+  },
+  {
+   "t": "2025-01-01",
+   "v": 1226,
+   "n": 20482,
+   "v_alt": 0
+  },
+  {
+   "t": "2025-04-01",
+   "v": 1389,
+   "n": 21559,
+   "v_alt": 0
+  },
+  {
+   "t": "2025-07-01",
+   "v": 1523,
+   "n": 21814,
+   "v_alt": 0
+  },
+  {
+   "t": "2025-10-01",
+   "v": 1651,
+   "n": 21904,
+   "v_alt": 0
+  },
+  {
+   "t": "2026-01-01",
+   "v": 1777,
+   "n": 22557,
+   "v_alt": 10
+  },
+  {
+   "t": "2026-04-01",
+   "v": 1869,
+   "n": 22776,
+   "v_alt": 11
+  },
+  {
+   "t": "2026-07-01",
+   "v": 1951,
+   "partial": true,
+   "n": 22542,
+   "v_alt": 16
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "LDA.gov, Lobbying Disclosure Act filings (U.S. Senate Office of Public Records)",
+  "url": "https://lda.gov/api/v1/filings/",
+  "license": "U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Data retrieved from LDA.gov on 2026-12-18. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
+  "attribution": "U.S. Senate Office of Public Records, LDA.gov",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "weekly; LD-2 reports are due 20 days after quarter end and late filings keep arriving",
+ "pipeline": "pipelines/full_lda_ai_union.py",
+ "updated": "2026-12-18"
+}

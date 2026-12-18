@@ -1,0 +1,1291 @@
+{
+ "id": "att_wiki_ai_labs_views",
+ "title": "Wikipedia views: top AI labs",
+ "subtitle": "Monthly English Wikipedia pageviews (users; article plus its redirects) of the five most-viewed articles of the last 12 months in Wikipedia's category of AI laboratories, summed",
+ "stage": "attention",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "English Wikipedia articles in Category:Artificial intelligence laboratories",
+ "measure_kind": "count",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "compact",
+  "decimals": 1
+ },
+ "lines": [
+  {
+   "key": "v_anthropic",
+   "label": "Anthropic",
+   "kind": "component"
+  },
+  {
+   "key": "v_openai",
+   "label": "OpenAI",
+   "kind": "component"
+  },
+  {
+   "key": "v_deepseek",
+   "label": "DeepSeek",
+   "kind": "component"
+  },
+  {
+   "key": "v_google_deepmind",
+   "label": "Google DeepMind",
+   "kind": "component"
+  },
+  {
+   "key": "v_mistral_ai",
+   "label": "Mistral AI",
+   "kind": "component"
+  }
+ ],
+ "points": [
+  {
+   "t": "2015-07-01",
+   "v": 16753,
+   "v_anthropic": 0,
+   "v_openai": 0,
+   "v_deepseek": 0,
+   "v_google_deepmind": 16753,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2015-08-01",
+   "v": 14140,
+   "v_anthropic": 0,
+   "v_openai": 0,
+   "v_deepseek": 0,
+   "v_google_deepmind": 14140,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2015-09-01",
+   "v": 13500,
+   "v_anthropic": 0,
+   "v_openai": 0,
+   "v_deepseek": 0,
+   "v_google_deepmind": 13500,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2015-10-01",
+   "v": 12186,
+   "v_anthropic": 0,
+   "v_openai": 0,
+   "v_deepseek": 0,
+   "v_google_deepmind": 12186,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2015-11-01",
+   "v": 11815,
+   "v_anthropic": 0,
+   "v_openai": 0,
+   "v_deepseek": 0,
+   "v_google_deepmind": 11815,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2015-12-01",
+   "v": 46085,
+   "v_anthropic": 0,
+   "v_openai": 33851,
+   "v_deepseek": 0,
+   "v_google_deepmind": 12234,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-01-01",
+   "v": 63315,
+   "v_anthropic": 0,
+   "v_openai": 25957,
+   "v_deepseek": 0,
+   "v_google_deepmind": 37358,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-02-01",
+   "v": 48774,
+   "v_anthropic": 0,
+   "v_openai": 21091,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27683,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-03-01",
+   "v": 167290,
+   "v_anthropic": 0,
+   "v_openai": 17090,
+   "v_deepseek": 0,
+   "v_google_deepmind": 150200,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-04-01",
+   "v": 57908,
+   "v_anthropic": 0,
+   "v_openai": 36369,
+   "v_deepseek": 0,
+   "v_google_deepmind": 21539,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-05-01",
+   "v": 53737,
+   "v_anthropic": 0,
+   "v_openai": 27794,
+   "v_deepseek": 0,
+   "v_google_deepmind": 25943,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-06-01",
+   "v": 56001,
+   "v_anthropic": 0,
+   "v_openai": 29931,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26070,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-07-01",
+   "v": 44880,
+   "v_anthropic": 0,
+   "v_openai": 21081,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23799,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-08-01",
+   "v": 39976,
+   "v_anthropic": 0,
+   "v_openai": 21852,
+   "v_deepseek": 0,
+   "v_google_deepmind": 18124,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-09-01",
+   "v": 59617,
+   "v_anthropic": 0,
+   "v_openai": 33433,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26184,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-10-01",
+   "v": 58283,
+   "v_anthropic": 0,
+   "v_openai": 30205,
+   "v_deepseek": 0,
+   "v_google_deepmind": 28078,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-11-01",
+   "v": 63191,
+   "v_anthropic": 0,
+   "v_openai": 32436,
+   "v_deepseek": 0,
+   "v_google_deepmind": 30755,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2016-12-01",
+   "v": 57292,
+   "v_anthropic": 0,
+   "v_openai": 30121,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27171,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-01-01",
+   "v": 59839,
+   "v_anthropic": 0,
+   "v_openai": 30288,
+   "v_deepseek": 0,
+   "v_google_deepmind": 29551,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-02-01",
+   "v": 55994,
+   "v_anthropic": 0,
+   "v_openai": 29205,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26789,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-03-01",
+   "v": 62429,
+   "v_anthropic": 0,
+   "v_openai": 31681,
+   "v_deepseek": 0,
+   "v_google_deepmind": 30748,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-04-01",
+   "v": 58032,
+   "v_anthropic": 0,
+   "v_openai": 30492,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27540,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-05-01",
+   "v": 66580,
+   "v_anthropic": 0,
+   "v_openai": 29551,
+   "v_deepseek": 0,
+   "v_google_deepmind": 37029,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-06-01",
+   "v": 48536,
+   "v_anthropic": 0,
+   "v_openai": 25049,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23487,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-07-01",
+   "v": 60672,
+   "v_anthropic": 0,
+   "v_openai": 29235,
+   "v_deepseek": 0,
+   "v_google_deepmind": 31437,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-08-01",
+   "v": 78731,
+   "v_anthropic": 0,
+   "v_openai": 48811,
+   "v_deepseek": 0,
+   "v_google_deepmind": 29920,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-09-01",
+   "v": 54717,
+   "v_anthropic": 0,
+   "v_openai": 31167,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23550,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-10-01",
+   "v": 67447,
+   "v_anthropic": 0,
+   "v_openai": 31742,
+   "v_deepseek": 0,
+   "v_google_deepmind": 35705,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-11-01",
+   "v": 62658,
+   "v_anthropic": 0,
+   "v_openai": 33870,
+   "v_deepseek": 0,
+   "v_google_deepmind": 28788,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2017-12-01",
+   "v": 74229,
+   "v_anthropic": 0,
+   "v_openai": 31185,
+   "v_deepseek": 0,
+   "v_google_deepmind": 43044,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-01-01",
+   "v": 67899,
+   "v_anthropic": 0,
+   "v_openai": 31759,
+   "v_deepseek": 0,
+   "v_google_deepmind": 36140,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-02-01",
+   "v": 92079,
+   "v_anthropic": 0,
+   "v_openai": 64323,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27756,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-03-01",
+   "v": 46006,
+   "v_anthropic": 0,
+   "v_openai": 18548,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27458,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-04-01",
+   "v": 41257,
+   "v_anthropic": 0,
+   "v_openai": 15388,
+   "v_deepseek": 0,
+   "v_google_deepmind": 25869,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-05-01",
+   "v": 36995,
+   "v_anthropic": 0,
+   "v_openai": 12747,
+   "v_deepseek": 0,
+   "v_google_deepmind": 24248,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-06-01",
+   "v": 34094,
+   "v_anthropic": 0,
+   "v_openai": 13533,
+   "v_deepseek": 0,
+   "v_google_deepmind": 20561,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-07-01",
+   "v": 37450,
+   "v_anthropic": 0,
+   "v_openai": 14137,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23313,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-08-01",
+   "v": 44597,
+   "v_anthropic": 0,
+   "v_openai": 22473,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22124,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-09-01",
+   "v": 41792,
+   "v_anthropic": 0,
+   "v_openai": 19720,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22072,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-10-01",
+   "v": 43377,
+   "v_anthropic": 0,
+   "v_openai": 21307,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22070,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-11-01",
+   "v": 44247,
+   "v_anthropic": 0,
+   "v_openai": 21291,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22956,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2018-12-01",
+   "v": 46390,
+   "v_anthropic": 0,
+   "v_openai": 21199,
+   "v_deepseek": 0,
+   "v_google_deepmind": 25191,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-01-01",
+   "v": 51750,
+   "v_anthropic": 0,
+   "v_openai": 20616,
+   "v_deepseek": 0,
+   "v_google_deepmind": 31134,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-02-01",
+   "v": 48303,
+   "v_anthropic": 0,
+   "v_openai": 24758,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23545,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-03-01",
+   "v": 51828,
+   "v_anthropic": 0,
+   "v_openai": 28269,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23559,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-04-01",
+   "v": 53802,
+   "v_anthropic": 0,
+   "v_openai": 32109,
+   "v_deepseek": 0,
+   "v_google_deepmind": 21693,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-05-01",
+   "v": 47507,
+   "v_anthropic": 0,
+   "v_openai": 26443,
+   "v_deepseek": 0,
+   "v_google_deepmind": 21064,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-06-01",
+   "v": 41464,
+   "v_anthropic": 0,
+   "v_openai": 22402,
+   "v_deepseek": 0,
+   "v_google_deepmind": 19062,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-07-01",
+   "v": 65090,
+   "v_anthropic": 0,
+   "v_openai": 43242,
+   "v_deepseek": 0,
+   "v_google_deepmind": 21848,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-08-01",
+   "v": 51811,
+   "v_anthropic": 0,
+   "v_openai": 25788,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26023,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-09-01",
+   "v": 48631,
+   "v_anthropic": 0,
+   "v_openai": 26442,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22189,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-10-01",
+   "v": 51657,
+   "v_anthropic": 0,
+   "v_openai": 27967,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23690,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-11-01",
+   "v": 57640,
+   "v_anthropic": 0,
+   "v_openai": 30656,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26984,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2019-12-01",
+   "v": 55458,
+   "v_anthropic": 0,
+   "v_openai": 27545,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27913,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-01-01",
+   "v": 50333,
+   "v_anthropic": 0,
+   "v_openai": 28125,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22208,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-02-01",
+   "v": 48736,
+   "v_anthropic": 0,
+   "v_openai": 28503,
+   "v_deepseek": 0,
+   "v_google_deepmind": 20233,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-03-01",
+   "v": 43598,
+   "v_anthropic": 0,
+   "v_openai": 21786,
+   "v_deepseek": 0,
+   "v_google_deepmind": 21812,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-04-01",
+   "v": 53085,
+   "v_anthropic": 0,
+   "v_openai": 26449,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26636,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-05-01",
+   "v": 106574,
+   "v_anthropic": 0,
+   "v_openai": 75067,
+   "v_deepseek": 0,
+   "v_google_deepmind": 31507,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-06-01",
+   "v": 63316,
+   "v_anthropic": 0,
+   "v_openai": 41061,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22255,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-07-01",
+   "v": 94096,
+   "v_anthropic": 0,
+   "v_openai": 66932,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27164,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-08-01",
+   "v": 75574,
+   "v_anthropic": 0,
+   "v_openai": 53877,
+   "v_deepseek": 0,
+   "v_google_deepmind": 21697,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-09-01",
+   "v": 58845,
+   "v_anthropic": 0,
+   "v_openai": 39121,
+   "v_deepseek": 0,
+   "v_google_deepmind": 19724,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-10-01",
+   "v": 56547,
+   "v_anthropic": 0,
+   "v_openai": 34148,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22399,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-11-01",
+   "v": 67999,
+   "v_anthropic": 0,
+   "v_openai": 38471,
+   "v_deepseek": 0,
+   "v_google_deepmind": 29528,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2020-12-01",
+   "v": 89858,
+   "v_anthropic": 0,
+   "v_openai": 38458,
+   "v_deepseek": 0,
+   "v_google_deepmind": 51400,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-01-01",
+   "v": 103279,
+   "v_anthropic": 0,
+   "v_openai": 75491,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27788,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-02-01",
+   "v": 78570,
+   "v_anthropic": 0,
+   "v_openai": 54516,
+   "v_deepseek": 0,
+   "v_google_deepmind": 24054,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-03-01",
+   "v": 67271,
+   "v_anthropic": 0,
+   "v_openai": 43343,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23928,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-04-01",
+   "v": 59794,
+   "v_anthropic": 0,
+   "v_openai": 38732,
+   "v_deepseek": 0,
+   "v_google_deepmind": 21062,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-05-01",
+   "v": 65536,
+   "v_anthropic": 0,
+   "v_openai": 43514,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22022,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-06-01",
+   "v": 48923,
+   "v_anthropic": 0,
+   "v_openai": 30822,
+   "v_deepseek": 0,
+   "v_google_deepmind": 18101,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-07-01",
+   "v": 64251,
+   "v_anthropic": 0,
+   "v_openai": 37350,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26901,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-08-01",
+   "v": 62760,
+   "v_anthropic": 0,
+   "v_openai": 38344,
+   "v_deepseek": 0,
+   "v_google_deepmind": 24416,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-09-01",
+   "v": 61221,
+   "v_anthropic": 0,
+   "v_openai": 37932,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23289,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-10-01",
+   "v": 63902,
+   "v_anthropic": 0,
+   "v_openai": 37150,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26752,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-11-01",
+   "v": 65188,
+   "v_anthropic": 0,
+   "v_openai": 43567,
+   "v_deepseek": 0,
+   "v_google_deepmind": 21621,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2021-12-01",
+   "v": 65218,
+   "v_anthropic": 0,
+   "v_openai": 41463,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23755,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-01-01",
+   "v": 63830,
+   "v_anthropic": 0,
+   "v_openai": 40973,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22857,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-02-01",
+   "v": 59352,
+   "v_anthropic": 0,
+   "v_openai": 35832,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23520,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-03-01",
+   "v": 53255,
+   "v_anthropic": 0,
+   "v_openai": 33629,
+   "v_deepseek": 0,
+   "v_google_deepmind": 19626,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-04-01",
+   "v": 117394,
+   "v_anthropic": 0,
+   "v_openai": 94925,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22469,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-05-01",
+   "v": 88246,
+   "v_anthropic": 0,
+   "v_openai": 63997,
+   "v_deepseek": 0,
+   "v_google_deepmind": 24249,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-06-01",
+   "v": 95324,
+   "v_anthropic": 0,
+   "v_openai": 71987,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23337,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-07-01",
+   "v": 99811,
+   "v_anthropic": 0,
+   "v_openai": 64782,
+   "v_deepseek": 0,
+   "v_google_deepmind": 35029,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-08-01",
+   "v": 94022,
+   "v_anthropic": 0,
+   "v_openai": 66906,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27116,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-09-01",
+   "v": 81901,
+   "v_anthropic": 0,
+   "v_openai": 58282,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23619,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-10-01",
+   "v": 114943,
+   "v_anthropic": 0,
+   "v_openai": 87839,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27104,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-11-01",
+   "v": 130703,
+   "v_anthropic": 0,
+   "v_openai": 106227,
+   "v_deepseek": 0,
+   "v_google_deepmind": 24476,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2022-12-01",
+   "v": 873061,
+   "v_anthropic": 0,
+   "v_openai": 828971,
+   "v_deepseek": 0,
+   "v_google_deepmind": 44090,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 1311118,
+   "v_anthropic": 0,
+   "v_openai": 1270574,
+   "v_deepseek": 0,
+   "v_google_deepmind": 40544,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-02-01",
+   "v": 1165737,
+   "v_anthropic": 5120,
+   "v_openai": 1127068,
+   "v_deepseek": 0,
+   "v_google_deepmind": 33549,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-03-01",
+   "v": 1024480,
+   "v_anthropic": 8408,
+   "v_openai": 984891,
+   "v_deepseek": 0,
+   "v_google_deepmind": 31181,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-04-01",
+   "v": 902955,
+   "v_anthropic": 12817,
+   "v_openai": 850091,
+   "v_deepseek": 0,
+   "v_google_deepmind": 40047,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-05-01",
+   "v": 891408,
+   "v_anthropic": 21665,
+   "v_openai": 833953,
+   "v_deepseek": 0,
+   "v_google_deepmind": 35790,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-06-01",
+   "v": 671766,
+   "v_anthropic": 13417,
+   "v_openai": 630325,
+   "v_deepseek": 0,
+   "v_google_deepmind": 28024,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-07-01",
+   "v": 619033,
+   "v_anthropic": 23826,
+   "v_openai": 566960,
+   "v_deepseek": 0,
+   "v_google_deepmind": 28247,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-08-01",
+   "v": 452299,
+   "v_anthropic": 17486,
+   "v_openai": 411964,
+   "v_deepseek": 0,
+   "v_google_deepmind": 22849,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-09-01",
+   "v": 391342,
+   "v_anthropic": 32151,
+   "v_openai": 330891,
+   "v_deepseek": 0,
+   "v_google_deepmind": 28300,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-10-01",
+   "v": 302606,
+   "v_anthropic": 29721,
+   "v_openai": 246349,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26536,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-11-01",
+   "v": 964691,
+   "v_anthropic": 53795,
+   "v_openai": 867898,
+   "v_deepseek": 0,
+   "v_google_deepmind": 42998,
+   "v_mistral_ai": 0
+  },
+  {
+   "t": "2023-12-01",
+   "v": 393069,
+   "v_anthropic": 24278,
+   "v_openai": 324972,
+   "v_deepseek": 0,
+   "v_google_deepmind": 39804,
+   "v_mistral_ai": 4015
+  },
+  {
+   "t": "2024-01-01",
+   "v": 527871,
+   "v_anthropic": 25839,
+   "v_openai": 452335,
+   "v_deepseek": 0,
+   "v_google_deepmind": 34524,
+   "v_mistral_ai": 15173
+  },
+  {
+   "t": "2024-02-01",
+   "v": 429335,
+   "v_anthropic": 23840,
+   "v_openai": 344269,
+   "v_deepseek": 0,
+   "v_google_deepmind": 34328,
+   "v_mistral_ai": 26898
+  },
+  {
+   "t": "2024-03-01",
+   "v": 516884,
+   "v_anthropic": 93144,
+   "v_openai": 329202,
+   "v_deepseek": 0,
+   "v_google_deepmind": 59125,
+   "v_mistral_ai": 35413
+  },
+  {
+   "t": "2024-04-01",
+   "v": 407324,
+   "v_anthropic": 48191,
+   "v_openai": 284229,
+   "v_deepseek": 0,
+   "v_google_deepmind": 51566,
+   "v_mistral_ai": 23338
+  },
+  {
+   "t": "2024-05-01",
+   "v": 518452,
+   "v_anthropic": 46887,
+   "v_openai": 368412,
+   "v_deepseek": 0,
+   "v_google_deepmind": 55382,
+   "v_mistral_ai": 47771
+  },
+  {
+   "t": "2024-06-01",
+   "v": 433775,
+   "v_anthropic": 52718,
+   "v_openai": 324856,
+   "v_deepseek": 0,
+   "v_google_deepmind": 26278,
+   "v_mistral_ai": 29923
+  },
+  {
+   "t": "2024-07-01",
+   "v": 325443,
+   "v_anthropic": 47103,
+   "v_openai": 231637,
+   "v_deepseek": 0,
+   "v_google_deepmind": 23692,
+   "v_mistral_ai": 23011
+  },
+  {
+   "t": "2024-08-01",
+   "v": 298310,
+   "v_anthropic": 46659,
+   "v_openai": 209162,
+   "v_deepseek": 0,
+   "v_google_deepmind": 27630,
+   "v_mistral_ai": 14859
+  },
+  {
+   "t": "2024-09-01",
+   "v": 339880,
+   "v_anthropic": 47655,
+   "v_openai": 241928,
+   "v_deepseek": 0,
+   "v_google_deepmind": 32798,
+   "v_mistral_ai": 17499
+  },
+  {
+   "t": "2024-10-01",
+   "v": 381938,
+   "v_anthropic": 61033,
+   "v_openai": 233195,
+   "v_deepseek": 0,
+   "v_google_deepmind": 71160,
+   "v_mistral_ai": 16550
+  },
+  {
+   "t": "2024-11-01",
+   "v": 365550,
+   "v_anthropic": 67359,
+   "v_openai": 233738,
+   "v_deepseek": 0,
+   "v_google_deepmind": 45772,
+   "v_mistral_ai": 18681
+  },
+  {
+   "t": "2024-12-01",
+   "v": 402480,
+   "v_anthropic": 61132,
+   "v_openai": 262374,
+   "v_deepseek": 6436,
+   "v_google_deepmind": 55372,
+   "v_mistral_ai": 17166
+  },
+  {
+   "t": "2025-01-01",
+   "v": 3330989,
+   "v_anthropic": 101580,
+   "v_openai": 419992,
+   "v_deepseek": 2716551,
+   "v_google_deepmind": 57934,
+   "v_mistral_ai": 34932
+  },
+  {
+   "t": "2025-02-01",
+   "v": 1488182,
+   "v_anthropic": 84497,
+   "v_openai": 373404,
+   "v_deepseek": 923349,
+   "v_google_deepmind": 46922,
+   "v_mistral_ai": 60010
+  },
+  {
+   "t": "2025-03-01",
+   "v": 645752,
+   "v_anthropic": 78747,
+   "v_openai": 236013,
+   "v_deepseek": 261823,
+   "v_google_deepmind": 37043,
+   "v_mistral_ai": 32126
+  },
+  {
+   "t": "2025-04-01",
+   "v": 578897,
+   "v_anthropic": 64183,
+   "v_openai": 256338,
+   "v_deepseek": 192194,
+   "v_google_deepmind": 43198,
+   "v_mistral_ai": 22984
+  },
+  {
+   "t": "2025-05-01",
+   "v": 558837,
+   "v_anthropic": 88690,
+   "v_openai": 237120,
+   "v_deepseek": 165381,
+   "v_google_deepmind": 45798,
+   "v_mistral_ai": 21848
+  },
+  {
+   "t": "2025-06-01",
+   "v": 535480,
+   "v_anthropic": 95805,
+   "v_openai": 244736,
+   "v_deepseek": 131068,
+   "v_google_deepmind": 39537,
+   "v_mistral_ai": 24334
+  },
+  {
+   "t": "2025-07-01",
+   "v": 564479,
+   "v_anthropic": 112045,
+   "v_openai": 265235,
+   "v_deepseek": 118780,
+   "v_google_deepmind": 42011,
+   "v_mistral_ai": 26408
+  },
+  {
+   "t": "2025-08-01",
+   "v": 641038,
+   "v_anthropic": 124022,
+   "v_openai": 322068,
+   "v_deepseek": 124352,
+   "v_google_deepmind": 45942,
+   "v_mistral_ai": 24654
+  },
+  {
+   "t": "2025-09-01",
+   "v": 580510,
+   "v_anthropic": 116029,
+   "v_openai": 287539,
+   "v_deepseek": 96037,
+   "v_google_deepmind": 46119,
+   "v_mistral_ai": 34786
+  },
+  {
+   "t": "2025-10-01",
+   "v": 654109,
+   "v_anthropic": 140027,
+   "v_openai": 347585,
+   "v_deepseek": 97480,
+   "v_google_deepmind": 44463,
+   "v_mistral_ai": 24554
+  },
+  {
+   "t": "2025-11-01",
+   "v": 600500,
+   "v_anthropic": 153449,
+   "v_openai": 259821,
+   "v_deepseek": 108476,
+   "v_google_deepmind": 55279,
+   "v_mistral_ai": 23475
+  },
+  {
+   "t": "2025-12-01",
+   "v": 517467,
+   "v_anthropic": 130060,
+   "v_openai": 209229,
+   "v_deepseek": 91829,
+   "v_google_deepmind": 59533,
+   "v_mistral_ai": 26816
+  },
+  {
+   "t": "2026-01-01",
+   "v": 559407,
+   "v_anthropic": 189737,
+   "v_openai": 208537,
+   "v_deepseek": 80453,
+   "v_google_deepmind": 50660,
+   "v_mistral_ai": 30020
+  },
+  {
+   "t": "2026-02-01",
+   "v": 1150548,
+   "v_anthropic": 736019,
+   "v_openai": 257397,
+   "v_deepseek": 70453,
+   "v_google_deepmind": 49731,
+   "v_mistral_ai": 36948
+  },
+  {
+   "t": "2026-03-01",
+   "v": 846389,
+   "v_anthropic": 465979,
+   "v_openai": 237132,
+   "v_deepseek": 66794,
+   "v_google_deepmind": 40383,
+   "v_mistral_ai": 36101
+  },
+  {
+   "t": "2026-04-01",
+   "v": 774751,
+   "v_anthropic": 382747,
+   "v_openai": 245010,
+   "v_deepseek": 68312,
+   "v_google_deepmind": 48043,
+   "v_mistral_ai": 30639
+  },
+  {
+   "t": "2026-05-01",
+   "v": 756319,
+   "v_anthropic": 346053,
+   "v_openai": 251974,
+   "v_deepseek": 73449,
+   "v_google_deepmind": 49555,
+   "v_mistral_ai": 35288
+  },
+  {
+   "t": "2026-06-01",
+   "v": 724855,
+   "v_anthropic": 352016,
+   "v_openai": 218782,
+   "v_deepseek": 65096,
+   "v_google_deepmind": 43588,
+   "v_mistral_ai": 45373
+  },
+  {
+   "t": "2026-07-01",
+   "v": 497219,
+   "v_anthropic": 193817,
+   "v_openai": 183025,
+   "v_deepseek": 57449,
+   "v_google_deepmind": 33169,
+   "v_mistral_ai": 29759
+  },
+  {
+   "t": "2026-08-01",
+   "v": 484523,
+   "v_anthropic": 193970,
+   "v_openai": 168981,
+   "v_deepseek": 57225,
+   "v_google_deepmind": 39557,
+   "v_mistral_ai": 24790
+  },
+  {
+   "t": "2026-09-01",
+   "v": 781211,
+   "v_anthropic": 315997,
+   "v_openai": 301693,
+   "v_deepseek": 83232,
+   "v_google_deepmind": 45539,
+   "v_mistral_ai": 34750
+  },
+  {
+   "t": "2026-10-01",
+   "v": 675156,
+   "v_anthropic": 254381,
+   "v_openai": 245500,
+   "v_deepseek": 99157,
+   "v_google_deepmind": 38644,
+   "v_mistral_ai": 37474
+  },
+  {
+   "t": "2026-11-01",
+   "v": 944885,
+   "v_anthropic": 545502,
+   "v_openai": 250925,
+   "v_deepseek": 79809,
+   "v_google_deepmind": 37466,
+   "v_mistral_ai": 31183
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-11-30",
+ "source": {
+  "name": "Wikimedia Foundation, Wikipedia pageviews",
+  "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/",
+  "license": "CC0 1.0 (Wikimedia Analytics API access policy)",
+  "attribution": "Wikimedia Foundation",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "AQS publishes a month in the first days of the next month",
+ "pipeline": "pipelines/wiki_ai_labs_views.py",
+ "updated": "2026-12-18"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "exp_so_dev_ai_use",
+ "title": "US developers using AI tools",
+ "subtitle": "% of US Stack Overflow survey respondents who say they currently use AI tools (of those answering)",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "US respondents to the Stack Overflow Developer Survey (self-selected)",
+ "measure_kind": "survey_share",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 0,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2023-05-08",
+   "v": 39.5,
+   "segment": "2023-2025 wording"
+  },
+  {
+   "t": "2024-05-19",
+   "v": 54.2,
+   "segment": "2023-2025 wording"
+  },
+  {
+   "t": "2025-05-29",
+   "v": 72.3,
+   "segment": "2023-2025 wording"
+  },
+  {
+   "t": "2026-06-23",
+   "v": 78.1,
+   "segment": "2026 wording"
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2026-06-23"
+  }
+ ],
+ "source": {
+  "name": "Stack Overflow Annual Developer Survey (public response data)",
+  "url": "https://survey.stackoverflow.co/",
+  "license": "ODbL 1.0 (database) / DbCL 1.0 (contents); aggregates only are published here",
+  "attribution": "Stack Overflow Developer Survey, 2023-2026",
+  "retrieved": "2026-12-18"
+ },
+ "pipeline": "pipelines/so_survey_ai.py",
+ "updated": "2026-12-18"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "ctx_sgo_fatal_crashes",
+ "title": "Driver-assist crashes, fatality alleged",
+ "subtitle": "Distinct crashes reported to NHTSA under Standing General Order 2021-01 per incident year in which a fatality is alleged, vehicles with Level 2 driver assistance (ADAS) or an automated driving system (ADS)",
+ "stage": "context",
+ "tier": "A",
+ "chain": false,
+ "names_ai": false,
+ "population": "crashes reported to NHTSA under Standing General Order 2021-01 (Level 2 ADAS and ADS)",
+ "measure_kind": "count",
+ "denominator": "all distinct ADAS and ADS crashes reported for that incident year",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0
+ },
+ "lines": [
+  {
+   "key": "v_ads",
+   "label": "ADS vehicles only",
+   "kind": "component"
+  }
+ ],
+ "points": [
+  {
+   "t": "2022-01-01",
+   "v": 14,
+   "n": 716,
+   "v_ads": 0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 16,
+   "n": 917,
+   "v_ads": 1
+  },
+  {
+   "t": "2024-01-01",
+   "v": 13,
+   "n": 1400,
+   "v_ads": 0
+  },
+  {
+   "t": "2025-01-01",
+   "v": 20,
+   "n": 2246,
+   "v_ads": 2
+  },
+  {
+   "t": "2026-01-01",
+   "v": 21,
+   "partial": true,
+   "n": 3623,
+   "v_ads": 1
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2025-01-01"
+  }
+ ],
+ "ai_named_share": {
+  "v": null,
+  "n": null,
+  "basis": "crash reports carry no field naming AI; narratives are redacted for many reports"
+ },
+ "source": {
+  "name": "National Highway Traffic Safety Administration, Standing General Order crash reports",
+  "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
+  "license": "U.S. government work (public domain)",
+  "attribution": "National Highway Traffic Safety Administration",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "NHTSA updates the files monthly; the current year is partial",
+ "pipeline": "pipelines/nhtsa_sgo_fatal.py",
+ "updated": "2026-12-18"
+}

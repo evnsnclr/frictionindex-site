@@ -1,0 +1,194 @@
+{
+ "id": "exp_sec_10k_naming_ai",
+ "title": "10-K annual reports naming AI",
+ "subtitle": "Form 10-K filings (amendments excluded) whose text, including exhibits, contains 'artificial intelligence', per quarter of filing date",
+ "stage": "exposure",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "Form 10-K annual reports filed on SEC EDGAR",
+ "measure_kind": "count",
+ "denominator": "all Form 10-K filings on EDGAR filed in the quarter",
+ "default_view": "share",
+ "cadence": "quarterly",
+ "chart": "line",
+ "format": {
+  "kind": "number",
+  "decimals": 0
+ },
+ "points": [
+  {
+   "t": "2019-01-01",
+   "v": 255,
+   "n": 4621
+  },
+  {
+   "t": "2019-04-01",
+   "v": 72,
+   "n": 1108
+  },
+  {
+   "t": "2019-07-01",
+   "v": 34,
+   "n": 488
+  },
+  {
+   "t": "2019-10-01",
+   "v": 43,
+   "n": 443
+  },
+  {
+   "t": "2020-01-01",
+   "v": 353,
+   "n": 4835
+  },
+  {
+   "t": "2020-04-01",
+   "v": 69,
+   "n": 788
+  },
+  {
+   "t": "2020-07-01",
+   "v": 44,
+   "n": 455
+  },
+  {
+   "t": "2020-10-01",
+   "v": 49,
+   "n": 430
+  },
+  {
+   "t": "2021-01-01",
+   "v": 541,
+   "n": 5278
+  },
+  {
+   "t": "2021-04-01",
+   "v": 79,
+   "n": 744
+  },
+  {
+   "t": "2021-07-01",
+   "v": 55,
+   "n": 471
+  },
+  {
+   "t": "2021-10-01",
+   "v": 63,
+   "n": 440
+  },
+  {
+   "t": "2022-01-01",
+   "v": 809,
+   "n": 5775
+  },
+  {
+   "t": "2022-04-01",
+   "v": 146,
+   "n": 928
+  },
+  {
+   "t": "2022-07-01",
+   "v": 56,
+   "n": 397
+  },
+  {
+   "t": "2022-10-01",
+   "v": 63,
+   "n": 438
+  },
+  {
+   "t": "2023-01-01",
+   "v": 836,
+   "n": 5496
+  },
+  {
+   "t": "2023-04-01",
+   "v": 173,
+   "n": 855
+  },
+  {
+   "t": "2023-07-01",
+   "v": 97,
+   "n": 366
+  },
+  {
+   "t": "2023-10-01",
+   "v": 105,
+   "n": 401
+  },
+  {
+   "t": "2024-01-01",
+   "v": 1700,
+   "n": 4745
+  },
+  {
+   "t": "2024-04-01",
+   "v": 321,
+   "n": 1097
+  },
+  {
+   "t": "2024-07-01",
+   "v": 162,
+   "n": 410
+  },
+  {
+   "t": "2024-10-01",
+   "v": 146,
+   "n": 379
+  },
+  {
+   "t": "2025-01-01",
+   "v": 2535,
+   "n": 5007
+  },
+  {
+   "t": "2025-04-01",
+   "v": 267,
+   "n": 674
+  },
+  {
+   "t": "2025-07-01",
+   "v": 177,
+   "n": 392
+  },
+  {
+   "t": "2025-10-01",
+   "v": 191,
+   "n": 358
+  },
+  {
+   "t": "2026-01-01",
+   "v": 3203,
+   "n": 5132
+  },
+  {
+   "t": "2026-04-01",
+   "v": 301,
+   "n": 620
+  },
+  {
+   "t": "2026-07-01",
+   "v": 199,
+   "n": 349
+  },
+  {
+   "t": "2026-10-01",
+   "v": 204,
+   "partial": true,
+   "n": 290
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-12-17",
+ "source": {
+  "name": "US Securities and Exchange Commission, EDGAR",
+  "url": "https://www.sec.gov/edgar/search/",
+  "license": "Public domain (US government work; EDGAR filings are public records); SEC fair-access policy: declared User-Agent, at most 10 requests/second",
+  "attribution": "US Securities and Exchange Commission, EDGAR",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "EDGAR full-text search updates within a day of filing; the form index nightly",
+ "pipeline": "pipelines/sec_ai_filings.py",
+ "updated": "2026-12-18"
+}

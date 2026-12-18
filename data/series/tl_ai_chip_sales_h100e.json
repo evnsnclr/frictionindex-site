@@ -1,0 +1,95 @@
+{
+ "id": "tl_ai_chip_sales_h100e",
+ "title": "AI chip sales, in H100-equivalents",
+ "subtitle": "Epoch AI median estimate of AI accelerator compute sold per quarter, summed over chip types and expressed in Nvidia H100-equivalents, worldwide",
+ "stage": "timeline",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "AI accelerators sold worldwide, chip designers in Epoch AI's AI chip sales data",
+ "measure_kind": "amount",
+ "denominator": "chip designers with estimates that quarter",
+ "geo": "multi",
+ "cadence": "quarterly",
+ "chart": "bars",
+ "format": {
+  "kind": "compact",
+  "decimals": 1,
+  "suffix": " H100e"
+ },
+ "points": [
+  {
+   "t": "2024-01-01",
+   "v": 850999,
+   "n": 6
+  },
+  {
+   "t": "2024-04-01",
+   "v": 1042662,
+   "n": 6
+  },
+  {
+   "t": "2024-07-01",
+   "v": 1295750,
+   "n": 6
+  },
+  {
+   "t": "2024-10-01",
+   "v": 1908392,
+   "n": 6
+  },
+  {
+   "t": "2025-01-01",
+   "v": 2562455,
+   "n": 6
+  },
+  {
+   "t": "2025-04-01",
+   "v": 2926574,
+   "n": 6
+  },
+  {
+   "t": "2025-07-01",
+   "v": 3703964,
+   "n": 6
+  },
+  {
+   "t": "2025-10-01",
+   "v": 4412369,
+   "n": 6
+  },
+  {
+   "t": "2026-01-01",
+   "v": 4981439,
+   "n": 6
+  },
+  {
+   "t": "2026-04-01",
+   "v": 6328708,
+   "n": 6
+  },
+  {
+   "t": "2026-07-01",
+   "v": 6025366,
+   "partial": true,
+   "n": 2
+  },
+  {
+   "t": "2026-10-01",
+   "v": 1566073,
+   "partial": true,
+   "n": 1
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "Epoch AI, AI chip sales",
+  "url": "https://epoch.ai/data/ai-chip-sales",
+  "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+  "attribution": "Epoch AI, 'AI chip sales'",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "Epoch revises estimates as company filings arrive; recent quarters are flagged incomplete",
+ "pipeline": "pipelines/epoch_chip_sales.py",
+ "updated": "2026-12-18"
+}
