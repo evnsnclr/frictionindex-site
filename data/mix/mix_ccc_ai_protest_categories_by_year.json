@@ -1,0 +1,157 @@
+{
+ "id": "mix_ccc_ai_protest_categories_by_year",
+ "title": "Protests naming AI, data centers, robotaxis or AI surveillance, by target, per year",
+ "subtitle": "Count of in-person US protest events whose CCC claims mention AI, data centers, AI labs, robotaxis or AI surveillance, per calendar year by target category (one category per event), Jan 2021 to 31 May 2026",
+ "stage": "context",
+ "tier": "A",
+ "chain": false,
+ "names_ai": false,
+ "population": "in-person US protest events recorded by the Crowd Counting Consortium",
+ "measure_kind": "count",
+ "period": {
+  "from": "2021-01-01",
+  "to": "2026-05-31"
+ },
+ "categories": [
+  {
+   "key": "data_center",
+   "label": "Data centers",
+   "value": 87
+  },
+  {
+   "key": "creative_ip",
+   "label": "Creative work / likeness",
+   "value": 42
+  },
+  {
+   "key": "surveillance",
+   "label": "Surveillance tech (ALPR / facial recognition)",
+   "value": 19
+  },
+  {
+   "key": "robotaxi",
+   "label": "Robotaxis / autonomous vehicles",
+   "value": 19
+  },
+  {
+   "key": "jobs_labor",
+   "label": "Jobs / workplace AI",
+   "value": 9
+  },
+  {
+   "key": "ai_lab_safety",
+   "label": "AI labs / AI safety",
+   "value": 7
+  },
+  {
+   "key": "other_ai",
+   "label": "Other AI",
+   "value": 10
+  }
+ ],
+ "table": [
+  {
+   "t": "2021-01-01",
+   "partial": false,
+   "n": 8,
+   "values": {
+    "data_center": 1,
+    "creative_ip": 0,
+    "surveillance": 7,
+    "robotaxi": 0,
+    "jobs_labor": 0,
+    "ai_lab_safety": 0,
+    "other_ai": 0
+   }
+  },
+  {
+   "t": "2022-01-01",
+   "partial": false,
+   "n": 5,
+   "values": {
+    "data_center": 3,
+    "creative_ip": 0,
+    "surveillance": 2,
+    "robotaxi": 0,
+    "jobs_labor": 0,
+    "ai_lab_safety": 0,
+    "other_ai": 0
+   }
+  },
+  {
+   "t": "2023-01-01",
+   "partial": false,
+   "n": 65,
+   "values": {
+    "data_center": 6,
+    "creative_ip": 41,
+    "surveillance": 1,
+    "robotaxi": 12,
+    "jobs_labor": 2,
+    "ai_lab_safety": 2,
+    "other_ai": 1
+   }
+  },
+  {
+   "t": "2024-01-01",
+   "partial": false,
+   "n": 10,
+   "values": {
+    "data_center": 4,
+    "creative_ip": 1,
+    "surveillance": 1,
+    "robotaxi": 2,
+    "jobs_labor": 1,
+    "ai_lab_safety": 0,
+    "other_ai": 1
+   }
+  },
+  {
+   "t": "2025-01-01",
+   "partial": false,
+   "n": 42,
+   "values": {
+    "data_center": 26,
+    "creative_ip": 0,
+    "surveillance": 2,
+    "robotaxi": 3,
+    "jobs_labor": 4,
+    "ai_lab_safety": 3,
+    "other_ai": 4
+   }
+  },
+  {
+   "t": "2026-01-01",
+   "partial": true,
+   "n": 63,
+   "values": {
+    "data_center": 47,
+    "creative_ip": 0,
+    "surveillance": 6,
+    "robotaxi": 2,
+    "jobs_labor": 2,
+    "ai_lab_safety": 2,
+    "other_ai": 4
+   }
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2025-01-01"
+  }
+ ],
+ "ai_named_share": {
+  "v": 42.0,
+  "n": 193,
+  "basis": "events whose CCC claims text names AI; the rest name only data centers, robotaxis or surveillance cameras"
+ },
+ "source": {
+  "name": "Crowd Counting Consortium (Harvard Ash Center / University of Connecticut)",
+  "url": "https://doi.org/10.7910/DVN/RI9JFU",
+  "license": "CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU)",
+  "attribution": "Crowd Counting Consortium, U.S. protest event data, Harvard Dataverse",
+  "retrieved": "2026-12-18"
+ },
+ "pipeline": "pipelines/geo_ccc_protests.py",
+ "updated": "2026-12-18"
+}

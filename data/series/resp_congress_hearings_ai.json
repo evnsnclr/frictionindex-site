@@ -1,0 +1,438 @@
+{
+ "id": "resp_congress_hearings_ai",
+ "title": "Congressional hearings mentioning AI",
+ "subtitle": "% of published US congressional hearing transcripts, by hearing quarter, whose text contains \"artificial intelligence\"; second line: those whose title names AI",
+ "stage": "response",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "published US congressional hearing transcripts",
+ "measure_kind": "share",
+ "denominator": "all published hearing transcripts with that hearing quarter",
+ "cadence": "quarterly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_alt",
+   "label": "Reworded only: names 'super intelligence' or 'superintelligence' but not 'artificial intelligence'",
+   "kind": "alt"
+  },
+  {
+   "key": "v_title",
+   "label": "title names AI",
+   "kind": "component"
+  }
+ ],
+ "line_label": "text names AI",
+ "points": [
+  {
+   "t": "2015-01-01",
+   "v": 1.32,
+   "n": 455,
+   "count": 6,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2015-04-01",
+   "v": 0.21,
+   "n": 481,
+   "count": 1,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2015-07-01",
+   "v": 1.75,
+   "n": 286,
+   "count": 5,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2015-10-01",
+   "v": 2.05,
+   "n": 341,
+   "count": 7,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2016-01-01",
+   "v": 2.77,
+   "n": 433,
+   "count": 12,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2016-04-01",
+   "v": 1.94,
+   "n": 412,
+   "count": 8,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2016-07-01",
+   "v": 2.73,
+   "n": 256,
+   "count": 7,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2016-10-01",
+   "v": 6.78,
+   "n": 59,
+   "count": 4,
+   "v_alt": 0.0,
+   "v_title": 1.69
+  },
+  {
+   "t": "2017-01-01",
+   "v": 7.96,
+   "n": 339,
+   "count": 27,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2017-04-01",
+   "v": 9.83,
+   "n": 407,
+   "count": 40,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2017-07-01",
+   "v": 10.11,
+   "n": 277,
+   "count": 28,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2017-10-01",
+   "v": 10.09,
+   "n": 337,
+   "count": 34,
+   "v_alt": 0.0,
+   "v_title": 0.3
+  },
+  {
+   "t": "2018-01-01",
+   "v": 20.42,
+   "n": 333,
+   "count": 68,
+   "v_alt": 0.0,
+   "v_title": 0.6
+  },
+  {
+   "t": "2018-04-01",
+   "v": 19.07,
+   "n": 409,
+   "count": 78,
+   "v_alt": 0.0,
+   "v_title": 0.49
+  },
+  {
+   "t": "2018-07-01",
+   "v": 19.23,
+   "n": 260,
+   "count": 50,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2018-10-01",
+   "v": 21.43,
+   "n": 84,
+   "count": 18,
+   "v_alt": 0.0,
+   "v_title": 1.19
+  },
+  {
+   "t": "2019-01-01",
+   "v": 20.94,
+   "n": 320,
+   "count": 67,
+   "v_alt": 0.0,
+   "v_title": 0.31
+  },
+  {
+   "t": "2019-04-01",
+   "v": 22.24,
+   "n": 499,
+   "count": 111,
+   "v_alt": 0.0,
+   "v_title": 0.6
+  },
+  {
+   "t": "2019-07-01",
+   "v": 17.65,
+   "n": 289,
+   "count": 51,
+   "v_alt": 0.0,
+   "v_title": 0.35
+  },
+  {
+   "t": "2019-10-01",
+   "v": 21.52,
+   "n": 302,
+   "count": 65,
+   "v_alt": 0.0,
+   "v_title": 0.66
+  },
+  {
+   "t": "2020-01-01",
+   "v": 27.69,
+   "n": 307,
+   "count": 85,
+   "v_alt": 0.0,
+   "v_title": 0.65
+  },
+  {
+   "t": "2020-04-01",
+   "v": 16.98,
+   "n": 106,
+   "count": 18,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2020-07-01",
+   "v": 14.76,
+   "n": 210,
+   "count": 31,
+   "v_alt": 0.0,
+   "v_title": 1.43
+  },
+  {
+   "t": "2020-10-01",
+   "v": 12.68,
+   "n": 71,
+   "count": 9,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2021-01-01",
+   "v": 22.22,
+   "n": 261,
+   "count": 58,
+   "v_alt": 0.0,
+   "v_title": 0.38
+  },
+  {
+   "t": "2021-04-01",
+   "v": 26.82,
+   "n": 507,
+   "count": 136,
+   "v_alt": 0.0,
+   "v_title": 0.2
+  },
+  {
+   "t": "2021-07-01",
+   "v": 21.98,
+   "n": 232,
+   "count": 51,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2021-10-01",
+   "v": 20.0,
+   "n": 250,
+   "count": 50,
+   "v_alt": 0.0,
+   "v_title": 0.4
+  },
+  {
+   "t": "2022-01-01",
+   "v": 27.3,
+   "n": 304,
+   "count": 83,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2022-04-01",
+   "v": 27.56,
+   "n": 381,
+   "count": 105,
+   "v_alt": 0.0,
+   "v_title": 0.79
+  },
+  {
+   "t": "2022-07-01",
+   "v": 20.85,
+   "n": 211,
+   "count": 44,
+   "v_alt": 0.0,
+   "v_title": 0.47
+  },
+  {
+   "t": "2022-10-01",
+   "v": 20.25,
+   "n": 79,
+   "count": 16,
+   "v_alt": 0.0,
+   "v_title": 0.0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 28.61,
+   "n": 332,
+   "count": 95,
+   "v_alt": 0.0,
+   "v_title": 0.9
+  },
+  {
+   "t": "2023-04-01",
+   "v": 23.61,
+   "n": 449,
+   "count": 106,
+   "v_alt": 0.0,
+   "v_title": 1.56
+  },
+  {
+   "t": "2023-07-01",
+   "v": 26.32,
+   "n": 285,
+   "count": 75,
+   "v_alt": 0.0,
+   "v_title": 3.86
+  },
+  {
+   "t": "2023-10-01",
+   "v": 28.57,
+   "n": 266,
+   "count": 76,
+   "v_alt": 0.0,
+   "v_title": 3.76
+  },
+  {
+   "t": "2024-01-01",
+   "v": 31.42,
+   "n": 296,
+   "count": 93,
+   "v_alt": 0.0,
+   "v_title": 4.73
+  },
+  {
+   "t": "2024-04-01",
+   "v": 33.61,
+   "n": 360,
+   "count": 121,
+   "v_alt": 0.0,
+   "v_title": 1.11
+  },
+  {
+   "t": "2024-07-01",
+   "v": 28.78,
+   "n": 205,
+   "count": 59,
+   "v_alt": 0.0,
+   "v_title": 1.95
+  },
+  {
+   "t": "2024-10-01",
+   "v": 30.14,
+   "partial": true,
+   "n": 73,
+   "count": 22,
+   "v_alt": 0.0,
+   "v_title": 1.37
+  },
+  {
+   "t": "2025-01-01",
+   "v": 39.53,
+   "partial": true,
+   "n": 253,
+   "count": 100,
+   "v_alt": 0.0,
+   "v_title": 0.79
+  },
+  {
+   "t": "2025-04-01",
+   "v": 47.47,
+   "partial": true,
+   "n": 316,
+   "count": 150,
+   "v_alt": 0.0,
+   "v_title": 4.75
+  },
+  {
+   "t": "2025-07-01",
+   "v": 42.86,
+   "partial": true,
+   "n": 147,
+   "count": 63,
+   "v_alt": 0.0,
+   "v_title": 5.44
+  },
+  {
+   "t": "2025-10-01",
+   "v": 40.74,
+   "partial": true,
+   "n": 135,
+   "count": 55,
+   "v_alt": 0.0,
+   "v_title": 3.7
+  },
+  {
+   "t": "2026-01-01",
+   "v": 43.29,
+   "partial": true,
+   "n": 164,
+   "count": 71,
+   "v_alt": 0.0,
+   "v_title": 3.66
+  },
+  {
+   "t": "2026-04-01",
+   "v": 41.74,
+   "partial": true,
+   "n": 115,
+   "count": 48,
+   "v_alt": 0.0,
+   "v_title": 0.87
+  },
+  {
+   "t": "2026-07-01",
+   "v": 33.33,
+   "partial": true,
+   "n": 42,
+   "count": 14,
+   "v_alt": 0.0,
+   "v_title": 7.14
+  },
+  {
+   "t": "2026-10-01",
+   "v": 0.0,
+   "partial": true,
+   "n": 3,
+   "count": 0,
+   "v_alt": 33.33,
+   "v_title": 0.0
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "US Government Publishing Office, GovInfo Congressional Hearings",
+  "url": "https://api.govinfo.gov/docs/",
+  "license": "Works of the US federal government (17 U.S.C. 105)",
+  "attribution": "US Government Publishing Office, govinfo.gov",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "GovInfo adds hearing transcripts daily, months to years after the hearing (median about 7 months); a hearing quarter is partial until 24 months after it ends",
+ "pipeline": "pipelines/govinfo_congress_ai.py",
+ "updated": "2026-12-18"
+}

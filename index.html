@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Friction Index</title>
+<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="Friction Index: what changed" href="feed.xml">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to charts</a>
+<header class="masthead" id="top">
+  <h1 class="wordmark"><a href="./">Friction Index</a></h1>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./" aria-current="page">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+  </nav>
+</header>
+<hr class="rule">
+<p id="site-desc" class="site-desc"></p>
+<p id="print-ctx" class="print-only"></p>
+<main id="main">
+  <noscript><p class="notice">Charts need JavaScript. Data: <a href="data.html">data.html</a>.</p></noscript>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+  <ol id="chain" class="stage-rows" aria-label="Stages"></ol>
+  <div id="stage-view" hidden>
+    <p class="back-line"><a href="./">← all stages</a></p>
+    <h2 class="page-title" id="stage-h"></h2>
+    <p class="links-line" id="stage-links" hidden></p>
+    <div class="list-host" id="stage-list" hidden></div>
+    <div id="sections" class="sections"></div>
+  </div>
+</main>
+
+<hr class="rule">
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+<script src="assets/chart.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/lists.js"></script>
+<script src="assets/home.js"></script>
+</body>
+</html>

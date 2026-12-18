@@ -1,0 +1,108 @@
+{
+ "id": "ctx_sec_top10_capex",
+ "title": "Top 10 SEC filers' capex",
+ "subtitle": "Sum of annual payments to acquire property, plant and equipment (US$ billion) reported in SEC filings by the ten filers with the largest such payments in 2025; fiscal years matched to calendar years by the SEC",
+ "stage": "context",
+ "tier": "A",
+ "chain": false,
+ "names_ai": false,
+ "population": "SEC filers reporting payments to acquire property, plant and equipment",
+ "measure_kind": "amount",
+ "denominator": "number of the ten top filers of the latest complete year with a value that year",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "currency",
+  "decimals": 1,
+  "suffix": " bn"
+ },
+ "points": [
+  {
+   "t": "2012-01-01",
+   "v": 115.3,
+   "n": 9
+  },
+  {
+   "t": "2013-01-01",
+   "v": 133.8,
+   "n": 10
+  },
+  {
+   "t": "2014-01-01",
+   "v": 141.5,
+   "n": 10
+  },
+  {
+   "t": "2015-01-01",
+   "v": 127.0,
+   "n": 10
+  },
+  {
+   "t": "2016-01-01",
+   "v": 111.2,
+   "n": 10
+  },
+  {
+   "t": "2017-01-01",
+   "v": 112.9,
+   "n": 10
+  },
+  {
+   "t": "2018-01-01",
+   "v": 145.3,
+   "n": 10
+  },
+  {
+   "t": "2019-01-01",
+   "v": 155.8,
+   "n": 10
+  },
+  {
+   "t": "2020-01-01",
+   "v": 159.3,
+   "n": 10
+  },
+  {
+   "t": "2021-01-01",
+   "v": 191.6,
+   "n": 10
+  },
+  {
+   "t": "2022-01-01",
+   "v": 241.2,
+   "n": 10
+  },
+  {
+   "t": "2023-01-01",
+   "v": 242.6,
+   "n": 10
+  },
+  {
+   "t": "2024-01-01",
+   "v": 342.3,
+   "n": 10
+  },
+  {
+   "t": "2025-01-01",
+   "v": 527.3,
+   "n": 10
+  }
+ ],
+ "breaks": [],
+ "data_through": "2025-12-31",
+ "ai_named_share": {
+  "v": null,
+  "n": null,
+  "basis": "reported capital-expenditure figures carry no description of what was bought"
+ },
+ "source": {
+  "name": "US Securities and Exchange Commission, EDGAR financial data",
+  "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+  "license": "Public domain (US government work; EDGAR filings are public records); SEC fair-access policy: declared User-Agent, at most 10 requests/second",
+  "attribution": "US Securities and Exchange Commission, EDGAR",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "frames update as filings arrive; a year is complete about nine months after it ends",
+ "pipeline": "pipelines/sec_xbrl_capex.py",
+ "updated": "2026-12-18"
+}
