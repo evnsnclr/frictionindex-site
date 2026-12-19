@@ -1,0 +1,75 @@
+{
+ "id": "sen_epoch_ipsos_ai_concerned",
+ "title": "AI: more concerned than excited",
+ "subtitle": "% of US adults choosing \"More concerned than excited\" in answer to \"Overall, would you say the increased use of artificial intelligence (AI) in daily life makes you feel...?\"; Ipsos KnowledgePanel (probability-based panel), weighted to US Census benchmarks; every other response is a second line",
+ "stage": "sentiment",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "US adults (Ipsos KnowledgePanel, probability-based panel, weighted)",
+ "measure_kind": "survey_share",
+ "denominator": "US adults asked the question (unweighted respondents)",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_excited",
+   "label": "More excited than concerned",
+   "kind": "component"
+  },
+  {
+   "key": "v_equal",
+   "label": "Equally concerned and excited",
+   "kind": "component"
+  },
+  {
+   "key": "v_not_sure",
+   "label": "Not sure",
+   "kind": "component"
+  },
+  {
+   "key": "v_no_answer",
+   "label": "No answer (skipped the question)",
+   "kind": "component"
+  }
+ ],
+ "points": [
+  {
+   "t": "2026-10-09",
+   "v": 46.03,
+   "n": 2015,
+   "se": 1.13,
+   "v_excited": 10.57,
+   "v_equal": 23.67,
+   "v_not_sure": 19.03,
+   "v_no_answer": 0.71
+  },
+  {
+   "t": "2026-11-13",
+   "v": 46.1,
+   "n": 2013,
+   "se": 1.14,
+   "v_excited": 11.86,
+   "v_equal": 25.38,
+   "v_not_sure": 16.13,
+   "v_no_answer": 0.53
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-11-15",
+ "source": {
+  "name": "Epoch AI with Ipsos (KnowledgePanel), Polling on AI usage",
+  "url": "https://epoch.ai/data/polling",
+  "license": "CC BY 4.0",
+  "attribution": "Epoch AI, in collaboration with Ipsos",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "monthly; new waves are discovered from the dataset selector",
+ "pipeline": "pipelines/b1_epoch_ipsos_polling.py",
+ "updated": "2026-12-18"
+}

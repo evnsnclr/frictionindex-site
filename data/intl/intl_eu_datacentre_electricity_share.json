@@ -1,0 +1,536 @@
+{
+ "id": "intl_eu_datacentre_electricity_share",
+ "title": "Data center electricity share, Europe",
+ "subtitle": "Data center electricity consumption as % of final electricity consumption, per country and year",
+ "stage": "context",
+ "tier": "A",
+ "chain": false,
+ "names_ai": false,
+ "population": "final electricity consumption reported to Eurostat by national energy-statistics authorities",
+ "measure_kind": "share",
+ "cadence": "annual",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "countries": [
+  {
+   "iso2": "AL",
+   "name": "Albania",
+   "points": [
+    {
+     "t": "2023-01-01",
+     "v": 0.17,
+     "n": 6847.3,
+     "count": 11.9
+    },
+    {
+     "t": "2024-01-01",
+     "v": 0.17,
+     "n": 6975.4,
+     "count": 12.0
+    }
+   ]
+  },
+  {
+   "iso2": "AT",
+   "name": "Austria",
+   "points": [
+    {
+     "t": "2020-01-01",
+     "v": 0.25,
+     "n": 64683.8,
+     "count": 161.1
+    },
+    {
+     "t": "2021-01-01",
+     "v": 0.24,
+     "n": 67569.8,
+     "count": 162.4
+    },
+    {
+     "t": "2022-01-01",
+     "v": 0.3,
+     "n": 66215.5,
+     "count": 198.4
+    },
+    {
+     "t": "2023-01-01",
+     "v": 0.31,
+     "n": 64476.9,
+     "count": 200.0
+    },
+    {
+     "t": "2024-01-01",
+     "v": 0.32,
+     "n": 65385.1,
+     "count": 207.0
+    }
+   ]
+  },
+  {
+   "iso2": "BE",
+   "name": "Belgium",
+   "points": [
+    {
+     "t": "2022-01-01",
+     "v": 1.31,
+     "n": 77686.8,
+     "count": 1016.9
+    },
+    {
+     "t": "2023-01-01",
+     "v": 1.39,
+     "n": 75550.8,
+     "count": 1048.1
+    },
+    {
+     "t": "2024-01-01",
+     "v": 1.99,
+     "n": 78550.6,
+     "count": 1561.5
+    }
+   ]
+  },
+  {
+   "iso2": "CY",
+   "name": "Cyprus",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.06,
+     "n": 5289.1,
+     "count": 3.4
+    }
+   ]
+  },
+  {
+   "iso2": "CZ",
+   "name": "Czechia",
+   "points": [
+    {
+     "t": "2023-01-01",
+     "v": 0.04,
+     "quality": "estimated",
+     "n": 56850.2,
+     "count": 19.9
+    },
+    {
+     "t": "2024-01-01",
+     "v": 0.59,
+     "n": 56039.2,
+     "count": 329.6
+    }
+   ]
+  },
+  {
+   "iso2": "DE",
+   "name": "Germany",
+   "points": [
+    {
+     "t": "2022-01-01",
+     "v": 3.67,
+     "n": 487539.0,
+     "count": 17900.0
+    },
+    {
+     "t": "2023-01-01",
+     "v": 3.8,
+     "n": 473497.0,
+     "count": 18000.0
+    },
+    {
+     "t": "2024-01-01",
+     "v": 4.21,
+     "n": 475388.0,
+     "count": 20000.0
+    }
+   ]
+  },
+  {
+   "iso2": "ES",
+   "name": "Spain",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.3,
+     "n": 236573.4,
+     "count": 716.3
+    }
+   ]
+  },
+  {
+   "iso2": "FI",
+   "name": "Finland",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 3.06,
+     "n": 76684.0,
+     "count": 2347.0
+    }
+   ]
+  },
+  {
+   "iso2": "FR",
+   "name": "France",
+   "points": [
+    {
+     "t": "2022-01-01",
+     "v": 0.93,
+     "n": 423358.4,
+     "count": 3920.3
+    },
+    {
+     "t": "2023-01-01",
+     "v": 1.0,
+     "n": 407334.2,
+     "count": 4061.7
+    },
+    {
+     "t": "2024-01-01",
+     "v": 1.06,
+     "n": 408701.0,
+     "count": 4348.3
+    }
+   ]
+  },
+  {
+   "iso2": "GR",
+   "name": "Greece",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.08,
+     "n": 50994.1,
+     "count": 39.8
+    }
+   ]
+  },
+  {
+   "iso2": "HU",
+   "name": "Hungary",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.22,
+     "n": 42205.0,
+     "count": 93.1
+    }
+   ]
+  },
+  {
+   "iso2": "IE",
+   "name": "Ireland",
+   "points": [
+    {
+     "t": "2020-01-01",
+     "v": 10.53,
+     "n": 28759.1,
+     "count": 3027.0
+    },
+    {
+     "t": "2021-01-01",
+     "v": 13.36,
+     "n": 30025.8,
+     "count": 4010.0
+    },
+    {
+     "t": "2022-01-01",
+     "v": 17.34,
+     "n": 30405.4,
+     "count": 5271.0
+    },
+    {
+     "t": "2023-01-01",
+     "v": 20.02,
+     "n": 31642.6,
+     "count": 6336.0
+    },
+    {
+     "t": "2024-01-01",
+     "v": 21.17,
+     "n": 32915.0,
+     "count": 6969.0
+    }
+   ]
+  },
+  {
+   "iso2": "LT",
+   "name": "Lithuania",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.15,
+     "n": 11607.6,
+     "count": 17.3
+    }
+   ]
+  },
+  {
+   "iso2": "LV",
+   "name": "Latvia",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.12,
+     "n": 6753.6,
+     "count": 7.8
+    }
+   ]
+  },
+  {
+   "iso2": "MD",
+   "name": "Moldova",
+   "points": [
+    {
+     "t": "2022-01-01",
+     "v": 0.17,
+     "n": 4081.0,
+     "count": 6.8
+    },
+    {
+     "t": "2023-01-01",
+     "v": 0.23,
+     "n": 3984.4,
+     "count": 9.2
+    },
+    {
+     "t": "2024-01-01",
+     "v": 0.16,
+     "n": 4283.5,
+     "count": 6.8
+    }
+   ]
+  },
+  {
+   "iso2": "ME",
+   "name": "Montenegro",
+   "points": [
+    {
+     "t": "2020-01-01",
+     "v": 0.05,
+     "n": 2828.1,
+     "count": 1.3
+    },
+    {
+     "t": "2021-01-01",
+     "v": 0.04,
+     "n": 2977.7,
+     "count": 1.3
+    },
+    {
+     "t": "2022-01-01",
+     "v": 0.07,
+     "n": 2604.3,
+     "count": 1.8
+    },
+    {
+     "t": "2023-01-01",
+     "v": 0.08,
+     "n": 2718.9,
+     "count": 2.0
+    },
+    {
+     "t": "2024-01-01",
+     "v": 0.07,
+     "n": 2804.9,
+     "count": 2.0
+    }
+   ]
+  },
+  {
+   "iso2": "NL",
+   "name": "The Netherlands",
+   "points": [
+    {
+     "t": "2022-01-01",
+     "v": 3.97,
+     "n": 108503.2,
+     "count": 4305.7
+    },
+    {
+     "t": "2023-01-01",
+     "v": 4.23,
+     "n": 106225.5,
+     "count": 4489.0
+    },
+    {
+     "t": "2024-01-01",
+     "v": 4.7,
+     "n": 108384.0,
+     "count": 5092.6
+    }
+   ]
+  },
+  {
+   "iso2": "NO",
+   "name": "Norway",
+   "points": [
+    {
+     "t": "2022-01-01",
+     "v": 0.94,
+     "n": 124470.2,
+     "count": 1172.0
+    },
+    {
+     "t": "2023-01-01",
+     "v": 1.13,
+     "n": 126205.5,
+     "count": 1431.8
+    },
+    {
+     "t": "2024-01-01",
+     "v": 1.57,
+     "n": 128970.8,
+     "count": 2026.9
+    }
+   ]
+  },
+  {
+   "iso2": "PL",
+   "name": "Poland",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.3,
+     "n": 153840.8,
+     "count": 459.3
+    }
+   ]
+  },
+  {
+   "iso2": "PT",
+   "name": "Portugal",
+   "points": [
+    {
+     "t": "2022-01-01",
+     "v": 0.05,
+     "quality": "estimated",
+     "n": 49470.2,
+     "count": 25.9
+    },
+    {
+     "t": "2023-01-01",
+     "v": 0.14,
+     "n": 50230.3,
+     "count": 70.2
+    },
+    {
+     "t": "2024-01-01",
+     "v": 0.16,
+     "n": 51324.4,
+     "count": 79.6
+    }
+   ]
+  },
+  {
+   "iso2": "RO",
+   "name": "Romania",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.0,
+     "quality": "estimated",
+     "n": 45805.7,
+     "count": 1.6
+    }
+   ]
+  },
+  {
+   "iso2": "SE",
+   "name": "Sweden",
+   "points": [
+    {
+     "t": "2022-01-01",
+     "v": 2.4,
+     "quality": "estimated",
+     "n": 125255.0,
+     "count": 3000.0
+    },
+    {
+     "t": "2023-01-01",
+     "v": 1.78,
+     "n": 123293.0,
+     "count": 2199.5
+    },
+    {
+     "t": "2024-01-01",
+     "v": 2.12,
+     "n": 124677.6,
+     "count": 2640.1
+    }
+   ]
+  },
+  {
+   "iso2": "SI",
+   "name": "Slovenia",
+   "points": [
+    {
+     "t": "2023-01-01",
+     "v": 0.1,
+     "n": 12452.9,
+     "count": 12.5
+    },
+    {
+     "t": "2024-01-01",
+     "v": 0.09,
+     "n": 12452.5,
+     "count": 11.7
+    }
+   ]
+  },
+  {
+   "iso2": "SK",
+   "name": "Slovakia",
+   "points": [
+    {
+     "t": "2024-01-01",
+     "v": 0.19,
+     "quality": "estimated",
+     "n": 22122.0,
+     "count": 41.6
+    }
+   ]
+  },
+  {
+   "iso2": "TR",
+   "name": "Turkiye",
+   "points": [
+    {
+     "t": "2023-01-01",
+     "v": 0.21,
+     "n": 289371.7,
+     "count": 593.7
+    },
+    {
+     "t": "2024-01-01",
+     "v": 0.21,
+     "n": 308673.9,
+     "count": 644.8
+    }
+   ]
+  }
+ ],
+ "default_countries": [
+  "DE",
+  "IE",
+  "NL",
+  "FR",
+  "SE"
+ ],
+ "data_through": "2024-12-31",
+ "breaks": [],
+ "source": {
+  "name": "Eurostat, data centres' electricity consumption and electricity balances",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table",
+  "license": "CC BY 4.0 (Eurostat copyright notice and free re-use of data)",
+  "attribution": "Eurostat",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "annual release (isoc_env_ict_nrg updated 2026-07-27)",
+ "pipeline": "pipelines/eurostat_datacentre_electricity.py",
+ "updated": "2026-12-18"
+}

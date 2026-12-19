@@ -1,0 +1,75 @@
+{
+ "id": "exp_rps_genai_adults",
+ "title": "Adults 18-64 using generative AI",
+ "subtitle": "% of US adults aged 18-64 who use generative AI for any purpose, at work or outside work (Real-Time Population Survey)",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "US adults aged 18-64 (Real-Time Population Survey)",
+ "measure_kind": "survey_share",
+ "cadence": "irregular",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2024-08-01",
+   "v": 44.62,
+   "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2024-11-01",
+   "v": 46.34,
+   "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2025-02-01",
+   "v": 47.98,
+   "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2025-05-01",
+   "v": 51.86,
+   "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2025-08-01",
+   "v": 54.54,
+   "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2025-11-01",
+   "v": 56.01,
+   "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2026-02-01",
+   "v": 57.56,
+   "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2026-05-01",
+   "v": 61.78,
+   "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2026-08-01",
+   "v": 60.81,
+   "segment": "RPS working-age adults"
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "GenAI Adoption Tracker (Bick, Blandin, Deming; Harvard Project on Workforce), Real-Time Population Survey",
+  "url": "https://www.genaiadoptiontracker.com/",
+  "license": "Copyrighted, citation required (FRED tags the mirrored series 'Copyrighted: Citation Required'; the site is (c) President and Fellows of Harvard College). Only the published aggregate shares are republished here, with attribution.",
+  "attribution": "Bick, A., Blandin, A. and Deming, D. (2026), 'The Rapid Adoption of Generative AI', Management Science, doi:10.1287/mnsc.2025.02523; GenAI Adoption Tracker, genaiadoptiontracker.com",
+  "retrieved": "2026-12-18"
+ },
+ "pipeline": "pipelines/genai_tracker.py",
+ "updated": "2026-12-18"
+}

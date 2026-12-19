@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Series · Friction Index</title>
+<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/tilemap.css">
+<link rel="stylesheet" href="assets/extras.css">
+</head>
+<body data-page="series">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+  </nav>
+</header>
+<hr class="rule">
+<main id="main">
+  <h1 class="page-title" id="title">&nbsp;</h1>
+  <p class="subtitle" id="subtitle"></p>
+  <p id="asof-note" class="notice-asof" role="status" hidden></p>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+  <div id="intl-host" hidden></div>
+  <div class="series-layout series-only">
+    <div class="series-chart" data-chart-scope>
+      <div class="chart chart-large" id="main-chart"></div>
+      <div class="m-key" id="m-key" hidden></div>
+      <p class="card-foot main-foot"><span class="fv" id="m-fv"></span><span class="fd" id="m-fd"></span></p>
+      <div class="ranges chart-ranges" role="group" aria-label="Time range">
+        <button type="button" data-range="2y" aria-pressed="false">2Y</button>
+        <button type="button" data-range="5y" aria-pressed="false">5Y</button>
+        <button type="button" data-range="all" aria-pressed="true">All</button>
+        <button type="button" id="t-rel" class="rel-btn" aria-pressed="false">Releases</button>
+        <button type="button" id="t-smooth" aria-pressed="true" hidden>Average</button>
+      </div>
+      <p class="rel-line" id="m-rel"></p>
+      <div class="rel-strip" id="rel-strip" hidden></div>
+    </div>
+    <div class="readout">
+      <dl class="meta" id="readout"></dl>
+    </div>
+  </div>
+  <div class="list-host series-only" id="list-host" hidden></div>
+  <p class="source-line" id="source-line"></p>
+  <p class="actions" id="actions">
+    <button type="button" class="btn" id="act-link">Link</button>
+    <button type="button" class="btn" id="act-embed">Embed</button>
+    <button type="button" class="btn" id="act-cite">Cite</button>
+    <button type="button" class="btn" id="dl-csv">CSV</button>
+    <button type="button" class="btn" id="dl-png">PNG</button>
+    <span class="grey" id="act-done" aria-live="polite"></span>
+  </p>
+  <p class="next-line" id="next-line" hidden></p>
+  <details class="more" id="details">
+    <summary>Details</summary>
+    <div class="more-body">
+      <p class="subtitle-full" id="subtitle-full"></p>
+      <div class="ranges viewtoggle" id="viewtoggle" role="group" aria-label="View" hidden>
+        <button type="button" data-view="share" aria-pressed="false">Share</button>
+        <button type="button" data-view="count" aria-pressed="false">Count</button>
+      </div>
+      <dl class="meta" id="readout-more"></dl>
+      <div class="block" id="breaks-block" hidden><h2>Breaks in the series</h2><ul id="breaks" class="small"></ul></div>
+      <div class="block" id="rel-block" hidden>
+        <h2>Model releases <span class="grey" id="rel-count"></span></h2>
+        <ul class="rel-list" id="rel-list"></ul>
+      </div>
+      <div class="block"><h2>Source</h2><dl class="meta" id="meta"></dl></div>
+      <div class="block" id="extra-block" hidden></div>
+      <div class="block">
+        <h2>Cite</h2>
+        <p class="cite" id="citation"></p>
+        <p class="links-line" id="more-links"></p>
+      </div>
+      <div class="block series-only">
+        <details class="points" id="points">
+          <summary id="points-sum">Data points</summary>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Data points">
+            <table><thead><tr id="points-head"><th scope="col">Date</th><th scope="col" class="num">Value</th></tr></thead><tbody id="points-rows"></tbody></table>
+          </div>
+        </details>
+      </div>
+    </div>
+  </details>
+</main>
+
+<hr class="rule">
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<script src="assets/chart.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/lists.js"></script>
+<script src="assets/intl.js"></script>
+<script src="assets/tilemap.js"></script>
+<script src="assets/mix.js"></script>
+<script src="assets/windows.js"></script>
+<script src="assets/export.js"></script>
+<script src="assets/series.js"></script>
+</body>
+</html>

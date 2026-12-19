@@ -1,0 +1,99 @@
+/* Friction Index extras: release-window small multiples (assets/windows.js, .fiw-*) and composition strips
+   (assets/mix.js, .fim-*). Load after assets/style.css. Monochrome only. */
+
+/* ---------- release windows ---------- */
+.fiw { margin: 0 0 30px; min-width: 0; }
+.fiw-h { margin: 0; font-size: 17px; font-weight: normal; line-height: 1.25; }
+.fiw-unit, .fiw-sub, .fiw-date, .fiw-pct, .fiw-flag, .fiw-empty { color: #555; }
+.fiw-sub { margin: 0 0 10px; font-size: 15px; }
+.fiw-empty { margin: 0; font-size: 15px; }
+.fiw-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px 22px; }
+@media (max-width: 900px) { .fiw-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 680px) { .fiw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; } }
+/* minis keep their labels at 11 px or more: one column on phones */
+@media (max-width: 420px) { .fiw-grid { grid-template-columns: minmax(0, 1fr); } .fiw-chart svg { max-width: 260px; } }
+.fiw-mini { min-width: 0; }
+.fiw-t { margin: 0 0 2px; font-size: 15px; font-weight: normal; line-height: 1.2; }
+.fiw-date { display: block; font-size: 14px; }
+.fiw-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.fiw-foot { display: flex; justify-content: space-between; gap: 2px 8px; margin: 2px 0 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+.fiw-flag { margin: 0; font-size: 13px; line-height: 1.25; }
+
+.fiw-sum { width: auto; max-width: 100%; margin: 6px 0 14px; }
+.fiw-sum tbody th { font-style: normal; font-weight: normal; text-align: left; padding-right: 16px; border-bottom: 1px solid #ddd; vertical-align: top; }
+.fiw-sum .fiw-strip { padding-right: 12px; line-height: 0; vertical-align: middle; }
+.fiw-sum .fiw-strip svg { display: block; max-width: 100%; height: auto; }
+@media (max-width: 600px) {
+  .fiw-sum, .fiw-sum tbody, .fiw-sum tr { display: block; width: 100%; }
+  .fiw-sum thead th:not(:first-child) { display: none; }
+  .fiw-sum thead, .fiw-sum thead tr, .fiw-sum thead th { display: block; }
+  .fiw-sum tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 6px 0; }
+  .fiw-sum tbody th { grid-column: 1 / -1; padding: 0; border: 0; }
+  .fiw-sum tbody td { border: 0; padding: 0; align-self: center; }
+  .fiw-sum tbody tr { border-bottom: 1px solid #e3e3e3; }
+}
+
+/* ---------- composition strips ---------- */
+.fim { margin: 0 0 30px; min-width: 0; }
+.fim-h { margin: 0; font-size: 17px; font-weight: normal; line-height: 1.25; }
+.fim-period, .fim-readout, .fim-src { color: #555; font-size: 15px; margin: 0; }
+.fim-period { margin-bottom: 8px; }
+.fim-chart { width: 100%; min-width: 0; }
+.fim-chart svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.fim-readout { min-height: 1.4em; font-size: 14px; margin-top: 2px; }
+.fim-src { font-size: 14px; }
+.fim-src a { color: #555; }
+.fim-seg { cursor: default; }
+.fim-seg:focus { outline: none; }
+.fim-seg:focus rect, .fim-seg:hover rect { stroke-width: 3; }
+.fim-seg:focus-visible rect { stroke-width: 3; }
+
+/* ---------- state page ---------- */
+.st-picker { margin: 8px 0 4px; max-width: 420px; }
+.st-grid { display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); grid-template-rows: repeat(8, auto); gap: 3px; }
+.st-tile { display: flex; align-items: center; justify-content: center; aspect-ratio: 1 / 1; min-height: 26px; border: 1px solid #000; color: #000; text-decoration: none; font-size: 13px; }
+.st-tile:hover, .st-tile:focus-visible { background: #eee; }
+.st-tile[aria-current="page"] { background: #000; color: #fff; }
+.st-layers tr.suppressed td { color: #555; }
+.st-layers tr.suppressed td[data-k="Rank"], .st-layers tr.suppressed td[data-k="Per million"] { font-style: italic; }
+.st-card .st-info { white-space: normal; overflow: visible; }
+.st-none { margin: 12px 0; }
+@media print { .st-picker { display: none; } }
+
+/* ---------- what changed (home) ---------- */
+.changed { margin: 0 0 12px; }
+.changed > summary { cursor: pointer; }
+.chg-bar { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; margin: 6px 0; }
+.chg-sum { margin: 4px 0; }
+.chg-list { list-style: none; margin: 0; padding: 0; }
+.chg-row { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 2px 12px; align-items: center; padding: 6px 0; border-top: 1px solid #e3e3e3; }
+.chg-row .chg-spark { grid-row: span 2; line-height: 0; }
+.chg-row .chg-text { color: #000; }
+.chg-row .chg-z { font-size: 14px; }
+.chg-more { margin: 6px 0; }
+.chg-excl { font-size: 14px; }
+.chg-excl ul { margin: 4px 0; padding-left: 1.1em; }
+.chg-links { font-size: 15px; margin: 6px 0 0; }
+
+/* release-window tally */
+.win-tally { list-style: none; margin: 4px 0 8px; padding: 0; font-size: 15px; }
+.win-tally li { margin: 2px 0; }
+.win-body .win-tally-s { font-size: 14px; margin: 4px 0 8px; }
+
+/* world US rank */
+.us-rank { font-size: 15px; margin: 2px 0 4px; }
+.us-rank-list { list-style: none; padding: 0; margin: 6px 0 12px; font-size: 15px; }
+.us-rank-list li { margin: 3px 0; }
+
+/* changes page */
+.chg-day { margin: 14px 0 0; }
+.chg-day ul { list-style: none; margin: 4px 0; padding: 0; }
+.chg-day li { padding: 4px 0; border-top: 1px solid #e3e3e3; }
+.chg-kind { display: inline-block; min-width: 6.5em; font-size: 14px; }
+.chg-row.chg-pending .chg-text, .chg-row.chg-pending .chg-z { min-height: 1.3em; display: block; }
+.chg-sum:empty::before { content: "\00a0"; }
+@media (pointer: coarse) {
+  .chg-excl > summary { min-height: 44px; display: flex; align-items: center; }
+  .chg-text { display: inline-block; padding: 4px 0; }
+}
+.changed > summary .count { margin-left: 0.4em; }
