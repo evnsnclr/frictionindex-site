@@ -1,0 +1,144 @@
+{
+ "id": "tl_ai_chip_stock_h100e",
+ "title": "AI chips sold to date",
+ "subtitle": "Running total of Epoch AI's median estimate of AI accelerator compute sold worldwide since the first quarter in the data, in Nvidia H100-equivalents, at quarter end; no chips retired",
+ "stage": "timeline",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "AI accelerators sold worldwide, chip designers in Epoch AI's AI chip sales data",
+ "measure_kind": "amount",
+ "denominator": "chip designers with estimates that quarter",
+ "geo": "multi",
+ "cadence": "quarterly",
+ "chart": "line",
+ "format": {
+  "kind": "compact",
+  "decimals": 1,
+  "suffix": " H100e"
+ },
+ "points": [
+  {
+   "t": "2022-01-01",
+   "v": 66885,
+   "segment": "fewer_designers",
+   "n": 1
+  },
+  {
+   "t": "2022-04-01",
+   "v": 138359,
+   "segment": "fewer_designers",
+   "n": 1
+  },
+  {
+   "t": "2022-07-01",
+   "v": 212503,
+   "segment": "fewer_designers",
+   "n": 1
+  },
+  {
+   "t": "2022-10-01",
+   "v": 303483,
+   "partial": true,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2023-01-01",
+   "v": 420360,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2023-04-01",
+   "v": 665551,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2023-07-01",
+   "v": 1059657,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2023-10-01",
+   "v": 1594664,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2024-01-01",
+   "v": 2445663,
+   "n": 6
+  },
+  {
+   "t": "2024-04-01",
+   "v": 3488324,
+   "n": 6
+  },
+  {
+   "t": "2024-07-01",
+   "v": 4784074,
+   "n": 6
+  },
+  {
+   "t": "2024-10-01",
+   "v": 6692466,
+   "n": 6
+  },
+  {
+   "t": "2025-01-01",
+   "v": 9254921,
+   "n": 6
+  },
+  {
+   "t": "2025-04-01",
+   "v": 12181494,
+   "n": 6
+  },
+  {
+   "t": "2025-07-01",
+   "v": 15885458,
+   "n": 6
+  },
+  {
+   "t": "2025-10-01",
+   "v": 20297827,
+   "n": 6
+  },
+  {
+   "t": "2026-01-01",
+   "v": 25279266,
+   "n": 6
+  },
+  {
+   "t": "2026-04-01",
+   "v": 31607974,
+   "n": 6
+  },
+  {
+   "t": "2026-07-01",
+   "v": 37633340,
+   "partial": true,
+   "n": 2
+  },
+  {
+   "t": "2026-10-01",
+   "v": 39199413,
+   "partial": true,
+   "n": 1
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "Epoch AI, AI chip sales",
+  "url": "https://epoch.ai/data/ai-chip-sales",
+  "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+  "attribution": "Epoch AI, 'AI chip sales'",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "Epoch revises estimates as company filings arrive; recent quarters are flagged incomplete",
+ "pipeline": "pipelines/epoch_chip_stock.py",
+ "updated": "2026-12-19"
+}

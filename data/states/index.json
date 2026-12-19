@@ -1,0 +1,685 @@
+{
+ "id": "states",
+ "states": [
+  {
+   "st": "AK",
+   "name": "Alaska",
+   "file": "data/states/AK.json"
+  },
+  {
+   "st": "AL",
+   "name": "Alabama",
+   "file": "data/states/AL.json"
+  },
+  {
+   "st": "AR",
+   "name": "Arkansas",
+   "file": "data/states/AR.json"
+  },
+  {
+   "st": "AZ",
+   "name": "Arizona",
+   "file": "data/states/AZ.json"
+  },
+  {
+   "st": "CA",
+   "name": "California",
+   "file": "data/states/CA.json"
+  },
+  {
+   "st": "CO",
+   "name": "Colorado",
+   "file": "data/states/CO.json"
+  },
+  {
+   "st": "CT",
+   "name": "Connecticut",
+   "file": "data/states/CT.json"
+  },
+  {
+   "st": "DC",
+   "name": "District of Columbia",
+   "file": "data/states/DC.json"
+  },
+  {
+   "st": "DE",
+   "name": "Delaware",
+   "file": "data/states/DE.json"
+  },
+  {
+   "st": "FL",
+   "name": "Florida",
+   "file": "data/states/FL.json"
+  },
+  {
+   "st": "GA",
+   "name": "Georgia",
+   "file": "data/states/GA.json"
+  },
+  {
+   "st": "HI",
+   "name": "Hawaii",
+   "file": "data/states/HI.json"
+  },
+  {
+   "st": "IA",
+   "name": "Iowa",
+   "file": "data/states/IA.json"
+  },
+  {
+   "st": "ID",
+   "name": "Idaho",
+   "file": "data/states/ID.json"
+  },
+  {
+   "st": "IL",
+   "name": "Illinois",
+   "file": "data/states/IL.json"
+  },
+  {
+   "st": "IN",
+   "name": "Indiana",
+   "file": "data/states/IN.json"
+  },
+  {
+   "st": "KS",
+   "name": "Kansas",
+   "file": "data/states/KS.json"
+  },
+  {
+   "st": "KY",
+   "name": "Kentucky",
+   "file": "data/states/KY.json"
+  },
+  {
+   "st": "LA",
+   "name": "Louisiana",
+   "file": "data/states/LA.json"
+  },
+  {
+   "st": "MA",
+   "name": "Massachusetts",
+   "file": "data/states/MA.json"
+  },
+  {
+   "st": "MD",
+   "name": "Maryland",
+   "file": "data/states/MD.json"
+  },
+  {
+   "st": "ME",
+   "name": "Maine",
+   "file": "data/states/ME.json"
+  },
+  {
+   "st": "MI",
+   "name": "Michigan",
+   "file": "data/states/MI.json"
+  },
+  {
+   "st": "MN",
+   "name": "Minnesota",
+   "file": "data/states/MN.json"
+  },
+  {
+   "st": "MO",
+   "name": "Missouri",
+   "file": "data/states/MO.json"
+  },
+  {
+   "st": "MS",
+   "name": "Mississippi",
+   "file": "data/states/MS.json"
+  },
+  {
+   "st": "MT",
+   "name": "Montana",
+   "file": "data/states/MT.json"
+  },
+  {
+   "st": "NC",
+   "name": "North Carolina",
+   "file": "data/states/NC.json"
+  },
+  {
+   "st": "ND",
+   "name": "North Dakota",
+   "file": "data/states/ND.json"
+  },
+  {
+   "st": "NE",
+   "name": "Nebraska",
+   "file": "data/states/NE.json"
+  },
+  {
+   "st": "NH",
+   "name": "New Hampshire",
+   "file": "data/states/NH.json"
+  },
+  {
+   "st": "NJ",
+   "name": "New Jersey",
+   "file": "data/states/NJ.json"
+  },
+  {
+   "st": "NM",
+   "name": "New Mexico",
+   "file": "data/states/NM.json"
+  },
+  {
+   "st": "NV",
+   "name": "Nevada",
+   "file": "data/states/NV.json"
+  },
+  {
+   "st": "NY",
+   "name": "New York",
+   "file": "data/states/NY.json"
+  },
+  {
+   "st": "OH",
+   "name": "Ohio",
+   "file": "data/states/OH.json"
+  },
+  {
+   "st": "OK",
+   "name": "Oklahoma",
+   "file": "data/states/OK.json"
+  },
+  {
+   "st": "OR",
+   "name": "Oregon",
+   "file": "data/states/OR.json"
+  },
+  {
+   "st": "PA",
+   "name": "Pennsylvania",
+   "file": "data/states/PA.json"
+  },
+  {
+   "st": "RI",
+   "name": "Rhode Island",
+   "file": "data/states/RI.json"
+  },
+  {
+   "st": "SC",
+   "name": "South Carolina",
+   "file": "data/states/SC.json"
+  },
+  {
+   "st": "SD",
+   "name": "South Dakota",
+   "file": "data/states/SD.json"
+  },
+  {
+   "st": "TN",
+   "name": "Tennessee",
+   "file": "data/states/TN.json"
+  },
+  {
+   "st": "TX",
+   "name": "Texas",
+   "file": "data/states/TX.json"
+  },
+  {
+   "st": "UT",
+   "name": "Utah",
+   "file": "data/states/UT.json"
+  },
+  {
+   "st": "VA",
+   "name": "Virginia",
+   "file": "data/states/VA.json"
+  },
+  {
+   "st": "VT",
+   "name": "Vermont",
+   "file": "data/states/VT.json"
+  },
+  {
+   "st": "WA",
+   "name": "Washington",
+   "file": "data/states/WA.json"
+  },
+  {
+   "st": "WI",
+   "name": "Wisconsin",
+   "file": "data/states/WI.json"
+  },
+  {
+   "st": "WV",
+   "name": "West Virginia",
+   "file": "data/states/WV.json"
+  },
+  {
+   "st": "WY",
+   "name": "Wyoming",
+   "file": "data/states/WY.json"
+  }
+ ],
+ "layers": [
+  {
+   "id": "geo_ms_ai_user_share_states",
+   "title": "Generative-AI users by state (Microsoft est.)",
+   "stage": "exposure",
+   "chain": true,
+   "names_ai": true,
+   "unit": "percent",
+   "rate_unit": null,
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-01-01",
+    "partial": false
+   },
+   "rank_basis": "value"
+  },
+  {
+   "id": "geo_anthropic_aui_states",
+   "title": "Claude use per capita by state (Anthropic)",
+   "stage": "exposure",
+   "chain": true,
+   "names_ai": true,
+   "unit": "index",
+   "rate_unit": null,
+   "period": {
+    "from": "2026-10-01",
+    "to": "2026-10-01",
+    "partial": false
+   },
+   "rank_basis": "value"
+  },
+  {
+   "id": "geo_state_ai_bills_introduced_ytd",
+   "title": "State bills naming AI, by state, 2026",
+   "stage": "response",
+   "chain": true,
+   "names_ai": true,
+   "unit": "count",
+   "rate_unit": "per_million",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-12-18",
+    "partial": true
+   },
+   "rank_basis": "rate"
+  },
+  {
+   "id": "geo_state_ai_bills_introduced_all",
+   "title": "State bills naming AI, by state, since 2019",
+   "stage": "response",
+   "chain": true,
+   "names_ai": true,
+   "unit": "count",
+   "rate_unit": "per_million",
+   "period": {
+    "from": "2019-01-01",
+    "to": "2026-12-18",
+    "partial": false
+   },
+   "rank_basis": "rate"
+  },
+  {
+   "id": "geo_ccc_ai_protests_12m",
+   "title": "Protests naming AI, data centers, robotaxis or AI surveillance by state, 12 months",
+   "stage": "context",
+   "chain": false,
+   "names_ai": false,
+   "unit": "count",
+   "rate_unit": "per_million",
+   "period": {
+    "from": "2025-06-01",
+    "to": "2026-05-31",
+    "partial": false
+   },
+   "rank_basis": "rate"
+  },
+  {
+   "id": "geo_ccc_ai_protests_all",
+   "title": "Protests naming AI, data centers, robotaxis or AI surveillance by state, since 2021",
+   "stage": "context",
+   "chain": false,
+   "names_ai": false,
+   "unit": "count",
+   "rate_unit": "per_million",
+   "period": {
+    "from": "2021-01-01",
+    "to": "2026-05-31",
+    "partial": false
+   },
+   "rank_basis": "rate"
+  },
+  {
+   "id": "geo_ccc_dc_protests_12m",
+   "title": "Data center protests by state, 12 months",
+   "stage": "context",
+   "chain": false,
+   "names_ai": false,
+   "unit": "count",
+   "rate_unit": "per_million",
+   "period": {
+    "from": "2025-06-01",
+    "to": "2026-05-31",
+    "partial": false
+   },
+   "rank_basis": "rate"
+  },
+  {
+   "id": "geo_ccc_dc_protests_all",
+   "title": "Data center protests by state, since 2021",
+   "stage": "context",
+   "chain": false,
+   "names_ai": false,
+   "unit": "count",
+   "rate_unit": "per_million",
+   "period": {
+    "from": "2021-01-01",
+    "to": "2026-05-31",
+    "partial": false
+   },
+   "rank_basis": "rate"
+  },
+  {
+   "id": "geo_dc_moratoria_adopted_ytd",
+   "title": "Local data center restrictions adopted, 2026",
+   "stage": "context",
+   "chain": false,
+   "names_ai": false,
+   "unit": "count",
+   "rate_unit": "per_million",
+   "period": {
+    "from": "2026-01-01",
+    "to": "2026-11-07",
+    "partial": true
+   },
+   "rank_basis": "rate"
+  },
+  {
+   "id": "geo_dc_moratoria_adopted_all",
+   "title": "Local data center restrictions adopted",
+   "stage": "context",
+   "chain": false,
+   "names_ai": false,
+   "unit": "count",
+   "rate_unit": "per_million",
+   "period": {
+    "from": "2018-02-01",
+    "to": "2026-11-07",
+    "partial": false
+   },
+   "rank_basis": "rate"
+  },
+  {
+   "id": "geo_meetings_datacenters_12m",
+   "title": "Meetings naming data centers, 12 months",
+   "stage": "context",
+   "chain": false,
+   "names_ai": false,
+   "unit": "percent",
+   "rate_unit": null,
+   "period": {
+    "from": "2025-08-01",
+    "to": "2026-07-27",
+    "partial": true
+   },
+   "rank_basis": "value"
+  },
+  {
+   "id": "geo_meetings_datacenters_all",
+   "title": "Meetings naming data centers, since 2015",
+   "stage": "context",
+   "chain": false,
+   "names_ai": false,
+   "unit": "percent",
+   "rate_unit": null,
+   "period": {
+    "from": "2015-01-01",
+    "to": "2026-07-27",
+    "partial": true
+   },
+   "rank_basis": "value"
+  },
+  {
+   "id": "geo_pol_delegation_ai_bills",
+   "title": "Members with AI bills, by state",
+   "stage": "response",
+   "chain": true,
+   "names_ai": true,
+   "unit": "percent",
+   "rate_unit": null,
+   "period": {
+    "from": "2025-01-03",
+    "to": "2026-12-19",
+    "partial": true
+   },
+   "rank_basis": "value",
+   "section": "politics"
+  }
+ ],
+ "series": {
+  "ccc_protests_naming_ai": {
+   "title": "Protests whose claims name AI (CCC)",
+   "unit": "count",
+   "cadence": "monthly",
+   "data_through": "2026-05-31",
+   "national": "ccc_protests_naming_ai",
+   "inputs": [
+    "ccc_protests_naming_ai",
+    "geo_ccc_ai_protests_all"
+   ],
+   "block": "ccc",
+   "national_check": {
+    "series": "ccc_protests_naming_ai",
+    "field": "v",
+    "periods": 65,
+    "periods_differing": 0,
+    "national_sum": 81,
+    "states_sum": 81,
+    "first_differing": [],
+    "match": true
+   }
+  },
+  "ccc_datacenter_protests": {
+   "title": "Data-center protests (CCC)",
+   "unit": "count",
+   "cadence": "monthly",
+   "data_through": "2026-05-31",
+   "national": "ccc_datacenter_protests",
+   "inputs": [
+    "ccc_datacenter_protests",
+    "geo_ccc_dc_protests_all"
+   ],
+   "block": "ccc",
+   "national_check": {
+    "series": "ccc_datacenter_protests",
+    "field": "v",
+    "periods": 65,
+    "periods_differing": 0,
+    "national_sum": 87,
+    "states_sum": 87,
+    "first_differing": [],
+    "match": true
+   }
+  },
+  "dc_moratoria_adopted": {
+   "title": "Local data-center restrictions adopted (Moratorium Nation)",
+   "unit": "count",
+   "cadence": "monthly",
+   "data_through": "2026-11-07",
+   "national": "resp_local_dc_moratoria_adopted",
+   "inputs": [
+    "resp_local_dc_moratoria_adopted",
+    "geo_dc_moratoria_adopted_all"
+   ],
+   "block": "moratoria",
+   "national_check": {
+    "series": "resp_local_dc_moratoria_adopted",
+    "field": "v",
+    "periods": 106,
+    "periods_differing": 0,
+    "national_sum": 1006,
+    "states_sum": 1006,
+    "first_differing": [],
+    "match": true
+   }
+  },
+  "state_ai_bills_introduced": {
+   "title": "State bills naming AI, introduced (LegiScan)",
+   "unit": "count",
+   "cadence": "monthly",
+   "data_through": "2026-12-19",
+   "national": "law_state_ai_bills_introduced",
+   "inputs": [
+    "law_state_ai_bills_introduced",
+    "geo_state_ai_bills_introduced_all"
+   ],
+   "block": "legiscan",
+   "national_check": {
+    "series": "law_state_ai_bills_introduced",
+    "field": "v",
+    "periods": 204,
+    "periods_differing": 0,
+    "national_sum": 1574,
+    "states_sum": 1574,
+    "first_differing": [],
+    "match": true
+   }
+  },
+  "state_ai_bills_enacted": {
+   "title": "State bills naming AI, enacted (LegiScan status 4)",
+   "unit": "count",
+   "cadence": "annual",
+   "data_through": "2026-12-19",
+   "national": "law_state_ai_bills_enacted",
+   "inputs": [
+    "law_state_ai_bills_enacted"
+   ],
+   "block": "legiscan",
+   "national_check": {
+    "series": "law_state_ai_bills_enacted",
+    "field": "v",
+    "periods": 17,
+    "periods_differing": 0,
+    "national_sum": 210,
+    "states_sum": 210,
+    "first_differing": [],
+    "match": true
+   }
+  },
+  "meetings_datacenters": {
+   "title": "Local meetings naming data centers (LocalView)",
+   "unit": "percent",
+   "cadence": "monthly",
+   "data_through": "2026-07-25",
+   "national": "resp_meetings_mentioning_datacenters",
+   "inputs": [
+    "resp_meetings_mentioning_datacenters",
+    "geo_meetings_datacenters_all"
+   ],
+   "block": "meetings",
+   "national_check": {
+    "series": "resp_meetings_mentioning_datacenters",
+    "field": "n",
+    "periods": 139,
+    "periods_differing": 137,
+    "national_sum": 275951,
+    "states_sum": 281485,
+    "first_differing": [
+     "2015-01-01",
+     "2015-02-01",
+     "2015-03-01",
+     "2015-04-01",
+     "2015-05-01"
+    ],
+    "match": false
+   }
+  },
+  "anthropic_aui": {
+   "title": "Claude use per capita, index (Anthropic)",
+   "unit": "index",
+   "cadence": "monthly",
+   "data_through": "2026-10-31",
+   "national": null,
+   "breaks": [
+    "2026-04-01",
+    "2026-10-01"
+   ],
+   "inputs": [
+    "geo_anthropic_aui_states"
+   ],
+   "block": "anthropic_aui",
+   "national_check": null
+  }
+ },
+ "sources": {
+  "ccc": {
+   "file": "data/raw/ccc/ai_events.csv",
+   "rows": 193,
+   "carried": false,
+   "series": [
+    "ccc_datacenter_protests",
+    "ccc_protests_naming_ai"
+   ]
+  },
+  "moratoria": {
+   "file": "data/raw/bommarito_moratorium/v2026.11.11.post13/moratorium_inventory.csv",
+   "rows": 1006,
+   "carried": false,
+   "series": [
+    "dc_moratoria_adopted"
+   ]
+  },
+  "legiscan": {
+   "file": "data/raw/legiscan/bills",
+   "rows": 1576,
+   "carried": false,
+   "series": [
+    "state_ai_bills_enacted",
+    "state_ai_bills_introduced"
+   ]
+  },
+  "meetings": {
+   "file": "data/raw/localview_replication_8GTN9H/replication.zip",
+   "rows": 312118,
+   "carried": false,
+   "series": [
+    "meetings_datacenters"
+   ]
+  },
+  "anthropic_aui": {
+   "file": "data/geo/geo_anthropic_aui_states.json",
+   "rows": 1580,
+   "carried": false,
+   "series": [
+    "anthropic_aui"
+   ]
+  }
+ },
+ "inputs": [
+  "ccc_datacenter_protests",
+  "ccc_protests_naming_ai",
+  "geo_anthropic_aui_states",
+  "geo_ccc_ai_protests_12m",
+  "geo_ccc_ai_protests_all",
+  "geo_ccc_dc_protests_12m",
+  "geo_ccc_dc_protests_all",
+  "geo_dc_moratoria_adopted_all",
+  "geo_dc_moratoria_adopted_ytd",
+  "geo_meetings_datacenters_12m",
+  "geo_meetings_datacenters_all",
+  "geo_ms_ai_user_share_states",
+  "geo_pol_delegation_ai_bills",
+  "geo_state_ai_bills_introduced_all",
+  "geo_state_ai_bills_introduced_ytd",
+  "law_state_ai_bills_enacted",
+  "law_state_ai_bills_introduced",
+  "resp_local_dc_moratoria_adopted",
+  "resp_meetings_mentioning_datacenters"
+ ],
+ "rules": {
+  "suppress_rate_below_events": 5,
+  "meetings_min_n": 50,
+  "rank": "1 = highest; ties share a rank; of = states with a non-null basis"
+ },
+ "pipeline": "pipelines/m_states.py",
+ "updated": "2026-12-19"
+}

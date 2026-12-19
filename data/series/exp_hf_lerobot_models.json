@@ -1,0 +1,186 @@
+{
+ "id": "exp_hf_lerobot_models",
+ "title": "New LeRobot models",
+ "subtitle": "Public Hugging Face Hub models tagged 'lerobot' (Hugging Face's robot-learning library), counted by repository creation month; repositories since deleted or made private are not counted",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "public models on the Hugging Face Hub tagged lerobot, worldwide",
+ "measure_kind": "count",
+ "geo": "multi",
+ "cadence": "monthly",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_accounts",
+   "label": "Creators",
+   "kind": "component"
+  }
+ ],
+ "line_label": "Models",
+ "points": [
+  {
+   "t": "2024-08-01",
+   "v": 2,
+   "v_accounts": 1
+  },
+  {
+   "t": "2024-09-01",
+   "v": 57,
+   "v_accounts": 16
+  },
+  {
+   "t": "2024-10-01",
+   "v": 35,
+   "v_accounts": 13
+  },
+  {
+   "t": "2024-11-01",
+   "v": 27,
+   "v_accounts": 10
+  },
+  {
+   "t": "2024-12-01",
+   "v": 57,
+   "v_accounts": 21
+  },
+  {
+   "t": "2025-01-01",
+   "v": 106,
+   "v_accounts": 19
+  },
+  {
+   "t": "2025-02-01",
+   "v": 29,
+   "v_accounts": 8
+  },
+  {
+   "t": "2025-03-01",
+   "v": 10,
+   "v_accounts": 5
+  },
+  {
+   "t": "2025-04-01",
+   "v": 31,
+   "v_accounts": 9
+  },
+  {
+   "t": "2025-05-01",
+   "v": 16,
+   "v_accounts": 9
+  },
+  {
+   "t": "2025-06-01",
+   "v": 140,
+   "v_accounts": 51
+  },
+  {
+   "t": "2025-07-01",
+   "v": 614,
+   "v_accounts": 228
+  },
+  {
+   "t": "2025-08-01",
+   "v": 809,
+   "v_accounts": 248
+  },
+  {
+   "t": "2025-09-01",
+   "v": 860,
+   "v_accounts": 225
+  },
+  {
+   "t": "2025-10-01",
+   "v": 1006,
+   "v_accounts": 266
+  },
+  {
+   "t": "2025-11-01",
+   "v": 1379,
+   "v_accounts": 380
+  },
+  {
+   "t": "2025-12-01",
+   "v": 1869,
+   "v_accounts": 422
+  },
+  {
+   "t": "2026-01-01",
+   "v": 2365,
+   "v_accounts": 467
+  },
+  {
+   "t": "2026-02-01",
+   "v": 1852,
+   "v_accounts": 450
+  },
+  {
+   "t": "2026-03-01",
+   "v": 2327,
+   "v_accounts": 545
+  },
+  {
+   "t": "2026-04-01",
+   "v": 2062,
+   "v_accounts": 572
+  },
+  {
+   "t": "2026-05-01",
+   "v": 3100,
+   "v_accounts": 656
+  },
+  {
+   "t": "2026-06-01",
+   "v": 2307,
+   "v_accounts": 601
+  },
+  {
+   "t": "2026-07-01",
+   "v": 2199,
+   "v_accounts": 683
+  },
+  {
+   "t": "2026-08-01",
+   "v": 2343,
+   "v_accounts": 625
+  },
+  {
+   "t": "2026-09-01",
+   "v": 2392,
+   "v_accounts": 533
+  },
+  {
+   "t": "2026-10-01",
+   "v": 2557,
+   "v_accounts": 624
+  },
+  {
+   "t": "2026-11-01",
+   "v": 2146,
+   "v_accounts": 585
+  },
+  {
+   "t": "2026-12-01",
+   "v": 955,
+   "partial": true,
+   "v_accounts": 375
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "Hugging Face Hub",
+  "url": "https://huggingface.co/models?other=lerobot",
+  "license": "Hugging Face Hub terms of service; repository metadata (ids, creation dates) only",
+  "attribution": "Hugging Face",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "live listing; counts for past months shrink slightly as repositories are deleted",
+ "pipeline": "pipelines/hf_lerobot.py",
+ "updated": "2026-12-18"
+}

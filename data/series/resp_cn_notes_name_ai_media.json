@@ -1,0 +1,524 @@
+{
+ "id": "resp_cn_notes_name_ai_media",
+ "title": "Community Notes on AI-made media",
+ "subtitle": "Community Notes created per month whose text names AI-generated, AI-made or deepfake content (including notes saying content is not AI-generated); share of all notes, all languages; second line: the part written by AI note writers",
+ "stage": "response",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "Community Notes (all languages, worldwide) created in the month and present in X's public data release",
+ "measure_kind": "count",
+ "denominator": "all Community Notes created in the month (present in the release)",
+ "default_view": "share",
+ "geo": "multi",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_ai_writers",
+   "label": "AI-written",
+   "kind": "component"
+  }
+ ],
+ "line_label": "All",
+ "points": [
+  {
+   "t": "2022-01-01",
+   "v": 0,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 1066,
+   "count": 0,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-02-01",
+   "v": 0,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 927,
+   "count": 0,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-03-01",
+   "v": 0,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 981,
+   "count": 0,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-04-01",
+   "v": 0,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 1006,
+   "count": 0,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-05-01",
+   "v": 0,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 1750,
+   "count": 0,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-06-01",
+   "v": 0,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 1641,
+   "count": 0,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-07-01",
+   "v": 1,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 1130,
+   "count": 1,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-08-01",
+   "v": 1,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 1049,
+   "count": 1,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-09-01",
+   "v": 1,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 850,
+   "count": 1,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-10-01",
+   "v": 2,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 1361,
+   "count": 2,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-11-01",
+   "v": 2,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 3747,
+   "count": 2,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2022-12-01",
+   "v": 2,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 3500,
+   "count": 2,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 0,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 3616,
+   "count": 0,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-02-01",
+   "v": 16,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 5051,
+   "count": 16,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-03-01",
+   "v": 168,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 9599,
+   "count": 168,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-04-01",
+   "v": 94,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 14102,
+   "count": 94,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-05-01",
+   "v": 178,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 20183,
+   "count": 178,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-06-01",
+   "v": 133,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 20479,
+   "count": 133,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-07-01",
+   "v": 146,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 26448,
+   "count": 146,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-08-01",
+   "v": 241,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 44580,
+   "count": 241,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-09-01",
+   "v": 203,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 29406,
+   "count": 203,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-10-01",
+   "v": 753,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 59507,
+   "count": 753,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-11-01",
+   "v": 545,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 58925,
+   "count": 545,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2023-12-01",
+   "v": 440,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 71192,
+   "count": 440,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-01-01",
+   "v": 525,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 88286,
+   "count": 525,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-02-01",
+   "v": 361,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 65298,
+   "count": 361,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-03-01",
+   "v": 420,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 78405,
+   "count": 420,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-04-01",
+   "v": 377,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 75454,
+   "count": 377,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-05-01",
+   "v": 374,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 82609,
+   "count": 374,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-06-01",
+   "v": 426,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 91046,
+   "count": 426,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-07-01",
+   "v": 668,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 103435,
+   "count": 668,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-08-01",
+   "v": 681,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 100184,
+   "count": 681,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-09-01",
+   "v": 620,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 79454,
+   "count": 620,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-10-01",
+   "v": 794,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 92075,
+   "count": 794,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-11-01",
+   "v": 701,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 89752,
+   "count": 701,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2024-12-01",
+   "v": 733,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 95905,
+   "count": 733,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-01-01",
+   "v": 870,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 113037,
+   "count": 870,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-02-01",
+   "v": 588,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 89559,
+   "count": 588,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-03-01",
+   "v": 579,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 79007,
+   "count": 579,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-04-01",
+   "v": 640,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 57144,
+   "count": 640,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-05-01",
+   "v": 724,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 54190,
+   "count": 724,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-06-01",
+   "v": 1073,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 57898,
+   "count": 1073,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-07-01",
+   "v": 785,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 53766,
+   "count": 785,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-08-01",
+   "v": 785,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 53191,
+   "count": 785,
+   "v_ai_writers": 0
+  },
+  {
+   "t": "2025-09-01",
+   "v": 801,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 58565,
+   "count": 801,
+   "v_ai_writers": 1
+  },
+  {
+   "t": "2025-10-01",
+   "v": 1305,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 62355,
+   "count": 1305,
+   "v_ai_writers": 74
+  },
+  {
+   "t": "2025-11-01",
+   "v": 1715,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 63151,
+   "count": 1715,
+   "v_ai_writers": 183
+  },
+  {
+   "t": "2025-12-01",
+   "v": 2482,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 63977,
+   "count": 2482,
+   "v_ai_writers": 384
+  },
+  {
+   "t": "2026-01-01",
+   "v": 2822,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 75408,
+   "count": 2822,
+   "v_ai_writers": 609
+  },
+  {
+   "t": "2026-02-01",
+   "v": 3291,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 83372,
+   "count": 3291,
+   "v_ai_writers": 1185
+  },
+  {
+   "t": "2026-03-01",
+   "v": 4237,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 100831,
+   "count": 4237,
+   "v_ai_writers": 1484
+  },
+  {
+   "t": "2026-04-01",
+   "v": 4351,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 103971,
+   "count": 4351,
+   "v_ai_writers": 2702
+  },
+  {
+   "t": "2026-05-01",
+   "v": 4354,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 104414,
+   "count": 4354,
+   "v_ai_writers": 2586
+  },
+  {
+   "t": "2026-06-01",
+   "v": 5030,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 97838,
+   "count": 5030,
+   "v_ai_writers": 2665
+  },
+  {
+   "t": "2026-07-01",
+   "v": 4213,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 100145,
+   "count": 4213,
+   "v_ai_writers": 2293
+  },
+  {
+   "t": "2026-08-01",
+   "v": 4726,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 100017,
+   "count": 4726,
+   "v_ai_writers": 2774
+  },
+  {
+   "t": "2026-09-01",
+   "v": 5461,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 113994,
+   "count": 5461,
+   "v_ai_writers": 3297
+  },
+  {
+   "t": "2026-10-01",
+   "v": 5690,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 135489,
+   "count": 5690,
+   "v_ai_writers": 3325
+  },
+  {
+   "t": "2026-11-01",
+   "v": 5333,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 119383,
+   "count": 5333,
+   "v_ai_writers": 3287
+  },
+  {
+   "t": "2026-12-01",
+   "v": 2507,
+   "partial": true,
+   "segment": "Community Notes public data (cumulative release; notes deleted by their authors are absent)",
+   "n": 61551,
+   "count": 2507,
+   "v_ai_writers": 1603
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-12-16",
+ "source": {
+  "name": "X Community Notes public data",
+  "url": "https://github.com/twitter/communitynotes/blob/main/documentation/under-the-hood/download-data.md",
+  "license": "Community Notes public data released by X Corp. for anyone to analyze (no data license stated; the repository code is Apache-2.0). Only monthly counts derived here are republished; note text and identifiers are not.",
+  "attribution": "X Corp. Community Notes",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "monthly; recomputed in full from the latest cumulative release; the release month is partial",
+ "pipeline": "pipelines/community_notes_ai.py",
+ "updated": "2026-12-18"
+}

@@ -1,0 +1,363 @@
+{
+ "id": "tl_top_lab_revenue",
+ "title": "Top AI lab revenue",
+ "subtitle": "Highest latest-reported annualized revenue among the AI companies Epoch AI tracks (whole company; run rate or annual recurring revenue as reported), US dollars, by month",
+ "stage": "timeline",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "AI companies in Epoch AI's company data with a reported whole-company annualized revenue",
+ "measure_kind": "amount",
+ "denominator": "companies with a revenue report by month end",
+ "geo": "multi",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "currency",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_anthropic",
+   "label": "Anthropic",
+   "kind": "component"
+  },
+  {
+   "key": "v_openai",
+   "label": "OpenAI",
+   "kind": "component"
+  }
+ ],
+ "line_label": "highest",
+ "points": [
+  {
+   "t": "2023-03-01",
+   "v": 200000000,
+   "n": 2,
+   "v_openai": 200000000
+  },
+  {
+   "t": "2023-04-01",
+   "v": 200000000,
+   "n": 2,
+   "v_openai": 200000000
+  },
+  {
+   "t": "2023-05-01",
+   "v": 200000000,
+   "n": 2,
+   "v_openai": 200000000
+  },
+  {
+   "t": "2023-06-01",
+   "v": 200000000,
+   "n": 2,
+   "v_openai": 200000000
+  },
+  {
+   "t": "2023-07-01",
+   "v": 200000000,
+   "n": 2,
+   "v_openai": 200000000
+  },
+  {
+   "t": "2023-08-01",
+   "v": 1000000000,
+   "n": 2,
+   "v_openai": 1000000000
+  },
+  {
+   "t": "2023-09-01",
+   "v": 1000000000,
+   "n": 2,
+   "v_openai": 1000000000
+  },
+  {
+   "t": "2023-10-01",
+   "v": 1300000000,
+   "n": 3,
+   "v_anthropic": 100000000,
+   "v_openai": 1300000000
+  },
+  {
+   "t": "2023-11-01",
+   "v": 1300000000,
+   "n": 3,
+   "v_anthropic": 100000000,
+   "v_openai": 1300000000
+  },
+  {
+   "t": "2023-12-01",
+   "v": 2000000000,
+   "n": 4,
+   "v_anthropic": 100000000,
+   "v_openai": 2000000000
+  },
+  {
+   "t": "2024-01-01",
+   "v": 2000000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 2000000000
+  },
+  {
+   "t": "2024-02-01",
+   "v": 2000000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 2000000000
+  },
+  {
+   "t": "2024-03-01",
+   "v": 2000000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 2000000000
+  },
+  {
+   "t": "2024-04-01",
+   "v": 2000000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 2000000000
+  },
+  {
+   "t": "2024-05-01",
+   "v": 2000000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 2000000000
+  },
+  {
+   "t": "2024-06-01",
+   "v": 3400000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 3400000000
+  },
+  {
+   "t": "2024-07-01",
+   "v": 3400000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 3400000000
+  },
+  {
+   "t": "2024-08-01",
+   "v": 3600000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 3600000000
+  },
+  {
+   "t": "2024-09-01",
+   "v": 4000000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 4000000000
+  },
+  {
+   "t": "2024-10-01",
+   "v": 4000000000,
+   "n": 4,
+   "v_anthropic": 87000000,
+   "v_openai": 4000000000
+  },
+  {
+   "t": "2024-11-01",
+   "v": 4000000000,
+   "n": 5,
+   "v_anthropic": 87000000,
+   "v_openai": 4000000000
+  },
+  {
+   "t": "2024-12-01",
+   "v": 5500000000,
+   "n": 5,
+   "v_anthropic": 1000000000,
+   "v_openai": 5500000000
+  },
+  {
+   "t": "2025-01-01",
+   "v": 5500000000,
+   "n": 5,
+   "v_anthropic": 1000000000,
+   "v_openai": 5500000000
+  },
+  {
+   "t": "2025-02-01",
+   "v": 5500000000,
+   "n": 5,
+   "v_anthropic": 1000000000,
+   "v_openai": 5500000000
+  },
+  {
+   "t": "2025-03-01",
+   "v": 5500000000,
+   "n": 5,
+   "v_anthropic": 2000000000,
+   "v_openai": 5500000000
+  },
+  {
+   "t": "2025-04-01",
+   "v": 5500000000,
+   "n": 5,
+   "v_anthropic": 2000000000,
+   "v_openai": 5500000000
+  },
+  {
+   "t": "2025-05-01",
+   "v": 5500000000,
+   "n": 5,
+   "v_anthropic": 3000000000,
+   "v_openai": 5500000000
+  },
+  {
+   "t": "2025-06-01",
+   "v": 10000000000,
+   "n": 6,
+   "v_anthropic": 3000000000,
+   "v_openai": 10000000000
+  },
+  {
+   "t": "2025-07-01",
+   "v": 12000000000,
+   "n": 6,
+   "v_anthropic": 5000000000,
+   "v_openai": 12000000000
+  },
+  {
+   "t": "2025-08-01",
+   "v": 13000000000,
+   "n": 6,
+   "v_anthropic": 5000000000,
+   "v_openai": 13000000000
+  },
+  {
+   "t": "2025-09-01",
+   "v": 13000000000,
+   "n": 6,
+   "v_anthropic": 5000000000,
+   "v_openai": 13000000000
+  },
+  {
+   "t": "2025-10-01",
+   "v": 13000000000,
+   "n": 6,
+   "v_anthropic": 7000000000,
+   "v_openai": 13000000000
+  },
+  {
+   "t": "2025-11-01",
+   "v": 13000000000,
+   "n": 6,
+   "v_anthropic": 7000000000,
+   "v_openai": 13000000000
+  },
+  {
+   "t": "2025-12-01",
+   "v": 21400000000,
+   "n": 6,
+   "v_anthropic": 9000000000,
+   "v_openai": 21400000000
+  },
+  {
+   "t": "2026-01-01",
+   "v": 21400000000,
+   "n": 6,
+   "v_anthropic": 9000000000,
+   "v_openai": 21400000000
+  },
+  {
+   "t": "2026-02-01",
+   "v": 25000000000,
+   "n": 7,
+   "v_anthropic": 14000000000,
+   "v_openai": 25000000000
+  },
+  {
+   "t": "2026-03-01",
+   "v": 25000000000,
+   "n": 7,
+   "v_anthropic": 19000000000,
+   "v_openai": 25000000000
+  },
+  {
+   "t": "2026-04-01",
+   "v": 30000000000,
+   "n": 8,
+   "v_anthropic": 30000000000,
+   "v_openai": 25000000000
+  },
+  {
+   "t": "2026-05-01",
+   "v": 47000000000,
+   "n": 8,
+   "v_anthropic": 47000000000,
+   "v_openai": 25000000000
+  },
+  {
+   "t": "2026-06-01",
+   "v": 47000000000,
+   "n": 8,
+   "v_anthropic": 47000000000,
+   "v_openai": 25000000000
+  },
+  {
+   "t": "2026-07-01",
+   "v": 65000000000,
+   "n": 9,
+   "v_anthropic": 65000000000,
+   "v_openai": 30000000000
+  },
+  {
+   "t": "2026-08-01",
+   "v": 65000000000,
+   "n": 9,
+   "v_anthropic": 65000000000,
+   "v_openai": 30000000000
+  },
+  {
+   "t": "2026-09-01",
+   "v": 71000000000,
+   "n": 9,
+   "v_anthropic": 71000000000,
+   "v_openai": 50000000000
+  },
+  {
+   "t": "2026-10-01",
+   "v": 81000000000,
+   "n": 9,
+   "v_anthropic": 81000000000,
+   "v_openai": 50000000000
+  },
+  {
+   "t": "2026-11-01",
+   "v": 81000000000,
+   "n": 9,
+   "v_anthropic": 81000000000,
+   "v_openai": 50000000000
+  },
+  {
+   "t": "2026-12-01",
+   "v": 81000000000,
+   "partial": true,
+   "n": 9,
+   "v_anthropic": 81000000000,
+   "v_openai": 50000000000
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-11-30",
+ "source": {
+  "name": "Epoch AI, Data on AI companies",
+  "url": "https://epoch.ai/data/ai-companies",
+  "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+  "attribution": "Epoch AI, 'Data on AI companies'",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "Epoch adds reports as companies disclose or media report them; a month repeats the last report",
+ "pipeline": "pipelines/epoch_ai_companies.py",
+ "updated": "2026-12-19"
+}

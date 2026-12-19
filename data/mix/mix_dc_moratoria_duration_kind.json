@@ -1,0 +1,58 @@
+{
+ "id": "mix_dc_moratoria_duration_kind",
+ "title": "Data center restrictions adopted, by term",
+ "subtitle": "Adopted local records whose sectors include data centers, by kind of term",
+ "stage": "context",
+ "tier": "C",
+ "chain": false,
+ "names_ai": false,
+ "population": "US local moratoria and similar pauses in the Moratorium Nation inventory",
+ "measure_kind": "count",
+ "period": {
+  "from": null,
+  "to": "2026-11-07"
+ },
+ "field": "duration_kind",
+ "categories": [
+  {
+   "key": "calendar_term",
+   "label": "calendar term",
+   "value": 564
+  },
+  {
+   "key": "fixed_days",
+   "label": "fixed days",
+   "value": 229
+  },
+  {
+   "key": "until_date",
+   "label": "until date",
+   "value": 120
+  },
+  {
+   "key": "unknown",
+   "label": "unknown",
+   "value": 88
+  },
+  {
+   "key": "until_event",
+   "label": "until event",
+   "value": 28
+  },
+  {
+   "key": "indefinite",
+   "label": "indefinite",
+   "value": 7
+  }
+ ],
+ "n": 1036,
+ "source": {
+  "name": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
+  "url": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13",
+  "license": "CC-BY-4.0 (data); MIT (code)",
+  "attribution": "Michael J. Bommarito, Moratorium Nation: U.S. Infrastructure Moratorium Data",
+  "retrieved": "2026-12-18"
+ },
+ "pipeline": "pipelines/geo_dc_moratoria.py",
+ "updated": "2026-12-18"
+}

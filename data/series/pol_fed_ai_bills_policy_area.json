@@ -1,0 +1,180 @@
+{
+ "id": "pol_fed_ai_bills_policy_area",
+ "title": "Federal AI bills by policy area",
+ "subtitle": "Per calendar year, bills and resolutions introduced in Congress whose official title or bill-level short title contains \"artificial intelligence\", by the one policy area the Congressional Research Service assigns to each bill; the 5 areas with the most such bills since 2017 are lines, the rest are \"other\", and bills not yet given an area are a line of their own",
+ "stage": "response",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "bills and resolutions introduced in Congress whose title names AI (GovInfo)",
+ "measure_kind": "count",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_science_technology_communications",
+   "label": "Science, Technology, Communications",
+   "kind": "component"
+  },
+  {
+   "key": "v_armed_forces_and_national_security",
+   "label": "Armed Forces and National Security",
+   "kind": "component"
+  },
+  {
+   "key": "v_government_operations_and_politics",
+   "label": "Government Operations and Politics",
+   "kind": "component"
+  },
+  {
+   "key": "v_commerce",
+   "label": "Commerce",
+   "kind": "component"
+  },
+  {
+   "key": "v_finance_and_financial_sector",
+   "label": "Finance and Financial Sector",
+   "kind": "component"
+  },
+  {
+   "key": "v_other",
+   "label": "Other policy areas",
+   "kind": "component"
+  },
+  {
+   "key": "v_unassigned",
+   "label": "No policy area assigned yet",
+   "kind": "component"
+  }
+ ],
+ "line_label": "All bills",
+ "points": [
+  {
+   "t": "2017-01-01",
+   "v": 2,
+   "v_science_technology_communications": 2,
+   "v_armed_forces_and_national_security": 0,
+   "v_government_operations_and_politics": 0,
+   "v_commerce": 0,
+   "v_finance_and_financial_sector": 0,
+   "v_other": 0,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2018-01-01",
+   "v": 4,
+   "v_science_technology_communications": 3,
+   "v_armed_forces_and_national_security": 0,
+   "v_government_operations_and_politics": 0,
+   "v_commerce": 0,
+   "v_finance_and_financial_sector": 0,
+   "v_other": 1,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2019-01-01",
+   "v": 6,
+   "v_science_technology_communications": 3,
+   "v_armed_forces_and_national_security": 1,
+   "v_government_operations_and_politics": 0,
+   "v_commerce": 0,
+   "v_finance_and_financial_sector": 1,
+   "v_other": 1,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2020-01-01",
+   "v": 20,
+   "v_science_technology_communications": 11,
+   "v_armed_forces_and_national_security": 3,
+   "v_government_operations_and_politics": 0,
+   "v_commerce": 5,
+   "v_finance_and_financial_sector": 0,
+   "v_other": 1,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2021-01-01",
+   "v": 17,
+   "v_science_technology_communications": 1,
+   "v_armed_forces_and_national_security": 6,
+   "v_government_operations_and_politics": 4,
+   "v_commerce": 1,
+   "v_finance_and_financial_sector": 1,
+   "v_other": 4,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2022-01-01",
+   "v": 4,
+   "v_science_technology_communications": 0,
+   "v_armed_forces_and_national_security": 0,
+   "v_government_operations_and_politics": 2,
+   "v_commerce": 0,
+   "v_finance_and_financial_sector": 1,
+   "v_other": 1,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 39,
+   "v_science_technology_communications": 11,
+   "v_armed_forces_and_national_security": 8,
+   "v_government_operations_and_politics": 8,
+   "v_commerce": 3,
+   "v_finance_and_financial_sector": 2,
+   "v_other": 7,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2024-01-01",
+   "v": 85,
+   "v_science_technology_communications": 35,
+   "v_armed_forces_and_national_security": 8,
+   "v_government_operations_and_politics": 13,
+   "v_commerce": 6,
+   "v_finance_and_financial_sector": 7,
+   "v_other": 16,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2025-01-01",
+   "v": 91,
+   "v_science_technology_communications": 29,
+   "v_armed_forces_and_national_security": 9,
+   "v_government_operations_and_politics": 8,
+   "v_commerce": 9,
+   "v_finance_and_financial_sector": 5,
+   "v_other": 31,
+   "v_unassigned": 0
+  },
+  {
+   "t": "2026-01-01",
+   "v": 161,
+   "partial": true,
+   "v_science_technology_communications": 49,
+   "v_armed_forces_and_national_security": 16,
+   "v_government_operations_and_politics": 14,
+   "v_commerce": 17,
+   "v_finance_and_financial_sector": 7,
+   "v_other": 47,
+   "v_unassigned": 11
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "US Government Publishing Office, GovInfo bulk data: Bill Status (Congress.gov data)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
+  "license": "Works of the US federal government (17 U.S.C. 105)",
+  "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "daily; a year is partial until it ends; sponsor lists of the current Congress keep growing",
+ "pipeline": "pipelines/pol_federal_ai_bills.py",
+ "updated": "2026-12-19"
+}

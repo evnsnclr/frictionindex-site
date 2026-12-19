@@ -1,0 +1,319 @@
+{
+ "id": "tl_bench_gpqa_diamond",
+ "title": "Best GPQA Diamond score",
+ "subtitle": "Highest share of GPQA Diamond graduate-level science multiple-choice questions answered correctly by any AI model released by month end, in percent, among models in Epoch AI's benchmarking hub",
+ "stage": "timeline",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "AI models with a GPQA diamond score in Epoch AI's benchmarking hub",
+ "measure_kind": "share",
+ "denominator": "models scored by month end",
+ "geo": "multi",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_ceiling",
+   "label": "score ceiling (Epoch AI)",
+   "kind": "component"
+  }
+ ],
+ "line_label": "best score",
+ "points": [
+  {
+   "t": "2023-03-01",
+   "v": 35.73,
+   "n": 1,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-04-01",
+   "v": 35.73,
+   "n": 1,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-05-01",
+   "v": 35.73,
+   "n": 1,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-06-01",
+   "v": 35.73,
+   "n": 2,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-07-01",
+   "v": 35.73,
+   "n": 4,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-08-01",
+   "v": 35.73,
+   "n": 4,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-09-01",
+   "v": 35.73,
+   "n": 5,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-10-01",
+   "v": 35.73,
+   "n": 5,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-11-01",
+   "v": 42.36,
+   "n": 10,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2023-12-01",
+   "v": 42.36,
+   "n": 13,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-01-01",
+   "v": 42.36,
+   "n": 15,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-02-01",
+   "v": 47.16,
+   "n": 19,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-03-01",
+   "v": 47.16,
+   "n": 21,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-04-01",
+   "v": 47.16,
+   "n": 28,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-05-01",
+   "v": 48.9,
+   "n": 33,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-06-01",
+   "v": 54.04,
+   "n": 38,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-07-01",
+   "v": 54.04,
+   "n": 44,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-08-01",
+   "v": 54.04,
+   "n": 45,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-09-01",
+   "v": 62.37,
+   "n": 55,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-10-01",
+   "v": 62.37,
+   "n": 60,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-11-01",
+   "v": 62.37,
+   "n": 64,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2024-12-01",
+   "v": 76.77,
+   "n": 72,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-01-01",
+   "v": 77.02,
+   "n": 85,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-02-01",
+   "v": 79.73,
+   "n": 92,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-03-01",
+   "v": 83.84,
+   "n": 101,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-04-01",
+   "v": 83.84,
+   "n": 129,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-05-01",
+   "v": 83.84,
+   "n": 139,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-06-01",
+   "v": 85.29,
+   "n": 144,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-07-01",
+   "v": 87.0,
+   "n": 148,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-08-01",
+   "v": 87.0,
+   "n": 167,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-09-01",
+   "v": 87.0,
+   "n": 173,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-10-01",
+   "v": 87.0,
+   "n": 178,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-11-01",
+   "v": 92.61,
+   "n": 186,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2025-12-01",
+   "v": 92.61,
+   "n": 197,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-01-01",
+   "v": 92.61,
+   "n": 198,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-02-01",
+   "v": 94.44,
+   "n": 218,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-03-01",
+   "v": 94.6,
+   "n": 234,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-04-01",
+   "v": 94.6,
+   "n": 257,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-05-01",
+   "v": 94.6,
+   "n": 265,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-06-01",
+   "v": 94.6,
+   "n": 283,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-07-01",
+   "v": 94.6,
+   "n": 310,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-08-01",
+   "v": 94.82,
+   "n": 318,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-09-01",
+   "v": 95.77,
+   "n": 329,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-10-01",
+   "v": 96.4,
+   "n": 339,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-11-01",
+   "v": 96.84,
+   "n": 351,
+   "v_ceiling": 97.0
+  },
+  {
+   "t": "2026-12-01",
+   "v": 96.84,
+   "partial": true,
+   "n": 356,
+   "v_ceiling": 97.0
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-12-17",
+ "source": {
+  "name": "Epoch AI, Capabilities & benchmarking",
+  "url": "https://epoch.ai/benchmarks",
+  "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+  "attribution": "Epoch AI, 'Capabilities & benchmarking'",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "Epoch adds models as it evaluates them or as publishers report scores",
+ "pipeline": "pipelines/epoch_benchmarks.py",
+ "updated": "2026-12-19"
+}

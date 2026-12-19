@@ -1,0 +1,238 @@
+{
+ "id": "pol_fed_ai_bills_sponsor_party",
+ "title": "Federal AI bills by party",
+ "subtitle": "Per calendar year, bills and resolutions introduced in Congress whose official title or bill-level short title contains \"artificial intelligence\", one count per bill, dated by its introduced text; lines: bills by the party of the sponsor as printed on the bill's record (Democratic, Republican, independent or other), bills whose sponsor and current cosponsors include at least one Democrat and at least one Republican, and bills by chamber of origin",
+ "stage": "response",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "bills and resolutions introduced in Congress whose title names AI (GovInfo)",
+ "measure_kind": "count",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_d",
+   "label": "Democratic sponsor",
+   "kind": "component",
+   "party": "d"
+  },
+  {
+   "key": "v_r",
+   "label": "Republican sponsor",
+   "kind": "component",
+   "party": "r"
+  },
+  {
+   "key": "v_other",
+   "label": "Independent or other sponsor",
+   "kind": "component",
+   "party": "other"
+  },
+  {
+   "key": "v_both",
+   "label": "Names from both parties",
+   "kind": "component"
+  },
+  {
+   "key": "v_house",
+   "label": "House",
+   "kind": "component",
+   "chamber": "house"
+  },
+  {
+   "key": "v_senate",
+   "label": "Senate",
+   "kind": "component",
+   "chamber": "senate"
+  },
+  {
+   "key": "v_house_d",
+   "label": "House, Dem. sponsor",
+   "kind": "component",
+   "party": "d",
+   "chamber": "house"
+  },
+  {
+   "key": "v_house_r",
+   "label": "House, Rep. sponsor",
+   "kind": "component",
+   "party": "r",
+   "chamber": "house"
+  },
+  {
+   "key": "v_senate_d",
+   "label": "Senate, Dem. sponsor",
+   "kind": "component",
+   "party": "d",
+   "chamber": "senate"
+  },
+  {
+   "key": "v_senate_r",
+   "label": "Senate, Rep. sponsor",
+   "kind": "component",
+   "party": "r",
+   "chamber": "senate"
+  }
+ ],
+ "line_label": "All bills",
+ "points": [
+  {
+   "t": "2017-01-01",
+   "v": 2,
+   "v_d": 2,
+   "v_r": 0,
+   "v_other": 0,
+   "v_both": 2,
+   "v_house": 1,
+   "v_senate": 1,
+   "v_house_d": 1,
+   "v_house_r": 0,
+   "v_senate_d": 1,
+   "v_senate_r": 0
+  },
+  {
+   "t": "2018-01-01",
+   "v": 4,
+   "v_d": 2,
+   "v_r": 2,
+   "v_other": 0,
+   "v_both": 3,
+   "v_house": 3,
+   "v_senate": 1,
+   "v_house_d": 2,
+   "v_house_r": 1,
+   "v_senate_d": 0,
+   "v_senate_r": 1
+  },
+  {
+   "t": "2019-01-01",
+   "v": 6,
+   "v_d": 5,
+   "v_r": 1,
+   "v_other": 0,
+   "v_both": 4,
+   "v_house": 5,
+   "v_senate": 1,
+   "v_house_d": 4,
+   "v_house_r": 1,
+   "v_senate_d": 1,
+   "v_senate_r": 0
+  },
+  {
+   "t": "2020-01-01",
+   "v": 20,
+   "v_d": 10,
+   "v_r": 10,
+   "v_other": 0,
+   "v_both": 16,
+   "v_house": 12,
+   "v_senate": 8,
+   "v_house_d": 6,
+   "v_house_r": 6,
+   "v_senate_d": 4,
+   "v_senate_r": 4
+  },
+  {
+   "t": "2021-01-01",
+   "v": 17,
+   "v_d": 12,
+   "v_r": 5,
+   "v_other": 0,
+   "v_both": 14,
+   "v_house": 8,
+   "v_senate": 9,
+   "v_house_d": 6,
+   "v_house_r": 2,
+   "v_senate_d": 6,
+   "v_senate_r": 3
+  },
+  {
+   "t": "2022-01-01",
+   "v": 4,
+   "v_d": 4,
+   "v_r": 0,
+   "v_other": 0,
+   "v_both": 3,
+   "v_house": 3,
+   "v_senate": 1,
+   "v_house_d": 3,
+   "v_house_r": 0,
+   "v_senate_d": 1,
+   "v_senate_r": 0
+  },
+  {
+   "t": "2023-01-01",
+   "v": 39,
+   "v_d": 27,
+   "v_r": 12,
+   "v_other": 0,
+   "v_both": 26,
+   "v_house": 21,
+   "v_senate": 18,
+   "v_house_d": 16,
+   "v_house_r": 5,
+   "v_senate_d": 11,
+   "v_senate_r": 7
+  },
+  {
+   "t": "2024-01-01",
+   "v": 85,
+   "v_d": 54,
+   "v_r": 30,
+   "v_other": 1,
+   "v_both": 50,
+   "v_house": 49,
+   "v_senate": 36,
+   "v_house_d": 28,
+   "v_house_r": 21,
+   "v_senate_d": 26,
+   "v_senate_r": 9
+  },
+  {
+   "t": "2025-01-01",
+   "v": 91,
+   "v_d": 39,
+   "v_r": 52,
+   "v_other": 0,
+   "v_both": 59,
+   "v_house": 52,
+   "v_senate": 39,
+   "v_house_d": 25,
+   "v_house_r": 27,
+   "v_senate_d": 14,
+   "v_senate_r": 25
+  },
+  {
+   "t": "2026-01-01",
+   "v": 161,
+   "partial": true,
+   "v_d": 95,
+   "v_r": 64,
+   "v_other": 2,
+   "v_both": 86,
+   "v_house": 95,
+   "v_senate": 66,
+   "v_house_d": 55,
+   "v_house_r": 40,
+   "v_senate_d": 40,
+   "v_senate_r": 24
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "US Government Publishing Office, GovInfo bulk data: Bill Status (Congress.gov data)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
+  "license": "Works of the US federal government (17 U.S.C. 105)",
+  "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "daily; a year is partial until it ends; sponsor lists of the current Congress keep growing",
+ "pipeline": "pipelines/pol_federal_ai_bills.py",
+ "updated": "2026-12-19"
+}
