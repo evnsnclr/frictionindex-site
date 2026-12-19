@@ -1,0 +1,668 @@
+{
+ "$comment": "Contract for every published data file and everything the UI must render. Enforced by pipelines/validate.py (and tests/data/test_contract.py); pipelines/normalize.py reduces pipeline output to it and injects stage, tier and the card metadata from the registry / extras entry. Paths are relative to the site root. Only files listed in data/manifest.json are deployed.",
+ "version": 2,
+ "registry": {
+  "file": "data/registry.json",
+  "shape": {
+   "version": 1,
+   "overlay": "path",
+   "stages": "[stage]",
+   "series": "[entry]"
+  },
+  "stage": {
+   "id": "timeline|exposure|impact|sentiment|attention|response|context (this order)",
+   "label": "string",
+   "lead": "id of a live registry series of this stage: the lead series the chain summary shows for the stage (context: the lead of the block outside the chain); a survey_share lead must have sample 'probability'"
+  },
+  "entry": {
+   "id": "string",
+   "file": "data/series/<id>.json",
+   "stage": "stage id",
+   "tier": "A|B|C",
+   "live": "boolean",
+   "pipeline": "pipelines/<script>.py",
+   "key_env": "env name or null",
+   "schedule": "daily|weekly|monthly",
+   "chain": "boolean: false = the context block outside the chain (exactly the stage 'context' cards); true = a chain card (its upstream records name AI)",
+   "names_ai": "boolean: the upstream record itself names AI (term rules in pipelines/terms.json / pipelines/ai_dictionary.json)",
+   "population": "short factual string: what is counted, in the source's wording",
+   "measure_kind": "count|share|index|rank|price|survey_share|amount|rate",
+   "denominator": "string or null: what n counts on each point (required when points carry n)",
+   "default_view": "'share' or null: 'share' = draw 100*v/n by default (measure_kind count, n on every complete point); null = draw v",
+   "sample": "survey_share only: probability|non_probability|not_stated (how respondents were selected, as the source states it)"
+  },
+  "rules": [
+   "live entries need a valid file, or key_env set and no file yet (awaiting key)",
+   "chain is false exactly when stage is 'context'; a live card whose records do not name AI (names_ai false) has chain false",
+   "a card is a chain card only when its upstream records name AI",
+   "ids are unique across registry and extras",
+   "no composite index is computed and no open-ended lead/lag correlation is published",
+   "the lead of a stage, when it is a survey_share series, is a probability sample (entry sample 'probability')"
+  ]
+ },
+ "extras": {
+  "file": "data/extras.json",
+  "shape": {
+   "version": 1,
+   "contract": "data/CONTRACT.json",
+   "items": "[item]",
+   "geo": "[file] derived",
+   "mix": "[file] derived",
+   "windows": "[file] derived",
+   "intl": "[file] derived",
+   "lists": "[file] derived"
+  },
+  "item": {
+   "id": "string",
+   "file": "<folder of kind>/<id>.json",
+   "kind": "geo|mix|windows|intl_compare|intl_cross_section|intl_series|items",
+   "stage": "stage id",
+   "tier": "A|B|C",
+   "live": "boolean",
+   "pipeline": "pipelines/<script>.py",
+   "key_env": "env name or null",
+   "schedule": "daily|weekly|monthly",
+   "title": "computed: the file's title",
+   "licence": "computed: [licence id] from the file's source licence(s)",
+   "chain": "boolean: false = the context block outside the chain (exactly the stage 'context' cards); true = a chain card (its upstream records name AI)",
+   "names_ai": "boolean: the upstream record itself names AI (term rules in pipelines/terms.json / pipelines/ai_dictionary.json)",
+   "population": "short factual string: what is counted, in the source's wording",
+   "measure_kind": "count|share|index|rank|price|survey_share|amount|rate|list ('list' for kind items only)",
+   "denominator": "string or null",
+   "default_view": "null"
+  },
+  "folders": {
+   "geo": "data/geo",
+   "mix": "data/mix",
+   "windows": "data/analysis",
+   "intl_compare": "data/intl",
+   "intl_cross_section": "data/intl",
+   "intl_series": "data/intl",
+   "items": "data/items"
+  },
+  "derived": "geo/mix/windows/intl/lists list the files of live items of those kinds (intl = intl_compare + intl_cross_section + intl_series; lists = items), written by normalize.py"
+ },
+ "common": {
+  "required": {
+   "id": "string",
+   "title": "string",
+   "subtitle": "string (exact definition; no method or limits prose)",
+   "stage": "from contract",
+   "tier": "from contract",
+   "pipeline": "string",
+   "updated": "YYYY-MM-DD",
+   "source": "{name, url, license, attribution?, retrieved}",
+   "chain": "from contract (injected by normalize.py; must equal the entry)",
+   "names_ai": "from contract (injected by normalize.py; must equal the entry)",
+   "population": "from contract (injected by normalize.py; must equal the entry)",
+   "measure_kind": "from contract (injected by normalize.py; must equal the entry)"
+  },
+  "forbidden": [
+   "method",
+   "limits",
+   "notes",
+   "footer_value",
+   "footer_delta",
+   "valence",
+   "replaces",
+   "layer",
+   "classifier"
+  ],
+  "breaks": "[{t: YYYY-MM-DD}] declared breaks; the UI also draws qa.json by_id[id].computed_breaks (same t semantics). No break carries prose.",
+  "point": {
+   "t": "YYYY-MM-DD, strictly ascending, not after today",
+   "v": "finite number (null-valued periods are dropped: a gap)",
+   "partial": "true when the period is incomplete (open period, publication lag)",
+   "segment": "string: definition or coverage segment",
+   "n": "number: denominator or base",
+   "break": "true at a definition break",
+   "definition_differs": "true when this observation's national definition differs",
+   "quality": "string: upstream quality grade",
+   "count": "number: numerator behind a share",
+   "se": "number >= 0: standard error published by the source, same unit as v (draw v +/- 1.96*se; 'within sampling error' when two points' intervals overlap)",
+   "moe": "number >= 0: margin of error published by the source (90% unless the source says otherwise)",
+   "v_<name>": "number: value of a second line declared in the series' lines (e.g. v_alt, v_verified, v_fulltext, v_openai)"
+  },
+  "cadence": "daily|weekly|biweekly|monthly|quarterly|annual|irregular",
+  "format": {
+   "kind": "percent|number|compact|currency",
+   "decimals": "integer",
+   "suffix": "string",
+   "prefix": "string"
+  }
+ },
+ "kinds": {
+  "series": {
+   "file": "data/series/<id>.json",
+   "keys": [
+    "id",
+    "title",
+    "subtitle",
+    "stage",
+    "tier",
+    "chain",
+    "names_ai",
+    "population",
+    "measure_kind",
+    "denominator?",
+    "default_view?",
+    "geo?",
+    "cadence",
+    "chart",
+    "format",
+    "points",
+    "lines?",
+    "line_label?",
+    "breaks",
+    "data_through?",
+    "ai_named_share?",
+    "upstream_flag_share?",
+    "source",
+    "refresh?",
+    "pipeline",
+    "updated"
+   ],
+   "chart": "line|bars|points",
+   "geo": "ISO 3166-1 alpha-2 or 'multi' (absent = US)",
+   "lines": {
+    "shape": "[{key: 'v_<name>', label: string, kind: 'alt'|'component'}]",
+    "alt": "a second line on the same axis: records found only by the reworded terms (v_alt = reworded-only count, label from pipelines/terms.json). v stays the strict series; the union is v + v_alt",
+    "component": "a part of v or a stricter/looser variant drawn beside it (npm per-package downloads, moratoria verified-only, LegiScan full-text matches next to title-named bills)",
+    "rule": "every v_<name> key on a point must be declared here, and every declared line appears on at least one point"
+   },
+   "line_label": "short end label (<= 24 characters) for the main line v when the file declares lines (e.g. 'all naming AI media' beside 'written by AI'); absent = the main line is named by the title",
+   "denominator": "label of n (what n counts); present whenever points carry n",
+   "default_view": "'share': draw 100*v/n (and 100*v_alt/n) by default; v stays available as the count view",
+   "data_through": "YYYY-MM-DD: last date the upstream data covers (may lag the last point's t)",
+   "ai_named_share": {
+    "shape": "{v: 0..100|null, n: number|null, basis: string}",
+    "meaning": "share of the card's records that themselves name AI; v null with a basis when not computable",
+    "required": "when names_ai is false"
+   },
+   "upstream_flag_share": {
+    "shape": "{v: 0..100|null, n: number|null, label: string}",
+    "meaning": "share of upstream records the upstream itself flags (e.g. moratoria rows tagged for verification); printed as data, not prose"
+   },
+   "readout": "context cards (chain false) carry no 'since ChatGPT' readout; the UI prints ai_named_share instead"
+  },
+  "intl_series": {
+   "$comment": "a series for one country outside the US",
+   "keys": "as series; geo required"
+  },
+  "geo": {
+   "keys": [
+    "id",
+    "title",
+    "subtitle",
+    "stage",
+    "tier",
+    "chain",
+    "names_ai",
+    "population",
+    "measure_kind",
+    "period",
+    "unit",
+    "values",
+    "n?",
+    "rates?",
+    "k?",
+    "suppress_below_n?",
+    "n_adopted_undated?",
+    "n_cache_stale?",
+    "n_unresolved?",
+    "national_check?",
+    "population_source?",
+    "months_available?",
+    "history?",
+    "breaks?",
+    "source",
+    "refresh?",
+    "pipeline",
+    "updated",
+    "ai_named_share"
+   ],
+   "period": {
+    "from": "YYYY-MM-DD or null",
+    "to": "YYYY-MM-DD",
+    "partial": "boolean"
+   },
+   "unit": "count|percent|index|per_million",
+   "values": "{US state or DC code: number|null}",
+   "rates": {
+    "unit": "per_million",
+    "values": "{state: number|null} (null where the count is below suppress_below_events)",
+    "suppressed": "[state] whose count is between 1 and suppress_below_events - 1",
+    "suppress_below_events": "number, from pipelines/m_rules.json states.suppress_rate_below_events (written by normalize.py)"
+   },
+   "n": "number or {state: number}",
+   "ai_named_share": "{v, n, basis}: share of the counted records whose own text names AI (optional)"
+  },
+  "mix": {
+   "keys": [
+    "id",
+    "title",
+    "subtitle",
+    "stage",
+    "tier",
+    "chain",
+    "names_ai",
+    "population",
+    "measure_kind",
+    "period",
+    "field?",
+    "categories",
+    "n?",
+    "table?",
+    "breaks?",
+    "source",
+    "refresh?",
+    "pipeline",
+    "updated",
+    "ai_named_share"
+   ],
+   "categories": "[{key, label, value: number}]",
+   "table": "[{t, partial?, n?, values: {category key: number}}]",
+   "ai_named_share": "{v, n, basis} (optional)"
+  },
+  "windows": {
+   "keys": [
+    "id",
+    "title",
+    "subtitle",
+    "stage",
+    "tier",
+    "chain",
+    "names_ai",
+    "population",
+    "measure_kind",
+    "chart",
+    "window",
+    "placebo",
+    "releases",
+    "series",
+    "cells",
+    "crosscheck?",
+    "pipeline",
+    "updated"
+   ],
+   "window": {
+    "show": "[from, to] days",
+    "pre": "[from, to]",
+    "post": "[from, to]"
+   },
+   "releases": "[{label, date, org}]",
+   "series": "[{id, label, subtitle, effect_kind, source}]",
+   "cells": "[{release, series, days: [{d: int, t, v: number|null, raw}], pre_mean, post_mean, effect_kind, effect, percentile: 0..100, n_pre, n_post, n_placebo_pool, n_placebo_draws, coverage_drop}]",
+   "licence": "per input series: series[].source.license"
+  },
+  "intl_compare": {
+   "keys": [
+    "id",
+    "title",
+    "subtitle",
+    "stage",
+    "tier",
+    "chain",
+    "names_ai",
+    "population",
+    "measure_kind",
+    "cadence",
+    "chart",
+    "format",
+    "key?",
+    "countries",
+    "default_countries",
+    "data_through?",
+    "unmapped?",
+    "breaks?",
+    "source",
+    "refresh?",
+    "pipeline",
+    "updated"
+   ],
+   "key": "iso2 (default) or lang: which field of countries[] identifies a line",
+   "countries": "[{iso2, lang?, name, article?, points: [point]}]",
+   "default_countries": "[key values]"
+  },
+  "intl_cross_section": {
+   "keys": [
+    "id",
+    "kind",
+    "title",
+    "subtitle",
+    "stage",
+    "tier",
+    "chain",
+    "names_ai",
+    "population",
+    "measure_kind",
+    "cadence",
+    "year",
+    "years_available?",
+    "format",
+    "values",
+    "values_mostly_harm?",
+    "n?",
+    "names?",
+    "components?",
+    "default_countries",
+    "unmapped?",
+    "source",
+    "refresh?",
+    "pipeline",
+    "updated"
+   ],
+   "kind": "cross_section",
+   "values": "{ISO alpha-2: number}",
+   "components": "{code: {label, scale, values: {ISO alpha-2: number}}}"
+  },
+  "items": {
+   "$comment": "a short list of the latest records naming AI (e.g. agency publications), shown as links; not a time series",
+   "file": "data/items/<id>.json",
+   "keys": [
+    "id",
+    "title",
+    "subtitle",
+    "stage",
+    "tier",
+    "chain",
+    "names_ai",
+    "population",
+    "measure_kind",
+    "publishers",
+    "items",
+    "source",
+    "refresh?",
+    "pipeline",
+    "updated"
+   ],
+   "measure_kind": "list",
+   "publishers": "[{key, name, country: ISO 3166-1 alpha-2, hosts: [host name], url: https URL, license, attribution?}] (each publisher's licence; build_licences.py classifies each one)",
+   "items": "[{date: YYYY-MM-DD, publisher: a publishers[].key, country: that publisher's country, title: plain text (no HTML tags or entities, at most 300 characters), url: https URL whose host is in that publisher's hosts, license: that publisher's license}], at most 20, newest first, no URL twice",
+   "licence": "a file holds only publishers whose terms allow its use: publishers with non-commercial terms get a file of their own (e.g. resp_ca_cyber_centre_ai_items)",
+   "rule": "titles of official publications only; never news headlines, never names of private individuals"
+  }
+ },
+ "status": {
+  "file": "data/status.json",
+  "shape": {
+   "generated": "ISO datetime",
+   "series": "[{id, stage, tier, ok, skipped, updated, error, last_point, points}]",
+   "extras": "[{id, kind, stage, tier, ok, skipped, updated, error}]",
+   "pipelines": "[{script, exit, skipped, seconds, ran, last_line}]"
+  }
+ },
+ "licences": {
+  "generated_by": "pipelines/build_licences.py",
+  "files": [
+   "LICENSE-DATA.md",
+   "datapackage.json",
+   "NOTICES (build_site_manifest.py)"
+  ],
+  "ids": "classified from each file's source.license; the stated text is kept verbatim beside the id",
+  "sections": "LICENSE-DATA.md lists non-commercial (CC BY-NC, Government of Canada Crown copyright non-commercial terms), share-alike (CC BY-SA, ODbL) and MIT files in separate sections, then every file; these and upstream-terms files are outside the openly licensed set and keep their own licence id in data/manifest.json and datapackage.json"
+ },
+ "qa": {
+  "file": "data/qa.json",
+  "generated_by": "pipelines/qa.py (rules: pipelines/qa_rules.json)",
+  "shape": {
+   "generated": "ISO datetime",
+   "summary": "{series, series_by_worst_status, rules, identities, probes, blocking_failures, computed_breaks: {id: [break]}, run_date}",
+   "series": "[{id, checks, computed_breaks, suggested_partial_periods?}]",
+   "by_id": "{id: {worst: pass|warn|fail, checks: [{rule, status, detail}], computed_breaks: [break], suggested_partial_periods?}}",
+   "identities": "[{rule, type, status, blocking, detail}]",
+   "probes": "[{rule, type, series, status, blocking, detail}]"
+  },
+  "computed_break": "{t: YYYY-MM-DD, rule: 'alt_share', line: 'v_alt', alt_share_pct, threshold_pct, union}: first complete period whose reworded-only share v_alt/(v+v_alt) reaches defaults.alt_break.share_pct (qa_rules.json) with at least min_union records; the UI draws it like a declared break and labels it from the line's label"
+ },
+ "site": {
+  "file": "data/site.json",
+  "generated_by": "pipelines/build_site_manifest.py (identity from pipelines/site_identity.json)",
+  "shape": {
+   "maintainer": "string",
+   "funding": "string",
+   "composite_index": "false",
+   "series": "{live, by_stage: {stage id: n}, chain, context_block, awaiting_key}",
+   "extras": "{live, by_kind}",
+   "line": "'<live> series · no composite index is computed' (print verbatim)",
+   "pipeline": "string"
+  },
+  "rule": "no email address anywhere in deployed data"
+ },
+ "manifest": {
+  "file": "data/manifest.json",
+  "generated_by": "pipelines/build_site_manifest.py",
+  "shape": {
+   "generated": "YYYY-MM-DD",
+   "rule": "string",
+   "root_files": "[path] (NOTICES, LICENSE, LICENSE-DATA.md, datapackage.json)",
+   "files": "[{path, kind: project|overlay|series|vintage|geo|mix|windows|intl_compare|intl_cross_section|intl_series|items|derived, licence: [licence id], bytes, sha256, id?}]",
+   "counts": "{kind: n}",
+   "pipeline": "string"
+  },
+  "rule": "the deploy copies data/manifest.json and exactly the files it lists; vintages inherit their series' licence; row-level event files, staging, review, raw and archive are never listed"
+ },
+ "overlay": {
+  "file": "registry.overlay (data/overlays/releases.json)",
+  "generated_by": "pipelines/epoch.py (rule: pipelines/flagship_rule.json)",
+  "note": "releases are derived by rule from Epoch AI's model table; the ChatGPT launch row (anchor: true) is the reference for 'since ChatGPT' readouts on chain cards"
+ },
+ "derived": {
+  "generated_by": "pipelines/m_derived.py (run by run_all.py after the vintage snapshot; rules: pipelines/m_rules.json)",
+  "rule": "computed from committed data only; no prose; every printable line is a generated 'text' field; deployable files carry 'inputs' (ids) and the manifest gives them the union of those ids' licences (manifest kind 'derived')",
+  "changes": {
+   "file": "data/changes.jsonl (repo data, committed by update.yml, not deployed: no .jsonl outside data/vintages)",
+   "generated_by": "pipelines/m_changes.py",
+   "record": {
+    "date": "YYYY-MM-DD run/vintage date",
+    "id": "live series id",
+    "kind": "break|recovered|stale|new_point|revision (first present in that priority)",
+    "kinds": "[kind] all present",
+    "t": "period of the headline change",
+    "from": "number|string|null (segment label for break; newest value for stale)",
+    "to": "number|string|null",
+    "t_from?": "previous newest complete period",
+    "n_new?": "complete periods added",
+    "n_revised?": "complete periods whose value changed",
+    "n_added?": "complete periods added before the previous newest (history extended)",
+    "rebase?": "true when revised+added >= rebase_share_of_periods of all complete periods (method change, not an upstream revision)",
+    "new_point?": "{t, from, to, t_from} when kind is not new_point",
+    "revision?": "{t, from, to} largest revision when kind is not revision",
+    "segment_to?": "label of the new segment",
+    "age_days?": "stale: days from the end of the newest period",
+    "threshold_days?": "stale: typical arrival lag + stale_period_multiple periods"
+   },
+   "bounds": "one record per series per date; newest keep_records kept; partial (open) periods never produce records"
+  },
+  "movers": {
+   "file": "data/analysis/movers.json",
+   "generated_by": "pipelines/m_movers.py",
+   "shape": {
+    "id": "movers",
+    "run_date": "YYYY-MM-DD",
+    "rules": "{...} copy of m_rules.movers",
+    "inputs": "[series id]",
+    "windows": "{1w|1m|1y: {label, days, summary, ranked, excluded}}"
+   },
+   "summary": {
+    "n_live": "int",
+    "n_scored": "int",
+    "n_excluded": "int",
+    "z_threshold": "number",
+    "n_abs_z_ge": "int",
+    "expected_abs_z_ge": "n_scored x P(|Z| >= threshold), standard normal",
+    "text": "generated line"
+   },
+   "ranked_entry": {
+    "rank": "1 = largest |z|",
+    "id": "series id",
+    "title": "short title",
+    "stage": "stage",
+    "chain": "bool",
+    "cadence": "string",
+    "measure_kind": "string",
+    "format": "series format",
+    "t": "latest settled complete period",
+    "t_prev": "period one window earlier",
+    "value": "number",
+    "prev_value": "number",
+    "change": "value - prev_value",
+    "change_unit": "pp|level",
+    "change_pct": "number|null (null for percent formats)",
+    "direction": "up|down|flat",
+    "transform": "log1p|level",
+    "method": "seasonal|plain",
+    "move": "statistic scored",
+    "history_median": "number",
+    "history_scale": "1.4826 MAD (or 1.2533 mean abs dev)",
+    "z": "robust z",
+    "k": "rank of |move| among history + this move",
+    "n": "history moves + 1",
+    "k_dir": "rank among same-direction moves|null",
+    "n_dir": "same-direction moves + 1|null",
+    "segment_from": "start of the current segment|null",
+    "settling_periods": "int",
+    "settling_basis": "string",
+    "text": "generated line: 'X: value (period), change vs period; rank k of n <window> moves'"
+   },
+   "excluded_entry": {
+    "id": "series id",
+    "reason": "generated reason"
+   },
+   "ui": "print summary.text above the list; never compute a cross-series composite from z"
+  },
+  "release_window_tally": {
+   "file": "data/analysis/release_window_tally.json",
+   "generated_by": "pipelines/m_release_tally.py (from data/analysis/release_windows.json)",
+   "shape": {
+    "n_releases": "int",
+    "n_series": "int",
+    "n_cells_scored": "int",
+    "n_cells_unscored": "int",
+    "median_percentile": "number",
+    "cells_independent": "false",
+    "expected_basis": "string",
+    "inputs": "[\"release_windows\"]",
+    "bands": "{outside_95|outside_90: {lower, upper, nominal, overall: tally, by_series: {series id: tally + label}}}"
+   },
+   "tally": {
+    "n_cells": "int",
+    "k_low": "percentile <= lower",
+    "k_high": "percentile >= upper",
+    "k": "k_low + k_high",
+    "expected_low": "number",
+    "expected_high": "number",
+    "expected": "pool-adjusted cells expected by chance",
+    "expected_nominal": "n_cells x nominal",
+    "p_at_least": "P(K >= k), Poisson-binomial",
+    "p_at_least_high": "P(K_high >= k_high)",
+    "n_small_pool": "cells with n_placebo_pool < small_pool_below",
+    "text": "generated line: 'k of n cells beyond the L-U percentile placebo band (h above, l below); about E expected by chance'"
+   }
+  },
+  "intl_us_rank": {
+   "file": "data/analysis/intl_us_rank.json",
+   "generated_by": "pipelines/m_intl_rank.py",
+   "shape": {
+    "order": "rank 1 = highest value; ties share a rank",
+    "inputs": "[intl item id]",
+    "files": "[row]"
+   },
+   "row": {
+    "id": "intl item id",
+    "file": "path",
+    "kind": "intl_compare|intl_cross_section|intl_series",
+    "title": "string",
+    "stage": "stage",
+    "chain": "bool",
+    "cadence": "string",
+    "format": "format",
+    "rank": "int|null",
+    "of": "countries with a complete value for t|null",
+    "t": "US period|null",
+    "value": "US value|null",
+    "reason": "null|'no US value'|'single-country file (XX)'|...",
+    "latest_any": "latest complete period of any country",
+    "n_at_latest_any": "int",
+    "definition_differs?": "bool from the US point",
+    "break?": "bool",
+    "segment?": "string",
+    "text?": "generated line"
+   }
+  },
+  "states": {
+   "files": "data/states/index.json and data/states/<ST>.json (50 states + DC)",
+   "generated_by": "pipelines/m_states.py",
+   "index": {
+    "states": "[{st, name, file}]",
+    "layers": "[{id, title, stage, chain, names_ai, unit, rate_unit, period, rank_basis}]",
+    "series": "{key: {title, unit, cadence, data_through, national, inputs, block, breaks?, national_check}}",
+    "sources": "{block: {file, rows, carried, series}} (carried = input missing this run; previous values kept)",
+    "rules": "{suppress_rate_below_events, meetings_min_n, rank}",
+    "inputs": "[id]"
+   },
+   "state": {
+    "st": "XX",
+    "name": "string",
+    "layers": "{geo item id: {value, rate, suppressed, reason, rank, of, rank_basis, k?, n?}}",
+    "series": "{key: {points: [{t, v, k?, n?}], total? (counts)}}",
+    "inputs": "[id]"
+   },
+   "rules": "aggregates only; no event rows, record ids or story URLs; a count layer's rate is null below suppress_rate_below_events; a percent layer with k is null when k < suppress_rate_below_events or n < meetings_min_n; rank 1 = highest, ties share; DC has no state-legislature series (null)"
+  },
+  "feed": {
+   "file": "data/feed.json (deployed); feed.xml is written by `uv run pipelines/m_build_feed.py PATH/feed.xml [--base URL] [--link TEMPLATE]` (Atom 1.0, relative links unless --base)",
+   "generated_by": "pipelines/m_build_feed.py",
+   "shape": {
+    "n": "int",
+    "items": "[change record + {title (generated), series_title, stage, chain, uid (urn:uuid, stable)}]",
+    "inputs": "[series id]"
+   }
+  }
+ },
+ "legend": {
+  "$comment": "Definitions the UI prints in its Key, on Status and on About (assets/core.js keyItems). Each is the rule the code applies, not a caveat about a series.",
+  "tiers": {
+   "A": "official or long-running public source",
+   "B": "needs a free API key or depends on a third-party index",
+   "C": "single maintainer, a derived research dataset, or a frozen/one-off release"
+  },
+  "flags": {
+   "partial": "the period is incomplete (open period or publication lag)",
+   "later periods partial": "the headline period is complete; a later period is partial",
+   "stale": "the last observed period ended longer ago than the series' allowed lag (data/qa.json staleness)",
+   "tier C": "see tiers",
+   "not checked on schedule": "the last good pipeline run (data/status.json last_ok) is older than twice the series' schedule",
+   "suppressed": "a rate or share built from fewer events or respondents than the threshold in pipelines/m_rules.json or data/qa.json is not shown",
+   "outside the chain": "context card: its upstream records do not name AI"
+  }
+ },
+ "ops": {
+  "status": {
+   "file": "data/status.json",
+   "writer": "pipelines/run_all.py",
+   "shape": {
+    "generated": "ISO datetime of the run",
+    "series": "[{id, stage, tier, ok, skipped, updated, error, fail_streak, last_ok, last_point, points}]",
+    "extras": "[{id, stage, tier, kind, ok, skipped, updated, error, fail_streak, last_ok}]",
+    "pipelines": "[{script, exit, skipped, note?, seconds, ran, last_line, attempts, fail_streak, last_ok, key_env}]"
+   },
+   "fail_streak": "consecutive runs that ended in a mechanical failure (non-zero exit, timeout, missing script, guard, validation or QA rollback, or a 'time budget' skip); a missing key or a source that was not due leaves it unchanged",
+   "last_ok": "date of the last run in which the item ran and passed every gate; a pipeline that printed 'skipped: <reason>' did not run well and leaves it unchanged",
+   "rule": "validate.py --require-status: every live series and extra has a row with fail_streak and last_ok, and every live series has a vintage"
+  },
+  "runs": {
+   "file": "data/runs.jsonl",
+   "writer": "pipelines/run_all.py",
+   "line": "{run_date, started, finished, seconds, schedule, only, scripts, ok, failed, skipped, retried, files_failed, validate_errors, qa_blocking, errors, streaks, streak_limit, exit}",
+   "keep": "newest 400 lines"
+  },
+  "ledgers": {
+   "folder": "data/ledgers",
+   "rule": "state a pipeline cannot fetch again (first-seen dates); merged into the pipeline's working copy before a run and copied back after a good run, never smaller than before; committed, never deployed"
+  },
+  "guards": {
+   "closed_periods": "pipelines/qa_rules.json closed_period_guard: a run that lowers the sum of closed, non-partial periods by more than max_sum_drop, or changes more than max_changed_share of them, is refused and counted as a mechanical failure"
+  }
+ }
+}

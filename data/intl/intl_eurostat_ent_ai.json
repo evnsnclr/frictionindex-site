@@ -1,0 +1,1098 @@
+{
+ "id": "intl_eurostat_ent_ai",
+ "title": "Enterprises using AI, Europe (Eurostat)",
+ "subtitle": "% of enterprises with 10+ persons employed using at least one AI technology (Eurostat survey; all activities except agriculture, mining and finance), survey years 2021-2026; technology list widened in 2025",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "enterprises with 10+ persons employed, European countries (Eurostat)",
+ "measure_kind": "survey_share",
+ "cadence": "annual",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "countries": [
+  {
+   "iso2": "AL",
+   "name": "Albania",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 3.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 8.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 9.0,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 12.0,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "AT",
+   "name": "Austria",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 8.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 10.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 20.3,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 29.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 48.1,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "BA",
+   "name": "Bosnia and Herzegovina",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 2.1,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 5.3,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 6.4,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 10.8,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "BE",
+   "name": "Belgium",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 10.3,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 13.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 24.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 34.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 50.3,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "BG",
+   "name": "Bulgaria",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 3.3,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 3.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 6.5,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 8.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 17.2,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "CY",
+   "name": "Cyprus",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 2.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 4.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 7.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 9.3,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 20.2,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "CZ",
+   "name": "Czechia",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 4.5,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 5.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 11.3,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 17.6,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 35.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "DE",
+   "name": "Germany",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 10.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 11.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 19.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 26.0,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 36.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "DK",
+   "name": "Denmark",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 23.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 15.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 27.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 42.0,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 58.8,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "EE",
+   "name": "Estonia",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 2.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 5.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 13.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 23.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 34.1,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "GR",
+   "name": "Greece",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 2.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 4.0,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 9.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 8.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 18.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "ES",
+   "name": "Spain",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 7.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 9.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 11.3,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 20.3,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 33.0,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "EU",
+   "name": "European Union (27)",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 7.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 8.1,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 13.5,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 19.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 32.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "FI",
+   "name": "Finland",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 15.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 15.1,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 24.4,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 37.8,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 55.1,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "FR",
+   "name": "France",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 6.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 5.9,
+     "break": true,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 9.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 18.2,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 31.3,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "HR",
+   "name": "Croatia",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 8.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 7.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 11.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 15.2,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 23.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "HU",
+   "name": "Hungary",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 3.0,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 3.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 7.4,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 10.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 17.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "IE",
+   "name": "Ireland",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 7.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 8.0,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 14.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 19.6,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 29.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "IT",
+   "name": "Italy",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 6.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 5.0,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 8.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 16.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 29.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "LT",
+   "name": "Lithuania",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 4.5,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 4.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 8.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 21.3,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 34.7,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "LU",
+   "name": "Luxembourg",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 13.0,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 14.4,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 23.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 33.6,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 49.8,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "LV",
+   "name": "Latvia",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 3.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 4.5,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 8.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 12.2,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 18.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "MD",
+   "name": "Moldova",
+   "points": [
+    {
+     "t": "2026-01-01",
+     "v": 19.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "ME",
+   "name": "Montenegro",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 3.3,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 5.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 7.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 10.1,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 14.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "MT",
+   "name": "Malta",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 10.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 13.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 17.3,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 21.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 31.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "NL",
+   "name": "The Netherlands",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 13.1,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 14.1,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 23.1,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 33.2,
+     "break": true,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 58.8,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "NO",
+   "name": "Norway",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 10.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 9.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 20.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 28.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 47.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "PL",
+   "name": "Poland",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 2.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 3.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 5.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 8.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 17.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "PT",
+   "name": "Portugal",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 7.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 7.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 8.6,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 11.5,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 19.6,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "RO",
+   "name": "Romania",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 1.4,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 1.5,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 3.1,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 5.2,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 12.0,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "RS",
+   "name": "Serbia",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 0.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 1.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 6.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 10.1,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 13.8,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "SE",
+   "name": "Sweden",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 9.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 10.4,
+     "break": true,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 25.1,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 35.0,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 48.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "SI",
+   "name": "Slovenia",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 11.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 11.4,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 20.9,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 21.6,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 37.8,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "SK",
+   "name": "Slovakia",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 5.2,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 7.0,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 10.8,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 18.0,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 28.1,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  },
+  {
+   "iso2": "TR",
+   "name": "Turkiye",
+   "points": [
+    {
+     "t": "2021-01-01",
+     "v": 2.7,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2023-01-01",
+     "v": 5.5,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2024-01-01",
+     "v": 4.4,
+     "segment": "Any of 7 AI technologies (to 2024)"
+    },
+    {
+     "t": "2025-01-01",
+     "v": 7.4,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    },
+    {
+     "t": "2026-01-01",
+     "v": 13.9,
+     "segment": "Any of 8 AI technologies, adds generating pictures/video/audio (from 2025)"
+    }
+   ]
+  }
+ ],
+ "default_countries": [
+  "DE",
+  "FR",
+  "EU"
+ ],
+ "breaks": [
+  {
+   "t": "2025-01-01"
+  }
+ ],
+ "source": {
+  "name": "Eurostat, Enterprises using AI technologies, by type of AI technology and size class",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table",
+  "license": "CC BY 4.0 (Eurostat copyright notice and free re-use of data)",
+  "attribution": "Eurostat",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "monthly check; annual release",
+ "pipeline": "pipelines/intl_eurostat_ent_ai.py",
+ "updated": "2026-12-18"
+}

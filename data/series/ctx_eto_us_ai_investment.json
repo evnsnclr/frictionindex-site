@@ -1,0 +1,76 @@
+{
+ "id": "ctx_eto_us_ai_investment",
+ "title": "Disclosed US private AI investment",
+ "subtitle": "US$ billions (nominal) of disclosed equity investment per year into privately held AI companies located in the US (ETO's broad definition of AI companies, all fields), as aggregated by ETO from Crunchbase",
+ "stage": "context",
+ "tier": "A",
+ "chain": false,
+ "names_ai": true,
+ "population": "privately held AI companies located in the US (ETO, from Crunchbase)",
+ "measure_kind": "amount",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "currency",
+  "decimals": 1,
+  "suffix": " bn"
+ },
+ "points": [
+  {
+   "t": "2016-01-01",
+   "v": 13.7
+  },
+  {
+   "t": "2017-01-01",
+   "v": 15.2
+  },
+  {
+   "t": "2018-01-01",
+   "v": 38.6
+  },
+  {
+   "t": "2019-01-01",
+   "v": 35.7
+  },
+  {
+   "t": "2020-01-01",
+   "v": 41.5
+  },
+  {
+   "t": "2021-01-01",
+   "v": 109.2
+  },
+  {
+   "t": "2022-01-01",
+   "v": 69.8
+  },
+  {
+   "t": "2023-01-01",
+   "v": 59.6
+  },
+  {
+   "t": "2024-01-01",
+   "v": 128.8
+  },
+  {
+   "t": "2025-01-01",
+   "v": 275.0
+  },
+  {
+   "t": "2026-01-01",
+   "v": 476.6,
+   "partial": true
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "Emerging Technology Observatory (CSET, Georgetown University), Country AI Activity Metrics",
+  "url": "https://doi.org/10.5281/zenodo.13984221",
+  "license": "CC BY-NC 4.0 (Zenodo/DataCite rights); ETO general terms of use",
+  "attribution": "Emerging Technology Observatory Country AI Activity Metrics dataset, Center for Security and Emerging Technology, Georgetown University",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "ETO's pipeline normally runs monthly and versions are posted to Zenodo irregularly; recent years are revised upward as source data arrive",
+ "pipeline": "pipelines/acad_eto_cat.py",
+ "updated": "2026-12-18"
+}
