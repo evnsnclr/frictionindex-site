@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Data · Friction Index</title>
+<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="data">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+  </nav>
+</header>
+<hr class="rule">
+<main id="main">
+  <h1 class="page-title">Data</h1>
+  <p class="dl-links"><a href="datapackage.json" id="dl-all">Download everything</a> <a href="data/registry.json" id="dl-api">API</a></p>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+  <table id="data-table">
+    <thead><tr><th scope="col">Series</th><th scope="col">CSV</th><th scope="col">JSON</th></tr></thead>
+    <tbody id="data-rows"></tbody>
+  </table>
+  <details class="more" id="dev">
+    <summary>For developers</summary>
+    <ul class="plain-list" id="file-list"></ul>
+  </details>
+</main>
+
+<hr class="rule">
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<script src="assets/chart.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/about.js"></script>
+</body>
+</html>

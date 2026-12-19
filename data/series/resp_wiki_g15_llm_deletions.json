@@ -1,0 +1,122 @@
+{
+ "id": "resp_wiki_g15_llm_deletions",
+ "title": "Wikipedia LLM speedy deletions",
+ "subtitle": "English Wikipedia article deletions per month whose log comment cites speedy-deletion criterion G15 (LLM-generated pages), excluding follow-on deletions of dependent pages",
+ "stage": "response",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "English Wikipedia article deletions",
+ "measure_kind": "count",
+ "denominator": "all article deletions that month",
+ "cadence": "monthly",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "points": [
+  {
+   "t": "2025-08-01",
+   "v": 43,
+   "n": 6483
+  },
+  {
+   "t": "2025-09-01",
+   "v": 72,
+   "n": 7885
+  },
+  {
+   "t": "2025-10-01",
+   "v": 112,
+   "n": 9197
+  },
+  {
+   "t": "2025-11-01",
+   "v": 71,
+   "n": 7908
+  },
+  {
+   "t": "2025-12-01",
+   "v": 60,
+   "n": 6572
+  },
+  {
+   "t": "2026-01-01",
+   "v": 96,
+   "n": 7778
+  },
+  {
+   "t": "2026-02-01",
+   "v": 80,
+   "n": 7654
+  },
+  {
+   "t": "2026-03-01",
+   "v": 66,
+   "n": 6515
+  },
+  {
+   "t": "2026-04-01",
+   "v": 111,
+   "n": 8381
+  },
+  {
+   "t": "2026-05-01",
+   "v": 128,
+   "n": 10120
+  },
+  {
+   "t": "2026-06-01",
+   "v": 69,
+   "n": 8859
+  },
+  {
+   "t": "2026-07-01",
+   "v": 61,
+   "n": 10061
+  },
+  {
+   "t": "2026-08-01",
+   "v": 103,
+   "n": 10407
+  },
+  {
+   "t": "2026-09-01",
+   "v": 143,
+   "n": 10090
+  },
+  {
+   "t": "2026-10-01",
+   "v": 65,
+   "n": 11900
+  },
+  {
+   "t": "2026-11-01",
+   "v": 62,
+   "n": 6870
+  },
+  {
+   "t": "2026-12-01",
+   "v": 79,
+   "partial": true,
+   "n": 4409
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2026-08-01"
+  }
+ ],
+ "source": {
+  "name": "English Wikipedia, deletion log",
+  "url": "https://en.wikipedia.org/wiki/Wikipedia:Criteria_for_speedy_deletion#G15",
+  "license": "Wikimedia Terms of Use; Wikipedia content CC BY-SA 4.0; counts derived from public log metadata",
+  "attribution": "Wikipedia contributors, English Wikipedia deletion log",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "log is real-time; current month partial, refetched with the previous month each run",
+ "pipeline": "pipelines/wiki_g15_deletions.py",
+ "updated": "2026-12-18"
+}

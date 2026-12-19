@@ -1,0 +1,47 @@
+{
+ "id": "intl_ca_business_ai_use",
+ "title": "Canadian businesses using AI (StatCan)",
+ "subtitle": "% of Canadian businesses answering Yes: used AI in producing goods or delivering services over the last 12 months (Canadian Survey on Business Conditions, second-quarter survey, all industries)",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "Canadian businesses (Canadian Survey on Business Conditions)",
+ "measure_kind": "survey_share",
+ "geo": "CA",
+ "cadence": "annual",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2024-04-01",
+   "v": 6.1,
+   "quality": "A"
+  },
+  {
+   "t": "2025-04-01",
+   "v": 12.2,
+   "quality": "A"
+  },
+  {
+   "t": "2026-04-01",
+   "v": 19.2,
+   "quality": "A"
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "Statistics Canada, Canadian Survey on Business Conditions",
+  "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701",
+  "license": "Statistics Canada Open Licence",
+  "attribution": "Statistics Canada, Canadian Survey on Business Conditions",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "monthly check; annual (Q2 survey, released late May)",
+ "pipeline": "pipelines/intl_statcan_ai_use.py",
+ "updated": "2026-12-18"
+}

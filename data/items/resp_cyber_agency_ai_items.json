@@ -1,0 +1,229 @@
+{
+ "id": "resp_cyber_agency_ai_items",
+ "title": "Latest cyber agency publications naming AI",
+ "subtitle": "The 20 most recent publications of CISA, the FBI's IC3 and the UK and New Zealand national cyber security centres whose title names AI (artificial intelligence, AI, LLM, large language model, machine learning, prompt injection, deepfake or super intelligence)",
+ "stage": "response",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "publications of US, UK and New Zealand national cyber security agencies",
+ "measure_kind": "list",
+ "publishers": [
+  {
+   "key": "CISA",
+   "name": "Cybersecurity and Infrastructure Security Agency",
+   "country": "US",
+   "hosts": [
+    "www.cisa.gov"
+   ],
+   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+   "license": "US federal government work (public domain)",
+   "attribution": "CISA"
+  },
+  {
+   "key": "FBI IC3",
+   "name": "FBI Internet Crime Complaint Center",
+   "country": "US",
+   "hosts": [
+    "www.ic3.gov"
+   ],
+   "url": "https://www.ic3.gov/PSA",
+   "license": "US federal government work (public domain)",
+   "attribution": "FBI IC3"
+  },
+  {
+   "key": "NCSC UK",
+   "name": "National Cyber Security Centre (UK)",
+   "country": "GB",
+   "hosts": [
+    "www.ncsc.gov.uk"
+   ],
+   "url": "https://www.ncsc.gov.uk/",
+   "license": "Open Government Licence v3.0",
+   "attribution": "Contains public sector information licensed under the Open Government Licence v3.0"
+  },
+  {
+   "key": "NCSC NZ",
+   "name": "National Cyber Security Centre (New Zealand)",
+   "country": "NZ",
+   "hosts": [
+    "www.ncsc.govt.nz"
+   ],
+   "url": "https://www.ncsc.govt.nz/",
+   "license": "CC BY 4.0",
+   "attribution": "National Cyber Security Centre (New Zealand), CC BY 4.0"
+  }
+ ],
+ "items": [
+  {
+   "date": "2026-12-05",
+   "publisher": "FBI IC3",
+   "country": "US",
+   "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "license": "US federal government work (public domain)"
+  },
+  {
+   "date": "2026-12-01",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "A major step change in AI's offensive cyber capability demands a response",
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-11-03",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "Artificial intelligence and cyber intrusion",
+   "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-11-03",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
+   "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-10-22",
+   "publisher": "CISA",
+   "country": "US",
+   "title": "Managing AI Token Consumption for Operational Resilience",
+   "url": "https://www.cisa.gov/resources-tools/resources/managing-ai-token-consumption-operational-resilience",
+   "license": "US federal government work (public domain)"
+  },
+  {
+   "date": "2026-10-20",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "Introducing a new AI chapter in the NCSC research problem book",
+   "url": "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-10-16",
+   "publisher": "CISA",
+   "country": "US",
+   "title": "Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation",
+   "url": "https://www.cisa.gov/resources-tools/resources/key-practices-incident-readiness-and-response-super-intelligence-training-and-evaluation",
+   "license": "US federal government work (public domain)"
+  },
+  {
+   "date": "2026-09-24",
+   "publisher": "NCSC NZ",
+   "country": "NZ",
+   "title": "Cyber Threat Report 2026: Leaders need to prepare now for the impact of AI",
+   "url": "https://www.ncsc.govt.nz/news/cyber-threat-report-2026-leaders-need-to-prepare-now-for-the-impact-of-ai/",
+   "license": "CC BY 4.0"
+  },
+  {
+   "date": "2026-09-08",
+   "publisher": "CISA",
+   "country": "US",
+   "title": "CISA, NSA and FBI Warn of China-Based AI Companies Targeting US AI Models with Industrial-Scale Knowledge Distillation Campaigns to Shortcut AI Development",
+   "url": "https://www.cisa.gov/news-events/news/cisa-nsa-and-fbi-warn-china-based-ai-companies-targeting-us-ai-models-industrial-scale-knowledge",
+   "license": "US federal government work (public domain)"
+  },
+  {
+   "date": "2026-09-08",
+   "publisher": "CISA",
+   "country": "US",
+   "title": "China-Based Artificial Intelligence Companies Conducting Industrial-Scale Distillation Campaigns Against U.S. AI Companies",
+   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-251a",
+   "license": "US federal government work (public domain)"
+  },
+  {
+   "date": "2026-09-07",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "The hidden risks of shadow AI",
+   "url": "https://www.ncsc.gov.uk/blogs/the-hidden-risks-of-shadow-ai",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-08-20",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "Managing the cyber risk of agentic AI",
+   "url": "https://www.ncsc.gov.uk/blogs/managing-the-cyber-risk-of-agentic-ai",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-08-04",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "NCSC statement in response to recent incidents resulting from frontier AI evaluations",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-statement-in-response-to-recent-incidents-resulting-from-frontier-ai-evaluations",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-07-07",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "Cyber Shield: The path to an agentic AI future for cyber defence",
+   "url": "https://www.ncsc.gov.uk/blogs/cyber-shield-the-path-to-an-agentic-ai-future-for-cyber-defence",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-06-22",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "The AI shift in cyber risk: why leaders must act now",
+   "url": "https://www.ncsc.gov.uk/news/the-ai-shift-in-cyber-risk-why-leaders-must-act-now",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-06-18",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "The 'vibe coding spectrum' approach to AI-assisted software development",
+   "url": "https://www.ncsc.gov.uk/blogs/the-vibe-coding-spectrum-approach-to-ai-assisted-software-development",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-05-29",
+   "publisher": "NCSC NZ",
+   "country": "NZ",
+   "title": "Leaders of Five Eyes Cyber Security Agencies Call to Action on AI Preparedness",
+   "url": "https://www.ncsc.govt.nz/news/leaders-of-five-eyes-cyber-security-agencies-call-to-action-on-ai-preparedness/",
+   "license": "CC BY 4.0"
+  },
+  {
+   "date": "2026-05-15",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "Thinking carefully before adopting agentic AI",
+   "url": "https://www.ncsc.gov.uk/blogs/thinking-carefully-before-adopting-agentic-ai",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-05-11",
+   "publisher": "NCSC UK",
+   "country": "GB",
+   "title": "10 questions to ask when using AI models to find vulnerabilities",
+   "url": "https://www.ncsc.gov.uk/blogs/10-questions-ask-using-ai-models-find-vulnerabilities",
+   "license": "Open Government Licence v3.0"
+  },
+  {
+   "date": "2026-05-01",
+   "publisher": "CISA",
+   "country": "US",
+   "title": "Careful Adoption of Agentic AI Services",
+   "url": "https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services",
+   "license": "US federal government work (public domain)"
+  }
+ ],
+ "source": {
+  "name": "CISA; FBI IC3; NCSC (UK); NCSC (New Zealand)",
+  "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+  "license": "US federal government work, Open Government Licence v3.0 or CC BY 4.0, by publisher",
+  "attribution": "CISA; FBI IC3; National Cyber Security Centre (UK), Open Government Licence v3.0; National Cyber Security Centre (New Zealand), CC BY 4.0",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "weekly; agencies publish several times a week",
+ "pipeline": "pipelines/cyber_agency_ai_items.py",
+ "updated": "2026-12-18"
+}
