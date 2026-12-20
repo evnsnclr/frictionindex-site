@@ -13,6 +13,32 @@
   const code = text => h('code', { class: 'evidence-hash', text });
   const panel = $('#review-task'), list = $('#review-list'), filter = $('#review-filter'), chooser = $('#review-choice');
   const overview = $('#review-overview');
+  function report(task, queue, finding) {
+    const body = ['task=' + task.id, 'file_sha256=' + task.file_sha256,
+      'task_sha256=' + task.task_sha256, 'finding=' + finding, '',
+      'https://frictionindex.org/' + taskURL(task)];
+    if (FI.editionRef()) { body.push(fileURL(task)); }
+    return [...body, '', ...queue.fields.map(key => key + ' — '), '', ...queue.declarations.map(text => '- [ ] ' + text)];
+  }
+  function worksheet(task, queue) {
+    const button = h('button', { type: 'button', id: 'review-worksheet', class: 'btn', text: 'Download blank worksheet' });
+    button.addEventListener('click', () => {
+      const lines = ['# ' + task.title, '', task.place + ' · ' + task.language, '',
+        'Record your own result and its limits before comparing with the site. Keep a copy of your notes.', '',
+        '## Original sources', '', ...Object.entries(task.sources).map(([label, url]) => '- [' + label + '](' + url + ')'),
+        '', '## What to check', '', ...task.steps.map((text, i) => (i + 1) + '. ' + text),
+        '', 'Source edition, retrieval date and table or page', '', '', 'Calculation and result', '', '',
+        'Uncertainty, missing evidence and possible conflicts', '', '',
+        '## After your own check', '',
+        'Compare both SHA-256 values below with the question on the site. If either changed, identify the older version in your notes.',
+        'Enter agrees, differs or unclear after finding=. Complete all three prompts and tick only declarations you can make.',
+        'Sharing is optional. GitHub issues are public. Omit personal records, credentials and restricted source files.',
+        '', '## Report', '', ...report(task, queue, ''), ''];
+      FI.download('friction-review-' + task.id + '-' + task.task_sha256.slice(0, 12) + '.md',
+        lines.join('\n'), 'text/markdown;charset=utf-8');
+    });
+    return button;
+  }
   function draft(task, queue) {
     const choose = h('select', { id: 'review-finding' }, [h('option', { value: '', text: 'Select your finding' })]);
     for (const [value, text] of Object.entries(verdict)) { choose.add(h('option', { value, text })); }
@@ -21,13 +47,8 @@
       next.hidden = !choose.value;
       next.removeAttribute('href');
       if (!choose.value) { return; }
-      const body = ['task=' + task.id, 'file_sha256=' + task.file_sha256,
-        'task_sha256=' + task.task_sha256, 'finding=' + choose.value, '',
-        'https://frictionindex.org/' + taskURL(task)];
-      if (FI.editionRef()) { body.push(fileURL(task)); }
-      body.push('', ...queue.fields.map(key => key + ' — '), '', ...queue.declarations.map(text => '- [ ] ' + text));
       next.href = issues + 'new?' + new URLSearchParams({
-        title: 'Independent review · ' + task.place + ' · ' + task.id, body: body.join('\n')
+        title: 'Independent review · ' + task.place + ' · ' + task.id, body: report(task, queue, choose.value).join('\n')
       });
     });
     return h('div', { class: 'review-draft' }, [
@@ -75,6 +96,7 @@
       h('h2', { id: 'task-name', text: task.title }),
       h('h3', { text: 'Original sources' }), h('ul', {}, sources),
       h('h3', { text: 'What to check' }), h('ol', {}, task.steps.map(text => h('li', { text }))),
+      h('p', { class: 'evidence-links' }, [worksheet(task, queue)]),
       details, draft(task, queue),
       h('p', { class: 'evidence-links' }, [link(taskURL(task), 'Link to this question'), link('#independence', 'Review policy')]));
     if (task.reports.length) { panel.append(h('h3', { text: 'Reports and decisions' }), evidence(task)); }

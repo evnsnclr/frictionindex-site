@@ -1,7 +1,7 @@
 """Check an unpacked Friction Index edition. Python 3.10+, standard library only.
 
 Run python3 -B reproduce.py in the site directory to verify the published file
-list and recompute three geographic charts from their underlying rows. Provide
+list and recompute three geographic charts and the country coverage table. Provide
 the optional original downloads listed at editions.html#reproduce to also check
 against the source tables and research copies. This program reads local files,
 makes no requests and writes no data. See LICENSE for the MIT licence.
@@ -232,12 +232,189 @@ def speeches(doc, sources):
         print("Source | matched every cell to two research copies, including 577 overlapping texts.")
 
 
+def postings(doc, frame, files):
+    """Read the IMF SDMX tables using the public reference codes and Nicaragua."""
+    code_map = {r["code"]: r["iso2"] for r in frame["breakdown"]}
+    code_map["NIC"] = "NI"
+    monthly, annual = {}, {}
+    for c in doc["countries"]:
+        key = c["iso2"]
+        for p in c["points"]:
+            tick = (key, p["t"])
+            check(tick not in monthly and 0 <= p["v"] <= 100, "Unexpected posting cell")
+            monthly[tick] = p["v"]
+        profile = c["postings"]
+        check(key not in annual and profile["year"] == 2025 and profile["group"] in (1, 2, 3, 4)
+              and all(0 <= profile[k] <= 100 for k in ("english_pct", "skills_pct")), "Invalid posting sample")
+        annual[key] = profile
+    print(f"IMF | {len(monthly)} monthly posting percentages, {len(annual)} economies with 2025 sample data.")
+    if not files:
+        return
+    # IMF SDMX responses are regenerated on request. Compare semantic keys
+    # and values, since the timestamp in the XML envelope is not stable.
+    xml, indicators = files
+    latest = max(date for _, date in monthly)
+    extra = 0
+    for s in ET.parse(xml).findall(".//{*}Series"):
+        check(s.get("OCCUPATION") == "_T" and s.get("INDICATOR") == "SHARE_EMERG_AI_PCT"
+              and s.get("FREQUENCY") == "M", "Unexpected IMF dimensions")
+        for p in s.findall("{*}Obs"):
+            if not p.get("OBS_VALUE"):
+                continue
+            date = p.attrib["TIME_PERIOD"].replace("-M", "-") + "-01"
+            if date > latest:
+                extra += 1
+                continue
+            key = code_map[s.attrib["COUNTRY"]], date
+            check(p.get("UNIT_MEASURE") == "PT" and monthly.pop(key, None) == round(float(p.get("OBS_VALUE")), 3),
+                  f"IMF month missing, revised or repeated at {key}")
+    check(not monthly, "IMF table is missing archived months")
+    fields = {"POSTINGS_SKILLS": "skills_pct", "LIGHTCAST_TIER": "group", "POSTINGS_ENGLISH": "english_pct"}
+    expected = {(code, indicator): p[field] for code, p in annual.items() for indicator, field in fields.items()}
+    for s in ET.parse(indicators).findall(".//{*}Series"):
+        indicator = s.get("INDICATOR")
+        code = code_map.get(s.get("COUNTRY"))
+        check(s.get("OCCUPATION") == "_T" and indicator in fields and s.get("FREQUENCY") == "A",
+              "Unexpected IMF sample dimensions")
+        for p in s.findall("{*}Obs"):
+            if code in annual and p.get("TIME_PERIOD") == "2025":
+                unit = "MD" if indicator == "LIGHTCAST_TIER" else "PT"
+                check(p.get("UNIT_MEASURE") == unit and expected.pop((code, indicator), None) == float(p.get("OBS_VALUE")),
+                      f"IMF sample indicator revised or repeated for {code}")
+    check(not expected, "IMF file missing annual sample information")
+    print(f"Source | matched IMF months through {latest[:7]} at three decimals and all published 2025 coverage fields. "
+          f"Ignored {extra} later monthly records.")
+
+
+def year_window(doc, points, last):
+    """Verify all observations in the year ending at the latest local point."""
+    if not last:
+        return "", "No complete value"
+    count = {"annual": 1, "quarterly": 4, "monthly": 12}.get(doc["cadence"])
+    if doc.get("year") or not count:
+        return "", "Single survey or snapshot"
+    year, month, day = map(int, last.split("-"))
+    check(day == 1 and 1 <= month <= 12, "Expected month-start dates")
+    start = f"{year - 1:04d}-{month:02d}-01"
+    if any(start < row["t"] <= last for row in doc.get("breaks", [])):
+        return "", "Series break"
+    if start not in points:
+        return "", "No value a year earlier"
+    for m in range(month - 1, month + 12, 12 // count):
+        date = f"{year - 1 + m // 12:04d}-{1 + m % 12:02d}-01"
+        p = points.get(date)
+        if not p:
+            return "", "Missing period within the year"
+        if p.get("quality"):
+            return "", "Quality flag"
+        if p.get("definition_differs"):
+            return "", "Different definition"
+        if date != start and p.get("break"):
+            return "", "Country series break"
+        if p.get("segment") != points[start].get("segment"):
+            return "", "Method changed"
+    return start, ""
+
+
+def country_points(doc):
+    if "year" in doc:
+        for code, v in doc["values"].items():
+            yield code, doc.get("names", {}).get(code, code), [{"t": str(doc["year"]) + "-01-01", "v": v}]
+    else:
+        for row in doc["countries"]:
+            yield row["iso2"], row["name"], row["points"]
+
+
+def coverage(site, policy, downloaded):
+    """Count countries independently of the browser. A dated value may be old."""
+    descriptor = json.loads((site / "editions.json").read_bytes())["current"]
+    files = json.loads((site / "data/manifest.json").read_bytes())["files"]
+    frame = {r["iso2"]: r for r in policy["breakdown"]}
+    # GeoNames countryInfo, with the workbook's KSV and WBG mapped by name to XK and PS.
+    bridge = "".join(sorted(row["code"] + " " + code + "\n" for code, row in frame.items()))
+    check(len(frame) == 197 and digest(bridge.encode()) ==
+          "d9ae7f3c0e8b795baf1d47bcbcc6c11f16931f013f35ec436e807afca22641f7", "GovTech keys changed")
+    names = {key: r["name"] for key, r in frame.items()}
+    measures, reference, profiles = {}, None, {}
+    for f in files:
+        if f["path"] == "data/intl/intl_govtech_ai_guidelines.json":
+            reference = f["sha256"]
+        if f["kind"] not in ("intl_compare", "intl_cross_section"):
+            continue
+        doc = json.loads((site / f["path"]).read_bytes())
+        if doc.get("key") == "lang":
+            continue
+        if doc["id"] == "intl_imf_aiax_postings":
+            profiles = {c["iso2"]: c["postings"] for c in doc["countries"]}
+        rows = {}
+        for code, name, values in country_points(doc):
+            if code == "EU":
+                continue
+            check(re.fullmatch("[A-Z]{2}", code) and code not in rows, "Invalid or repeated country")
+            points = {p["t"]: p for p in values if not p.get("partial") and
+                      type(p.get("v")) in (int, float) and math.isfinite(p["v"])}
+            if points:
+                names.setdefault(code, name)
+                last = max(points)
+                rows[code] = (last, *year_window(doc, points, last))
+        check(rows and doc["id"] == f["id"] and f["id"] not in measures, "Empty or duplicate comparison")
+        measures[f["id"]] = rows, max(r[0] for r in rows.values()), f["sha256"]
+
+    check(reference and measures, "Missing comparison files or study")
+    cells = {}
+    summary = Counter()
+    areas = {}
+    for key, name in names.items():
+        r = frame.get(key, {})
+        trends, recent, values = set(), set(), set()
+        for sid, (rows, latest, file_hash) in measures.items():
+            date, start, reason = rows.get(key, ("", "", "No complete value"))
+            if date:
+                values.add(sid)
+            if start:
+                trends.add(sid)
+                if date == latest:
+                    recent.add(sid)
+            profile = profiles.get(key) if sid == "intl_imf_aiax_postings" else None
+            sample = [f"{profile[k]:g}" for k in ("year", "group", "english_pct", "skills_pct")] if profile else [""] * 4
+            cells[key, sid] = [r.get("region", ""), r.get("code", ""), key, name, sid, date, latest, start,
+                               str(int(bool(start))), reason, str(int(date == latest)), *sample, file_hash, reference,
+                               descriptor["manifest"], descriptor["ref"] or ""]
+        if r:
+            other = bool(trends - {"intl_imf_aiax_postings"})
+            narrow = other or ("intl_imf_aiax_postings" in trends and profiles[key]["group"] <= 2)
+            counts = dict(n=1, value=int(bool(values)), year=int(bool(trends)), recent=int(bool(recent)),
+                          without_imf=int(other), limited=int(narrow))
+            summary.update(counts)
+            areas.setdefault(r["region"], Counter()).update(counts)
+    print(f"Coverage | {len(measures)} measures, {summary['n']} GovTech economies, {summary['value']} with a value, "
+          f"{summary['year']} with a local year comparison, {summary['recent']} at the latest period per measure, "
+          f"{summary['without_imf']} using local periods without IMF postings, "
+          f"{summary['limited']} restricting IMF to Lightcast groups 1 and 2.")
+    for region, totals in sorted(areas.items()):
+        print(f"  {region} | {totals['value']} with a value, {totals['year']} with a year comparison, "
+              f"{totals['n']} economies.")
+    if downloaded:
+        with downloaded.open(encoding="utf-8-sig", newline="") as stream:
+            records = csv.reader(stream)
+            check(next(records) == ("region govtech_code place_code place dataset_id last_complete_here "
+                  "last_complete_anywhere year_start one_year_available why_unavailable at_latest_period "
+                  "sample_year lightcast_group postings_english_pct postings_any_skills_pct "
+                  "file_sha256 frame_sha256 edition_manifest_sha256 edition").split(), "Unexpected coverage header")
+            for row in records:
+                check(len(row) == 19 and cells.pop((row[2], row[4]), None) == row, "Unexpected or changed coverage row")
+        check(not cells, "Missing coverage rows")
+        print(f"Matched all {len(names) * len(measures)} coverage rows, including places outside the study.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--site", type=Path, default=Path(__file__).resolve().parent, help="unzipped edition directory")
     parser.add_argument("--brazil", type=Path, metavar="ZIP", help="English ODS archive for TIC Domicílios 2025")
     parser.add_argument("--govtech", type=Path, metavar="XLSX", help="December 2025 GovTech workbook")
     parser.add_argument("--debate", type=Path, nargs=2, metavar=("ZIP", "CSV"), help="sessions 65–79 and 77–80")
+    parser.add_argument("--coverage", type=Path, metavar="CSV", help="All places CSV from the World page")
+    parser.add_argument("--postings", type=Path, nargs=2, metavar=("MONTHLY", "ANNUAL"), help="IMF SDMX XML files")
     args = parser.parse_args()
     site = args.site.resolve()
     def read(suffix):
@@ -245,11 +422,14 @@ def main():
     try:
         edition(site)
         brazil(read("br_genai_use"), args.brazil)
-        government(read("govtech_ai_guidelines"), args.govtech)
+        policy = read("govtech_ai_guidelines")
+        government(policy, args.govtech)
+        postings(read("imf_aiax_postings"), policy, args.postings)
+        coverage(site, policy, args.coverage)
         speeches(read("un_debate_ai"), args.debate)
-        if not (args.brazil and args.govtech and args.debate):
+        if not (args.brazil and args.govtech and args.debate and args.postings):
             print("Only supplied source files were compared. See --help for the optional inputs.")
-    except (ValueError, OSError, KeyError, IndexError, ET.ParseError, zipfile.BadZipFile, StopIteration) as exc:
+    except (ValueError, TypeError, OSError, KeyError, IndexError, ET.ParseError, zipfile.BadZipFile, StopIteration) as exc:
         parser.exit(1, f"Check failed. {exc}\n")
 
 

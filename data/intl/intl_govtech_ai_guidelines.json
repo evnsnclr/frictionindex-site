@@ -30,7 +30,7 @@
   "name": "World Bank, GovTech Dataset, December 2025, I-41",
   "url": "https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset",
   "license": "CC BY 4.0. Selection, category labels and aggregation by Friction Index.",
-  "attribution": "World Bank (2025). GovTech Dataset, December 2025, GTMI_Data and Metadata, I-41. Economy codes and regions follow that edition.",
+  "attribution": "World Bank (2025). GovTech Dataset, December 2025, GTMI_Data and Metadata, I-41. Economy codes and regions follow that edition. Friction Index added two-letter keys using GeoNames countryInfo (https://www.geonames.org/export/), with KSV linked to XK and WBG to PS for coverage checks.",
   "retrieved": "2026-12-20",
   "data_sha256": "751fc8e567bcfcbe5002e47c8a84b8605c53b71ad188c7c1323b13ba886c1e25"
  },
@@ -40,6 +40,7 @@
  "breakdown": [
   {
    "code": "AFG",
+   "iso2": "AF",
    "name": "Afghanistan",
    "region": "MNA",
    "method": "R",
@@ -48,6 +49,7 @@
   },
   {
    "code": "ALB",
+   "iso2": "AL",
    "name": "Albania",
    "region": "ECA",
    "method": "S",
@@ -56,6 +58,7 @@
   },
   {
    "code": "DZA",
+   "iso2": "DZ",
    "name": "Algeria",
    "region": "MNA",
    "method": "S",
@@ -64,6 +67,7 @@
   },
   {
    "code": "AND",
+   "iso2": "AD",
    "name": "Andorra",
    "region": "ECA",
    "method": "R",
@@ -72,6 +76,7 @@
   },
   {
    "code": "AGO",
+   "iso2": "AO",
    "name": "Angola",
    "region": "AFR",
    "method": "S",
@@ -80,6 +85,7 @@
   },
   {
    "code": "ATG",
+   "iso2": "AG",
    "name": "Antigua and Barbuda",
    "region": "LCR",
    "method": "R",
@@ -88,6 +94,7 @@
   },
   {
    "code": "ARG",
+   "iso2": "AR",
    "name": "Argentina",
    "region": "LCR",
    "method": "S",
@@ -96,6 +103,7 @@
   },
   {
    "code": "ARM",
+   "iso2": "AM",
    "name": "Armenia",
    "region": "ECA",
    "method": "S",
@@ -104,6 +112,7 @@
   },
   {
    "code": "AUS",
+   "iso2": "AU",
    "name": "Australia",
    "region": "EAP",
    "method": "S",
@@ -112,6 +121,7 @@
   },
   {
    "code": "AUT",
+   "iso2": "AT",
    "name": "Austria",
    "region": "ECA",
    "method": "S",
@@ -120,6 +130,7 @@
   },
   {
    "code": "AZE",
+   "iso2": "AZ",
    "name": "Azerbaijan",
    "region": "ECA",
    "method": "S",
@@ -128,6 +139,7 @@
   },
   {
    "code": "BHS",
+   "iso2": "BS",
    "name": "Bahamas",
    "region": "LCR",
    "method": "S",
@@ -136,6 +148,7 @@
   },
   {
    "code": "BHR",
+   "iso2": "BH",
    "name": "Bahrain",
    "region": "MNA",
    "method": "S",
@@ -144,6 +157,7 @@
   },
   {
    "code": "BGD",
+   "iso2": "BD",
    "name": "Bangladesh",
    "region": "SAR",
    "method": "S",
@@ -152,6 +166,7 @@
   },
   {
    "code": "BRB",
+   "iso2": "BB",
    "name": "Barbados",
    "region": "LCR",
    "method": "S",
@@ -160,6 +175,7 @@
   },
   {
    "code": "BLR",
+   "iso2": "BY",
    "name": "Belarus",
    "region": "ECA",
    "method": "S",
@@ -168,6 +184,7 @@
   },
   {
    "code": "BEL",
+   "iso2": "BE",
    "name": "Belgium",
    "region": "ECA",
    "method": "S",
@@ -176,6 +193,7 @@
   },
   {
    "code": "BLZ",
+   "iso2": "BZ",
    "name": "Belize",
    "region": "LCR",
    "method": "S",
@@ -184,6 +202,7 @@
   },
   {
    "code": "BEN",
+   "iso2": "BJ",
    "name": "Benin",
    "region": "AFR",
    "method": "S",
@@ -192,6 +211,7 @@
   },
   {
    "code": "BTN",
+   "iso2": "BT",
    "name": "Bhutan",
    "region": "SAR",
    "method": "S",
@@ -200,6 +220,7 @@
   },
   {
    "code": "BOL",
+   "iso2": "BO",
    "name": "Bolivia",
    "region": "LCR",
    "method": "S",
@@ -208,6 +229,7 @@
   },
   {
    "code": "BIH",
+   "iso2": "BA",
    "name": "Bosnia and Herzegovina",
    "region": "ECA",
    "method": "S",
@@ -216,6 +238,7 @@
   },
   {
    "code": "BWA",
+   "iso2": "BW",
    "name": "Botswana",
    "region": "AFR",
    "method": "S",
@@ -224,6 +247,7 @@
   },
   {
    "code": "BRA",
+   "iso2": "BR",
    "name": "Brazil",
    "region": "LCR",
    "method": "S",
@@ -232,6 +256,7 @@
   },
   {
    "code": "BRN",
+   "iso2": "BN",
    "name": "Brunei Darussalam",
    "region": "EAP",
    "method": "R",
@@ -240,6 +265,7 @@
   },
   {
    "code": "BGR",
+   "iso2": "BG",
    "name": "Bulgaria",
    "region": "ECA",
    "method": "S",
@@ -248,6 +274,7 @@
   },
   {
    "code": "BFA",
+   "iso2": "BF",
    "name": "Burkina Faso",
    "region": "AFR",
    "method": "S",
@@ -256,6 +283,7 @@
   },
   {
    "code": "BDI",
+   "iso2": "BI",
    "name": "Burundi",
    "region": "AFR",
    "method": "S",
@@ -264,6 +292,7 @@
   },
   {
    "code": "CPV",
+   "iso2": "CV",
    "name": "Cabo Verde",
    "region": "AFR",
    "method": "S",
@@ -272,6 +301,7 @@
   },
   {
    "code": "KHM",
+   "iso2": "KH",
    "name": "Cambodia",
    "region": "EAP",
    "method": "S",
@@ -280,6 +310,7 @@
   },
   {
    "code": "CMR",
+   "iso2": "CM",
    "name": "Cameroon",
    "region": "AFR",
    "method": "S",
@@ -288,6 +319,7 @@
   },
   {
    "code": "CAN",
+   "iso2": "CA",
    "name": "Canada",
    "region": "NAM",
    "method": "S",
@@ -296,6 +328,7 @@
   },
   {
    "code": "CAF",
+   "iso2": "CF",
    "name": "Central African Republic",
    "region": "AFR",
    "method": "S",
@@ -304,6 +337,7 @@
   },
   {
    "code": "TCD",
+   "iso2": "TD",
    "name": "Chad",
    "region": "AFR",
    "method": "R",
@@ -312,6 +346,7 @@
   },
   {
    "code": "CHL",
+   "iso2": "CL",
    "name": "Chile",
    "region": "LCR",
    "method": "S",
@@ -320,6 +355,7 @@
   },
   {
    "code": "CHN",
+   "iso2": "CN",
    "name": "China",
    "region": "EAP",
    "method": "R",
@@ -328,6 +364,7 @@
   },
   {
    "code": "COL",
+   "iso2": "CO",
    "name": "Colombia",
    "region": "LCR",
    "method": "S",
@@ -336,6 +373,7 @@
   },
   {
    "code": "COM",
+   "iso2": "KM",
    "name": "Comoros",
    "region": "AFR",
    "method": "S",
@@ -344,6 +382,7 @@
   },
   {
    "code": "COD",
+   "iso2": "CD",
    "name": "Congo, Dem. Rep.",
    "region": "AFR",
    "method": "S",
@@ -352,6 +391,7 @@
   },
   {
    "code": "COG",
+   "iso2": "CG",
    "name": "Congo, Rep.",
    "region": "AFR",
    "method": "R",
@@ -360,6 +400,7 @@
   },
   {
    "code": "CRI",
+   "iso2": "CR",
    "name": "Costa Rica",
    "region": "LCR",
    "method": "S",
@@ -368,6 +409,7 @@
   },
   {
    "code": "HRV",
+   "iso2": "HR",
    "name": "Croatia",
    "region": "ECA",
    "method": "S",
@@ -376,6 +418,7 @@
   },
   {
    "code": "CUB",
+   "iso2": "CU",
    "name": "Cuba",
    "region": "LCR",
    "method": "R",
@@ -384,6 +427,7 @@
   },
   {
    "code": "CYP",
+   "iso2": "CY",
    "name": "Cyprus",
    "region": "ECA",
    "method": "S",
@@ -392,6 +436,7 @@
   },
   {
    "code": "CZE",
+   "iso2": "CZ",
    "name": "Czech Republic",
    "region": "ECA",
    "method": "S",
@@ -400,6 +445,7 @@
   },
   {
    "code": "CIV",
+   "iso2": "CI",
    "name": "Côte d'Ivoire",
    "region": "AFR",
    "method": "S",
@@ -408,6 +454,7 @@
   },
   {
    "code": "DNK",
+   "iso2": "DK",
    "name": "Denmark",
    "region": "ECA",
    "method": "S",
@@ -416,6 +463,7 @@
   },
   {
    "code": "DJI",
+   "iso2": "DJ",
    "name": "Djibouti",
    "region": "MNA",
    "method": "R",
@@ -424,6 +472,7 @@
   },
   {
    "code": "DMA",
+   "iso2": "DM",
    "name": "Dominica",
    "region": "LCR",
    "method": "S",
@@ -432,6 +481,7 @@
   },
   {
    "code": "DOM",
+   "iso2": "DO",
    "name": "Dominican Republic",
    "region": "LCR",
    "method": "S",
@@ -440,6 +490,7 @@
   },
   {
    "code": "ECU",
+   "iso2": "EC",
    "name": "Ecuador",
    "region": "LCR",
    "method": "S",
@@ -448,6 +499,7 @@
   },
   {
    "code": "EGY",
+   "iso2": "EG",
    "name": "Egypt",
    "region": "MNA",
    "method": "S",
@@ -456,6 +508,7 @@
   },
   {
    "code": "SLV",
+   "iso2": "SV",
    "name": "El Salvador",
    "region": "LCR",
    "method": "S",
@@ -464,6 +517,7 @@
   },
   {
    "code": "GNQ",
+   "iso2": "GQ",
    "name": "Equatorial Guinea",
    "region": "AFR",
    "method": "R",
@@ -472,6 +526,7 @@
   },
   {
    "code": "ERI",
+   "iso2": "ER",
    "name": "Eritrea",
    "region": "AFR",
    "method": "R",
@@ -480,6 +535,7 @@
   },
   {
    "code": "EST",
+   "iso2": "EE",
    "name": "Estonia",
    "region": "ECA",
    "method": "S",
@@ -488,6 +544,7 @@
   },
   {
    "code": "SWZ",
+   "iso2": "SZ",
    "name": "Eswatini",
    "region": "AFR",
    "method": "S",
@@ -496,6 +553,7 @@
   },
   {
    "code": "ETH",
+   "iso2": "ET",
    "name": "Ethiopia",
    "region": "AFR",
    "method": "S",
@@ -504,6 +562,7 @@
   },
   {
    "code": "FJI",
+   "iso2": "FJ",
    "name": "Fiji",
    "region": "EAP",
    "method": "S",
@@ -512,6 +571,7 @@
   },
   {
    "code": "FIN",
+   "iso2": "FI",
    "name": "Finland",
    "region": "ECA",
    "method": "S",
@@ -520,6 +580,7 @@
   },
   {
    "code": "FRA",
+   "iso2": "FR",
    "name": "France",
    "region": "ECA",
    "method": "R",
@@ -528,6 +589,7 @@
   },
   {
    "code": "GAB",
+   "iso2": "GA",
    "name": "Gabon",
    "region": "AFR",
    "method": "S",
@@ -536,6 +598,7 @@
   },
   {
    "code": "GMB",
+   "iso2": "GM",
    "name": "Gambia",
    "region": "AFR",
    "method": "R",
@@ -544,6 +607,7 @@
   },
   {
    "code": "GEO",
+   "iso2": "GE",
    "name": "Georgia",
    "region": "ECA",
    "method": "S",
@@ -552,6 +616,7 @@
   },
   {
    "code": "DEU",
+   "iso2": "DE",
    "name": "Germany",
    "region": "ECA",
    "method": "S",
@@ -560,6 +625,7 @@
   },
   {
    "code": "GHA",
+   "iso2": "GH",
    "name": "Ghana",
    "region": "AFR",
    "method": "S",
@@ -568,6 +634,7 @@
   },
   {
    "code": "GRC",
+   "iso2": "GR",
    "name": "Greece",
    "region": "ECA",
    "method": "S",
@@ -576,6 +643,7 @@
   },
   {
    "code": "GRD",
+   "iso2": "GD",
    "name": "Grenada",
    "region": "LCR",
    "method": "S",
@@ -584,6 +652,7 @@
   },
   {
    "code": "GTM",
+   "iso2": "GT",
    "name": "Guatemala",
    "region": "LCR",
    "method": "S",
@@ -592,6 +661,7 @@
   },
   {
    "code": "GIN",
+   "iso2": "GN",
    "name": "Guinea",
    "region": "AFR",
    "method": "S",
@@ -600,6 +670,7 @@
   },
   {
    "code": "GNB",
+   "iso2": "GW",
    "name": "Guinea-Bissau",
    "region": "AFR",
    "method": "S",
@@ -608,6 +679,7 @@
   },
   {
    "code": "GUY",
+   "iso2": "GY",
    "name": "Guyana",
    "region": "LCR",
    "method": "R",
@@ -616,6 +688,7 @@
   },
   {
    "code": "HTI",
+   "iso2": "HT",
    "name": "Haiti",
    "region": "LCR",
    "method": "S",
@@ -624,6 +697,7 @@
   },
   {
    "code": "HND",
+   "iso2": "HN",
    "name": "Honduras",
    "region": "LCR",
    "method": "S",
@@ -632,6 +706,7 @@
   },
   {
    "code": "HKG",
+   "iso2": "HK",
    "name": "Hong Kong SAR, China",
    "region": "EAP",
    "method": "R",
@@ -640,6 +715,7 @@
   },
   {
    "code": "HUN",
+   "iso2": "HU",
    "name": "Hungary",
    "region": "ECA",
    "method": "S",
@@ -648,6 +724,7 @@
   },
   {
    "code": "ISL",
+   "iso2": "IS",
    "name": "Iceland",
    "region": "ECA",
    "method": "S",
@@ -656,6 +733,7 @@
   },
   {
    "code": "IND",
+   "iso2": "IN",
    "name": "India",
    "region": "SAR",
    "method": "S",
@@ -664,6 +742,7 @@
   },
   {
    "code": "IDN",
+   "iso2": "ID",
    "name": "Indonesia",
    "region": "EAP",
    "method": "S",
@@ -672,6 +751,7 @@
   },
   {
    "code": "IRN",
+   "iso2": "IR",
    "name": "Iran",
    "region": "MNA",
    "method": "S",
@@ -680,6 +760,7 @@
   },
   {
    "code": "IRQ",
+   "iso2": "IQ",
    "name": "Iraq",
    "region": "MNA",
    "method": "S",
@@ -688,6 +769,7 @@
   },
   {
    "code": "IRL",
+   "iso2": "IE",
    "name": "Ireland",
    "region": "ECA",
    "method": "S",
@@ -696,6 +778,7 @@
   },
   {
    "code": "ISR",
+   "iso2": "IL",
    "name": "Israel",
    "region": "MNA",
    "method": "R",
@@ -704,6 +787,7 @@
   },
   {
    "code": "ITA",
+   "iso2": "IT",
    "name": "Italy",
    "region": "ECA",
    "method": "S",
@@ -712,6 +796,7 @@
   },
   {
    "code": "JAM",
+   "iso2": "JM",
    "name": "Jamaica",
    "region": "LCR",
    "method": "S",
@@ -720,6 +805,7 @@
   },
   {
    "code": "JPN",
+   "iso2": "JP",
    "name": "Japan",
    "region": "EAP",
    "method": "S",
@@ -728,6 +814,7 @@
   },
   {
    "code": "JOR",
+   "iso2": "JO",
    "name": "Jordan",
    "region": "MNA",
    "method": "S",
@@ -736,6 +823,7 @@
   },
   {
    "code": "KAZ",
+   "iso2": "KZ",
    "name": "Kazakhstan",
    "region": "ECA",
    "method": "S",
@@ -744,6 +832,7 @@
   },
   {
    "code": "KEN",
+   "iso2": "KE",
    "name": "Kenya",
    "region": "AFR",
    "method": "S",
@@ -752,6 +841,7 @@
   },
   {
    "code": "KIR",
+   "iso2": "KI",
    "name": "Kiribati",
    "region": "EAP",
    "method": "S",
@@ -760,6 +850,7 @@
   },
   {
    "code": "PRK",
+   "iso2": "KP",
    "name": "Korea, DPR",
    "region": "EAP",
    "method": "R",
@@ -768,6 +859,7 @@
   },
   {
    "code": "KOR",
+   "iso2": "KR",
    "name": "Korea, Rep.",
    "region": "EAP",
    "method": "S",
@@ -776,6 +868,7 @@
   },
   {
    "code": "KSV",
+   "iso2": "XK",
    "name": "Kosovo",
    "region": "ECA",
    "method": "S",
@@ -784,6 +877,7 @@
   },
   {
    "code": "KWT",
+   "iso2": "KW",
    "name": "Kuwait",
    "region": "MNA",
    "method": "S",
@@ -792,6 +886,7 @@
   },
   {
    "code": "KGZ",
+   "iso2": "KG",
    "name": "Kyrgyz Republic",
    "region": "ECA",
    "method": "S",
@@ -800,6 +895,7 @@
   },
   {
    "code": "LAO",
+   "iso2": "LA",
    "name": "Lao PDR",
    "region": "EAP",
    "method": "S",
@@ -808,6 +904,7 @@
   },
   {
    "code": "LVA",
+   "iso2": "LV",
    "name": "Latvia",
    "region": "ECA",
    "method": "S",
@@ -816,6 +913,7 @@
   },
   {
    "code": "LBN",
+   "iso2": "LB",
    "name": "Lebanon",
    "region": "MNA",
    "method": "S",
@@ -824,6 +922,7 @@
   },
   {
    "code": "LSO",
+   "iso2": "LS",
    "name": "Lesotho",
    "region": "AFR",
    "method": "S",
@@ -832,6 +931,7 @@
   },
   {
    "code": "LBR",
+   "iso2": "LR",
    "name": "Liberia",
    "region": "AFR",
    "method": "S",
@@ -840,6 +940,7 @@
   },
   {
    "code": "LBY",
+   "iso2": "LY",
    "name": "Libya",
    "region": "MNA",
    "method": "R",
@@ -848,6 +949,7 @@
   },
   {
    "code": "LIE",
+   "iso2": "LI",
    "name": "Liechtenstein",
    "region": "ECA",
    "method": "S",
@@ -856,6 +958,7 @@
   },
   {
    "code": "LTU",
+   "iso2": "LT",
    "name": "Lithuania",
    "region": "ECA",
    "method": "S",
@@ -864,6 +967,7 @@
   },
   {
    "code": "LUX",
+   "iso2": "LU",
    "name": "Luxembourg",
    "region": "ECA",
    "method": "S",
@@ -872,6 +976,7 @@
   },
   {
    "code": "MAC",
+   "iso2": "MO",
    "name": "Macao SAR, China",
    "region": "EAP",
    "method": "R",
@@ -880,6 +985,7 @@
   },
   {
    "code": "MDG",
+   "iso2": "MG",
    "name": "Madagascar",
    "region": "AFR",
    "method": "S",
@@ -888,6 +994,7 @@
   },
   {
    "code": "MWI",
+   "iso2": "MW",
    "name": "Malawi",
    "region": "AFR",
    "method": "S",
@@ -896,6 +1003,7 @@
   },
   {
    "code": "MYS",
+   "iso2": "MY",
    "name": "Malaysia",
    "region": "EAP",
    "method": "S",
@@ -904,6 +1012,7 @@
   },
   {
    "code": "MDV",
+   "iso2": "MV",
    "name": "Maldives",
    "region": "SAR",
    "method": "S",
@@ -912,6 +1021,7 @@
   },
   {
    "code": "MLI",
+   "iso2": "ML",
    "name": "Mali",
    "region": "AFR",
    "method": "R",
@@ -920,6 +1030,7 @@
   },
   {
    "code": "MLT",
+   "iso2": "MT",
    "name": "Malta",
    "region": "MNA",
    "method": "S",
@@ -928,6 +1039,7 @@
   },
   {
    "code": "MHL",
+   "iso2": "MH",
    "name": "Marshall Islands",
    "region": "EAP",
    "method": "S",
@@ -936,6 +1048,7 @@
   },
   {
    "code": "MRT",
+   "iso2": "MR",
    "name": "Mauritania",
    "region": "AFR",
    "method": "S",
@@ -944,6 +1057,7 @@
   },
   {
    "code": "MUS",
+   "iso2": "MU",
    "name": "Mauritius",
    "region": "AFR",
    "method": "S",
@@ -952,6 +1066,7 @@
   },
   {
    "code": "MEX",
+   "iso2": "MX",
    "name": "Mexico",
    "region": "LCR",
    "method": "S",
@@ -960,6 +1075,7 @@
   },
   {
    "code": "FSM",
+   "iso2": "FM",
    "name": "Micronesia, Fed. Sts.",
    "region": "EAP",
    "method": "S",
@@ -968,6 +1084,7 @@
   },
   {
    "code": "MDA",
+   "iso2": "MD",
    "name": "Moldova",
    "region": "ECA",
    "method": "S",
@@ -976,6 +1093,7 @@
   },
   {
    "code": "MCO",
+   "iso2": "MC",
    "name": "Monaco",
    "region": "ECA",
    "method": "R",
@@ -984,6 +1102,7 @@
   },
   {
    "code": "MNG",
+   "iso2": "MN",
    "name": "Mongolia",
    "region": "EAP",
    "method": "S",
@@ -992,6 +1111,7 @@
   },
   {
    "code": "MNE",
+   "iso2": "ME",
    "name": "Montenegro",
    "region": "ECA",
    "method": "R",
@@ -1000,6 +1120,7 @@
   },
   {
    "code": "MAR",
+   "iso2": "MA",
    "name": "Morocco",
    "region": "MNA",
    "method": "R",
@@ -1008,6 +1129,7 @@
   },
   {
    "code": "MOZ",
+   "iso2": "MZ",
    "name": "Mozambique",
    "region": "AFR",
    "method": "S",
@@ -1016,6 +1138,7 @@
   },
   {
    "code": "MMR",
+   "iso2": "MM",
    "name": "Myanmar",
    "region": "EAP",
    "method": "S",
@@ -1024,6 +1147,7 @@
   },
   {
    "code": "NAM",
+   "iso2": "NA",
    "name": "Namibia",
    "region": "AFR",
    "method": "R",
@@ -1032,6 +1156,7 @@
   },
   {
    "code": "NRU",
+   "iso2": "NR",
    "name": "Nauru",
    "region": "EAP",
    "method": "S",
@@ -1040,6 +1165,7 @@
   },
   {
    "code": "NPL",
+   "iso2": "NP",
    "name": "Nepal",
    "region": "SAR",
    "method": "S",
@@ -1048,6 +1174,7 @@
   },
   {
    "code": "NLD",
+   "iso2": "NL",
    "name": "Netherlands",
    "region": "ECA",
    "method": "S",
@@ -1056,6 +1183,7 @@
   },
   {
    "code": "NZL",
+   "iso2": "NZ",
    "name": "New Zealand",
    "region": "EAP",
    "method": "S",
@@ -1064,6 +1192,7 @@
   },
   {
    "code": "NER",
+   "iso2": "NE",
    "name": "Niger",
    "region": "AFR",
    "method": "S",
@@ -1072,6 +1201,7 @@
   },
   {
    "code": "NGA",
+   "iso2": "NG",
    "name": "Nigeria",
    "region": "AFR",
    "method": "S",
@@ -1080,6 +1210,7 @@
   },
   {
    "code": "MKD",
+   "iso2": "MK",
    "name": "North Macedonia",
    "region": "ECA",
    "method": "S",
@@ -1088,6 +1219,7 @@
   },
   {
    "code": "NOR",
+   "iso2": "NO",
    "name": "Norway",
    "region": "ECA",
    "method": "R",
@@ -1096,6 +1228,7 @@
   },
   {
    "code": "OMN",
+   "iso2": "OM",
    "name": "Oman",
    "region": "MNA",
    "method": "S",
@@ -1104,6 +1237,7 @@
   },
   {
    "code": "PAK",
+   "iso2": "PK",
    "name": "Pakistan",
    "region": "MNA",
    "method": "S",
@@ -1112,6 +1246,7 @@
   },
   {
    "code": "PLW",
+   "iso2": "PW",
    "name": "Palau",
    "region": "EAP",
    "method": "S",
@@ -1120,6 +1255,7 @@
   },
   {
    "code": "PAN",
+   "iso2": "PA",
    "name": "Panama",
    "region": "LCR",
    "method": "S",
@@ -1128,6 +1264,7 @@
   },
   {
    "code": "PNG",
+   "iso2": "PG",
    "name": "Papua New Guinea",
    "region": "EAP",
    "method": "S",
@@ -1136,6 +1273,7 @@
   },
   {
    "code": "PRY",
+   "iso2": "PY",
    "name": "Paraguay",
    "region": "LCR",
    "method": "S",
@@ -1144,6 +1282,7 @@
   },
   {
    "code": "PER",
+   "iso2": "PE",
    "name": "Peru",
    "region": "LCR",
    "method": "S",
@@ -1152,6 +1291,7 @@
   },
   {
    "code": "PHL",
+   "iso2": "PH",
    "name": "Philippines",
    "region": "EAP",
    "method": "S",
@@ -1160,6 +1300,7 @@
   },
   {
    "code": "POL",
+   "iso2": "PL",
    "name": "Poland",
    "region": "ECA",
    "method": "S",
@@ -1168,6 +1309,7 @@
   },
   {
    "code": "PRT",
+   "iso2": "PT",
    "name": "Portugal",
    "region": "ECA",
    "method": "S",
@@ -1176,6 +1318,7 @@
   },
   {
    "code": "QAT",
+   "iso2": "QA",
    "name": "Qatar",
    "region": "MNA",
    "method": "S",
@@ -1184,6 +1327,7 @@
   },
   {
    "code": "ROU",
+   "iso2": "RO",
    "name": "Romania",
    "region": "ECA",
    "method": "S",
@@ -1192,6 +1336,7 @@
   },
   {
    "code": "RUS",
+   "iso2": "RU",
    "name": "Russian Federation",
    "region": "ECA",
    "method": "S",
@@ -1200,6 +1345,7 @@
   },
   {
    "code": "RWA",
+   "iso2": "RW",
    "name": "Rwanda",
    "region": "AFR",
    "method": "S",
@@ -1208,6 +1354,7 @@
   },
   {
    "code": "WSM",
+   "iso2": "WS",
    "name": "Samoa",
    "region": "EAP",
    "method": "R",
@@ -1216,6 +1363,7 @@
   },
   {
    "code": "SMR",
+   "iso2": "SM",
    "name": "San Marino",
    "region": "ECA",
    "method": "R",
@@ -1224,6 +1372,7 @@
   },
   {
    "code": "SAU",
+   "iso2": "SA",
    "name": "Saudi Arabia",
    "region": "MNA",
    "method": "S",
@@ -1232,6 +1381,7 @@
   },
   {
    "code": "SEN",
+   "iso2": "SN",
    "name": "Senegal",
    "region": "AFR",
    "method": "R",
@@ -1240,6 +1390,7 @@
   },
   {
    "code": "SRB",
+   "iso2": "RS",
    "name": "Serbia",
    "region": "ECA",
    "method": "S",
@@ -1248,6 +1399,7 @@
   },
   {
    "code": "SYC",
+   "iso2": "SC",
    "name": "Seychelles",
    "region": "AFR",
    "method": "S",
@@ -1256,6 +1408,7 @@
   },
   {
    "code": "SLE",
+   "iso2": "SL",
    "name": "Sierra Leone",
    "region": "AFR",
    "method": "S",
@@ -1264,6 +1417,7 @@
   },
   {
    "code": "SGP",
+   "iso2": "SG",
    "name": "Singapore",
    "region": "EAP",
    "method": "S",
@@ -1272,6 +1426,7 @@
   },
   {
    "code": "SVK",
+   "iso2": "SK",
    "name": "Slovak Republic",
    "region": "ECA",
    "method": "R",
@@ -1280,6 +1435,7 @@
   },
   {
    "code": "SVN",
+   "iso2": "SI",
    "name": "Slovenia",
    "region": "ECA",
    "method": "S",
@@ -1288,6 +1444,7 @@
   },
   {
    "code": "SLB",
+   "iso2": "SB",
    "name": "Solomon Islands",
    "region": "EAP",
    "method": "R",
@@ -1296,6 +1453,7 @@
   },
   {
    "code": "SOM",
+   "iso2": "SO",
    "name": "Somalia",
    "region": "AFR",
    "method": "S",
@@ -1304,6 +1462,7 @@
   },
   {
    "code": "ZAF",
+   "iso2": "ZA",
    "name": "South Africa",
    "region": "AFR",
    "method": "S",
@@ -1312,6 +1471,7 @@
   },
   {
    "code": "SSD",
+   "iso2": "SS",
    "name": "South Sudan",
    "region": "AFR",
    "method": "R",
@@ -1320,6 +1480,7 @@
   },
   {
    "code": "ESP",
+   "iso2": "ES",
    "name": "Spain",
    "region": "ECA",
    "method": "S",
@@ -1328,6 +1489,7 @@
   },
   {
    "code": "LKA",
+   "iso2": "LK",
    "name": "Sri Lanka",
    "region": "SAR",
    "method": "S",
@@ -1336,6 +1498,7 @@
   },
   {
    "code": "KNA",
+   "iso2": "KN",
    "name": "St. Kitts and Nevis",
    "region": "LCR",
    "method": "S",
@@ -1344,6 +1507,7 @@
   },
   {
    "code": "LCA",
+   "iso2": "LC",
    "name": "St. Lucia",
    "region": "LCR",
    "method": "S",
@@ -1352,6 +1516,7 @@
   },
   {
    "code": "VCT",
+   "iso2": "VC",
    "name": "St. Vincent and the Grenadines",
    "region": "LCR",
    "method": "S",
@@ -1360,6 +1525,7 @@
   },
   {
    "code": "SDN",
+   "iso2": "SD",
    "name": "Sudan",
    "region": "AFR",
    "method": "R",
@@ -1368,6 +1534,7 @@
   },
   {
    "code": "SUR",
+   "iso2": "SR",
    "name": "Suriname",
    "region": "LCR",
    "method": "R",
@@ -1376,6 +1543,7 @@
   },
   {
    "code": "SWE",
+   "iso2": "SE",
    "name": "Sweden",
    "region": "ECA",
    "method": "S",
@@ -1384,6 +1552,7 @@
   },
   {
    "code": "CHE",
+   "iso2": "CH",
    "name": "Switzerland",
    "region": "ECA",
    "method": "S",
@@ -1392,6 +1561,7 @@
   },
   {
    "code": "SYR",
+   "iso2": "SY",
    "name": "Syrian Arab Republic",
    "region": "MNA",
    "method": "R",
@@ -1400,6 +1570,7 @@
   },
   {
    "code": "STP",
+   "iso2": "ST",
    "name": "São Tomé and Principe",
    "region": "AFR",
    "method": "R",
@@ -1408,6 +1579,7 @@
   },
   {
    "code": "TWN",
+   "iso2": "TW",
    "name": "Taiwan, China",
    "region": "EAP",
    "method": "R",
@@ -1416,6 +1588,7 @@
   },
   {
    "code": "TJK",
+   "iso2": "TJ",
    "name": "Tajikistan",
    "region": "ECA",
    "method": "S",
@@ -1424,6 +1597,7 @@
   },
   {
    "code": "TZA",
+   "iso2": "TZ",
    "name": "Tanzania",
    "region": "AFR",
    "method": "S",
@@ -1432,6 +1606,7 @@
   },
   {
    "code": "THA",
+   "iso2": "TH",
    "name": "Thailand",
    "region": "EAP",
    "method": "S",
@@ -1440,6 +1615,7 @@
   },
   {
    "code": "TLS",
+   "iso2": "TL",
    "name": "Timor-Leste",
    "region": "EAP",
    "method": "S",
@@ -1448,6 +1624,7 @@
   },
   {
    "code": "TGO",
+   "iso2": "TG",
    "name": "Togo",
    "region": "AFR",
    "method": "S",
@@ -1456,6 +1633,7 @@
   },
   {
    "code": "TON",
+   "iso2": "TO",
    "name": "Tonga",
    "region": "EAP",
    "method": "S",
@@ -1464,6 +1642,7 @@
   },
   {
    "code": "TTO",
+   "iso2": "TT",
    "name": "Trinidad and Tobago",
    "region": "LCR",
    "method": "S",
@@ -1472,6 +1651,7 @@
   },
   {
    "code": "TUN",
+   "iso2": "TN",
    "name": "Tunisia",
    "region": "MNA",
    "method": "S",
@@ -1480,6 +1660,7 @@
   },
   {
    "code": "TKM",
+   "iso2": "TM",
    "name": "Turkmenistan",
    "region": "ECA",
    "method": "R",
@@ -1488,6 +1669,7 @@
   },
   {
    "code": "TUV",
+   "iso2": "TV",
    "name": "Tuvalu",
    "region": "EAP",
    "method": "S",
@@ -1496,6 +1678,7 @@
   },
   {
    "code": "TUR",
+   "iso2": "TR",
    "name": "Türkiye",
    "region": "ECA",
    "method": "S",
@@ -1504,6 +1687,7 @@
   },
   {
    "code": "UGA",
+   "iso2": "UG",
    "name": "Uganda",
    "region": "AFR",
    "method": "S",
@@ -1512,6 +1696,7 @@
   },
   {
    "code": "UKR",
+   "iso2": "UA",
    "name": "Ukraine",
    "region": "ECA",
    "method": "S",
@@ -1520,6 +1705,7 @@
   },
   {
    "code": "ARE",
+   "iso2": "AE",
    "name": "United Arab Emirates",
    "region": "MNA",
    "method": "S",
@@ -1528,6 +1714,7 @@
   },
   {
    "code": "GBR",
+   "iso2": "GB",
    "name": "United Kingdom",
    "region": "ECA",
    "method": "S",
@@ -1536,6 +1723,7 @@
   },
   {
    "code": "USA",
+   "iso2": "US",
    "name": "United States of America",
    "region": "NAM",
    "method": "R",
@@ -1544,6 +1732,7 @@
   },
   {
    "code": "URY",
+   "iso2": "UY",
    "name": "Uruguay",
    "region": "LCR",
    "method": "S",
@@ -1552,6 +1741,7 @@
   },
   {
    "code": "UZB",
+   "iso2": "UZ",
    "name": "Uzbekistan",
    "region": "ECA",
    "method": "S",
@@ -1560,6 +1750,7 @@
   },
   {
    "code": "VUT",
+   "iso2": "VU",
    "name": "Vanuatu",
    "region": "EAP",
    "method": "S",
@@ -1568,6 +1759,7 @@
   },
   {
    "code": "VEN",
+   "iso2": "VE",
    "name": "Venezuela, RB",
    "region": "LCR",
    "method": "R",
@@ -1576,6 +1768,7 @@
   },
   {
    "code": "VNM",
+   "iso2": "VN",
    "name": "Vietnam",
    "region": "EAP",
    "method": "S",
@@ -1584,6 +1777,7 @@
   },
   {
    "code": "WBG",
+   "iso2": "PS",
    "name": "West Bank and Gaza",
    "region": "MNA",
    "method": "S",
@@ -1592,6 +1786,7 @@
   },
   {
    "code": "YEM",
+   "iso2": "YE",
    "name": "Yemen",
    "region": "MNA",
    "method": "S",
@@ -1600,6 +1795,7 @@
   },
   {
    "code": "ZMB",
+   "iso2": "ZM",
    "name": "Zambia",
    "region": "AFR",
    "method": "S",
@@ -1608,6 +1804,7 @@
   },
   {
    "code": "ZWE",
+   "iso2": "ZW",
    "name": "Zimbabwe",
    "region": "AFR",
    "method": "S",

@@ -1,7 +1,7 @@
 {
  "id": "intl_imf_aiax_postings",
  "title": "Emerging-AI skills in job postings (IMF)",
- "subtitle": "IMF AI Adoption Index, \"Share of Emerging AI\" (percent): prevalence of emerging-AI skills in online job postings, all occupations, monthly 2023-01 to 2026-04 (Lightcast postings)",
+ "subtitle": "Share of online job postings requiring at least one emerging AI skill. Lightcast, all occupations, 2023-01 to 2026-04. Coverage varies by economy.",
  "stage": "exposure",
  "tier": "A",
  "chain": true,
@@ -19,6 +19,12 @@
   {
    "iso2": "AE",
    "name": "United Arab Emirates",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 96.63,
+    "skills_pct": 91.91
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -185,6 +191,12 @@
   {
    "iso2": "AL",
    "name": "Albania",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 80.92,
+    "skills_pct": 83.91
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -347,6 +359,12 @@
   {
    "iso2": "AM",
    "name": "Armenia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 83.8,
+    "skills_pct": 93.34
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -513,6 +531,12 @@
   {
    "iso2": "AR",
    "name": "Argentina",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 19.64,
+    "skills_pct": 93.13
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -679,6 +703,12 @@
   {
    "iso2": "AT",
    "name": "Austria",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 4.28,
+    "skills_pct": 83.44
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -845,6 +875,12 @@
   {
    "iso2": "AU",
    "name": "Australia",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 99.92,
+    "skills_pct": 96.2
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -1011,6 +1047,12 @@
   {
    "iso2": "AZ",
    "name": "Azerbaijan",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 95.12,
+    "skills_pct": 94.65
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -1177,6 +1219,12 @@
   {
    "iso2": "BA",
    "name": "Bosnia and Herzegovina",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 36.06,
+    "skills_pct": 73.43
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -1331,6 +1379,12 @@
   {
    "iso2": "BD",
    "name": "Bangladesh",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 90.01,
+    "skills_pct": 89.23
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -1497,6 +1551,12 @@
   {
    "iso2": "BE",
    "name": "Belgium",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 9.33,
+    "skills_pct": 92.99
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -1663,6 +1723,12 @@
   {
    "iso2": "BG",
    "name": "Bulgaria",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 17.36,
+    "skills_pct": 16.93
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -1829,6 +1895,12 @@
   {
    "iso2": "BH",
    "name": "Bahrain",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 98.38,
+    "skills_pct": 92.26
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -1995,6 +2067,12 @@
   {
    "iso2": "BO",
    "name": "Bolivia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 29.77,
+    "skills_pct": 94.66
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -2133,6 +2211,12 @@
   {
    "iso2": "BR",
    "name": "Brazil",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 6.05,
+    "skills_pct": 87.27
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -2299,6 +2383,12 @@
   {
    "iso2": "BS",
    "name": "Bahamas",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 99.49,
+    "skills_pct": 95.39
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -2465,6 +2555,12 @@
   {
    "iso2": "BW",
    "name": "Botswana",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 96.47,
+    "skills_pct": 94.01
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -2575,6 +2671,12 @@
   {
    "iso2": "CA",
    "name": "Canada",
+   "postings": {
+    "year": 2025,
+    "group": 1,
+    "english_pct": 84.18,
+    "skills_pct": 92.79
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -2741,6 +2843,12 @@
   {
    "iso2": "CH",
    "name": "Switzerland",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 13.13,
+    "skills_pct": 91.71
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -2907,6 +3015,12 @@
   {
    "iso2": "CI",
    "name": "Ivory Coast",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 10.35,
+    "skills_pct": 86.32
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -3045,6 +3159,12 @@
   {
    "iso2": "CL",
    "name": "Chile",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 4.33,
+    "skills_pct": 83.67
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -3211,6 +3331,12 @@
   {
    "iso2": "CN",
    "name": "China",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 3.89,
+    "skills_pct": 92.34
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -3377,6 +3503,12 @@
   {
    "iso2": "CO",
    "name": "Colombia",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 8.11,
+    "skills_pct": 88.36
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -3543,6 +3675,12 @@
   {
    "iso2": "CR",
    "name": "Costa Rica",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 55.21,
+    "skills_pct": 96.75
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -3709,6 +3847,12 @@
   {
    "iso2": "CY",
    "name": "Cyprus",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 47.39,
+    "skills_pct": 40.35
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -3875,6 +4019,12 @@
   {
    "iso2": "CZ",
    "name": "Czechia",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 5.64,
+    "skills_pct": 82.9
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -4041,6 +4191,12 @@
   {
    "iso2": "DE",
    "name": "Germany",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 4.65,
+    "skills_pct": 92.08
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -4207,6 +4363,12 @@
   {
    "iso2": "DK",
    "name": "Denmark",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 20.54,
+    "skills_pct": 87.33
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -4373,6 +4535,12 @@
   {
    "iso2": "DO",
    "name": "Dominican Republic",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 27.15,
+    "skills_pct": 93.3
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -4539,6 +4707,12 @@
   {
    "iso2": "DZ",
    "name": "Algeria",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 18.78,
+    "skills_pct": 75.46
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -4705,6 +4879,12 @@
   {
    "iso2": "EC",
    "name": "Ecuador",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 5.6,
+    "skills_pct": 92.22
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -4871,6 +5051,12 @@
   {
    "iso2": "EE",
    "name": "Estonia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 8.34,
+    "skills_pct": 8.09
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -5037,6 +5223,12 @@
   {
    "iso2": "EG",
    "name": "Egypt",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 69.9,
+    "skills_pct": 68.97
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -5203,6 +5395,12 @@
   {
    "iso2": "ES",
    "name": "Spain",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 16.6,
+    "skills_pct": 84.39
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -5369,6 +5567,12 @@
   {
    "iso2": "FI",
    "name": "Finland",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 7.38,
+    "skills_pct": 7.33
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -5535,6 +5739,12 @@
   {
    "iso2": "FJ",
    "name": "Fiji",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 92.72,
+    "skills_pct": 94.81
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -5701,6 +5911,12 @@
   {
    "iso2": "FR",
    "name": "France",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 1.82,
+    "skills_pct": 93.55
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -5867,6 +6083,12 @@
   {
    "iso2": "GA",
    "name": "Gabon",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 94.56,
+    "skills_pct": 98.15
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -6001,6 +6223,12 @@
   {
    "iso2": "GB",
    "name": "United Kingdom",
+   "postings": {
+    "year": 2025,
+    "group": 1,
+    "english_pct": 99.76,
+    "skills_pct": 91.69
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -6167,6 +6395,12 @@
   {
    "iso2": "GE",
    "name": "Georgia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 12.82,
+    "skills_pct": 12.52
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -6333,6 +6567,12 @@
   {
    "iso2": "GH",
    "name": "Ghana",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 99.1,
+    "skills_pct": 97.07
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -6499,6 +6739,12 @@
   {
    "iso2": "GR",
    "name": "Greece",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 28.46,
+    "skills_pct": 28.67
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -6665,6 +6911,12 @@
   {
    "iso2": "GT",
    "name": "Guatemala",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 4.81,
+    "skills_pct": 95.59
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -6831,6 +7083,12 @@
   {
    "iso2": "HK",
    "name": "Hong Kong",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 69.69,
+    "skills_pct": 86.89
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -6997,6 +7255,12 @@
   {
    "iso2": "HN",
    "name": "Honduras",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 11.38,
+    "skills_pct": 97.07
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -7163,6 +7427,12 @@
   {
    "iso2": "HR",
    "name": "Croatia",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 8.18,
+    "skills_pct": 83.16
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -7329,6 +7599,12 @@
   {
    "iso2": "HU",
    "name": "Hungary",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 18.46,
+    "skills_pct": 79.7
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -7495,6 +7771,12 @@
   {
    "iso2": "ID",
    "name": "Indonesia",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 52.12,
+    "skills_pct": 96.12
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -7661,6 +7943,12 @@
   {
    "iso2": "IE",
    "name": "Ireland",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 99.77,
+    "skills_pct": 93.36
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -7827,6 +8115,12 @@
   {
    "iso2": "IL",
    "name": "Israel",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 43.09,
+    "skills_pct": 43.03
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -7993,6 +8287,12 @@
   {
    "iso2": "IN",
    "name": "India",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 99.1,
+    "skills_pct": 95.7
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -8159,6 +8459,12 @@
   {
    "iso2": "IR",
    "name": "Iran",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 67.47,
+    "skills_pct": 73.18
+   },
    "points": [
     {
      "t": "2023-04-01",
@@ -8301,6 +8607,12 @@
   {
    "iso2": "IS",
    "name": "Iceland",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 14.5,
+    "skills_pct": 14.5
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -8451,6 +8763,12 @@
   {
    "iso2": "IT",
    "name": "Italy",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 11.39,
+    "skills_pct": 88.2
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -8617,6 +8935,12 @@
   {
    "iso2": "JM",
    "name": "Jamaica",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 99.54,
+    "skills_pct": 96.66
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -8783,6 +9107,12 @@
   {
    "iso2": "JO",
    "name": "Jordan",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 89.48,
+    "skills_pct": 89.02
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -8949,6 +9279,12 @@
   {
    "iso2": "JP",
    "name": "Japan",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 2.26,
+    "skills_pct": 97.04
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -9115,6 +9451,12 @@
   {
    "iso2": "KE",
    "name": "Kenya",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 97.58,
+    "skills_pct": 94.54
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -9281,6 +9623,12 @@
   {
    "iso2": "KR",
    "name": "South Korea",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 2.64,
+    "skills_pct": 54.77
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -9447,6 +9795,12 @@
   {
    "iso2": "KW",
    "name": "Kuwait",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 95.03,
+    "skills_pct": 89.04
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -9613,6 +9967,12 @@
   {
    "iso2": "KZ",
    "name": "Kazakhstan",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 5.52,
+    "skills_pct": 5.51
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -9779,6 +10139,12 @@
   {
    "iso2": "LK",
    "name": "Sri Lanka",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 96.59,
+    "skills_pct": 95.19
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -9945,6 +10311,12 @@
   {
    "iso2": "LT",
    "name": "Lithuania",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 10.38,
+    "skills_pct": 19.45
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -10111,6 +10483,12 @@
   {
    "iso2": "LU",
    "name": "Luxembourg",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 45.13,
+    "skills_pct": 95.59
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -10277,6 +10655,12 @@
   {
    "iso2": "LV",
    "name": "Latvia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 6.21,
+    "skills_pct": 22.03
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -10443,6 +10827,12 @@
   {
    "iso2": "MA",
    "name": "Morocco",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 10.03,
+    "skills_pct": 82.36
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -10609,6 +10999,12 @@
   {
    "iso2": "MD",
    "name": "Moldova",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 78.21,
+    "skills_pct": 96.34
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -10775,6 +11171,12 @@
   {
    "iso2": "ME",
    "name": "Montenegro",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 83.81,
+    "skills_pct": 87.27
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -10925,6 +11327,12 @@
   {
    "iso2": "MK",
    "name": "North Macedonia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 69.39,
+    "skills_pct": 70.27
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -11055,6 +11463,12 @@
   {
    "iso2": "MT",
    "name": "Malta",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 97.63,
+    "skills_pct": 89.74
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -11221,6 +11635,12 @@
   {
    "iso2": "MU",
    "name": "Mauritius",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 78.96,
+    "skills_pct": 97.44
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -11387,6 +11807,12 @@
   {
    "iso2": "MX",
    "name": "Mexico",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 11.69,
+    "skills_pct": 90.58
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -11553,6 +11979,12 @@
   {
    "iso2": "MY",
    "name": "Malaysia",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 95.47,
+    "skills_pct": 94.82
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -11719,6 +12151,12 @@
   {
    "iso2": "NG",
    "name": "Nigeria",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 98.46,
+    "skills_pct": 96.69
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -11885,6 +12323,12 @@
   {
    "iso2": "NI",
    "name": "Nicaragua",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 10.08,
+    "skills_pct": 93.67
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -12051,6 +12495,12 @@
   {
    "iso2": "NL",
    "name": "The Netherlands",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 9.25,
+    "skills_pct": 92.07
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -12217,6 +12667,12 @@
   {
    "iso2": "NO",
    "name": "Norway",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 9.24,
+    "skills_pct": 9.14
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -12383,6 +12839,12 @@
   {
    "iso2": "NP",
    "name": "Nepal",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 93.19,
+    "skills_pct": 94.17
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -12549,6 +13011,12 @@
   {
    "iso2": "NZ",
    "name": "New Zealand",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 99.95,
+    "skills_pct": 93.64
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -12715,6 +13183,12 @@
   {
    "iso2": "OM",
    "name": "Oman",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 91.82,
+    "skills_pct": 91.92
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -12881,6 +13355,12 @@
   {
    "iso2": "PA",
    "name": "Panama",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 30.13,
+    "skills_pct": 94.02
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -13047,6 +13527,12 @@
   {
    "iso2": "PE",
    "name": "Peru",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 4.54,
+    "skills_pct": 91.02
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -13213,6 +13699,12 @@
   {
    "iso2": "PG",
    "name": "Papua New Guinea",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 99.19,
+    "skills_pct": 98.06
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -13375,6 +13867,12 @@
   {
    "iso2": "PH",
    "name": "Philippines",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 99.08,
+    "skills_pct": 95.93
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -13541,6 +14039,12 @@
   {
    "iso2": "PK",
    "name": "Pakistan",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 98.96,
+    "skills_pct": 95.27
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -13707,6 +14211,12 @@
   {
    "iso2": "PL",
    "name": "Poland",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 13.37,
+    "skills_pct": 80.54
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -13873,6 +14383,12 @@
   {
    "iso2": "PT",
    "name": "Portugal",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 25.95,
+    "skills_pct": 87.25
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -14039,6 +14555,12 @@
   {
    "iso2": "PY",
    "name": "Paraguay",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 39.01,
+    "skills_pct": 94.54
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -14205,6 +14727,12 @@
   {
    "iso2": "QA",
    "name": "Qatar",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 97.73,
+    "skills_pct": 93.1
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -14371,6 +14899,12 @@
   {
    "iso2": "RO",
    "name": "Romania",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 29.86,
+    "skills_pct": 70.49
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -14537,6 +15071,12 @@
   {
    "iso2": "RS",
    "name": "Serbia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 32.18,
+    "skills_pct": 34.2
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -14703,6 +15243,12 @@
   {
    "iso2": "RU",
    "name": "Russia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 1.44,
+    "skills_pct": 1.44
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -14869,6 +15415,12 @@
   {
    "iso2": "SA",
    "name": "Saudi Arabia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 85.63,
+    "skills_pct": 82.99
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -15035,6 +15587,12 @@
   {
    "iso2": "SE",
    "name": "Sweden",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 10.46,
+    "skills_pct": 93.04
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -15201,6 +15759,12 @@
   {
    "iso2": "SG",
    "name": "Singapore",
+   "postings": {
+    "year": 2025,
+    "group": 2,
+    "english_pct": 99.8,
+    "skills_pct": 96.94
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -15367,6 +15931,12 @@
   {
    "iso2": "SI",
    "name": "Slovenia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 16.52,
+    "skills_pct": 4.09
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -15533,6 +16103,12 @@
   {
    "iso2": "SK",
    "name": "Slovakia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 12.63,
+    "skills_pct": 11.86
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -15699,6 +16275,12 @@
   {
    "iso2": "SN",
    "name": "Senegal",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 34.85,
+    "skills_pct": 91.56
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -15865,6 +16447,12 @@
   {
    "iso2": "SV",
    "name": "El Salvador",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 6.98,
+    "skills_pct": 96.0
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -16031,6 +16619,12 @@
   {
    "iso2": "TH",
    "name": "Thailand",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 32.12,
+    "skills_pct": 32.09
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -16197,6 +16791,12 @@
   {
    "iso2": "TJ",
    "name": "Tajikistan",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 10.62,
+    "skills_pct": 10.43
+   },
    "points": [
     {
      "t": "2023-02-01",
@@ -16331,6 +16931,12 @@
   {
    "iso2": "TN",
    "name": "Tunisia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 15.84,
+    "skills_pct": 86.0
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -16497,6 +17103,12 @@
   {
    "iso2": "TR",
    "name": "Turkiye",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 13.67,
+    "skills_pct": 13.64
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -16663,6 +17275,12 @@
   {
    "iso2": "TT",
    "name": "Trinidad and Tobago",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 96.78,
+    "skills_pct": 97.21
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -16813,6 +17431,12 @@
   {
    "iso2": "TW",
    "name": "Taiwan",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 10.0,
+    "skills_pct": 73.66
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -16979,6 +17603,12 @@
   {
    "iso2": "US",
    "name": "United States",
+   "postings": {
+    "year": 2025,
+    "group": 1,
+    "english_pct": 99.58,
+    "skills_pct": 96.64
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -17145,6 +17775,12 @@
   {
    "iso2": "UY",
    "name": "Uruguay",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 24.85,
+    "skills_pct": 90.21
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -17311,6 +17947,12 @@
   {
    "iso2": "VE",
    "name": "Venezuela",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 5.76,
+    "skills_pct": 92.05
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -17477,6 +18119,12 @@
   {
    "iso2": "VN",
    "name": "Vietnam",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 22.22,
+    "skills_pct": 95.12
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -17643,6 +18291,12 @@
   {
    "iso2": "ZA",
    "name": "South Africa",
+   "postings": {
+    "year": 2025,
+    "group": 3,
+    "english_pct": 99.18,
+    "skills_pct": 96.35
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -17809,6 +18463,12 @@
   {
    "iso2": "ZM",
    "name": "Zambia",
+   "postings": {
+    "year": 2025,
+    "group": 4,
+    "english_pct": 99.61,
+    "skills_pct": 98.48
+   },
    "points": [
     {
      "t": "2023-01-01",
@@ -17984,7 +18644,7 @@
   "name": "International Monetary Fund, AI Adoption Index",
   "url": "https://data.imf.org/en/datasets/IMF.STA:WPAIAX",
   "license": "IMF Copyright and Usage, Data Usage section: reuse permitted with attribution to the IMF",
-  "attribution": "International Monetary Fund, AI Adoption Index; underlying postings data from Lightcast",
+  "attribution": "International Monetary Fund, AI Adoption Index. Lightcast job postings and 2025 coverage indicators. Friction Index matched the annual indicators by economy.",
   "retrieved": "2026-12-20"
  },
  "refresh": "monthly",

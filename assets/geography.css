@@ -144,3 +144,32 @@
 }
 .geographic.single-wave { margin-top: var(--s2); }
 .single-wave .sec-name { font-size: var(--fs-head); }
+
+/* The coverage bars have a common 0–100% scale and display their own denominator. */
+.coverage-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--gap); align-items: start; }
+.coverage-grid .geo-fields { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+#coverage-readout p { margin: var(--s2) 0 0; }
+#coverage-readout strong { margin-bottom: var(--s1); }
+.coverage-table { table-layout: fixed; }
+.coverage-table th { overflow-wrap: anywhere; }
+.coverage-table thead th:first-child { width: 43%; }
+.coverage-table thead th:not(:first-child), .coverage-table td { text-align: right; }
+.coverage-ratio { display: block; font: 600 17px/1 var(--num); font-variant-numeric: tabular-nums; }
+.coverage-track { height: 7px; background: #e5e5e5; display: block; margin-top: 4px; }
+.coverage-track span { display: block; height: 100%; background: #111; }
+#coverage-detail .geo-fields { max-width: 415px; margin: var(--s2) 0; }
+#coverage-place-caption { margin-bottom: var(--s2); }
+.coverage-sample { display: block; margin-top: var(--s1); }
+.coverage-breakdown td { overflow-wrap: anywhere; }
+#coverage-method p { max-width: 80ch; }
+@media (max-width: 800px) {
+  .coverage-grid { grid-template-columns: minmax(0, 1fr); gap: var(--s3); }
+  .coverage-table thead th:first-child { width: 40%; }
+  .coverage-ratio { font-size: 16px; }
+  .coverage-breakdown { table-layout: fixed; }
+  .coverage-breakdown th:first-child { width: 43%; }
+  .coverage-breakdown th { overflow-wrap: anywhere; }
+}
+@media (forced-colors: active) {
+  .coverage-track span { background: CanvasText; forced-color-adjust: none; }
+}

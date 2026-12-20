@@ -1,6 +1,6 @@
 {
  "version": 1,
- "manifest": "13b590bb9df71c251a74bfe15b8c7a3df339411a95227881c1c4e1b429f33a78",
+ "manifest": "8a3fcbe3bf663812676181c265288f02fcf0370a678a0d9bb94ef437349897eb",
  "tasks": [
   {
    "id": "brazil-use",
@@ -57,8 +57,42 @@
     "TCD · method": "R"
    },
    "task_sha256": "c08429619d1837d627a7ff5ab1312693ec2a94a70dee93ae31c9832b9d4d672d",
-   "file_sha256": "6f641fddb821e406a9cf0db3b23aecc4671be6d51e7c57165891580207bfafbb",
+   "file_sha256": "420bc08092e33651de803ada8bf5f56486a030c5ff19e433b2e072ef9db177bc",
    "dataset": "intl_govtech_ai_guidelines",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "imf-postings",
+   "title": "Which jobs do the Indian and Ghanaian posting figures represent?",
+   "place": "India and Ghana",
+   "language": "English",
+   "file": "data/intl/intl_imf_aiax_postings.json",
+   "sources": {
+    "IMF · AI Adoption Index": "https://data.imf.org/en/datasets/IMF.STA:WPAIAX",
+    "IMF · monthly percentages (XML)": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,WPAIAX/._T.SHARE_EMERG_AI_PCT.M",
+    "IMF · 2025 posting coverage (XML)": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,WPAIAX/._T.LIGHTCAST_TIER+POSTINGS_ENGLISH+POSTINGS_SKILLS.A",
+    "IMF · WP/26/220, sections 2 and 4, note 17": "https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf"
+   },
+   "steps": [
+    "In the IMF monthly table, select occupations _T, indicator SHARE_EMERG_AI_PCT and countries IND and GHA. Read 2025-M04 and 2026-M04 as percentages. Check whether each entry is present, including a reported zero.",
+    "Compare each pair to three decimals. Check the change in percentage points, starting with the unrounded values. Describe any rounding difference.",
+    "In the annual 2025 file, match the countries by code. Record LIGHTCAST_TIER and POSTINGS_ENGLISH. Check note 17 in the paper. What do the online sources, language mix and skill coding leave out of the local labour market?"
+   ],
+   "answer": {
+    "India · April 2025 (%)": 0.715,
+    "India · April 2026 (%)": 1.853,
+    "India · 2025 Lightcast group": 2,
+    "India · 2025 in English (%)": 99.1,
+    "Ghana · April 2025 (%)": 0.702,
+    "Ghana · April 2026 (%)": 0.0,
+    "Ghana · 2025 Lightcast group": 4,
+    "Ghana · 2025 in English (%)": 99.1
+   },
+   "task_sha256": "c67ed154a689a365b55a8b39e1359087d6a717d0f149d3fbab5d3543ee13fc02",
+   "file_sha256": "f97c938f25fafcd17b1c3752ebab042a3fd3f9f8f6ca9e8b4a5ece6e0a3673da",
+   "dataset": "intl_imf_aiax_postings",
    "model": null,
    "reports": [],
    "status": "open"

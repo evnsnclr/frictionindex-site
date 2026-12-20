@@ -14,8 +14,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 41133,
-   "sha256": "ec25c61b41d457a1f59ac2134aa4bb1369052800f160244c48c0fb6810deeb46"
+   "bytes": 41392,
+   "sha256": "028f0efa0403b1ce5b0213997780cb0762143be8550e86ccc1cc9a2ad08ea636"
   },
   {
    "path": "data/analysis/forecast_vs_actual.json",
@@ -389,9 +389,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 25786,
+   "bytes": 29292,
    "id": "intl_govtech_ai_guidelines",
-   "sha256": "6f641fddb821e406a9cf0db3b23aecc4671be6d51e7c57165891580207bfafbb"
+   "sha256": "420bc08092e33651de803ada8bf5f56486a030c5ff19e433b2e072ef9db177bc"
   },
   {
    "path": "data/intl/intl_ie_datacentre_electricity_share.json",
@@ -429,9 +429,9 @@
    "licence": [
     "IMF-Copyright-and-Usage"
    ],
-   "bytes": 234300,
+   "bytes": 246056,
    "id": "intl_imf_aiax_postings",
-   "sha256": "b102063b383e912b624ef72a80d51c6c57954823e724e9f38478834cfced0aa6"
+   "sha256": "f97c938f25fafcd17b1c3752ebab042a3fd3f9f8f6ca9e8b4a5ece6e0a3673da"
   },
   {
    "path": "data/intl/intl_imf_aipi.json",
@@ -640,7 +640,7 @@
     "CC-BY-4.0"
    ],
    "bytes": 938657,
-   "sha256": "385d5a33de930070622daa63deeb27920c12b5801867f710794d45477a4508d5"
+   "sha256": "b1784a63f461187146594f025babcf17fc75659ee8eb97c69f66f20a588176da"
   },
   {
    "path": "data/reading_notes.json",
@@ -648,8 +648,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 28873,
-   "sha256": "ae718028191ac33d31250d2c759573d1a1219e931d721da3e2213291cec839e4"
+   "bytes": 28954,
+   "sha256": "f88900eac9ceef5a04c1080b6bdd3b85e294275d468f78870860da2a73d4d7dd"
   },
   {
    "path": "data/registry.json",
@@ -2372,7 +2372,7 @@
     "CC-BY-4.0"
    ],
    "bytes": 72184,
-   "sha256": "2ad894905532413bf5c51d3f1a02e2e603731389968d7b7a59ce2377a62caa12"
+   "sha256": "e0c3fb1d2b22f15e172ac88602abeed6d10bc7e50fcef6f08ab6bcc8b5012b2b"
   },
   {
    "path": "data/vintages/att_beigebook_districts_naming_ai/2026.jsonl",

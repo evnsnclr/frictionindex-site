@@ -11,10 +11,10 @@
 <meta name="description" content="Compare countries on AI use, work, public attitudes and government activity using dated, source-linked observations.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
-<link rel="stylesheet" href="assets/geography.css?v=cb37282694b7c54b">
-<meta name="fi-manifest" content="13b590bb9df71c251a74bfe15b8c7a3df339411a95227881c1c4e1b429f33a78">
+<link rel="stylesheet" href="assets/geography.css?v=0feba69d7b9aeb8a">
+<meta name="fi-manifest" content="8a3fcbe3bf663812676181c265288f02fcf0370a678a0d9bb94ef437349897eb">
 <meta name="fi-day" content="2026-12-20">
-<meta name="fi-edition" content="edition-b516c99b09f2878fcbb4c0d749768afdd7f8594c">
+<meta name="fi-edition" content="edition-632b73fb1ed56680f43530737b7030b92b1e031e">
 </head>
 <body data-page="world">
 <a class="skip" href="#main">Skip to content</a>
@@ -32,7 +32,7 @@
 <main id="main" class="page page-whole">
   <div class="page-head">
     <h1 class="page-title">World</h1>
-    <p class="page-aside"><a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#guidelines">Governments</a> · <a href="#brazil">Brazil</a></p>
+    <p class="page-aside"><a href="#coverage">Coverage</a> · <a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#guidelines">Governments</a> · <a href="#brazil">Brazil</a></p>
   </div>
   <p id="load-error" class="notice" role="alert" hidden></p>
   <section class="country-lens" aria-label="Compare countries" hidden>
@@ -55,12 +55,57 @@
       <button type="button" class="btn" id="country-save" aria-label="Download this country table as CSV">Save table</button>
     </div>
     <p class="country-guide" id="annual-guide" hidden>Each row uses the latest complete period shared by the pair when possible and the same period a year earlier. A rise from 4% to 5% is +1 percentage point (pp). Changes use unrounded inputs. Gaps, unfinished periods, quality flags and changed definitions can prevent a comparison. A dash means there is no comparable change. These comparisons cannot establish the effect of AI.</p>
-    <p class="country-examples">Try <a href="?country=DE&amp;peer=FR">Germany and France</a> · <a href="?country=BR&amp;peer=IN">Brazil and India</a> · <a href="?country=KE&amp;peer=ZA">Kenya and South Africa</a> · <a href="?country=ID&amp;peer=PH">Indonesia and the Philippines</a></p>
+    <p class="country-examples">Try <a href="?country=KE&amp;peer=ZA">Kenya and South Africa</a> · <a href="?country=ID&amp;peer=PH">Indonesia and the Philippines</a> · <a href="?country=DE&amp;peer=FR">Germany and France</a> · <a href="?country=US&amp;peer=GB">US and UK</a></p>
     <p class="country-guide" id="country-guide">Each row uses the latest complete period shared by the pair when possible.
       A dash means no comparable observation. Place counts from the highest reported value, with ties sharing a place.
       Ranks exclude regional totals, employment context, government press offices and figures with different definitions. Coverage and methods vary by source.</p>
     <details class="geo-fold" id="missing-coverage"><summary>Which comparisons are missing?</summary><div id="country-missing"></div></details>
     <p id="country-gaps" class="small"></p>
+  </section>
+  <section class="sec geographic" id="coverage" aria-labelledby="coverage-title" tabindex="-1">
+    <div class="sec-head">
+      <h2 id="coverage-title" class="sec-name">Where can we track change?</h2>
+      <div class="geo-links sec-sub"><a href="#coverage-method">How we count</a>
+        <button type="button" class="btn" id="coverage-export" hidden>All places CSV</button></div>
+    </div>
+    <p id="coverage-error" class="notice" hidden>Coverage needs a complete, matching set of files. Reload to try again.</p>
+    <div id="coverage-panel" hidden>
+      <div class="coverage-grid">
+        <div>
+          <div class="geo-fields">
+            <label for="coverage-measure">Measures <select id="coverage-measure"></select></label>
+            <label for="coverage-date">Use the latest complete period
+              <select id="coverage-date"><option value="local">In each place</option><option value="shared">Reported anywhere for each measure</option></select>
+            </label>
+          </div>
+          <div id="coverage-readout" aria-live="polite" aria-atomic="true"></div>
+        </div>
+        <div>
+          <table class="geo-table coverage-table" aria-label="Coverage by World Bank GovTech region" aria-describedby="coverage-key">
+            <thead><tr><th scope="col">Region</th><th scope="col">Value</th><th scope="col">One-year change</th></tr></thead>
+            <tbody id="coverage-regions"></tbody>
+          </table>
+          <p class="geo-caption" id="coverage-key">Counts of economies with at least one result. Each bar runs from zero to the region’s total.</p>
+        </div>
+      </div>
+      <details class="geo-fold" id="coverage-detail">
+        <summary>Check an economy and see what’s missing</summary>
+        <div class="geo-fields"><label for="coverage-place">Economy or territory <select id="coverage-place"></select></label></div>
+        <p id="coverage-place-caption" class="geo-caption"></p>
+        <table class="geo-table coverage-breakdown" aria-label="Availability and reasons for missing year comparisons">
+          <thead><tr><th scope="col">Measure</th><th scope="col">Latest here</th><th scope="col">One-year change</th></tr></thead>
+          <tbody id="coverage-items"></tbody>
+        </table>
+      </details>
+    </div>
+    <details class="geo-fold" id="coverage-method">
+      <summary>How we count coverage</summary>
+      <p>The denominator is the 197 economies in the <a href="#guidelines">2025 World Bank GovTech study</a>. This gives us a fixed list and regions including places with no country comparisons. It excludes Nicaragua. The Bank’s KSV and WBG link to XK and PS. Other two-letter keys use <a href="https://www.geonames.org/export/">GeoNames</a>. We list additional places separately.</p>
+      <p>We count each economy once if any selected measure qualifies. A value can be old or flagged. A year of change requires both endpoints and every intervening period with a consistent definition, no quality flags and no break across the interval. The second date option requires a place to reach the newest complete period reported anywhere for that measure. Different measures can end in different years.</p>
+      <p>Only the country comparison files above enter the count. EU totals, language audiences, national studies and the separate speech and policy tables are outside it. A missing observation cannot tell us how much AI is used. Related survey questions can share the same sample.</p>
+      <p>Try excluding the IMF job-posting series or limiting it to Lightcast groups 1 and 2. These groups have more comprehensive coverage, as described in <a href="https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf">note 17 of IMF Working Paper 26/220</a>. Our filter uses the <a href="https://data.imf.org/en/datasets/IMF.STA:WPAIAX">2025 IMF indicators</a>. Its sample can differ from the paper’s. The English and skills percentages describe ads in the database. The share of all vacancies captured is unknown.</p>
+      <p>The CSV includes every place and measure, both dates and missing values, regardless of filters. <a href="editions.html#reproduce">Repeat the calculation offline</a> or <a href="review.html">check the source</a>.</p>
+    </details>
   </section>
   <section class="sec" id="diplomacy" aria-labelledby="debate-title" tabindex="-1" hidden></section>
   <section class="sec" id="delegations" tabindex="-1" hidden></section>
@@ -92,10 +137,11 @@
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 <script src="assets/chart.js?v=dcb77df5b3c0e259"></script>
 <script src="assets/core.js?v=6cfc228bdf07c888"></script>
-<script src="assets/geography.js?v=87ea99f7ad2cfd6b"></script>
+<script src="assets/geography.js?v=e2d2424968e6e7f3"></script>
 <script src="assets/lists.js?v=74d9b522626fd614"></script>
 <script src="assets/intl.js?v=8bf8c8ec513998ae"></script>
 <script src="assets/debate.js?v=9371b46466bacb2d"></script>
-<script src="assets/world.js?v=4ceced81fc4de3cc"></script>
+<script src="assets/coverage.js?v=baf7d1bb89bbf779"></script>
+<script src="assets/world.js?v=280122129918d2b4"></script>
 </body>
 </html>

@@ -2749,7 +2749,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "Emerging-AI skills in job postings (IMF)",
-   "description": "IMF AI Adoption Index, \"Share of Emerging AI\" (percent): prevalence of emerging-AI skills in online job postings, all occupations, monthly 2023-01 to 2026-04 (Lightcast postings)",
+   "description": "Share of online job postings requiring at least one emerging AI skill. Lightcast, all occupations, 2023-01 to 2026-04. Coverage varies by economy.",
    "profile": "friction-index-intl_compare-v1",
    "licenses": [
     {

@@ -710,6 +710,11 @@
         dropHead(art);
         host.appendChild(art);
         if (!art._fiStrip) { art.appendChild(window.FIIntl.picker(d, art)); }
+        if (id === 'intl_imf_aiax_postings') {
+          host.appendChild(h('p', { class: 'links-line' }, [h('a', {
+            href: 'world.html?coverage=' + id + (match ? '&inspect=' + country + '#coverage-detail' : '#coverage'),
+            text: 'Check job posting coverage and language →' })]));
+        }
         if (d.key !== 'lang') {
           host.appendChild(h('p', { class: 'links-line' }, [h('a', {
             href: 'world.html' + (match ? '?country=' + encodeURIComponent(country) : '') + '#' + id,

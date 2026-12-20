@@ -12,9 +12,9 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
 <link rel="stylesheet" href="assets/evidence.css?v=1ad84d1944906fab">
-<meta name="fi-manifest" content="13b590bb9df71c251a74bfe15b8c7a3df339411a95227881c1c4e1b429f33a78">
+<meta name="fi-manifest" content="8a3fcbe3bf663812676181c265288f02fcf0370a678a0d9bb94ef437349897eb">
 <meta name="fi-day" content="2026-12-20">
-<meta name="fi-edition" content="edition-b516c99b09f2878fcbb4c0d749768afdd7f8594c">
+<meta name="fi-edition" content="edition-632b73fb1ed56680f43530737b7030b92b1e031e">
 </head>
 <body data-page="editions">
 <a class="skip" href="#main">Skip to content</a>
@@ -70,17 +70,21 @@
     <p class="small">The first two retained editions predate the full checksum list. Verify those downloads with the manifest hash and the per-file hashes in that manifest. Earlier chart snapshots cover selected values only.</p>
   </section>
   <section class="sec" id="reproduce" aria-labelledby="reproduce-title">
-    <div class="sec-head"><h2 class="sec-name" id="reproduce-title">Recalculate three results</h2></div>
+    <div class="sec-head"><h2 class="sec-name" id="reproduce-title">Recalculate the results</h2></div>
     <div class="reader-guide">
-      <p>In an unzipped edition, read <a href="reproduce.py">reproduce.py</a> and run <code>python3 -B reproduce.py</code> with Python 3.10 or later. It checks the listed files and recalculates three charts from their published rows. No packages, network calls or account are needed.</p>
-      <p>To compare the rows with source files, download any of these inputs, keep them compressed and pass the corresponding option after the command. Use your own filenames in place of the examples.</p>
+      <p>In an unzipped edition, read <a href="reproduce.py">reproduce.py</a> and run <code>python3 -B reproduce.py</code> with Python 3.10 or later. It checks the listed files and recalculates the geographic results from the published rows. It needs no extra packages, network calls or account.</p>
+      <p>To check a download against these rows, add the matching option after the command. Keep the archives compressed. Replace the filenames below with yours.</p>
+      <h3>Country coverage</h3>
+      <p>On the <a href="world.html#coverage">World page</a>, choose <strong>All places CSV</strong>. Add <code>--coverage friction-country-coverage.csv</code> to verify every place and measure, including missing values. Use the CSV and code from the same edition.</p>
+      <h3>Online job postings</h3>
+      <p>Use <code>--postings monthly.xml sample.xml</code> with the IMF’s <a href="https://api.imf.org/external/sdmx/2.1/data/IMF.STA,WPAIAX/._T.SHARE_EMERG_AI_PCT.M">monthly percentages</a> and <a href="https://api.imf.org/external/sdmx/2.1/data/IMF.STA,WPAIAX/._T.LIGHTCAST_TIER+POSTINGS_ENGLISH+POSTINGS_SKILLS.A">annual sample indicators</a>. Save the original XML responses. The check compares percentages at three decimals and matches the 2025 coverage fields. It reports how many later observations it skipped.</p>
       <h3>Brazilian households</h3>
       <p>Use <code>--brazil survey.zip</code> with the <a href="https://cetic.br/media/microdados/986/ict_households_2025_individuals_tables_ods_v1.0.zip">English survey tables</a>. The check reads estimates, sampling margins and weighted counts in M1 and compares them with our extraction from the Portuguese workbooks.</p>
       <h3>Government guidelines</h3>
       <p>Use <code>--govtech government.xlsx</code> with the <a href="https://datacatalogfiles.worldbank.org/ddh-published/0037889/DR0095721/WBG_GovTech_Dataset_Dec2025.xlsx">December 2025 World Bank workbook</a>. It compares the responses in three sheets. They share one underlying survey and desk review.</p>
       <h3>General Debate speeches</h3>
       <p>Use <code>--debate earlier.zip recent.csv</code> with the research copies for <a href="https://codeload.github.com/Phili17/Topics-in-UN-General-Debates/zip/a6370d0600ff42a8ec299854c7834d7d4cfddb2d">2010–24</a> and <a href="https://raw.githubusercontent.com/elena-urso/money-talks-ai-un/7b5ad35679d666d2e742c23df9f093195586531b/data/discorsi_2025.csv" download>2022–25</a>. The check matches the overlap and repeats the English text search. See the <a href="https://doi.org/10.7910/DVN/0TJX8Y">corpus and its authors</a>.</p>
-      <p>These checks use fixed file hashes. A changed upstream download needs investigation. To evaluate definitions or challenge an interpretation, <a href="review.html">check a result independently</a>.</p>
+      <p>We check exact source hashes for Brazil, GovTech and the speech archives. The IMF regenerates files on request, so we compare its data by country, indicator and period. Investigate differences before updating a result. To evaluate definitions or challenge an interpretation, <a href="review.html">check a result independently</a>.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="limits-title">

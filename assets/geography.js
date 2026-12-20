@@ -109,8 +109,8 @@
   function government(doc, host) {
     const data = doc.breakdown;
     header(doc, host, 'AI ethics guidelines in government', () =>
-      csv(doc, ['year', 'economy_code', 'economy', 'region', 'collection', 'I-41', 'response', 'sheet_row'],
-        data.map(r => [2025, r.code, r.name, r.region, methods[r.method], { no: 0, draft: 1, yes: 2 }[r.answer], answers[r.answer], r.row])));
+      csv(doc, ['year', 'economy_code', 'economy', 'region', 'collection', 'I-41', 'response', 'sheet_row', 'comparison_key'],
+        data.map(r => [2025, r.code, r.name, r.region, methods[r.method], { no: 0, draft: 1, yes: 2 }[r.answer], answers[r.answer], r.row, r.iso2])));
     const options = (names, all) => [opt('', all), ...Object.entries(names).map(([v, t]) => opt(v, t))];
     const [rLabel, region] = choose('gov-region', 'Region', options(areas, 'All regions'));
     const [mLabel, method] = choose('gov-method', 'Evidence', options(methods, 'Both methods'));
@@ -330,5 +330,5 @@
       if (detail) { detail.href = 'series.html?id=' + doc.id + query(doc); }
     });
   }
-  window.FIGeography = { mount, policy, brazil, speeches, query, single, snapshot };
+  window.FIGeography = { mount, policy, brazil, speeches, areas, query, single, snapshot };
 })();

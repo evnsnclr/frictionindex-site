@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:04:55Z",
+ "generated": "2026-12-20T08:14:10Z",
  "series": [
   {
    "id": "tl_eci_frontier",
@@ -1986,36 +1986,12 @@
  ],
  "pipelines": [
   {
-   "script": "pipelines/intl_br_genai.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 8,
-   "ran": "2026-12-20",
-   "last_line": "wrote data/intl/intl_br_genai_use.json (1 units, 1 points)",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-20",
-   "key_env": null
-  },
-  {
-   "script": "pipelines/intl_govtech.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 5,
-   "ran": "2026-12-20",
-   "last_line": "wrote data/intl/intl_govtech_ai_guidelines.json (1 units, 1 points)",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-20",
-   "key_env": null
-  },
-  {
-   "script": "pipelines/intl_un_debate.py",
+   "script": "pipelines/intl_imf_aiax.py",
    "exit": 0,
    "skipped": null,
    "seconds": 4,
    "ran": "2026-12-20",
-   "last_line": "wrote data/intl/intl_un_debate_ai.json (1 units, 16 points)",
+   "last_line": "latest: {'US': ('2026-04', 0.962), 'GB': ('2026-04', 1.036), 'DE': ('2026-04', 0.838), 'JP': ('2026-04', 1.047), 'IN': ('2026-04', 1.853), 'CN': ('2026-04', 1.0",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",
@@ -2695,6 +2671,18 @@
    "key_env": null
   },
   {
+   "script": "pipelines/intl_br_genai.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 8,
+   "ran": "2026-12-20",
+   "last_line": "wrote data/intl/intl_br_genai_use.json (1 units, 1 points)",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "key_env": null
+  },
+  {
    "script": "pipelines/intl_eurostat_ent_ai.py",
    "exit": 0,
    "skipped": null,
@@ -2719,24 +2707,24 @@
    "key_env": null
   },
   {
-   "script": "pipelines/intl_ilo_employment.py",
+   "script": "pipelines/intl_govtech.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 4,
+   "seconds": 5,
    "ran": "2026-12-20",
-   "last_line": "wrote data/intl/intl_ilo_clerks_employment.json (65 units, 1339 points)",
+   "last_line": "wrote data/intl/intl_govtech_ai_guidelines.json (1 units, 1 points)",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",
    "key_env": null
   },
   {
-   "script": "pipelines/intl_imf_aiax.py",
+   "script": "pipelines/intl_ilo_employment.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 2,
+   "seconds": 4,
    "ran": "2026-12-20",
-   "last_line": "latest: {'US': ('2026-04', 0.962), 'GB': ('2026-04', 1.036), 'DE': ('2026-04', 0.838), 'JP': ('2026-04', 1.047), 'IN': ('2026-04', 1.853), 'CN': ('2026-04', 1.0",
+   "last_line": "wrote data/intl/intl_ilo_clerks_employment.json (65 units, 1339 points)",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",
@@ -2821,6 +2809,18 @@
    "seconds": 31,
    "ran": "2026-12-20",
    "last_line": "by year (matches/all): {'2016': '2/46274', '2017': '28/46333', '2018': '42/52776', '2019': '70/43451', '2020': '61/61952', '2021': '124/59447', '2022': '82/6121",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "key_env": null
+  },
+  {
+   "script": "pipelines/intl_un_debate.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 4,
+   "ran": "2026-12-20",
+   "last_line": "wrote data/intl/intl_un_debate_ai.json (1 units, 16 points)",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",

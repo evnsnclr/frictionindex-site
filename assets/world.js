@@ -30,20 +30,30 @@
     }
     return { doc: doc, dates: Object.keys(byDate).sort().reverse(), byDate: byDate };
   }
-  function difference(set, key, t) {
+  function yearCheck(set, key, t) {
     var months = { monthly: 1, quarterly: 3, annual: 12 }[set.doc.cadence];
-    if (!months || set.doc.year) { return null; }
+    if (!t) { return { reason: 'No complete value' }; }
+    if (!months || set.doc.year) { return { reason: 'Single survey or snapshot' }; }
     var start = String(+t.slice(0, 4) - 1) + t.slice(4);
     var first = set.byDate[start] && set.byDate[start][key];
-    if (!first || (set.doc.breaks || []).some(function (b) { return b.t > start && b.t <= t; })) { return null; }
+    if ((set.doc.breaks || []).some(function (b) { return b.t > start && b.t <= t; })) { return { reason: 'Series break' }; }
+    if (!first) { return { reason: 'No value a year earlier' }; }
     // Require an unbroken run for this country, even if another country has data in a missing quarter.
     for (var step = 0; step <= 12; step += months) {
       var when = new Date(Date.UTC(+start.slice(0, 4), +start.slice(5, 7) - 1 + step, 1)).toISOString().slice(0, 10);
       var p = set.byDate[when] && set.byDate[when][key];
-      if (!p || p.quality || p.definition_differs || (p.break && step > 0) || p.segment !== first.segment) { return null; }
+      if (!p) { return { reason: 'Missing period within the year' }; }
+      if (p.quality) { return { reason: 'Quality flag' }; }
+      if (p.definition_differs) { return { reason: 'Different definition' }; }
+      if (p.break && step > 0) { return { reason: 'Country series break' }; }
+      if (p.segment !== first.segment) { return { reason: 'Method changed' }; }
     }
     var end = set.byDate[t][key].v;
     return { t: start, old: first.v, current: end, value: Number((end - first.v).toFixed(8)) };
+  }
+  function difference(set, key, t) {
+    var result = yearCheck(set, key, t);
+    return result.reason ? null : result;
   }
   function rowData(set, key, peer, annual) {
     var dates = set.dates.filter(function (t) { return set.byDate[t][key]; });
@@ -140,7 +150,7 @@
     var names = Object.create(null);
     var sets = docs.map(function (doc) { return dataset(doc, names); }).filter(function (set) { return set.dates.length; });
     var keys = Object.keys(names).sort(function (a, b) { return names[a].localeCompare(names[b]); });
-    if (!keys.length) { return; }
+    if (!keys.length) { $('#coverage-error').hidden = false; return; }
     var focus = $('#country'), peer = $('#peer'), params = new URLSearchParams(location.search);
     var annual = params.get('view') === 'change';
     names.EU = 'European Union';
@@ -150,8 +160,11 @@
         select.appendChild(h('option', { value: k, text: names[k] }));
       });
     });
-    focus.value = names[params.get('country')] ? params.get('country') : (names.US ? 'US' : keys[0]);
-    peer.value = params.has('peer') ? (names[params.get('peer')] ? params.get('peer') : '') : (names.GB ? 'GB' : '');
+    // A link to a single country stays a single-country view. Use a fixed,
+    // cross-region example only when the reader hasn't specified either side.
+    focus.value = names[params.get('country')] ? params.get('country') : (names.BR ? 'BR' : keys[0]);
+    peer.value = params.has('peer') ? (names[params.get('peer')] ? params.get('peer') : '') :
+      (!params.has('country') && names.BR && names.IN ? 'IN' : '');
     function update(writeUrl) {
       var k = focus.value;
       if (peer.value === k) { peer.value = ''; }
@@ -225,6 +238,7 @@
     $('#country-annual').addEventListener('click', function () { annual = true; update(true); });
     $('.country-lens').hidden = false;
     update(false);
+    window.FICoverage.mount(sets, names, singles.find(function (d) { return d && d.id === window.FIGeography.policy; }), yearCheck);
     var choice = $('#chart-choice');
     docs.slice().sort(function (a, b) { return a.title.localeCompare(b.title); }).forEach(function (d) {
       choice.appendChild(h('option', { value: d.id, text: d.title }));

@@ -78,7 +78,7 @@
     "intl_ie_datacentre_electricity_share": "Share of Irish metered electricity. The denominator differs from Eurostat final consumption. The source covers all data centers.",
     "intl_ilo_clerks_employment": "Occupation shares within the specified survey and period. Changes in classification, informality and coverage matter. A trend cannot identify AI-related job loss.",
     "intl_ilo_ict_employment": "Occupation shares within the specified survey and period. Changes in classification, informality and coverage matter. A trend cannot identify AI-related job loss.",
-    "intl_imf_aiax_postings": "Job-posting text for a specific skill taxonomy. Platform and occupation coverage vary. The base is not a population of workers.",
+    "intl_imf_aiax_postings": "This is demand for skills in online job advertisements. The 2025 coverage group, English share and share listing any skills describe ads captured by Lightcast. None measures the fraction of all jobs observed.",
     "intl_imf_aipi": "A 2023 composite of enabling conditions with several dimensions. Read component definitions and avoid treating readiness as adoption or performance.",
     "intl_indeed_ai_postings": "Indeed’s vocabulary covers related skills such as machine learning and data science. These are ads on one platform. They do not tell us who was hired or what they earned.",
     "intl_ms_ai_diffusion": "Vendor-modeled share of a defined population. Device coverage, adjustment assumptions and product visibility can differ by market.",
