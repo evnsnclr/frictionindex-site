@@ -1,0 +1,209 @@
+{
+ "id": "intl_wb_firm_ai_use",
+ "title": "AI use by firms · World Bank survey",
+ "subtitle": "Average of the estimates for India, Jordan, Kenya, Mexico, Nigeria and Thailand, with each economy weighted equally. Managers or owners reported use in a single 2026 survey. The United States was surveyed separately in the same study.",
+ "stage": "exposure",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "registered establishments in the World Bank Enterprise Surveys frame, six-economy mean",
+ "measure_kind": "survey_share",
+ "geo": "multi",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2026-01-01",
+   "v": 27.6487
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "World Bank · Adopting Fast and Slow (WPS 11531)",
+  "url": "https://reproducibility.worldbank.org/catalog/712",
+  "license": "MIT with World Bank IGO Rider for the replication package. See NOTICES. This file contains published aggregates only.",
+  "attribution": "Davies et al. (2026), World Bank, WPS 11531, Tables 1–2 and Figures 2 and 7. Replication package 10.60572/ewt2-d383. Friction Index transcribed the printed estimates and extracted Table 2. The World Bank has not endorsed this presentation.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "cd245c817f8f07deb537df67d034331c0cffb1bc27cd44cea98d0d3c987a1c9a"
+ },
+ "refresh": "Monthly check of the December 2026 study. A new survey needs separate review.",
+ "pipeline": "pipelines/intl_wb_firms.py",
+ "updated": "2026-12-20",
+ "study": {
+  "economies": [
+   {
+    "iso2": "IN",
+    "name": "India",
+    "interviews": 1355,
+    "start": "2026-03",
+    "end": "2026-04",
+    "any": {
+     "firm": 23,
+     "employment": 24
+    },
+    "generative": {
+     "firm": 7,
+     "employment": 8
+    },
+    "automation": {
+     "firm": 5,
+     "employment": 4
+    }
+   },
+   {
+    "iso2": "JO",
+    "name": "Jordan",
+    "interviews": 358,
+    "start": "2026-04",
+    "end": "2026-05",
+    "any": {
+     "firm": 24,
+     "employment": 25
+    },
+    "generative": {
+     "firm": 21,
+     "employment": 23
+    },
+    "automation": {
+     "firm": 1,
+     "employment": 3
+    }
+   },
+   {
+    "iso2": "KE",
+    "name": "Kenya",
+    "interviews": 360,
+    "start": "2026-03",
+    "end": "2026-04",
+    "any": {
+     "firm": 42,
+     "employment": 50
+    },
+    "generative": {
+     "firm": 34,
+     "employment": 38
+    },
+    "automation": {
+     "firm": 24,
+     "employment": 27
+    }
+   },
+   {
+    "iso2": "MX",
+    "name": "Mexico",
+    "interviews": 603,
+    "start": "2026-01",
+    "end": "2026-03",
+    "any": {
+     "firm": 22,
+     "employment": 38
+    },
+    "generative": {
+     "firm": 17,
+     "employment": 29
+    },
+    "automation": {
+     "firm": 10,
+     "employment": 15
+    }
+   },
+   {
+    "iso2": "NG",
+    "name": "Nigeria",
+    "interviews": 777,
+    "start": "2026-01",
+    "end": "2026-03",
+    "any": {
+     "firm": 43,
+     "employment": 51
+    },
+    "generative": {
+     "firm": 38,
+     "employment": 46
+    },
+    "automation": {
+     "firm": 15,
+     "employment": 15
+    }
+   },
+   {
+    "iso2": "TH",
+    "name": "Thailand",
+    "interviews": 360,
+    "start": "2026-03",
+    "end": "2026-04",
+    "any": {
+     "firm": 12,
+     "employment": 26
+    },
+    "generative": {
+     "firm": 8,
+     "employment": 16
+    },
+    "automation": {
+     "firm": 5,
+     "employment": 14
+    }
+   },
+   {
+    "iso2": "US",
+    "name": "United States",
+    "interviews": 392,
+    "start": "2026-01",
+    "end": "2026-02",
+    "any": {
+     "firm": 43,
+     "employment": 60
+    },
+    "generative": {
+     "firm": 35,
+     "employment": 52
+    },
+    "automation": {
+     "firm": 24,
+     "employment": 38
+    }
+   }
+  ],
+  "any_ai": {
+   "six": 27.6487,
+   "us": 42.6843
+  },
+  "adjustments": {
+   "hired": {
+    "six": 20.8,
+    "us": 5.7
+   },
+   "laid_off": {
+    "six": 7.4,
+    "us": 16.2
+   },
+   "slowed_or_froze": {
+    "six": 12.8,
+    "us": 25.2
+   },
+   "reassigned": {
+    "six": 35.2,
+    "us": 16.3
+   }
+  },
+  "paper": "https://documents1.worldbank.org/curated/en/099222112182686499/pdf/IDU-a0f01429-1c33-4cef-85af-d962f006625a.pdf",
+  "paper_sha256": "9073e6cc7e63f00552f8baa0c00d16dc938bd357c4305de08695d15311fd65b9",
+  "package": "https://reproducibility.worldbank.org/catalog/712/download/2163/RR_WLD_2026_809.zip",
+  "parts": {
+   "results/fig_2.png": "4541c61b5421f8d30b40b8cf5d90f8a634025ae4c81bfd05574480cec0de4494",
+   "results/fig_7.png": "5e181ef28615f61c4b7681a97ee78b25b1c717f27effb888c7183dd152d1d05c",
+   "results/tbl_2.xlsx": "b60a53c6c6140e78944d59465ed19847380f7c0362a5e36c4ed53ff603365135",
+   "do/fig_2.do": "36c45c0b52b92ab0ef657536772bb7ae5bcbf5a151aa04883ad6ab3c8009573c",
+   "do/fig_7.do": "586c798ef16da6908e01482008afc301c43201b9f3576d52224b5429a2414c92",
+   "do/tbl_2.do": "f2ef2a0622a1668b4b76c60a79e24fcb5cabbee07ced442df8e89ed320823aa5"
+  },
+  "india_questionnaire": "https://microdata.worldbank.org/catalog/8552/download/359725",
+  "india_questionnaire_sha256": "dd63cd418ee667878ef1b6a645dd2bd85d956cc2b21d8a27ba44e883ef81a568"
+ }
+}

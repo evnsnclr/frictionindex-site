@@ -17,7 +17,8 @@
     var a = $('#embed-src');
     a.textContent = (asofV ? 'Saved values ' + asofV + ' · Current credit ' : 'Source: ') + (FI.shortSource(src.name) || 'see chart page');
     a.title = [FI.str(src.attribution) || FI.str(src.name), FI.str(src.license) ? 'License: ' + FI.str(src.license) : '', FI.str(src.retrieved) ? 'Retrieved ' + src.retrieved : '', asofV ? 'As of ' + asofV : ''].filter(Boolean).join(' · ');
-    a.href = 'series.html?id=' + encodeURIComponent(id) + window.FIGeography.query(d) + (asofV ? '&asof=' + asofV : '') + FI.hashString();
+    a.href = 'series.html?id=' + encodeURIComponent(id) + window.FIIntl.countryQuery(d) +
+      window.FIGeography.query(d) + (asofV ? '&asof=' + asofV : '') + FI.hashString();
     void meta;
   }
 
@@ -117,7 +118,11 @@
         });
       }
       else if (k === 'intl_cross_section') { host.appendChild(window.FIIntl.crossSection(d, { item: meta, heading: 'h1', compact: true })); }
-      else if (k === 'intl_compare') { host.appendChild(window.FIIntl.card(d, { item: meta, heading: 'h1' })); }
+      else if (k === 'intl_compare') {
+        var chosen = window.FIIntl.fromQuery(d);
+        if (!chosen && param('country') && d.key !== 'lang') { FI.fail('No observations for this economy.'); ready(); return; }
+        host.appendChild(window.FIIntl.card(d, { item: meta, heading: 'h1', countries: chosen, fullPeriod: window.FIIntl.unranked(d) }));
+      }
       footer(id, d, meta, null);
       setTimeout(ready, 50);
     });

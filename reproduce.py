@@ -16,6 +16,7 @@ from __future__ import annotations
 from collections import Counter
 from pathlib import Path
 import argparse
+import base64
 import csv
 import hashlib
 import io
@@ -33,6 +34,10 @@ LATER = "e65803934382aaf4ad3ec5631807d82fd91f8b1a7b60d4ea6b8aa18f98598fcf"
 INDIVIDUAL_USE = {"intl_eurostat_genai_" + key for key in ("any", "private", "work", "education")}
 INDIVIDUAL_USE.add("intl_oecd_individuals_genai")
 BUSINESS_USE = {"intl_oecd_business_ai", "intl_eurostat_ent_ai"}
+
+PLATFORMS = {"intl_openai_work_messages": "ChatGPT", "intl_github_ai_pushers": "GitHub",
+             "intl_github_llm_pushers": "GitHub"}
+ACCESS = "intl_itu_internet_use"
 
 
 def use_survey(sid):
@@ -131,7 +136,7 @@ def compare_archive(path, records, current, frame=None):
         past = archive_coverage(json.loads(payload)["files"], international, frame)
         print(f"  Same rule over {len(frame)} economies | {past['value']} with a complete value, "
               f"{past['year']} with a year comparison, {past['without_imf']} without IMF postings, "
-              f"{past['use']} for AI use surveys ({past['individuals']} individuals, "
+              f"{past['without_platforms']} without ChatGPT and GitHub, {past['use']} for AI use surveys ({past['individuals']} individuals, "
               f"{past['businesses']} businesses, {past['both']} both).")
     return record["ref"]
 
@@ -178,6 +183,52 @@ def brazil(doc, source):
                   and totals[0] == group["weighted_yes"] and sum(totals) == group["weighted_base"],
                   "English M1 source disagrees for " + name)
         print("Source | all eight estimates, margins, weighted numerators and bases match the English ODS tables.")
+
+
+def brazil_firms(doc, archives=None):
+    """Reconcile TIC Empresas. Re-read all H9 national totals and error cells if supplied."""
+    waves = doc["source_snapshot"]
+    check(doc["geo"] == "BR" and doc["cadence"] == "annual" and doc["breaks"] == [{"t": "2024-01-01"}]
+          and sorted(waves)[:4] == ["2021", "2023", "2024", "2025"]
+          and [p["t"] for p in doc["points"]] == [y + "-01-01" for y in sorted(waves)]
+          and [p["t"] for p in doc["points"] if p.get("break")] == ["2023-01-01"],
+          "Brazil enterprise years or survey break differ")
+    for p in doc["points"]:
+        y = p["t"][:4]
+        w = waves[y]
+        a, b = w["weighted_yes"], w["weighted_no"]
+        v, e = w["percent"], w["margin_pp"]
+        check(abs(100 * a / (a + b) - v) <= .0051 and 0 < e < min(v, 100 - v)
+              and (v, e, round(v - e, 6), round(v + e, 6)) == (p["v"], p["moe"], p["ci95_low"], p["ci95_high"]),
+              "Brazil H9 total or 95% interval differs for " + y)
+    print("Brazil | H9 reconciles for " + ", ".join(sorted(waves)) + ". The question filter changed in 2024.")
+    if not archives:
+        return
+    pending = {r["files"]["table"]["sha256"]: y for y, r in waves.items()}
+    for path in archives:
+        raw = path.read_bytes()
+        year = pending.pop(digest(raw), None)
+        check(year, "Unexpected, changed or duplicate TIC Empresas archive " + path.name)
+        wave = waves[year]
+        with zipfile.ZipFile(io.BytesIO(raw)) as package:
+            for kind, want in [("proporcao", [wave["percent"], 100 - wave["percent"]]),
+                               ("margem_de_erro", [wave["margin_pp"]] * 2),
+                               ("total", [wave["weighted_yes"], wave["weighted_no"]])]:
+                prefix = f"tic_empresas_{year}_tabela_{kind}_v"
+                names = [n for n in package.namelist() if n.startswith(prefix) and n.endswith(".ods")]
+                check(len(names) == 1, "Missing TIC Empresas workbook " + kind)
+                with zipfile.ZipFile(io.BytesIO(package.read(names[0]))) as ods:
+                    xml = ET.fromstring(ods.read("content.xml"))
+                table = next(t for t in xml.iterfind(".//{*}table") if "H9" in t.attrib.values())
+                rows = table.findall("{*}table-row")
+                check("".join(rows[4][0].itertext()) == "TOTAL" and "".join(rows[2][2].itertext()) == "Sim"
+                      and ("especialistas, área" in "".join(table.itertext())) == (year >= "2024"),
+                      "H9 labels or routing note differ for " + year)
+                for cell, val in zip(rows[4][2:4], want, strict=True):
+                    number = float(cell.attrib["{urn:oasis:names:tc:opendocument:xmlns:office:1.0}value"])
+                    check(math.isclose(val, number, abs_tol=1e-7), "H9 mismatch for " + year + " " + kind)
+    check(not pending, "Missing TIC Empresas tables for " + ", ".join(sorted(pending.values())))
+    print("Source | H9 percentages, margins and weighted counts match every Portuguese ODS archive.")
 
 
 def sheet(book, strings, number, count):
@@ -397,6 +448,194 @@ def singapore(doc, table):
           f"Ignored {len(values) - len(years)} later years.")
 
 
+def firms(doc, package=None, paper=None, questionnaire=None):
+    """Transcriptions are pinned for review. Only Table 2 is machine-readable."""
+    study = doc["study"]
+    rows, means = study["economies"], study["any_ai"]
+    check([r["iso2"] for r in rows] == ["IN", "JO", "KE", "MX", "NG", "TH", "US"]
+          and sum(r["interviews"] for r in rows) == 4205, "Unexpected Table 1 sample")
+    labels = json.dumps([rows, study["adjustments"]], sort_keys=True, separators=(",", ":"))
+    check(digest(labels.encode()) == "805df5f174f9521c1e41e99463e5db188be48dc354569353055163876100cee1",
+          "Changed World Bank transcription. Read Table 1 and Figures 2 and 7.")
+    check(doc["points"] == [{"t": "2026-01-01", "v": means["six"]}] and doc["cadence"] == "irregular"
+          and abs(sum(r["any"]["firm"] for r in rows[:6]) / 6 - means["six"]) <= .5
+          and round(means["us"]) == rows[-1]["any"]["firm"], "Table 2 inconsistent with rounded labels")
+    print(f"World Bank | one survey, 4,205 interviews. Six-economy mean {means['six']:.1f}%, "
+          f"US {means['us']:.1f}%. Figures 2 and 7 have 50 transcribed labels. Check these visually.")
+    for path, key in [(paper, "paper"), (questionnaire, "india_questionnaire")]:
+        if path:
+            checked_bytes(path, study[key + "_sha256"])
+            print(f"Source | matched {key} file.")
+    if package:
+        with zipfile.ZipFile(io.BytesIO(checked_bytes(package, doc["source"]["data_sha256"]))) as z:
+            for part, expected in study["parts"].items():
+                check(digest(z.read("Reproducibility package/" + part)) == expected, "Changed " + part)
+            with zipfile.ZipFile(io.BytesIO(z.read("Reproducibility package/results/tbl_2.xlsx"))) as xlsx:
+                xml = ET.fromstring(xlsx.read("xl/worksheets/sheet1.xml"))
+                cells = {c.get("r"): c.findtext("{*}v") for c in xml.iterfind(".//{*}c")}
+                check(all(round(float(cells[key]), 4) == means[group] for key, group in [("B2", "six"), ("E2", "us")]),
+                      "Group estimates differ from Table 2")
+        print("Source | matched World Bank package and Table 2 cells B2 and E2. No firm records used.")
+
+
+def panel(doc):
+    """Rebuild the key space and verify that the plot breaks at every omitted observation."""
+    interval = {"monthly": 1, "quarterly": 3, "annual": 12}[doc["cadence"]]
+    result = {}
+    for r in doc["countries"]:
+        previous = None
+        for p in r["points"]:
+            y, m, d = map(int, p["t"].split("-"))
+            date = 12 * y + m - 1
+            key = (r["iso2"], p["t"])
+            check(key not in result and key[0] != "EU" and d == 1 and 1 <= m <= 12 and date % interval == 0
+                  and (previous is None or previous < date) and not p.get("partial")
+                  and bool(p.get("break")) == (previous is not None and date - previous != interval),
+                  f"Invalid {doc['id']} observation or gap at {key}")
+            result[key] = p["v"]
+            previous = date
+    check(result, "Empty panel")
+    return result
+
+
+def signals(doc, source=None):
+    raw = doc["source_snapshot"].encode()
+    filename = "public_release_csv/share_of_messages_by_work_related_country_month.csv"
+    check(digest(raw) == doc["source"]["data_sha256"], "Signals CSV digest differs")
+    if source:
+        if zipfile.is_zipfile(source):
+            with zipfile.ZipFile(source) as z:
+                check(z.namelist().count(filename) == 1 and z.getinfo(filename).file_size == len(raw)
+                      and z.read(filename) == raw, "The Signals release differs from this edition")
+        else:
+            checked_bytes(source, doc["source"]["data_sha256"])
+        print("Source | matched the supplied Signals country table.")
+    reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
+    check(reader.fieldnames == "month country work_related share_of_messages".split(), "Unexpected Signals schema")
+    values = panel(doc)
+    pairs = {}
+    for row in reader:
+        key = row["country"], row["month"]
+        flag, share = row["work_related"], float(row["share_of_messages"])
+        pair = pairs.setdefault(key, {})
+        check(key in values and flag in ("0", "1") and flag not in pair and 0 <= share <= 1,
+              "Unexpected Signals cell")
+        pair[flag] = share
+    check(values.keys() == pairs.keys() and all(set(pair) == {"0", "1"} and abs(1 - sum(pair.values())) <= .001001
+          and round(pair["1"] * 100, 1) == values[k] for k, pair in pairs.items()), "Signals message shares differ")
+    print(f"OpenAI Signals | matched both flags and the work fraction in {len(values)} country-months "
+          f"for {len(doc['countries'])} places. The unit is a message.")
+
+
+def topics(ai, llm, source=None):
+    check(ai["source"]["url"] == llm["source"]["url"] and ai["source"]["data_sha256"] == llm["source"]["data_sha256"],
+          "GitHub editions disagree")
+    actual = {"ai": panel(ai), "llm": panel(llm)}
+    for name, values in actual.items():
+        check(all(type(v) is int and v >= 100 for v in values.values()), "Invalid GitHub count")
+        print(f"GitHub | {len(values)} economy-quarters for {name}. The topics can overlap.")
+    if source:
+        raw = checked_bytes(source, ai["source"]["data_sha256"])
+        for row in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"))):
+            if row["topic"] not in actual or row["iso2_code"] == "EU":
+                continue
+            t = row["year"] + "-" + {"1": "01", "2": "04", "3": "07", "4": "10"}[row["quarter"]] + "-01"
+            value = actual[row["topic"]].pop((row["iso2_code"], t), None)
+            check(value == int(row["num_pushers"]), "GitHub count or coverage differs")
+        check(not any(actual.values()), "Missing GitHub source rows")
+        print("Source | matched both exact topics from one topics.csv revision.")
+
+
+def employment(ict, clerks, policy, original=None):
+    """Recompute annual levels, shares and breaks from the ILOSTAT extract, including omitted rows."""
+    snap = ict["source_snapshot"]
+    raw = snap["csv"].encode()
+    check(ict["source"] == {**clerks["source"], "attribution": ict["source"]["attribution"]}
+          and snap == clerks["source_snapshot"] and digest(raw) == snap["csv_sha256"], "Mixed ILOSTAT inputs")
+    source = csv.DictReader(io.StringIO(snap["csv"]))
+    selected = list(source)
+    groups = {"OC2_ISCO08_" + code for code in ("25", "41", "TOTAL")}
+    end = int(ict["source"]["retrieved"][:4])
+    def relevant(r):
+        return (r["indicator"] == "EMP_TEMP_SEX_OC2_NB" and r["sex"] == "SEX_T"
+                and r["classif1"] in groups and 2018 <= int(r["time"]) < end)
+    if original:
+        given = original.read_bytes()
+        if given != raw:
+            check(digest(given) == ict["source"]["data_sha256"], "Another annual ILOSTAT release")
+            table = csv.DictReader(io.StringIO(given.decode("utf-8-sig")))
+            rows = [r for r in table if relevant(r)]
+            check(table.fieldnames == source.fieldnames
+                  and sorted(rows, key=lambda r: tuple(r.values())) == selected, "ILOSTAT extract changed")
+        print("Source | the supplied annual occupations file matches the saved survey rows.")
+    codes = {r["code"]: r["iso2"] for r in policy["breakdown"]}
+    codes.update(KOS="XK", PSE="PS", COK="CK", NIU="NU", TKL="TK", WLF="WF", MSR="MS")
+    observations = {}
+    for r in selected:
+        key = (codes[r["ref_area"]], r["time"], r["classif1"])
+        check(key not in observations and relevant(r) and r["obs_status"] in ("", "U", "B"),
+              "Unexpected ILOSTAT record")
+        observations[key] = r
+    def usable(row):
+        return (row and row["obs_status"] != "U" and row["obs_value"] and not row["note_classif"]
+                and row["note_indicator"] in ("", "I11:264") and row["note_source"] in ("R1:3513", "R1:2384"))
+    for code, doc in [("25", ict), ("41", clerks)]:
+        actual = {(c["iso2"], p["t"]): p for c in doc["countries"] for p in c["points"]}
+        previous = {}
+        check(len(actual) == sum(len(c["points"]) for c in doc["countries"]) and doc["cadence"] == "annual",
+              "Duplicate occupation estimate or wrong period")
+        count = len(actual)
+        for (iso, year, group), row in sorted(observations.items()):
+            if group != "OC2_ISCO08_" + code or not usable(row):
+                continue
+            total = observations.get((iso, year, "OC2_ISCO08_TOTAL"))
+            if not usable(total):
+                continue
+            a, n = float(row["obs_value"]), float(total["obs_value"])
+            check(0 <= a <= n and n > 0 and row["source"] == total["source"], "Incompatible employment base")
+            p = actual.pop((iso, year + "-01-01"))
+            old, survey = previous.get(iso, (int(year) - 1, row["source"]))
+            split = (int(year) != old + 1 or survey != row["source"]
+                     or any(r["obs_status"] == "B" or r["note_indicator"] == "I11:264" for r in (row, total)))
+            check((a, n, round(100 * a / n, 4)) == (p["count"], p["n"], p["v"])
+                  and p["segment"] == "ILOSTAT " + row["source"] and split == p.get("break", False) == bool(p.get("quality")),
+                  f"Employment figures or break differ for {iso} {year}")
+            previous[iso] = int(year), row["source"]
+        check(not actual, "Unmatched employment estimate")
+        print(f"ILOSTAT | ISCO-08 group {code}. Checked {count} annual shares in {len(previous)} places.")
+
+
+def internet(doc, sources=None):
+    values = panel(doc)
+    check(all(0 <= v <= 100 for v in values.values()), "Invalid internet-use percentage")
+    print(f"ITU | {len(values)} economy-years. Internet use is outside the AI coverage counts.")
+    archive = base64.b64decode(doc["source_snapshot"], validate=True)
+    with zipfile.ZipFile(io.BytesIO(archive)) as z:
+        check(z.namelist() == ["indicator.json", "metadata.json", "economies.json"]
+              and all(i.file_size < 3_000_000 for i in z.infolist()), "Unexpected WDI input files")
+        indicator, metadata, countries = [z.read(name) for name in z.namelist()]
+    check(digest(indicator) == doc["source"]["data_sha256"], "Original indicator digest differs")
+    info, raw = json.loads(indicator)
+    meta, places = json.loads(countries)
+    spec = json.loads(metadata)[1][0]
+    check(info["sourceid"] == "2" and info["total"] == len(raw) and len(places) == meta["total"]
+          and info["pages"] == meta["pages"] == 1 and spec["id"] == "IT.NET.USER.ZS"
+          and "last 3 months" in spec["sourceNote"], "Incomplete WDI response")
+    codes = {r["iso2Code"]: r["id"] for r in places if r["region"]["id"] != "NA"}
+    for row in raw:
+        code = row["country"]["id"]
+        if code not in codes or row["value"] is None:
+            continue
+        check(row["indicator"]["id"] == "IT.NET.USER.ZS" and row["countryiso3code"] == codes[code]
+              and values.pop((code, row["date"] + "-01-01"), None) == row["value"], "WDI observation differs")
+    check(not values, "Missing WDI rows")
+    print("Source | matched unrounded ITU figures to the saved WDI input, excluding aggregates and missing values.")
+    if sources:
+        data, economies = sources
+        check(data.read_bytes() == indicator and economies.read_bytes() == countries, "The supplied WDI edition differs")
+        print("Source | both supplied WDI responses match this edition.")
+
+
 def year_window(doc, points, last):
     """Verify all observations in the year ending at the latest local point."""
     if not last:
@@ -468,7 +707,7 @@ def archive_coverage(entries, data, frame):
         if f["kind"] not in ("intl_compare", "intl_cross_section"):
             continue
         doc = json.loads(data[f["path"]])
-        if doc.get("key") == "lang":
+        if doc.get("key") == "lang" or doc["id"] == ACCESS:
             continue
         check(doc["id"] == f["id"], "Archived measure differs from its manifest")
         for key, (_, start, _) in comparison_rows(doc, {}).items():
@@ -480,6 +719,7 @@ def archive_coverage(entries, data, frame):
     for measures in trends.values():
         totals.update(survey_counts(measures))
         totals["year"] += int(bool(measures))
+        totals["without_platforms"] += int(bool(measures - PLATFORMS.keys()))
         totals["without_imf"] += int(bool(measures - {"intl_imf_aiax_postings"}))
     return totals
 
@@ -497,7 +737,7 @@ def coverage(site, policy, downloaded):
         if f["kind"] not in ("intl_compare", "intl_cross_section"):
             continue
         doc = json.loads((site / f["path"]).read_bytes())
-        if doc.get("key") == "lang":
+        if doc.get("key") == "lang" or doc["id"] == ACCESS:
             continue
         if doc["id"] == "intl_imf_aiax_postings":
             profiles = {c["iso2"]: c["postings"] for c in doc["countries"]}
@@ -524,12 +764,14 @@ def coverage(site, policy, downloaded):
             sample = [f"{profile[k]:g}" for k in ("year", "group", "english_pct", "skills_pct")] if profile else [""] * 4
             cells[key, sid] = [r.get("region", ""), r.get("code", ""), key, name, sid, date, latest, start,
                                str(int(bool(start))), reason, str(int(date == latest)), *sample, file_hash, reference,
-                               descriptor["manifest"], descriptor["ref"] or "", use_survey(sid)]
+                               descriptor["manifest"], descriptor["ref"] or "", use_survey(sid), PLATFORMS.get(sid, "")]
         if r:
             other = bool(trends - {"intl_imf_aiax_postings"})
             narrow = other or ("intl_imf_aiax_postings" in trends and profiles[key]["group"] <= 2)
             counts = dict(n=1, value=int(bool(values)), year=int(bool(trends)), recent=int(bool(recent)),
                           without_imf=int(other), limited=int(narrow), **survey_counts(trends),
+                          platforms=int(bool(trends & PLATFORMS.keys())),
+                          without_platforms=int(bool(trends - PLATFORMS.keys())),
                           use_latest=survey_counts(recent)["use"])
             summary.update(counts)
             areas.setdefault(r["region"], Counter()).update(counts)
@@ -537,21 +779,25 @@ def coverage(site, policy, downloaded):
           f"{summary['year']} with a local year comparison, {summary['recent']} at the latest period per measure, "
           f"{summary['without_imf']} using local periods without IMF postings, "
           f"{summary['limited']} restricting IMF to Lightcast groups 1 and 2.")
+    print(f"Platforms | {summary['platforms']} with a comparison for ChatGPT or GitHub, "
+          f"{summary['without_platforms']} without these platforms, "
+          f"{summary['year'] - summary['without_platforms']} with only these platforms.")
     print(f"AI use surveys | {summary['use']} with a local year comparison for either population, "
           f"{summary['individuals']} for individuals, {summary['businesses']} for businesses, "
           f"{summary['both']} for both, {summary['use_latest']} at the latest period for each measure.")
     for region, totals in sorted(areas.items()):
         print(f"  {region} | {totals['value']} with a value, {totals['year']} with a year comparison, "
-              f"{totals['n']} economies. AI use survey comparisons in {totals['use']}.")
+              f"{totals['n']} economies. AI use survey comparisons in {totals['use']}. "
+              f"Year comparisons without ChatGPT and GitHub in {totals['without_platforms']}.")
     if downloaded:
         with downloaded.open(encoding="utf-8-sig", newline="") as stream:
             records = csv.reader(stream)
             check(next(records) == ("region govtech_code place_code place dataset_id last_complete_here "
                   "last_complete_anywhere year_start one_year_available why_unavailable at_latest_period "
                   "sample_year lightcast_group postings_english_pct postings_any_skills_pct "
-                  "file_sha256 frame_sha256 edition_manifest_sha256 edition ai_use_survey").split(), "Unexpected coverage header")
+                  "file_sha256 frame_sha256 edition_manifest_sha256 edition ai_use_survey activity_platform").split(), "Unexpected coverage header")
             for row in records:
-                check(len(row) == 20 and cells.pop((row[2], row[4]), None) == row, "Unexpected or changed coverage row")
+                check(len(row) == 21 and cells.pop((row[2], row[4]), None) == row, "Unexpected or changed coverage row")
         check(not cells, "Missing coverage rows")
         print(f"Matched all {len(names) * len(measures)} coverage rows, including places outside the study.")
 
@@ -561,11 +807,20 @@ def main():
     parser.add_argument("--site", type=Path, default=Path(__file__).resolve().parent, help="unzipped edition directory")
     parser.add_argument("--archive", type=Path, nargs="+", metavar="ZIP", help="check one or more archived site ZIPs")
     parser.add_argument("--brazil", type=Path, metavar="ZIP", help="English ODS archive for TIC Domicílios 2025")
+    parser.add_argument("--brazil-firms", type=Path, nargs="+", metavar="ZIP",
+                        help="Portuguese TIC Empresas ODS archives for all editions shown")
     parser.add_argument("--singapore", type=Path, metavar="JSON", help="SingStat M651551 table with row definitions")
     parser.add_argument("--govtech", type=Path, metavar="XLSX", help="December 2025 GovTech workbook")
     parser.add_argument("--debate", type=Path, nargs=2, metavar=("ZIP", "CSV"), help="sessions 65–79 and 77–80")
     parser.add_argument("--coverage", type=Path, metavar="CSV", help="All places CSV from the World page")
     parser.add_argument("--postings", type=Path, nargs=2, metavar=("MONTHLY", "ANNUAL"), help="IMF SDMX XML files")
+    parser.add_argument("--firms", type=Path, metavar="ZIP", help="World Bank replication package 712")
+    parser.add_argument("--paper", type=Path, metavar="PDF", help="World Bank Working Paper 11531")
+    parser.add_argument("--questionnaire", type=Path, metavar="PDF", help="India AI follow-up questionnaire")
+    parser.add_argument("--signals", type=Path, help="Signals ZIP or original work-related country CSV")
+    parser.add_argument("--topics", type=Path, metavar="CSV", help="GitHub Innovation Graph topics.csv")
+    parser.add_argument("--employment", type=Path, metavar="CSV", help="ILOSTAT annual occupation file or saved CSV extract")
+    parser.add_argument("--internet", type=Path, nargs=2, metavar=("INDICATOR", "COUNTRIES"), help="WDI JSON inputs")
     args = parser.parse_args()
     site = args.site.resolve()
     def read(suffix):
@@ -582,14 +837,21 @@ def main():
             for path in args.archive:
                 compare_archive(path, [here, *index["previous"]], hashes, frame)
         brazil(read("br_genai_use"), args.brazil)
+        brazil_firms(read("br_firm_ai_use"), args.brazil_firms)
         singapore(read("sg_business_ai_use"), args.singapore)
         government(policy, args.govtech)
         postings(read("imf_aiax_postings"), policy, args.postings)
+        firms(read("wb_firm_ai_use"), args.firms, args.paper, args.questionnaire)
+        signals(read("openai_work_messages"), args.signals)
+        topics(read("github_ai_pushers"), read("github_llm_pushers"), args.topics)
+        employment(read("ilo_ict_annual"), read("ilo_clerks_annual"), policy, args.employment)
+        internet(read("itu_internet_use"), args.internet)
         coverage(site, policy, args.coverage)
         speeches(read("un_debate_ai"), args.debate)
-        if not (args.brazil and args.govtech and args.debate and args.postings and args.singapore):
+        if not (args.brazil and args.brazil_firms and args.govtech and args.debate and args.postings and args.singapore
+                and args.firms and args.paper and args.questionnaire and args.signals and args.topics and args.internet and args.employment):
             print("Only supplied source files were compared. See --help for the optional inputs.")
-    except (ValueError, TypeError, AttributeError, OSError, KeyError, IndexError, ET.ParseError, zipfile.BadZipFile, StopIteration) as exc:
+    except (ValueError, TypeError, AttributeError, OSError, KeyError, IndexError, csv.Error, ET.ParseError, zipfile.BadZipFile, StopIteration) as exc:
         parser.exit(1, f"Check failed. {exc}\n")
 
 

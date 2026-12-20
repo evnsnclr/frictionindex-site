@@ -12,14 +12,15 @@
 | CC-BY-SA-4.0 | 7 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | CC-BY-SA | 3 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | ODbL-1.0 | 8 | https://opendatacommons.org/licenses/odbl/1-0/ |
-| CC-BY-4.0 | 123 | https://creativecommons.org/licenses/by/4.0/ |
+| CC-BY-4.0 | 126 | https://creativecommons.org/licenses/by/4.0/ |
 | CC-BY | 60 | https://creativecommons.org/licenses/ |
-| CC0-1.0 | 88 | https://creativecommons.org/publicdomain/zero/1.0/ |
+| CC0-1.0 | 91 | https://creativecommons.org/publicdomain/zero/1.0/ |
 | MIT | 55 | https://opensource.org/license/mit |
+| MIT-WB-IGO | 1 | https://reproducibility.worldbank.org/catalog/712 |
 | OPL-3.0 | 2 | https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/ |
 | OGL-UK-3.0 | 2 | https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ |
 | Eurostat-reuse | 6 | https://ec.europa.eu/eurostat/help/copyright-notice |
-| ILOSTAT-reuse | 3 | https://ilostat.ilo.org/about/dissemination-and-analysis/ |
+| ILOSTAT-reuse | 5 | https://ilostat.ilo.org/about/dissemination-and-analysis/ |
 | Singapore-Open-Data-Licence | 1 | https://data.gov.sg/open-data-licence |
 | StatCan-Open-Licence | 1 | https://www.statcan.gc.ca/en/terms-conditions/open-licence |
 | IMF-Copyright-and-Usage | 3 | https://www.imf.org/en/About/copyright-and-terms |
@@ -130,6 +131,12 @@
 | `data/states/WY.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | `data/states/index.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 
+## World Bank replication outputs (MIT and IGO Rider, both reproduced in NOTICES)
+
+| file | source | licence as stated by the source |
+|---|---|---|
+| `data/intl/intl_wb_firm_ai_use.json` | World Bank · Adopting Fast and Slow (WPS 11531) | MIT with World Bank IGO Rider for the replication package. See NOTICES. This file contains published aggregates only. |
+
 ## No licence stated by the publisher: values reproduced as facts with attribution; not offered under this project's licence and not part of datapackage.json
 
 | file | source | licence as stated by the source |
@@ -183,13 +190,16 @@
 | CC-BY-4.0 | `data/geo/geo_dc_moratoria_adopted_ytd.json` | Moratorium Nation: U.S. Infrastructure Moratorium Data | CC-BY-4.0 (data); MIT (code) |
 | CC-BY-4.0 | `data/geo/geo_state_ai_bills_introduced_all.json` | LegiScan | CC BY 4.0 (as stated by LegiScan) |
 | CC-BY-4.0 | `data/geo/geo_state_ai_bills_introduced_ytd.json` | LegiScan | CC BY 4.0 (as stated by LegiScan) |
+| CC-BY-4.0 | `data/intl/intl_br_firm_ai_use.json` | Cetic.br · TIC Empresas, H9 | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ |
 | CC-BY-4.0 | `data/intl/intl_br_genai_use.json` | NIC.br / Cetic.br, TIC Domicílios 2025, M1 | CC BY 4.0. Translation, selection and interval endpoints by Friction Index. |
 | CC-BY-4.0 | `data/intl/intl_epoch_ai_dc_power_non_us.json` | Epoch AI, AI data centers | CC BY 4.0 (Epoch AI licensing note in the dataset download) |
 | CC-BY-4.0 | `data/intl/intl_govtech_ai_guidelines.json` | World Bank, GovTech Dataset, December 2025, I-41 | CC BY 4.0. Selection, category labels and aggregation by Friction Index. |
 | CC-BY-4.0 | `data/intl/intl_ie_datacentre_electricity_share.json` | Central Statistics Office Ireland, Data Centres Metered Electricity Consumption | CC BY 4.0 (CSO copyright policy: statistical information licensed under Creative Commons Attribution 4.0) |
 | CC-BY-4.0 | `data/intl/intl_indeed_ai_postings.json` | Indeed Hiring Lab, AI Tracker | CC BY 4.0 |
+| CC-BY-4.0 | `data/intl/intl_itu_internet_use.json` | ITU via World Bank · World Development Indicators | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ |
 | CC-BY-4.0 | `data/intl/intl_oecd_business_ai.json` | OECD, ICT Access and Usage database | CC BY 4.0 (OECD terms and conditions) |
 | CC-BY-4.0 | `data/intl/intl_oecd_individuals_genai.json` | OECD, ICT Access and Usage database | CC BY 4.0 (OECD terms and conditions) |
+| CC-BY-4.0 | `data/intl/intl_openai_work_messages.json` | OpenAI Signals · country and month | CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ |
 | CC-BY-4.0 | `data/items/resp_cyber_agency_ai_items.json` | National Cyber Security Centre (New Zealand) | CC BY 4.0 |
 | CC-BY-4.0 | `data/mix/mix_dc_moratoria_duration_kind.json` | Moratorium Nation: U.S. Infrastructure Moratorium Data | CC-BY-4.0 (data); MIT (code) |
 | CC-BY-4.0 | `data/mix/mix_dc_moratoria_jurisdiction_type.json` | Moratorium Nation: U.S. Infrastructure Moratorium Data | CC-BY-4.0 (data); MIT (code) |
@@ -356,6 +366,7 @@
 | CC-BY | `data/states/index.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | CC-BY | `data/vintages/pol_ai_support_by_party/2026.jsonl` | vintage snapshots of `pol_ai_support_by_party` (licence of that series) | as assigned in data/manifest.json |
 | CC-BY | `data/vintages/sen_ai_daily_support_ai/2026.jsonl` | vintage snapshots of `sen_ai_daily_support_ai` (licence of that series) | as assigned in data/manifest.json |
+| CC0-1.0 | `data/analysis/intl_us_rank.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | CC0-1.0 | `data/analysis/movers.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | CC0-1.0 | `data/analysis/pol_members_ai_bills.json` | congress-legislators (the @unitedstates project): current members of Congress | CC0 1.0 (public domain dedication) |
 | CC0-1.0 | `data/analysis/release_window_tally.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
@@ -367,6 +378,8 @@
 | CC0-1.0 | `data/geo/geo_ccc_dc_protests_all.json` | Crowd Counting Consortium (Harvard Ash Center / University of Connecticut) | CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU) |
 | CC0-1.0 | `data/geo/geo_meetings_datacenters_12m.json` | LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko | CC0 1.0 (Harvard Dataverse dataset license) |
 | CC0-1.0 | `data/geo/geo_meetings_datacenters_all.json` | LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko | CC0 1.0 (Harvard Dataverse dataset license) |
+| CC0-1.0 | `data/intl/intl_github_ai_pushers.json` | GitHub Innovation Graph · Topics | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ |
+| CC0-1.0 | `data/intl/intl_github_llm_pushers.json` | GitHub Innovation Graph · Topics | CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/ |
 | CC0-1.0 | `data/intl/intl_un_debate_ai.json` | UN General Debate Corpus, v14, sessions 65–80 | CC0 1.0 for the research corpus. Counts, shares and delegation-level match categories by Friction Index. |
 | CC0-1.0 | `data/intl/intl_wiki_ai_views_by_language.json` | Wikimedia Foundation, Wikipedia pageviews and Wikidata | CC0 1.0 (pageview data, AQS access policy; Wikidata) |
 | CC0-1.0 | `data/mix/mix_ccc_ai_protest_categories_by_year.json` | Crowd Counting Consortium (Harvard Ash Center / University of Connecticut) | CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU) |
@@ -499,6 +512,7 @@
 | MIT | `data/states/WV.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | MIT | `data/states/WY.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | MIT | `data/states/index.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
+| MIT-WB-IGO | `data/intl/intl_wb_firm_ai_use.json` | World Bank · Adopting Fast and Slow (WPS 11531) | MIT with World Bank IGO Rider for the replication package. See NOTICES. This file contains published aggregates only. |
 | OPL-3.0 | `data/intl/intl_uk_spoken_contributions_ai.json` | UK Parliament, Hansard | Open Parliament Licence v3.0 |
 | OPL-3.0 | `data/intl/intl_uk_written_questions_ai.json` | UK Parliament, Written questions, answers and statements | Open Parliament Licence v3.0 |
 | OGL-UK-3.0 | `data/intl/intl_uk_ai_headcount.json` | Office for National Statistics, Business Insights and Conditions Survey | Open Government Licence v3.0 |
@@ -510,7 +524,9 @@
 | Eurostat-reuse | `data/intl/intl_eurostat_genai_private.json` | Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIPR) | Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice |
 | Eurostat-reuse | `data/intl/intl_eurostat_genai_work.json` | Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIWP) | Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice |
 | ILOSTAT-reuse | `data/analysis/intl_us_rank.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
+| ILOSTAT-reuse | `data/intl/intl_ilo_clerks_annual.json` | ILOSTAT · Labour Force Statistics | ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/ |
 | ILOSTAT-reuse | `data/intl/intl_ilo_clerks_employment.json` | International Labour Organization, ILOSTAT | ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/ |
+| ILOSTAT-reuse | `data/intl/intl_ilo_ict_annual.json` | ILOSTAT · Labour Force Statistics | ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/ |
 | ILOSTAT-reuse | `data/intl/intl_ilo_ict_employment.json` | International Labour Organization, ILOSTAT | ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/ |
 | Singapore-Open-Data-Licence | `data/intl/intl_sg_business_ai_use.json` | IMDA / SingStat, Infocomm Usage By Enterprises, Annual | Singapore Open Data Licence https://data.gov.sg/open-data-licence |
 | StatCan-Open-Licence | `data/intl/intl_ca_business_ai_use.json` | Statistics Canada, Canadian Survey on Business Conditions | Statistics Canada Open Licence |

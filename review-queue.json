@@ -1,6 +1,6 @@
 {
  "version": 1,
- "manifest": "c0e0b94c2aabc38b03e38adcfb4ceec49753ccf270ee6862c129b0b663b362d8",
+ "manifest": "3c873f3faa36d5d96fbdd4b425d826893e0ddff2ed98c4b3cfad0959fce0ba89",
  "tasks": [
   {
    "id": "brazil-use",
@@ -315,6 +315,269 @@
    "task_sha256": "d25cebbc282c87e9ccbfa4e114d4bbad7d7efb416b4a2da6ce1024c81c278c30",
    "file_sha256": "cbaf4eec91df82bdc445670be92836b16a63558eab93b7ac5c217c2236dcb9e7",
    "dataset": "intl_sg_business_ai_use",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "firm-use",
+   "title": "Whose AI use do the two bars in each economy describe?",
+   "place": "Kenya, Mexico and India",
+   "language": "English",
+   "file": "data/intl/intl_wb_firm_ai_use.json",
+   "sources": {
+    "World Bank · December 2026 paper (PDF)": "https://documents1.worldbank.org/curated/en/099222112182686499/pdf/IDU-a0f01429-1c33-4cef-85af-d962f006625a.pdf",
+    "Replication catalogue and report": "https://reproducibility.worldbank.org/catalog/712",
+    "Replication figures, tables and scripts (ZIP)": "https://reproducibility.worldbank.org/catalog/712/download/2163/RR_WLD_2026_809.zip",
+    "India · survey questionnaire (PDF)": "https://microdata.worldbank.org/catalog/8552/download/359725"
+   },
+   "steps": [
+    "Open Tables 1 and 2 and Figure 2 of Working Paper 11531. Record Kenya’s interview count and both estimates for any AI. Read the chatbot or generative AI estimates for Mexico and India.",
+    "Match the labels to results/fig_2.png. Inspect the weights in do/fig_2.do and check the sampling frame. Identify which survey supplied the headcount. Can the second bar tell us what share of employees used AI?",
+    "Check cell B2 of results/tbl_2.xlsx against the group definition in do/tbl_2.do. Check the first-use question in the India questionnaire. Distinguish remembered dates from independent waves. Report any local differences in coverage, terminology or timing."
+   ],
+   "answer": {
+    "Kenya interviews": 360,
+    "Kenya, firms (%)": 42,
+    "Kenya, employment weight (%)": 50,
+    "Mexico, chatbot or generative AI, firms (%)": 17,
+    "India, chatbot or generative AI, firms (%)": 7,
+    "Equal mean of six estimates, any AI (%)": 27.6487
+   },
+   "task_sha256": "f6b9cea3b7d66965733479ea0f597210435d4667692d0425dea43e9a41529d49",
+   "file_sha256": "844af65724a9debfe8ef883f326c297a0f76c2527a651a585d5708265c046d10",
+   "dataset": "intl_wb_firm_ai_use",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "firm-staffing",
+   "title": "Do the staffing results describe actions or expectations?",
+   "place": "Six surveyed economies and the US",
+   "language": "English",
+   "file": "data/intl/intl_wb_firm_ai_use.json",
+   "sources": {
+    "World Bank · December 2026 paper (PDF)": "https://documents1.worldbank.org/curated/en/099222112182686499/pdf/IDU-a0f01429-1c33-4cef-85af-d962f006625a.pdf",
+    "Replication catalogue and report": "https://reproducibility.worldbank.org/catalog/712",
+    "Replication figures, tables and scripts (ZIP)": "https://reproducibility.worldbank.org/catalog/712/download/2163/RR_WLD_2026_809.zip",
+    "India · survey questionnaire (PDF)": "https://microdata.worldbank.org/catalog/8552/download/359725"
+   },
+   "steps": [
+    "Read Figure 7, the corresponding text and footnote 20. Record the group values for layoffs and reassignment, without interpreting them as a share of jobs.",
+    "Find C.1a1–4 and the future expectations question in the India questionnaire. Trace which variables, nonresponses and survey weights enter do/fig_7.do. Does the question have the same time horizon as the footnote?",
+    "Compare with results/fig_7.png. Describe who was asked, how the group mean was formed and the limits of inferring the same wording elsewhere. Report unresolved discrepancies and any country-specific evidence."
+   ],
+   "answer": {
+    "Six economies, laid off (%)": 7.4,
+    "US, laid off (%)": 16.2,
+    "Six economies, reassigned (%)": 35.2,
+    "US, reassigned (%)": 16.3
+   },
+   "task_sha256": "a3c5062a31297068426f1a5701ce8fd7cb2c709a0b861dcfd25a6719879f4215",
+   "file_sha256": "844af65724a9debfe8ef883f326c297a0f76c2527a651a585d5708265c046d10",
+   "dataset": "intl_wb_firm_ai_use",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "signals-work",
+   "title": "What fraction of sampled ChatGPT messages were classified as work-related?",
+   "place": "Ghana, Indonesia and Peru",
+   "language": "English",
+   "file": "data/intl/intl_openai_work_messages.json",
+   "sources": {
+    "OpenAI Signals · CSV releases": "https://openai.com/signals/data-download/",
+    "Data dictionary and methodology (PDF)": "https://cdn.openai.com/signals/data-dictionary.pdf"
+   },
+   "steps": [
+    "Open the CSV release. Record the version and hash of share_of_messages_by_work_related_country_month.csv. Use the original country table linked on the series page if the release has changed.",
+    "Find the rows for GH, ID and PE in September 2026. Confirm the flag direction and denominator using the dictionary. Check both complementary shares and convert the work fraction to a percentage.",
+    "Describe sampling, model classification, exclusions and the role of privacy noise. Consider whether local language or small samples limit interpretation. Explain what this tells us about actual use by workers."
+   ],
+   "answer": {
+    "Ghana (%)": 29.6,
+    "Indonesia (%)": 40.3,
+    "Peru (%)": 43.2
+   },
+   "task_sha256": "77f997219423c145d6986bb54602067b630a1bd6492376c3cf4ff1c92441e31e",
+   "file_sha256": "fb28d35dad357b266b17c20de8802acdfa500c942d3b96e85418ecb97d719f11",
+   "dataset": "intl_openai_work_messages",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "github-ai",
+   "title": "How many developers pushed to public repositories tagged “ai”?",
+   "place": "Kenya, Bangladesh, Chile",
+   "language": "English",
+   "file": "data/intl/intl_github_ai_pushers.json",
+   "sources": {
+    "GitHub Innovation Graph · topics.csv": "https://github.com/github/innovationgraph/blob/main/data/topics.csv",
+    "GitHub · metric definitions": "https://github.com/github/innovationgraph/blob/main/docs/datasheet.md"
+   },
+   "steps": [
+    "Use the topics.csv revision linked from this edition’s series page. Record the commit, file hash and the location rule for developers.",
+    "Select 2026 quarter 2 and the exact topic “ai”. Read num_pushers for KE, BD, CL. Check the minimum reporting threshold and how to interpret a missing quarter.",
+    "Check how a developer or repository can appear under both tags. Explain what a push demonstrates and which work the platform can miss."
+   ],
+   "answer": {
+    "KE developers": 144,
+    "BD developers": 371,
+    "CL developers": 101
+   },
+   "task_sha256": "21f086c0ee0bc48e7c3737fc7a17ca6af1ff46ed09d144b68f9ed57c407e580a",
+   "file_sha256": "65e0dcb71da9bce23ab6c52bfb3837759ac27441a633e1ec376212f717cf78b5",
+   "dataset": "intl_github_ai_pushers",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "github-llm",
+   "title": "How many developers pushed to public repositories tagged “llm”?",
+   "place": "Nigeria, the Philippines, Colombia",
+   "language": "English",
+   "file": "data/intl/intl_github_llm_pushers.json",
+   "sources": {
+    "GitHub Innovation Graph · topics.csv": "https://github.com/github/innovationgraph/blob/main/data/topics.csv",
+    "GitHub · metric definitions": "https://github.com/github/innovationgraph/blob/main/docs/datasheet.md"
+   },
+   "steps": [
+    "Use the topics.csv revision linked from this edition’s series page. Record the commit, file hash and the location rule for developers.",
+    "Select 2026 quarter 2 and the exact topic “llm”. Read num_pushers for NG, PH, CO. Check the minimum reporting threshold and how to interpret a missing quarter.",
+    "Check how a developer or repository can appear under both tags. Explain what a push demonstrates and which work the platform can miss."
+   ],
+   "answer": {
+    "NG developers": 174,
+    "PH developers": 144,
+    "CO developers": 183
+   },
+   "task_sha256": "06689fc26ecf9b679df593e7ba2eda4e1cd3ecd2ce3892a803853f1c92364522",
+   "file_sha256": "feccb88169088ea3e86b88f1d790841047ac209eca03bd07ad25147cee946e83",
+   "dataset": "intl_github_llm_pushers",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "itu-access",
+   "title": "Who appears in the internet-use denominator?",
+   "place": "Ghana, the Philippines and Mexico",
+   "language": "English",
+   "file": "data/intl/intl_itu_internet_use.json",
+   "sources": {
+    "World Development Indicators · ITU": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+    "Indicator definition": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/IT.NET.USER.ZS",
+    "2024 WDI observations (JSON)": "https://api.worldbank.org/v2/country/GHA;PHL;MEX/indicator/IT.NET.USER.ZS?source=2&format=json&date=2024"
+   },
+   "steps": [
+    "Open the ITU indicator via the World Bank. Check the reference period, unit and population. Record the latest revision date and any reasons for differences in national reporting.",
+    "Compare the unrounded 2024 observations for Ghana, the Philippines and Mexico with the published series. Identify estimates, missing years or changes to the source when possible.",
+    "Explain why this measure is separate from the AI survey coverage. Flag any cases where estimates or differences in timing limit local interpretation."
+   ],
+   "answer": {
+    "Ghana (%)": 72.17569733,
+    "Philippines (%)": 67.26300914,
+    "Mexico (%)": 83.12233799
+   },
+   "task_sha256": "3099657c9cb496728d89fb82d671d59e9f36a5ac19f22d295e16d180e049d746",
+   "file_sha256": "eef1a404c60f833658c99de5c29a52440038587e3fac89124f39374fe35ff986",
+   "dataset": "intl_itu_internet_use",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "brazil-firms",
+   "title": "Which firms in Brazil were asked about AI?",
+   "place": "Brazil",
+   "language": "Portuguese",
+   "file": "data/intl/intl_br_firm_ai_use.json",
+   "sources": {
+    "Cetic.br · TIC Empresas 2021": "https://cetic.br/pt/arquivos/pesquisa/2021/empresas/",
+    "Cetic.br · TIC Empresas 2023": "https://cetic.br/pt/arquivos/pesquisa/2023/empresas/",
+    "Cetic.br · TIC Empresas 2024": "https://cetic.br/pt/arquivos/pesquisa/2024/empresas/",
+    "Cetic.br · TIC Empresas 2025": "https://cetic.br/pt/arquivos/pesquisa/2025/empresas/"
+   },
+   "steps": [
+    "Read the H9 routing instructions in each questionnaire alongside the H9 footnote. Record who could answer and who entered the published denominator. Identify any change and the first wave affected.",
+    "Open the Portuguese ODS proportion and margin tables. Read the underlying H9 TOTAL values in column C before display rounding for each survey. Recompute percentages from the weighted totals.",
+    "Check the confidence level in the methodology and the interview dates in the field report. Which consecutive surveys can you compare, and which technologies could count without a generative model?"
+   ],
+   "answer": {
+    "2021 percent": 12.91,
+    "2023 percent": 12.93,
+    "2024 percent": 12.94,
+    "2025 percent": 17.46,
+    "2025 margin in percentage points": 1.72,
+    "2024 question coverage": "Firms with an IT specialist also qualified"
+   },
+   "task_sha256": "9b855e0b6263d33f8928dd93db5b6210954241dbf2bc64fc3e3f41feb451f289",
+   "file_sha256": "a91eec2a26188e1d4100aa7ea1ae77490449488ab58cb4c357cd52a6187cb8dd",
+   "dataset": "intl_br_firm_ai_use",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "annual-ict",
+   "title": "Who is included in the annual ICT employment share?",
+   "place": "India and Mexico",
+   "language": "English",
+   "file": "data/intl/intl_ilo_ict_annual.json",
+   "sources": {
+    "ILOSTAT · annual CSV": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_OC2_NB_A",
+    "ILOSTAT · definitions and comparability": "https://ilostat.ilo.org/databases/lfs/description/",
+    "ILOSTAT · code lists": "https://rplumber.ilo.org/files/website/bulk/dic.html",
+    "ILO · 2008 occupation codes": "https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/"
+   },
+   "steps": [
+    "Read the definition of EMP_TEMP_SEX_OC2_NB. Find the 2025 SEX_T estimates for IND and MEX. Record the units, survey sources, flags and notes.",
+    "For each country, divide OC2_ISCO08_25 by OC2_ISCO08_TOTAL in the same survey. Express the result as a percentage. Check the source dictionary and whether both estimates refer to the same coverage.",
+    "Check a second year and note any break or limitation. Explain why a quarterly WORK estimate cannot stand in for a missing year or be used to infer jobs lost to AI."
+   ],
+   "answer": {
+    "India · occupation (thousands)": 3587.202,
+    "India · total employment (thousands)": 476557.086,
+    "India · share (%)": 0.7527,
+    "MEX · share (%)": 0.6329
+   },
+   "task_sha256": "c1697873edb6683b01c7bd83de3efa8e3597e79cd147591d07c0217619516fc3",
+   "file_sha256": "bab2235d034fe35b4078a19f7354b85205a73837f22b55e3bc76986e36566e7b",
+   "dataset": "intl_ilo_ict_annual",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "annual-clerks",
+   "title": "Who is included in the annual clerical employment share?",
+   "place": "Senegal and Colombia",
+   "language": "French and English",
+   "file": "data/intl/intl_ilo_clerks_annual.json",
+   "sources": {
+    "ILOSTAT · annual CSV": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_OC2_NB_A",
+    "ILOSTAT · definitions and comparability": "https://ilostat.ilo.org/databases/lfs/description/",
+    "ILOSTAT · code lists": "https://rplumber.ilo.org/files/website/bulk/dic.html",
+    "ILO · 2008 occupation codes": "https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/"
+   },
+   "steps": [
+    "Read the definition of EMP_TEMP_SEX_OC2_NB. Find the 2025 SEX_T estimates for SEN and COL. Record the units, survey sources, flags and notes.",
+    "For each country, divide OC2_ISCO08_41 by OC2_ISCO08_TOTAL in the same survey. Express the result as a percentage. Check the source dictionary and whether both estimates refer to the same coverage.",
+    "Check a second year and note any break or limitation. Explain why a quarterly WORK estimate cannot stand in for a missing year or be used to infer jobs lost to AI."
+   ],
+   "answer": {
+    "Senegal · occupation (thousands)": 31.791,
+    "Senegal · total employment (thousands)": 5020.861,
+    "Senegal · share (%)": 0.6332,
+    "COL · share (%)": 1.9525
+   },
+   "task_sha256": "650aba0712126b7dfbba6a83c6907ff1cc02540f03a0b8d462300b6c5ef82629",
+   "file_sha256": "fc1ebf3e69f38cfa0cbccfd2bc70ddc70e868cf6fb27be1045fe210d79cbfe71",
+   "dataset": "intl_ilo_clerks_annual",
    "model": null,
    "reports": [],
    "status": "open"

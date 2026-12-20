@@ -143,6 +143,21 @@
   .geo-intervals .geo-scale span:nth-child(2) { display: none; }
 }
 .geographic.single-wave { margin-top: var(--s2); }
+.panel-scope, .panel-periods { max-width: 74ch; line-height: 1.3; margin: var(--s3) 0; }
+.panel-periods .geo-table th, .panel-periods .geo-table td { text-align: right; }
+.panel-periods .geo-table th:first-child { text-align: left; overflow-wrap: anywhere; }
+.panel-periods .geo-table td { white-space: nowrap; }
+@media (max-width: 500px) {
+  .panel-periods .geo-table { font-size: 14px; }
+  .panel-periods .geo-table th, .panel-periods .geo-table td { padding-right: 5px; }
+}
+.firm-plot, .firm-figure { min-width: 0; }
+.firm-figure svg { display: block; }
+#firm-staffing .geo-pair { margin-top: var(--s3); }
+#firm-staffing .geo-table th:last-child { text-align: right; }
+#firm-staffing .geo-table th:first-child { text-align: left; }
+#firm-method p { max-width: 80ch; }
+#coverage-internet { margin-bottom: var(--s3); }
 .single-wave .sec-name { font-size: var(--fs-head); }
 
 /* The coverage bars have a common 0–100% scale and display their own denominator. */

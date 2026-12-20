@@ -66,6 +66,152 @@
     document.dispatchEvent(new CustomEvent('geography-change'));
   }
 
+  // WPS 11531. Show one economy at a time. The two bars change the weight of
+  // a firm, not who answered. Preserve the same selection in embeds and exports.
+  const firms = 'intl_wb_firm_ai_use';
+  const tech = { any: 'Any AI', generative: 'Chatbot or generative AI', automation: 'AI agent or automation' };
+  const adjustments = { hired: 'Hired workers', laid_off: 'Laid workers off',
+    slowed_or_froze: 'Slowed or froze hiring', reassigned: 'Reassigned workers' };
+  const months = ['January', 'February', 'March', 'April', 'May'];
+  function firmRow(doc) {
+    const iso = params(doc).get('firm') || 'KE';
+    return doc.study.economies.find(r => r.iso2 === iso);
+  }
+  function fieldwork(r) {
+    return months[Number(r.start.slice(5)) - 1] + '–' + months[Number(r.end.slice(5)) - 1] + ' 2026';
+  }
+  function firmFigure(doc, width, height) {
+    const row = firmRow(doc);
+    const w = Math.max(276, Math.floor(width || 660)), small = w < 470;
+    const step = Math.max(43, Math.min(77, Math.floor(((height || 282) - 56) / 3)));
+    const size = small || step < 56 ? 13 : 16;
+    const H = step * 3 + 56;
+    const title = row.name + ' · ' + fieldwork(row);
+    const desc = Object.entries(tech).map(([k, name]) =>
+      name + '. Firm weighted ' + row[k].firm + '%. Employment weighted ' + row[k].employment + '%.');
+    const el = (tag, attrs, text) => {
+      const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+      for (const [key, value] of Object.entries(attrs)) { node.setAttribute(key, value); }
+      if (text != null) { node.textContent = text; }
+      return node;
+    };
+    const svg = el('svg', { viewBox: '0 0 ' + w + ' ' + H, width: '100%', height: H, role: 'img',
+      class: 'fi-chart geo-snapshot', 'aria-label': [title, ...desc].join(' '),
+      'font-family': 'Times New Roman, Times, serif', 'font-size': size });
+    const text = (x, y, label, bold) => svg.append(el('text', { x, y, fill: '#111',
+      'font-weight': bold ? 'bold' : 'normal' }, label));
+    const rect = (x, y, width, height, fill) => svg.append(el('rect', { x, y, width, height, fill }));
+    text(1, size, title, true);
+    for (const [i, label] of ['Firm weight', 'Employment weight'].entries()) {
+      const x = i * (small ? 110 : 148);
+      rect(x + 1, size * 2 - 6, 17, 8, i ? '#777' : '#111');
+      text(x + 24, 2 * size + 3, label);
+    }
+    // Both series have a full 0–100% scale. Labels sit outside the tracks.
+    const length = w - 51;
+    Object.entries(tech).forEach(([key, label], i) => {
+      const top = 47 + step * i;
+      text(1, top + size, label, true);
+      const band = (step - size - 5) / 2;
+      ['firm', 'employment'].forEach((weight, j) => {
+        const y = top + size + 5 + j * band;
+        const v = row[key][weight];
+        rect(1, y, length, band * .67, '#eee');
+        rect(1, y, length * v / 100, band * .67, j ? '#777' : '#111');
+        text(length + 9, y + band * .34 + size * .31, v + '%', true);
+      });
+    });
+    return svg;
+  }
+
+  function firmDownload(doc) {
+    const cells = [], study = doc.study;
+    for (const r of study.economies) {
+      for (const key of Object.keys(tech)) {
+        for (const weight of ['firm', 'employment']) {
+          cells.push(['Figure 2', r.iso2, r.name, r.start, r.end, r.interviews, 'eligible firms', key, weight, r[key][weight]]);
+        }
+      }
+    }
+    for (const group of ['six', 'us']) {
+      const six = group === 'six';
+      const prefix = [six ? 'IN JO KE MX NG TH' : 'US', six ? 'Six economies' : 'United States',
+        '2026-01', six ? '2026-05' : '2026-02', study.economies.filter(r => (r.iso2 !== 'US') === six).reduce((n, r) => n + r.interviews, 0)];
+      const weight = six ? 'firm, then equal across six economies' : 'firm';
+      cells.push(['Table 2', ...prefix, 'eligible firms', 'any', weight, study.any_ai[group]]);
+      for (const key of Object.keys(adjustments)) {
+        cells.push(['Figure 7', ...prefix, 'AI adopters answering item', key, weight, study.adjustments[key][group]]);
+      }
+    }
+    return csv(doc, ['reference', 'economy_codes', 'area', 'field_start', 'field_end', 'survey_interviews',
+      'base', 'measure', 'weight', 'percent'], cells);
+  }
+
+  function firmSurvey(doc, host) {
+    const study = doc.study, rows = study.economies;
+    header(doc, host, 'How firms use AI', () => firmDownload(doc));
+    const [field, select] = choose('firm-economy', 'Survey economy', rows.map(r => opt(r.iso2, r.name)));
+    select.value = firmRow(doc).iso2;
+    const figure = h('div', { class: 'firm-figure' });
+    const count = h('p', { class: 'geo-caption', id: 'firm-count', 'aria-live': 'polite' });
+    const intro = h('div', { class: 'geo-intro' }, [
+      h('div', { class: 'geo-fields' }, [field]),
+      h('p', { text: 'The World Bank interviewed managers or owners at 4,205 establishments in seven economies between January and May 2026.' }),
+      count,
+      h('p', { class: 'geo-caption' }, [
+        'The average share reporting any AI use was ', h('strong', { text: pct(study.any_ai.six) }),
+        ' across India, Jordan, Kenya, Mexico, Nigeria and Thailand. Each economy counts equally. The study reports the US separately.'
+      ])
+    ]);
+    host.append(h('div', { class: 'geo-pair' }, [intro, h('div', { class: 'firm-plot' }, [figure,
+      h('p', { class: 'geo-caption', text: 'Each track runs from 0 to 100%. The first bar estimates the share of firms. The second gives larger firms more weight using their earlier headcount. Neither bar measures individual workers’ use. Technologies can overlap.' })])]));
+    function paint() {
+      const r = firmRow(doc);
+      figure.replaceChildren(firmFigure(doc, figure.clientWidth));
+      count.textContent = r.name + ' · ' + r.interviews.toLocaleString('en-US') + ' interviews · ' + fieldwork(r) + '.';
+    }
+    select.addEventListener('change', () => { update({ firm: select.value }); paint(); });
+    paint();
+    FI.onWidth(figure, paint);
+
+    const [groupField, group] = choose('firm-group', 'Staffing results for',
+      [opt('six', 'Six economies · equal average'), opt('us', 'United States')]);
+    group.value = params(doc).get('staffing') || 'six';
+    const [matrix, body] = table('Staffing changes attributed to AI by respondents', ['Reported adjustment', 'Share of adopters']);
+    const base = h('p', { class: 'geo-caption', 'aria-live': 'polite' });
+    function staff() {
+      body.replaceChildren(...Object.entries(adjustments).map(([k, label]) => h('tr', {}, [
+        h('th', { scope: 'row', text: label }), h('td', { class: 'num', text: pct(study.adjustments[k][group.value]) })])));
+      const six = group.value === 'six';
+      base.textContent = (six ? 'Average across the six economies' : 'United States') + ' · ' +
+        pct(study.any_ai[group.value]) + ' of eligible firms used AI. Only adopters answering each item enter this table. Answers can overlap.';
+    }
+    group.addEventListener('change', () => { update({ staffing: group.value }); staff(); });
+    staff();
+    const fold = h('details', { class: 'geo-fold', id: 'firm-staffing' }, [
+      h('summary', { text: 'What staffing changes did AI adopters report?' }),
+      h('div', { class: 'geo-pair' }, [
+        h('div', { class: 'geo-intro' }, [h('div', { class: 'geo-fields' }, [groupField]), base]),
+        h('div', {}, [matrix, h('p', { class: 'geo-caption', text: 'Managers attributed these adjustments to AI. These percentages cannot tell us how many jobs changed or establish causation.' })])
+      ]),
+      h('p', { class: 'geo-caption' }, [
+        'A wording conflict remains. Footnote 20 asks about expectations. We follow Figure 7, the ',
+        link(study.india_questionnaire, 'India questionnaire (C.1a1–4)'), ' and the variables in fig_7.do, which describe reported actions. ',
+        link('review.html?task=firm-staffing#review-task', 'Check the interpretation independently'), '.'
+      ])
+    ]);
+    fold.open = params(doc).has('staffing') || location.hash === '#firm-staffing';
+    host.append(fold, h('details', { class: 'geo-fold', id: 'firm-method' }, [
+      h('summary', { text: 'Who was sampled and how were the figures calculated?' }),
+      h('p', { text: 'The baseline survey covered registered establishments with five or more workers, at least one fiscal year of operation and some private ownership in manufacturing and most service sectors. The phone follow-up adjusted weights for response within sampling groups. The study excludes Malaysia and Türkiye because of low response.' }),
+      h('p', { text: 'Table 1 gives interview counts, which can exceed the number answering each question. Figure 2 rounds percentages to whole points and supplies no uncertainty intervals. Table 2 uses unrounded estimates. Differences of a few points may reflect sampling variation.' }),
+      h('p', { text: 'This is one survey. Managers recalled when adoption began. The study’s 2024 and 2025 estimates therefore stay outside our year-to-year comparisons.' }),
+      h('p', { class: 'geo-caption' }, [link(study.paper, 'World Bank paper 11531 (PDF)'), ' · ',
+        link(study.package, 'Replication outputs (ZIP)'), ' · ',
+        link('review.html?task=firm-use#review-task', 'Review the adoption figures')])
+    ]));
+  }
+
   function residence(doc, host) {
     const groups = doc.breakdown;
     const fields = ['name', 'label_pt', 'row', 'v', 'moe', 'ci95_low', 'ci95_high', 'weighted_yes', 'weighted_base'];
@@ -98,6 +244,7 @@
       h('p', { class: 'geo-caption' }, [link('https://cetic.br/pt/tics/domicilios/2025/individuos/M1/expandido/', 'Original M1 table in Portuguese')])
     ]);
     host.append(h('div', { class: 'geo-pair' }, [intro, h('div', null, [matrix,
+      h('p', { class: 'geo-caption' }, ['For businesses, see ', link('series.html?id=intl_br_firm_ai_use', 'AI use by firms in Brazil'), '. That survey covers a wider range of technologies.']),
       h('p', { class: 'geo-caption', text: 'Residence and region describe the same population in two ways. The survey excludes people who do not use the internet.' })])]));
   }
 
@@ -233,7 +380,11 @@
   // Copy only the controls relevant to this chart, including their current selection.
   function params(doc) {
     const p = new URLSearchParams(location.search), clean = new URLSearchParams();
-    if (doc.id === policy) {
+    if (doc.id === firms) {
+      const selection = p.get('firm') || p.get('country');
+      if (doc.study.economies.some(r => r.iso2 === selection)) { clean.set('firm', selection); }
+      if (['six', 'us'].includes(p.get('staffing'))) { clean.set('staffing', p.get('staffing')); }
+    } else if (doc.id === policy) {
       if (Object.hasOwn(areas, p.get('region'))) { clean.set('region', p.get('region')); }
       if (Object.hasOwn(methods, p.get('method'))) { clean.set('method', p.get('method')); }
       if (doc.breakdown.some(r => r.code === p.get('economy') &&
@@ -247,15 +398,17 @@
     return clean;
   }
   function query(doc) {
-    if (!doc.breakdown) { return ''; }
+    if (!doc.breakdown && !doc.study) { return ''; }
     const text = params(doc).toString();
     return text ? '&' + text : '';
   }
   function single(doc) {
+    if (doc.id === firms) { return Array.isArray(doc.study?.economies); }
     return (doc.id === policy || doc.id === brazil) && doc.points.length === 1 && Array.isArray(doc.breakdown);
   }
   // A single survey wave has no time axis. Exports and embeds use the same rows as the page.
   function snapshot(doc, width, height) {
+    if (doc.id === firms) { return firmFigure(doc, width, height); }
     const br = doc.id === brazil, w = Math.round(Math.max(280, width || 720));
     const compact = w < 505, size = compact ? 13 : 16;
     const q = params(doc), region = q.get('region'), method = q.get('method');
@@ -314,12 +467,13 @@
     return root;
   }
   const kinds = {
+    [firms]: ['firms', firmSurvey],
     [policy]: ['guidelines', government],
     [brazil]: ['brazil', residence],
     [speeches]: ['delegations', delegations]
   };
   function mount(doc, target) {
-    if (!doc || !kinds[doc.id] || !Array.isArray(doc.breakdown)) { return; }
+    if (!doc || !kinds[doc.id] || !Array.isArray(doc.id === firms ? doc.study?.economies : doc.breakdown)) { return; }
     const [name, render] = kinds[doc.id];
     const host = target || document.getElementById(name);
     if (!host) { return; }
@@ -330,5 +484,5 @@
       if (detail) { detail.href = 'series.html?id=' + doc.id + query(doc); }
     });
   }
-  window.FIGeography = { mount, policy, brazil, speeches, areas, query, single, snapshot };
+  window.FIGeography = { mount, policy, brazil, speeches, firms, areas, query, single, snapshot };
 })();

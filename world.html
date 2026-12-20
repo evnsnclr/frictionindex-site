@@ -11,10 +11,10 @@
 <meta name="description" content="Compare countries on AI use, work, public attitudes and government activity using dated, source-linked observations.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
-<link rel="stylesheet" href="assets/geography.css?v=74007bd61badc1be">
-<meta name="fi-manifest" content="c0e0b94c2aabc38b03e38adcfb4ceec49753ccf270ee6862c129b0b663b362d8">
+<link rel="stylesheet" href="assets/geography.css?v=d7d9736af9daea6b">
+<meta name="fi-manifest" content="3c873f3faa36d5d96fbdd4b425d826893e0ddff2ed98c4b3cfad0959fce0ba89">
 <meta name="fi-day" content="2026-12-20">
-<meta name="fi-edition" content="edition-bfd8fc28a338ab4dcd662d253f214fb54c3e8a6f">
+<meta name="fi-edition" content="edition-fe0f0bdc650354f61c26b846ee85550f96714e2e">
 </head>
 <body data-page="world">
 <a class="skip" href="#main">Skip to content</a>
@@ -32,7 +32,7 @@
 <main id="main" class="page page-whole">
   <div class="page-head">
     <h1 class="page-title">World</h1>
-    <p class="page-aside"><a href="#coverage">Coverage</a> · <a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#guidelines">Governments</a> · <a href="#brazil">Brazil</a> · <a href="#national">National sources</a></p>
+    <p class="page-aside"><a href="#firms">Firm survey</a> · <a href="#coverage">Coverage</a> · <a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#guidelines">Governments</a> · <a href="#brazil">Brazil</a> · <a href="#national">National sources</a></p>
   </div>
   <p id="load-error" class="notice" role="alert" hidden></p>
   <section class="country-lens" aria-label="Compare countries" hidden>
@@ -55,14 +55,16 @@
       <button type="button" class="btn" id="country-save" aria-label="Download this country table as CSV">Save table</button>
     </div>
     <p class="country-guide" id="country-studies" hidden></p>
+    <p class="country-guide" id="country-internet" hidden></p>
     <p class="country-guide" id="annual-guide" hidden>Each row uses the latest complete period shared by the pair when possible and the same period a year earlier. A rise from 4% to 5% is +1 percentage point (pp). Changes use unrounded inputs. Gaps, unfinished periods, quality flags and changed definitions can prevent a comparison. A dash means there is no comparable change. These comparisons cannot establish the effect of AI.</p>
-    <p class="country-examples">Try <a href="?country=KE&amp;peer=ZA">Kenya and South Africa</a> · <a href="?country=ID&amp;peer=PH">Indonesia and the Philippines</a> · <a href="?country=DE&amp;peer=FR">Germany and France</a> · <a href="?country=US&amp;peer=GB">US and UK</a></p>
+    <p class="country-examples">Try <a href="?country=KE&amp;peer=ZA&amp;firm=KE">Kenya and South Africa</a> · <a href="?country=ID&amp;peer=PH">Indonesia and the Philippines</a> · <a href="?country=MX&amp;peer=CO&amp;firm=MX">Mexico and Colombia</a> · <a href="?country=DE&amp;peer=FR">Germany and France</a> · <a href="?country=US&amp;peer=GB&amp;firm=US">US and UK</a></p>
     <p class="country-guide" id="country-guide">Each row uses the latest complete period shared by the pair when possible.
       A dash means no comparable observation. Place counts from the highest reported value, with ties sharing a place.
-      Ranks exclude regional totals, employment context, government press offices and figures with different definitions. Coverage and methods vary by source.</p>
+      Ranks exclude regional totals, employment context, ChatGPT and GitHub activity, government press offices and figures with different definitions. Coverage and methods vary by source.</p>
     <details class="geo-fold" id="missing-coverage"><summary>Which comparisons are missing?</summary><div id="country-missing"></div></details>
     <p id="country-gaps" class="small"></p>
   </section>
+  <section class="sec" id="firms" tabindex="-1" hidden></section>
   <section class="sec geographic" id="coverage" aria-labelledby="coverage-title" tabindex="-1">
     <div class="sec-head">
       <h2 id="coverage-title" class="sec-name">Where can we track change?</h2>
@@ -94,6 +96,7 @@
         <div class="geo-fields"><label for="coverage-place">Economy or territory <select id="coverage-place"></select></label></div>
         <p id="coverage-place-caption" class="geo-caption"></p>
         <p id="coverage-studies" class="geo-caption" hidden></p>
+        <p id="coverage-internet" class="geo-caption" hidden></p>
         <table class="geo-table coverage-breakdown" aria-label="Availability and reasons for missing year comparisons">
           <thead><tr><th scope="col">Measure</th><th scope="col">Latest here</th><th scope="col">One-year change</th></tr></thead>
           <tbody id="coverage-items"></tbody>
@@ -104,10 +107,12 @@
       <summary>How we count coverage</summary>
       <p>The denominator is the 197 economies in the <a href="#guidelines">2025 World Bank GovTech study</a>. This gives us a fixed list and regions including places with no country comparisons. It excludes Nicaragua. The Bank’s KSV and WBG link to XK and PS. Other two-letter keys use <a href="https://www.geonames.org/export/">GeoNames</a>. We list additional places separately.</p>
       <p>We count each economy once if any selected measure qualifies. A value can be old or flagged. A year of change requires both endpoints and every intervening period with a consistent definition, no quality flags and no break across the interval. The second date option requires a place to reach the newest complete period reported anywhere for that measure. Different measures can end in different years.</p>
-      <p>Only the country comparison files above enter the count. EU totals, language audiences, national studies and the separate speech and policy tables are outside it. A missing observation cannot tell us how much AI is used. Related survey questions can share the same sample.</p>
+      <p>Only measures in the country table enter the count. EU totals, language audiences, internet access, national studies and the separate speech and policy tables stay outside it. The <a href="#firms">World Bank firm survey</a> captures one interview per establishment. Its recalled adoption dates cannot establish a trend from repeated surveys.</p>
+      <p>ChatGPT message shares and GitHub developer counts describe activity within each platform. The same developer may appear in both GitHub topics. Missing observations can reflect publication thresholds. Use the filters to see how much coverage these sources add.</p>
+      <p><a href="world.html?coverage=occupations#coverage">Occupational employment shares</a> cover ICT professionals and general and keyboard clerks. Annual labor force statistics and the quarterly records use <a href="https://ilostat.ilo.org/databases/lfs/description/">different ILO employment definitions</a>. We compare years within each series. Changes in these shares can have many causes.</p>
       <p>The <strong>Surveys of AI use</strong> filter covers seven measures. Eurostat publishes four measures of individual generative AI use and the OECD publishes one. The other two are their enterprise surveys. The two populations can have different reporting years. The filter excludes vendor estimates, attitudes, job ads and occupational shares. See <a href="#national">national studies</a> for other definitions, including <a href="#brazil">Brazilian households</a> and <a href="series.html?id=intl_sg_business_ai_use">Singapore enterprises</a>.</p>
       <p>Try excluding the IMF job-posting series or limiting it to Lightcast groups 1 and 2. These groups have more comprehensive coverage, as described in <a href="https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf">note 17 of IMF Working Paper 26/220</a>. Our filter uses the <a href="https://data.imf.org/en/datasets/IMF.STA:WPAIAX">2025 IMF indicators</a>. Its sample can differ from the paper’s. The English and skills percentages describe ads in the database. The share of all vacancies captured is unknown.</p>
-      <p>The CSV includes every place and measure, both dates and missing values, regardless of filters. The <code>ai_use_survey</code> column labels the individual and business survey measures. <a href="editions.html#reproduce">Repeat the calculation offline</a> or <a href="review.html">check the source</a>.</p>
+      <p>The CSV includes every place and measure, both dates and missing values, regardless of filters. The <code>ai_use_survey</code> column labels the individual and business survey measures. The <code>activity_platform</code> column identifies the ChatGPT and GitHub measures. <a href="editions.html#reproduce">Repeat the calculation offline</a> or <a href="review.html">check the source</a>.</p>
     </details>
   </section>
   <section class="sec" id="diplomacy" aria-labelledby="debate-title" tabindex="-1" hidden></section>
@@ -116,7 +121,7 @@
   <section class="sec" id="brazil" tabindex="-1" hidden></section>
   <section class="national" id="national" hidden>
     <h2>National sources</h2>
-    <p class="geo-caption">Each chart follows one national definition. Canada asks about producing goods or delivering services. Singapore includes AI features built into other products. These sources sit outside the country comparison table.</p>
+    <p class="geo-caption">Each chart follows one national definition. Canada asks about producing goods or delivering services. Singapore includes AI features built into other products. <a href="series.html?id=intl_br_firm_ai_use">Brazil’s business survey</a> changed who was asked about AI in 2024. These sources sit outside the country comparison table.</p>
     <ul id="national-links"></ul>
     <p class="geo-caption" id="singapore-credit" hidden>Singapore figures from IMDA and the Department of Statistics, <a href="https://data.gov.sg/datasets/d_8cee89bd1611ca7c04d937024283512f/view">Infocomm Usage By Enterprises, Annual</a> under the <a href="https://data.gov.sg/open-data-licence">Singapore Open Data Licence</a>.</p>
   </section>
@@ -140,13 +145,13 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js?v=dcb77df5b3c0e259"></script>
+<script src="assets/chart.js?v=dd8ab4580d509064"></script>
 <script src="assets/core.js?v=6cfc228bdf07c888"></script>
-<script src="assets/geography.js?v=e2d2424968e6e7f3"></script>
+<script src="assets/geography.js?v=88b5d7c675e49bec"></script>
 <script src="assets/lists.js?v=74d9b522626fd614"></script>
-<script src="assets/intl.js?v=8bf8c8ec513998ae"></script>
+<script src="assets/intl.js?v=a1a1ac91ea7bcc62"></script>
 <script src="assets/debate.js?v=9371b46466bacb2d"></script>
-<script src="assets/coverage.js?v=db43dc66b4fcad0a"></script>
-<script src="assets/world.js?v=9939c3fdd8b39abc"></script>
+<script src="assets/coverage.js?v=11ea053d46647ee0"></script>
+<script src="assets/world.js?v=01297d5ecfd41e67"></script>
 </body>
 </html>

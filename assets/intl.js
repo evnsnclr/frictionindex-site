@@ -8,6 +8,11 @@
   'use strict';
   var FI = window.FI, C = FI.C, h = FI.h;
   var MAX = 6;
+  var platforms = new Map([['intl_openai_work_messages', 'ChatGPT'], ['intl_github_ai_pushers', 'GitHub'],
+    ['intl_github_llm_pushers', 'GitHub']]);
+  var internet = 'intl_itu_internet_use';
+  function occupation(id) { return /^intl_ilo_/.test(id); }
+  function unranked(doc) { return platforms.has(doc.id) || doc.id === internet || occupation(doc.id); }
   var US_STYLE = ['', '#000', 2.4];
   var OTHER_STYLE = ['', '#999', 0.9];
   var mounted = [];
@@ -15,13 +20,39 @@
 
   function keyOf(doc) { return doc && doc.key === 'lang' ? 'lang' : 'iso2'; }
   function codeOf(doc, c) { return String(c[keyOf(doc)] || '').trim(); }
-  function emph(doc) { return keyOf(doc) === 'iso2' ? (doc._focus || 'US') : null; }
+  function emph(doc) {
+    return keyOf(doc) === 'iso2' ? (doc._focus || (unranked(doc) ? doc.default_countries[0] : 'US')) : null;
+  }
   function up(x) { return String(x); }
 
   function countriesOf(doc) {
     return (Array.isArray(doc && doc.countries) ? doc.countries : []).filter(function (c) {
       return c && Array.isArray(c.points) && codeOf(doc, c);
     });
+  }
+
+  // A shared comparison must open the same lines. Keep view state outside
+  // the published object so that a JSON download still contains only data.
+  var selections = new WeakMap();
+  function select(doc, codes) {
+    if (keyOf(doc) !== 'iso2') { return null; }
+    var available = new Set(countriesOf(doc).map(function (r) { return r.iso2; }));
+    var chosen = Array.from(new Set(codes)).filter(function (k) { return available.has(k); }).slice(0, MAX);
+    selections.set(doc, chosen);
+    Object.defineProperty(doc, '_focus', { value: chosen[0] || null, writable: true, configurable: true, enumerable: false });
+    return chosen.length ? chosen : null;
+  }
+  function fromQuery(doc) {
+    var url = new URLSearchParams(location.search), first = url.get('country');
+    if (!first || keyOf(doc) !== 'iso2' || !countriesOf(doc).some(function (c) { return c.iso2 === first; })) { return null; }
+    return select(doc, [first].concat((url.get('also') || '').split(',')));
+  }
+  function countryQuery(doc) {
+    var chosen = selections.get(doc);
+    if (!chosen || !chosen.length) { return ''; }
+    var p = new URLSearchParams({ country: chosen[0] });
+    if (chosen.length > 1) { p.set('also', chosen.slice(1).join(',')); }
+    return '&' + p;
   }
 
   /* selected lines: the emphasised country first (when present), then the chosen or default codes; at most MAX */
@@ -55,6 +86,32 @@
 
   function fmtOf(doc) { return doc.format || { kind: 'number', decimals: 1 }; }
 
+  // Accessible values for the selected lines. A missing month, quarter or year
+  // remains in the denominator even if no country reported that period.
+  function availability(m, lines) {
+    var first = Infinity, last = -Infinity;
+    countriesOf(m.doc).forEach(function (c) {
+      if (!c.points.length) { return; }
+      first = Math.min(first, C.parseDate(c.points[0].t));
+      last = Math.max(last, C.parseDate(c.points[c.points.length - 1].t));
+    });
+    var month = function (t) { var d = new Date(t); return d.getUTCFullYear() * 12 + d.getUTCMonth(); };
+    var label = function (t) { return C.periodLabel(t, m.doc.cadence); };
+    var step = { monthly: 1, quarterly: 3, annual: 12 }[m.doc.cadence];
+    var total = (month(last) - month(first)) / step + 1;
+    var headings = ['Economy', 'Latest', m.doc.measure_kind === 'count' ? 'Developers' : 'Share', 'Periods'];
+    var rows = lines.map(function (l) {
+      var p = l.pts[l.pts.length - 1];
+      return h('tr', { 'data-iso': l.id }, [h('th', { scope: 'row', text: l.label }), h('td', { text: label(p.t) }),
+        h('td', { text: C.fmtValue(p.v, fmtOf(m.doc)) }), h('td', { text: l.pts.length + ' / ' + total })]);
+    });
+    m.availability.replaceChildren(h('table', { class: 'geo-table', 'aria-label': 'Coverage of selected economies' }, [
+      h('thead', {}, [h('tr', {}, headings.map(function (s) { return h('th', { scope: 'col', text: s }); }))]),
+      h('tbody', {}, rows)
+    ]), h('p', { class: 'geo-caption', text: 'Periods with data from ' + label(first) + ' to ' + label(last) +
+      '. Gaps mark missing observations. The latest date can differ by economy.' }));
+  }
+
   function draw(m) {
     var w = Math.round(m.box.clientWidth);
     if (!w) { return; }
@@ -63,7 +120,9 @@
     /* own extent, at most the last five years; the emphasised line drawn last (on top) */
     var t0 = Infinity, t1 = -Infinity;
     lines.forEach(function (l) { l.pts.forEach(function (p) { if (p.t < t0) { t0 = p.t; } if (p.t > t1) { t1 = p.t; } }); });
-    var dom = isFinite(t0) ? [Math.max(t0, C.yearsBack(t1, 5)), t1] : null;
+    if (m.availability) { availability(m, lines); }
+    var dom = isFinite(t0) ? [m.fullPeriod ? t0 : Math.max(t0, C.yearsBack(t1, 5)), t1] : null;
+    if (m.link) { m.link.href = m.base + countryQuery(m.doc); }
     var fmt = fmtOf(m.doc);
     var lastOf = function (l) { var q = l.pts.filter(function (p) { return !dom || p.t >= dom[0]; }); return q.length ? q[q.length - 1].v : null; };
     var withLast = lines.filter(function (l) { return lastOf(l) != null; });
@@ -87,15 +146,11 @@
     m.box.innerHTML = res.svg;
     var svg = m.box.querySelector('svg');
     m.lines = lines;
-    /* each country's own latest period is printed when they are not all the same */
-    var lastTs = lines.map(function (l) { var last = l.pts[l.pts.length - 1]; return last ? C.periodLabel(last.t, m.doc.cadence) : ''; });
-    var sameT = lastTs.every(function (x) { return x === lastTs[0]; });
     var eLine = lines.filter(function (l) { return l.style === US_STYLE; })[0];
     /* the foot names the latest complete period (an incomplete one stays drawn, hollow) */
     var eDone = eLine ? eLine.pts.filter(function (p) { return !p.partial; }) : [];
     var eLast = eDone.length ? eDone[eDone.length - 1] : eLine && eLine.pts.length ? eLine.pts[eLine.pts.length - 1] : null;
     var defaultFoot = eLast ? eLine.label + ' ' + C.fmtValue(eLast.v, fmt) + ' · ' + C.periodLabel(eLast.t, m.doc.cadence) : '';
-    void sameT;
     m.foot.textContent = defaultFoot;
     var keyPts = ((eLine && res.meta.lines[lines.indexOf(eLine)]) || res.meta.lines[0] || { pts: [] }).pts;
     FI.register({
@@ -115,7 +170,7 @@
         res.meta.lines.forEach(function (l) {
           var best = null, bd = Infinity;
           l.pts.forEach(function (p) { var d = Math.abs(p.t - t); if (d < bd) { bd = d; best = p; } });
-          if (best && bd <= (C.periodLen(m.doc.cadence) || 366 * FI.DAY)) { parts.push(l.id + ' ' + C.fmtValue(best.v, fmt)); if (best.partial && best.t === t) { open = true; } }
+          if (best && best.t === t) { parts.push(l.id + ' ' + C.fmtValue(best.v, fmt)); if (best.partial) { open = true; } }
         });
         m.foot.textContent = C.periodLabel(t, m.doc.cadence) + (open ? ' (incomplete)' : '') + ': ' + parts.join(' · ');
         FI.announce(m.foot.textContent);
@@ -127,8 +182,12 @@
   function head(doc, item, opts) {
     var title = String(doc.title || doc.id || 'International');
     var compact = ({
-      intl_ilo_ict_employment: 'ICT professionals’ share',
-      intl_ilo_clerks_employment: 'General and keyboard clerks'
+      intl_github_ai_pushers: 'GitHub developers · “ai” tag',
+      intl_github_llm_pushers: 'GitHub developers · “llm” tag',
+      intl_ilo_ict_employment: 'ICT professionals · quarterly',
+      intl_ilo_clerks_employment: 'Clerks · quarterly',
+      intl_ilo_ict_annual: 'ICT professionals · annual',
+      intl_ilo_clerks_annual: 'Clerks · annual'
     })[doc.id] || title;
     var hd = h(opts.heading || 'h3', { class: 'card-h' }, [opts.link ? h('a', { class: 'card-title', href: opts.link, title: title, text: compact }) : document.createTextNode(title)]);
     return [hd];
@@ -139,6 +198,8 @@
      country at one period: the US's latest period (else the period with the most countries). */
   var LINE_MIN = 4;
   function lineMode(doc) {
+    // A sparse series must never fall back to a cross-country ranking.
+    if (unranked(doc)) { return true; }
     var ts = {};
     countriesOf(doc).forEach(function (c) { c.points.forEach(function (p) { if (p && C.toNum(p.v) != null) { ts[p.t] = 1; } }); });
     if (Object.keys(ts).length < LINE_MIN) { return false; }
@@ -179,7 +240,9 @@
     art.appendChild(box);
     var foot = h('p', { class: 'card-foot intl-foot' });
     art.appendChild(foot);
-    var m = { doc: doc, box: box, foot: foot, chosen: opts.countries || null, n: uid++, compact: !!opts.compact };
+    var m = { doc: doc, box: box, foot: foot, chosen: opts.countries || null, n: uid++, compact: !!opts.compact,
+      availability: opts.availability, fullPeriod: !!(opts.availability || opts.fullPeriod),
+      base: opts.link, link: opts.link && art.querySelector('a.card-title'), onPick: opts.onPick };
     mounted.push(m);
     if (opts.large) { box.style.height = Math.round(Math.max(220, Math.min(window.innerHeight * 0.45, 420))) + 'px'; }
     requestAnimationFrame(function () { draw(m); FI.onWidth(box, function () { draw(m); }); });
@@ -213,8 +276,8 @@
         cb.addEventListener('change', function () {
           var sel = current().filter(function (x) { return x !== code; });
           if (cb.checked) { sel.push(code); }
-          m.chosen = sel.length ? sel : null;
-          if (!sel.length) { m.chosen = []; }
+          m.chosen = keyOf(doc) === 'iso2' ? select(doc, sel) : sel;
+          if (m.onPick) { m.onPick(m.chosen || []); }
           draw(m); build(); syncSum();
         });
         list.appendChild(h('label', { class: 'check' + (code === emph(doc) ? ' emph' : '') }, [cb, ' ' + (c.name || code) + ' (' + code + ')']));
@@ -409,13 +472,12 @@
   window.FIIntl = {
     card: card, picker: picker, pick: pick, crossSection: crossSection, strip: strip, ranked: ranked, rankText: rankText,
     seriesCard: seriesCard, mini: mini, MAX: MAX, keyOf: keyOf, lineMode: lineMode, LINE_MIN: LINE_MIN,
+    platforms: platforms, internet: internet, occupation: occupation, unranked: unranked,
+    fromQuery: fromQuery, countryQuery: countryQuery,
     focus: function (art, focus, peer) {
       var m = art && art._fiIntl;
       if (!m || keyOf(m.doc) !== 'iso2') { return; }
-      var codes = countriesOf(m.doc).map(function (c) { return c.iso2; });
-      var choice = [focus, peer].filter(function (k) { return codes.indexOf(k) !== -1; });
-      m.doc._focus = choice[0] || null;
-      m.chosen = choice.length ? choice : null;
+      m.chosen = select(m.doc, [focus, peer]);
       if (m.syncPicker) { m.syncPicker(); }
       draw(m);
     },

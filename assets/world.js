@@ -4,6 +4,7 @@
   'use strict';
   var FI = window.FI, C = FI.C, h = FI.h, $ = FI.$, store = FI.store;
   var CARD_KINDS = ['intl_compare', 'intl_cross_section'];
+  var platforms = window.FIIntl.platforms, internet = window.FIIntl.internet;
 
   function stageIndex(it) {
     var ids = store.stages.map(function (s) { return s.id; });
@@ -64,27 +65,29 @@
     var values = codes.map(function (k) { return obs[k].v; });
     var comparable = !a.definition_differs && b && !b.definition_differs;
     var institutions = set.doc.id === 'intl_gov_releases_naming_ai';
-    var occupation = /^intl_ilo_/.test(set.doc.id);
-    var rank = occupation || institutions || codes.indexOf(key) === -1 || codes.length < 2 ? null :
+    var occupation = window.FIIntl.occupation(set.doc.id);
+    var platform = platforms.get(set.doc.id);
+    var rank = platform || occupation || institutions || codes.indexOf(key) === -1 || codes.length < 2 ? null :
       1 + values.filter(function (v) { return v > a.v; }).length;
     var notes = [];
-    if (occupation) { notes.push('Employment context'); }
+    if (platform) { notes.push(platform === 'GitHub' ? 'Public activity · minimum 100 developers' : 'Sampled consumer messages · privacy noise'); }
+    if (occupation) { notes.push('Employment context · ' + (set.doc.cadence === 'annual' ? 'annual, 13th ICLS' : 'quarterly, 19th ICLS')); }
     if (institutions) { notes.push('Different document types by institution'); }
     if (a.definition_differs || (b && b.definition_differs)) { notes.push('Different survey definition'); }
-    if (a.break || (b && b.break)) { notes.push('Series break'); }
+    if (a.break || (b && b.break)) { notes.push(platform ? 'Previous period missing' : 'Series break'); }
     if (a.quality || (b && b.quality)) { notes.push(a.quality || b.quality); }
     if (t < set.dates[0]) { notes.push('Other data to ' + period(set.doc, set.dates[0])); }
     if (annual) {
       var left = difference(set, key, t);
       if (!left) { return null; }
       var right = comparable && difference(set, peer, t);
-      var changes = institutions ? [] : codes.map(function (code) { return difference(set, code, t); })
+      var changes = institutions || platform ? [] : codes.map(function (code) { return difference(set, code, t); })
         .filter(Boolean).map(function (pair) { return pair.value; });
       return { doc: set.doc, t: t, a: left.value, b: right ? right.value : null, rank: null, n: changes.length,
         notes: notes, values: changes, start: left.t, left: left, right: right || null };
     }
     return { doc: set.doc, t: t, a: a.v, b: comparable ? b.v : null, rank: rank, n: codes.length,
-      notes: notes, values: institutions || a.definition_differs ? [] : values };
+      notes: notes, values: institutions || platform || a.definition_differs ? [] : values };
   }
   function distribution(r) {
     var td = h('td', { class: 'distribution', 'aria-hidden': 'true' });
@@ -112,6 +115,7 @@
   }
 
   function unit(doc, change) {
+    if (platforms.get(doc.id) === 'GitHub') { return 'developers'; }
     return doc.format.kind === 'percent' ? (change ? 'pp' : '%') : FI.str(doc.format.suffix).trim();
   }
   function valueCell(row, left) {
@@ -119,7 +123,7 @@
     var format = row.doc.format, cell = h('td', { class: left ? 'num country-value' : 'num' });
     if (value == null) { cell.textContent = '—'; return cell; }
     if (!pair) { cell.textContent = C.fmtValue(value, format); return cell; }
-    var decimals = Math.max(1, format.decimals || 0);
+    var decimals = row.doc.measure_kind === 'count' ? 0 : Math.max(1, format.decimals || 0);
     var factor = Math.pow(10, decimals);
     var delta = Math.abs(value);
     var amount = delta > 0 && delta < 1 / factor ? String(delta) : delta.toFixed(decimals);
@@ -148,17 +152,54 @@
 
   function explorer(docs, singles) {
     var names = Object.create(null);
-    var sets = docs.map(function (doc) { return dataset(doc, names); }).filter(function (set) { return set.dates.length; });
+    var access = docs.find(function (d) { return d.id === internet; });
+    var sets = docs.filter(function (doc) { return doc.id !== internet; })
+      .map(function (doc) { return dataset(doc, names); }).filter(function (set) { return set.dates.length; });
     var keys = Object.keys(names).sort(function (a, b) { return names[a].localeCompare(names[b]); });
     if (!keys.length) { $('#coverage-error').hidden = false; return; }
     // A study that uses its own population stays outside ranks, counts and the paired CSV.
     var local = singles.filter(function (d) { return d && /^[A-Z]{2}$/.test(d.geo); });
-    function nationalLinks(parent, codes) {
-      var studies = local.filter(function (d) { return codes.includes(d.geo); });
+    var firms = singles.find(function (d) { return d && d.id === window.FIGeography.firms; });
+    function context(parent, codes) {
+      var places = access ? access.countries.filter(function (r) { return codes.includes(r.iso2); }) : [];
       parent.replaceChildren();
-      parent.hidden = studies.length === 0;
-      if (!studies.length) { return; }
-      parent.append('National sources outside this table');
+      parent.hidden = !places.length;
+      if (!places.length) { return; }
+      parent.append('Internet use · share of the population in the previous three months');
+      places.forEach(function (row) {
+        var p = row.points[row.points.length - 1];
+        parent.append(' · ', h('a', { href: 'series.html?id=' + internet + '&country=' + row.iso2,
+          text: row.name + ' ' + C.fmtValue(p.v, access.format) + ' (' + p.t.slice(0, 4) + ')' }));
+      });
+      parent.append('. ITU estimates give context for online data and stay outside the coverage totals.');
+    }
+    function nationalLinks(parent, codes) {
+      context($(parent.id === 'country-studies' ? '#country-internet' : '#coverage-internet'), codes);
+      var studies = local.filter(function (d) { return codes.includes(d.geo); });
+      var respondents = firms ? firms.study.economies.filter(function (r) { return codes.includes(r.iso2); }) : [];
+      parent.replaceChildren();
+      parent.hidden = !studies.length && !respondents.length;
+      if (parent.hidden) { return; }
+      parent.append('Other studies outside this table');
+      respondents.forEach(function (r) {
+        var url = new URL(location.href);
+        url.searchParams.set('firm', r.iso2);
+        url.searchParams.set('country', $('#country').value);
+        url.searchParams.set('peer', $('#peer').value);
+        var link = h('a', { href: 'world.html' + url.search + '#firms', text: r.name + ' · World Bank firm survey' });
+        link.addEventListener('click', function (event) {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) { return; }
+          var select = $('#firm-economy');
+          if (!select) { return; }
+          event.preventDefault();
+          select.value = r.iso2;
+          select.dispatchEvent(new Event('change'));
+          location.hash = 'firms';
+          $('#firms').focus({ preventScroll: true });
+          $('#firms').scrollIntoView({ block: 'start' });
+        });
+        parent.append(' · ', link);
+      });
       studies.forEach(function (d) {
         parent.append(' · ', h('a', { href: 'series.html?id=' + encodeURIComponent(d.id), text: d.title }));
       });
@@ -241,9 +282,13 @@
       }
       if (writeUrl) {
         params = new URLSearchParams(location.search);
+        var firmPicker = $('#firm-economy');
+        var follow = firmPicker && params.get('country') !== k && firms.study.economies.some(function (r) { return r.iso2 === k; });
+        if (firmPicker) { params.set('firm', follow ? k : firmPicker.value); }
         params.set('country', k); params.set('peer', other);
         if (annual) { params.set('view', 'change'); } else { params.delete('view'); }
         history.replaceState(null, '', location.pathname + '?' + params);
+        if (follow) { firmPicker.value = k; firmPicker.dispatchEvent(new Event('change')); }
       }
     }
     [focus, peer].forEach(function (el) { el.addEventListener('change', function () { update(true); }); });
@@ -269,7 +314,7 @@
     });
     var national = $('#national-links');
     singles.filter(Boolean).forEach(function (doc) {
-      if (doc.id === window.FIGeography.policy) { return; }
+      if (doc.id === window.FIGeography.policy || doc.id === window.FIGeography.firms) { return; }
       var pts = doc.points.filter(function (p) { return !p.partial && C.toNum(p.v) != null; });
       var last = pts[pts.length - 1];
       if (!last) { return; }
@@ -307,7 +352,7 @@
         var slot = h('div', { class: 'world-item', id: it.id, 'data-kind': it.kind });
         host.appendChild(slot);
         jobs.push(FI.loadJSON(FI.ROOT + it.file).then(function (doc) {
-          if (!FI.isObj(doc)) { slot.remove(); return; }
+          if (!FI.isObj(doc) || doc.id !== it.id || !FI.sameEdition(it.file, doc)) { slot.remove(); return; }
           docs[index] = doc;
           var link = 'series.html?id=' + encodeURIComponent(it.id);
           if (it.kind === 'intl_compare') {
@@ -326,7 +371,7 @@
           if (!det.open || built) { return; }
           built = true;
           singles.forEach(function (it, i) {
-            if (!national[i]) { return; }
+            if (!national[i] || national[i].id === window.FIGeography.firms) { return; }
             var c = window.FIIntl.seriesCard(national[i], it, { keySuffix: '-w' });
             grid.appendChild(c.el);
             if (c.start) { c.start(); }

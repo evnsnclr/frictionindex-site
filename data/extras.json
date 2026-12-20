@@ -1183,6 +1183,174 @@
    "measure_kind": "survey_share",
    "denominator": null,
    "default_view": null
+  },
+  {
+   "id": "intl_wb_firm_ai_use",
+   "file": "data/intl/intl_wb_firm_ai_use.json",
+   "kind": "intl_series",
+   "stage": "exposure",
+   "tier": "C",
+   "live": true,
+   "pipeline": "pipelines/intl_wb_firms.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "AI use by firms · World Bank survey",
+   "licence": [
+    "MIT-WB-IGO"
+   ],
+   "chain": true,
+   "names_ai": true,
+   "population": "registered establishments in the World Bank Enterprise Surveys frame, six-economy mean",
+   "measure_kind": "survey_share",
+   "denominator": null,
+   "default_view": null
+  },
+  {
+   "id": "intl_openai_work_messages",
+   "file": "data/intl/intl_openai_work_messages.json",
+   "kind": "intl_compare",
+   "stage": "exposure",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_openai_signals.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "Work-related messages on ChatGPT",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "chain": true,
+   "names_ai": true,
+   "population": "sampled consumer ChatGPT messages from eligible adult accounts by country and month",
+   "measure_kind": "share",
+   "denominator": null,
+   "default_view": null
+  },
+  {
+   "id": "intl_github_ai_pushers",
+   "file": "data/intl/intl_github_ai_pushers.json",
+   "kind": "intl_compare",
+   "stage": "exposure",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_github_topics.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "GitHub developers pushing to “ai” repositories",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "chain": true,
+   "names_ai": true,
+   "population": "distinct developers pushing to public repositories tagged ai by economy and quarter",
+   "measure_kind": "count",
+   "denominator": null,
+   "default_view": null
+  },
+  {
+   "id": "intl_github_llm_pushers",
+   "file": "data/intl/intl_github_llm_pushers.json",
+   "kind": "intl_compare",
+   "stage": "exposure",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_github_topics.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "GitHub developers pushing to “llm” repositories",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "chain": true,
+   "names_ai": true,
+   "population": "distinct developers pushing to public repositories tagged llm by economy and quarter",
+   "measure_kind": "count",
+   "denominator": null,
+   "default_view": null
+  },
+  {
+   "id": "intl_itu_internet_use",
+   "file": "data/intl/intl_itu_internet_use.json",
+   "kind": "intl_compare",
+   "stage": "context",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_itu_internet.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "Internet use in the past three months",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "chain": false,
+   "names_ai": false,
+   "population": "population of each reporting economy, ITU via World Development Indicators",
+   "measure_kind": "share",
+   "denominator": null,
+   "default_view": null
+  },
+  {
+   "id": "intl_br_firm_ai_use",
+   "file": "data/intl/intl_br_firm_ai_use.json",
+   "kind": "intl_series",
+   "stage": "exposure",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_br_enterprises.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "AI use by firms in Brazil",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "chain": true,
+   "names_ai": true,
+   "population": "firms in covered sectors with 10 or more people employed in Brazil, TIC Empresas",
+   "measure_kind": "survey_share",
+   "denominator": null,
+   "default_view": null
+  },
+  {
+   "id": "intl_ilo_ict_annual",
+   "file": "data/intl/intl_ilo_ict_annual.json",
+   "kind": "intl_compare",
+   "stage": "context",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_ilo_annual.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "ICT professionals as a share of employment · annual",
+   "licence": [
+    "ILOSTAT-reuse"
+   ],
+   "chain": false,
+   "names_ai": false,
+   "population": "Employed people in ILOSTAT annual labor force statistics, 13th ICLS definition",
+   "measure_kind": "share",
+   "denominator": "total employment in thousands from the same source and year",
+   "default_view": null
+  },
+  {
+   "id": "intl_ilo_clerks_annual",
+   "file": "data/intl/intl_ilo_clerks_annual.json",
+   "kind": "intl_compare",
+   "stage": "context",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_ilo_annual.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "General and keyboard clerks as a share of employment · annual",
+   "licence": [
+    "ILOSTAT-reuse"
+   ],
+   "chain": false,
+   "names_ai": false,
+   "population": "Employed people in ILOSTAT annual labor force statistics, 13th ICLS definition",
+   "measure_kind": "share",
+   "denominator": "total employment in thousands from the same source and year",
+   "default_view": null
   }
  ],
  "geo": [
@@ -1239,7 +1407,15 @@
   "data/intl/intl_uk_ai_headcount.json",
   "data/intl/intl_br_genai_use.json",
   "data/intl/intl_govtech_ai_guidelines.json",
-  "data/intl/intl_sg_business_ai_use.json"
+  "data/intl/intl_sg_business_ai_use.json",
+  "data/intl/intl_wb_firm_ai_use.json",
+  "data/intl/intl_openai_work_messages.json",
+  "data/intl/intl_github_ai_pushers.json",
+  "data/intl/intl_github_llm_pushers.json",
+  "data/intl/intl_itu_internet_use.json",
+  "data/intl/intl_br_firm_ai_use.json",
+  "data/intl/intl_ilo_ict_annual.json",
+  "data/intl/intl_ilo_clerks_annual.json"
  ],
  "lists": [
   "data/items/resp_cyber_agency_ai_items.json",

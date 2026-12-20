@@ -326,7 +326,7 @@
     var src = FI.isObj(d.source) ? d.source : {};
     var site = store.site || {};
     var link = (asofInfo && asofInfo.vintage && asofLink()) || (baseUrl() + '?id=' + encodeURIComponent(id) +
-      (d._focus ? '&country=' + encodeURIComponent(d._focus) : '') + window.FIGeography.query(d));
+      window.FIIntl.countryQuery(d) + window.FIGeography.query(d));
     var parts = [FI.str(d.title) || id + '.'];
     parts[0] = parts[0].replace(/\.?$/, '.');
     parts.push('Friction Index' + (FI.str(site.maintainer) ? ' (maintainer ' + site.maintainer + ')' : '') + ', series ' + id + '.');
@@ -352,7 +352,8 @@
     var src = FI.isObj(d.source) ? d.source : {};
     return [
       'Source: ' + (FI.str(src.attribution) || FI.str(src.name)) + (FI.str(src.license) ? ' · License: ' + FI.str(src.license) : ''),
-      (d.history_date ? 'Saved values ' + d.history_date : 'Retrieved ' + FI.str(src.retrieved)) + ' · Friction Index · ' + (asofLink() || baseUrl() + '?id=' + id)
+      (d.history_date ? 'Saved values ' + d.history_date : 'Retrieved ' + FI.str(src.retrieved)) + ' · Friction Index · ' +
+        (asofLink() || baseUrl() + '?id=' + id + window.FIIntl.countryQuery(d) + window.FIGeography.query(d))
     ];
   }
   function copyText(text, what) {
@@ -369,16 +370,17 @@
 
   function renderShare(d, svgOf) {
     $('#citation').textContent = citation(d);
-    if (d.breakdown) {
+    if (d.breakdown || d.study) {
       document.addEventListener('geography-change', function () { $('#citation').textContent = citation(d); });
     }
     var perm = function () {
-      var focus = d._focus ? '&country=' + encodeURIComponent(d._focus) : '';
+      var focus = window.FIIntl.countryQuery(d);
       if (d.history_date) { return asofLink(); }
       return baseUrl() + '?id=' + encodeURIComponent(id) + focus + window.FIGeography.query(d) + FI.hashString(FI.hashExtra);
     };
     var emb = function () {
-      var u = baseUrl().replace(/series\.html$/, 'embed.html') + '?id=' + encodeURIComponent(id) + window.FIGeography.query(d) + (asofInfo && asofInfo.vintage ? '&asof=' + asofInfo.vintage : '') + FI.hashString(FI.hashExtra);
+      var u = baseUrl().replace(/series\.html$/, 'embed.html') + '?id=' + encodeURIComponent(id) +
+        window.FIIntl.countryQuery(d) + window.FIGeography.query(d) + (asofInfo && asofInfo.vintage ? '&asof=' + asofInfo.vintage : '') + FI.hashString(FI.hashExtra);
       return '<iframe src="' + u + '" width="100%" height="380" title="' + C.esc(FI.str(d.title) || id) + '" loading="lazy" style="border:0"></iframe>';
     };
     $('#act-link').onclick = function () { copyText(perm(), 'Link'); };
@@ -402,11 +404,49 @@
     var js = h('button', { type: 'button', class: 'btn', text: 'JSON' });
     js.onclick = function () { FI.download(id + stamp + '.json', FI.jsonOf(d, head()), 'application/json'); };
     links.push(js);
+    if (id === 'intl_openai_work_messages' && typeof d.source_snapshot === 'string') {
+      var messages = h('button', { type: 'button', class: 'btn', id: 'signals-source', text: 'Original country table (CSV)' });
+      messages.onclick = function () { FI.download('signals-work-messages-' + d.source.retrieved + '.csv',
+        d.source_snapshot, 'text/csv'); };
+      links.push(messages, FI.extLink('https://cdn.openai.com/signals/data-dictionary.pdf', 'Data dictionary (PDF)'));
+    }
     if (id === 'intl_sg_business_ai_use' && typeof d.source_snapshot === 'string') {
       var original = h('button', { type: 'button', class: 'btn', id: 'sg-source', text: 'Original AI row (JSON)' });
       original.onclick = function () { FI.download('singapore-enterprises-' + d.source.retrieved + '.json',
         d.source_snapshot, 'application/json'); };
       links.push(original, FI.extLink('https://tablebuilder.singstat.gov.sg/api/table/tabledata/M651551', 'Check SingStat table'));
+    }
+    if (id === 'intl_br_firm_ai_use' && FI.isObj(d.source_snapshot)) {
+      var files = $('#survey-files');
+      files.replaceChildren();
+      Object.keys(d.source_snapshot).sort().reverse().forEach(function (year) {
+        var source = d.source_snapshot[year].files;
+        files.appendChild(h('li', null, [year + ' · ', FI.extLink(source.table.url, 'Tables (ZIP)'), ' · ',
+          FI.extLink(source.form.url, 'Questionnaire (ODT)'), ' · ', FI.extLink(source.method.url, 'Method (ODT)')]));
+      });
+      $('#survey-sources').hidden = false;
+    }
+    if (window.FIIntl.occupation(id) && d.source_snapshot) {
+      var extract = h('button', { type: 'button', class: 'btn', id: 'ilo-source', text: 'ILOSTAT rows and flags (CSV)' });
+      extract.onclick = function () {
+        FI.download('ilostat-occupations-' + d.source.retrieved + '.csv', d.source_snapshot.csv, 'text/csv');
+      };
+      links.push(extract, FI.extLink('https://rplumber.ilo.org/files/website/bulk/dic.html', 'Code lists'));
+    }
+    if (id === 'intl_itu_internet_use' && typeof d.source_snapshot === 'string') {
+      var inputs = h('button', { type: 'button', class: 'btn', id: 'internet-source', text: 'World Bank inputs (ZIP)' });
+      inputs.onclick = function () {
+        var bytes = Uint8Array.from(atob(d.source_snapshot), function (c) { return c.charCodeAt(0); });
+        FI.download('wdi-internet-' + d.source.retrieved + '.zip', bytes, 'application/zip');
+      };
+      links.push(inputs);
+    }
+    if (id === 'intl_github_ai_pushers' || id === 'intl_github_llm_pushers') {
+      var ref = /^https:\/\/github\.com\/github\/innovationgraph\/blob\/([0-9a-f]{40})\/data\/topics\.csv$/.exec(d.source.url);
+      if (ref) {
+        links.push(FI.extLink('https://raw.githubusercontent.com/github/innovationgraph/' + ref[1] + '/data/topics.csv',
+          'Original topics (CSV)'), FI.extLink('https://github.com/github/innovationgraph/blob/' + ref[1] + '/docs/datasheet.md', 'Method'));
+      }
     }
     /* a link list has no chart to save */
     if (!(store.itemById[id] && store.itemById[id].kind === 'items')) {
@@ -716,12 +756,56 @@
       }
       else if (k === 'intl_compare') {
         var country = param('country');
-        var match = country && d.key !== 'lang' && (d.countries || []).some(function (c) { return c.iso2 === country; });
-        if (match) { Object.defineProperty(d, '_focus', { value: country, writable: true, enumerable: false }); }
-        var art = window.FIIntl.card(d, { item: meta, large: true, heading: 'h2', countries: match ? [country] : null });
+        var match = window.FIIntl.fromQuery(d);
+        var showPanel = window.FIIntl.unranked(d);
+        var availability = showPanel ? h('div', { class: 'panel-periods', 'aria-live': 'polite' }) : null;
+        if (showPanel) {
+          if (country && !match) {
+            host.appendChild(h('p', { class: 'notice', text: 'No observations for that economy. Showing the default selection.' }));
+          }
+          host.appendChild(h('p', { class: 'panel-scope', text: d.subtitle }));
+        }
+        var art = window.FIIntl.card(d, { item: meta, large: true, heading: 'h2', countries: match,
+          availability: availability, onPick: d.key === 'lang' ? null : function (codes) {
+            var u = new URL(location.href);
+            u.searchParams.delete('country');
+            u.searchParams.delete('also');
+            new URLSearchParams(window.FIIntl.countryQuery(d)).forEach(function (v, k) { u.searchParams.set(k, v); });
+            history.replaceState(null, '', u);
+            $('#citation').textContent = citation(d);
+            var back = $('#compare-countries');
+            if (back) { back.href = 'world.html' + (codes.length ? '?country=' + codes[0] + '&peer=' + (codes[1] || '') : '') + '#' + id; }
+            var note = host.querySelector('.notice');
+            if (note) { note.remove(); }
+          } });
         dropHead(art);
         host.appendChild(art);
         if (!art._fiStrip) { art.appendChild(window.FIIntl.picker(d, art)); }
+        if (availability) { host.appendChild(availability); }
+        if (window.FIIntl.platforms.has(id)) {
+          var chat = window.FIIntl.platforms.get(id) === 'ChatGPT';
+          host.appendChild(h('p', { class: 'country-guide', text: chat ?
+            'OpenAI weights messages by day and adds privacy noise. The sample covers eligible adult consumer accounts and excludes users who disabled training or deleted their accounts. Estimates for smaller groups can vary widely. New releases can revise earlier months.' :
+            'GitHub assigns activity to a developer’s most frequent daily location during the quarter. VPNs can affect this estimate. Tags describe repositories. These counts cannot measure how many developers use AI tools or how many jobs they hold.' }));
+          host.appendChild(h('p', { class: 'links-line' }, [
+            h('a', { href: 'world.html?coverage=' + id + (match ? '&inspect=' + country + '#coverage-detail' : '#coverage'),
+              text: 'Check regional coverage' }), ' · ',
+            FI.extLink(chat ? 'https://cdn.openai.com/signals/data-dictionary.pdf' :
+              d.source.url.replace('/data/topics.csv', '/docs/datasheet.md'), 'Sampling and definitions')]));
+        }
+        if (window.FIIntl.occupation(id)) {
+          host.appendChild(h('p', { class: 'country-guide' }, [
+            'The numerator and total employment come from the same survey. Both are in thousands. ',
+            d.cadence === 'annual' ? 'We omit unreliable values and records with extra restrictions on geography, age, reference period or employment definition. ' : '',
+            'Keep annual and quarterly results separate. ',
+            FI.extLink('https://ilostat.ilo.org/databases/lfs/description/', 'Employment definitions'), ' · ',
+            h('a', { href: 'world.html?coverage=occupations' + (match ? '&inspect=' + country + '#coverage-detail' : '#coverage'), text: 'Check regional coverage' })]));
+        }
+        if (id === window.FIIntl.internet) {
+          host.appendChild(h('p', { class: 'country-guide' }, [
+            'Annual ITU estimates appear separately from the AI coverage totals. Years with no reported value are blank. ',
+            FI.extLink('https://databank.worldbank.org/metadataglossary/world-development-indicators/series/IT.NET.USER.ZS', 'Indicator definition')]));
+        }
         if (id === 'intl_imf_aiax_postings') {
           host.appendChild(h('p', { class: 'links-line' }, [h('a', {
             href: 'world.html?coverage=' + id + (match ? '&inspect=' + country + '#coverage-detail' : '#coverage'),
@@ -729,7 +813,7 @@
         }
         if (d.key !== 'lang') {
           host.appendChild(h('p', { class: 'links-line' }, [h('a', {
-            href: 'world.html' + (match ? '?country=' + encodeURIComponent(country) : '') + '#' + id,
+            id: 'compare-countries', href: 'world.html' + (match ? '?country=' + match[0] + '&peer=' + (match[1] || '') : '') + '#' + id,
             text: 'Compare countries →' })]));
         }
       }

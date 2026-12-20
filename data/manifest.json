@@ -14,8 +14,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 41641,
-   "sha256": "7ab1e2b80ef3fea9072c57c12ff49f0c2892c1d07ad5b58ba71657d4d83c8f58"
+   "bytes": 43273,
+   "sha256": "de991eae97a8cfa39496d9647a3f1f6940ca188b0b5cf9824964d5db12d34545"
   },
   {
    "path": "data/analysis/forecast_vs_actual.json",
@@ -37,10 +37,11 @@
     "CC-BY",
     "CC-BY-4.0",
     "CC-BY-SA-4.0",
-    "ILOSTAT-reuse"
+    "ILOSTAT-reuse",
+    "CC0-1.0"
    ],
-   "bytes": 15132,
-   "sha256": "7c3c1abea575f46379c1ad2e63a23dad6d1b1e412ada04aa1a15e26b2343ecd5"
+   "bytes": 19105,
+   "sha256": "0b9364c464a379b82428ad2a58337942c9b6722d9b63e9ad2ea0c958b63af7af"
   },
   {
    "path": "data/analysis/movers.json",
@@ -97,8 +98,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 35800,
-   "sha256": "4ae3ef2e3d1bbab70e8d25173acfe6ea5472c69f8437c1e8f7fdc6bb971ec09d"
+   "bytes": 40969,
+   "sha256": "18df6efdf96e31b62c279162c3d7b886ed43bf6cd1c99d490d9d29b696e8211d"
   },
   {
    "path": "data/feed.json",
@@ -284,6 +285,16 @@
    "sha256": "81bbb45d672b59fbda75390e158dd225bedc3709680bd15d7ae04446ea3bfdfa"
   },
   {
+   "path": "data/intl/intl_br_firm_ai_use.json",
+   "kind": "intl_series",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 5064,
+   "id": "intl_br_firm_ai_use",
+   "sha256": "a91eec2a26188e1d4100aa7ea1ae77490449488ab58cb4c357cd52a6187cb8dd"
+  },
+  {
    "path": "data/intl/intl_br_genai_use.json",
    "kind": "intl_series",
    "licence": [
@@ -374,6 +385,26 @@
    "sha256": "9a1e4e0460e49d69da73f023a555bc7b212d454d29ca97c68d805fbfa6eff8ae"
   },
   {
+   "path": "data/intl/intl_github_ai_pushers.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 26088,
+   "id": "intl_github_ai_pushers",
+   "sha256": "65e0dcb71da9bce23ab6c52bfb3837759ac27441a633e1ec376212f717cf78b5"
+  },
+  {
+   "path": "data/intl/intl_github_llm_pushers.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 16823,
+   "id": "intl_github_llm_pushers",
+   "sha256": "feccb88169088ea3e86b88f1d790841047ac209eca03bd07ad25147cee946e83"
+  },
+  {
    "path": "data/intl/intl_gov_releases_naming_ai.json",
    "kind": "intl_compare",
    "licence": [
@@ -404,6 +435,16 @@
    "sha256": "5259d0c4d8b536b245dfd1b585ae003659fcc7df9e8897acf0bc9de1a0482785"
   },
   {
+   "path": "data/intl/intl_ilo_clerks_annual.json",
+   "kind": "intl_compare",
+   "licence": [
+    "ILOSTAT-reuse"
+   ],
+   "bytes": 257182,
+   "id": "intl_ilo_clerks_annual",
+   "sha256": "fc1ebf3e69f38cfa0cbccfd2bc70ddc70e868cf6fb27be1045fe210d79cbfe71"
+  },
+  {
    "path": "data/intl/intl_ilo_clerks_employment.json",
    "kind": "intl_compare",
    "licence": [
@@ -412,6 +453,16 @@
    "bytes": 183692,
    "id": "intl_ilo_clerks_employment",
    "sha256": "93542265f7c178668edd993168e593c74cab45bff8ac1f72e7b8f46d3106c9bb"
+  },
+  {
+   "path": "data/intl/intl_ilo_ict_annual.json",
+   "kind": "intl_compare",
+   "licence": [
+    "ILOSTAT-reuse"
+   ],
+   "bytes": 241550,
+   "id": "intl_ilo_ict_annual",
+   "sha256": "bab2235d034fe35b4078a19f7354b85205a73837f22b55e3bc76986e36566e7b"
   },
   {
    "path": "data/intl/intl_ilo_ict_employment.json",
@@ -454,6 +505,16 @@
    "sha256": "62249bb00c79bb17e4bec19ae8c655e2210897d0bfd01de152ca02d25cf7b4be"
   },
   {
+   "path": "data/intl/intl_itu_internet_use.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 188294,
+   "id": "intl_itu_internet_use",
+   "sha256": "eef1a404c60f833658c99de5c29a52440038587e3fac89124f39374fe35ff986"
+  },
+  {
    "path": "data/intl/intl_ms_ai_diffusion.json",
    "kind": "intl_compare",
    "licence": [
@@ -482,6 +543,16 @@
    "bytes": 5545,
    "id": "intl_oecd_individuals_genai",
    "sha256": "826f37d66d4c8a6e2b6a48b21306d8be0a59381b702d80e0e36a0603448e3d2c"
+  },
+  {
+   "path": "data/intl/intl_openai_work_messages.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 405053,
+   "id": "intl_openai_work_messages",
+   "sha256": "fb28d35dad357b266b17c20de8802acdfa500c942d3b96e85418ecb97d719f11"
   },
   {
    "path": "data/intl/intl_sg_business_ai_use.json",
@@ -532,6 +603,16 @@
    "bytes": 68600,
    "id": "intl_un_debate_ai",
    "sha256": "0fa007fa3f5bebeebbaf06bed43a516cb1cbeaa8d88e3f08d9c3e6719afea6f8"
+  },
+  {
+   "path": "data/intl/intl_wb_firm_ai_use.json",
+   "kind": "intl_series",
+   "licence": [
+    "MIT-WB-IGO"
+   ],
+   "bytes": 5128,
+   "id": "intl_wb_firm_ai_use",
+   "sha256": "844af65724a9debfe8ef883f326c297a0f76c2527a651a585d5708265c046d10"
   },
   {
    "path": "data/intl/intl_wiki_ai_views_by_language.json",
@@ -650,7 +731,7 @@
     "CC-BY-4.0"
    ],
    "bytes": 938657,
-   "sha256": "51d09cd2435d3356b71c02294d06a90037515ad202e9e04f3d17489518f2bc0f"
+   "sha256": "67b10f1c3a065c69a998987bcafee19bf413e218ec2085b5c7bbd691f5db37c2"
   },
   {
    "path": "data/reading_notes.json",
@@ -658,8 +739,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 29244,
-   "sha256": "c1bb8e83acff3fa794a55803bbd8233300b01545cefca8858c52e65a8c31cd69"
+   "bytes": 31385,
+   "sha256": "4a00008a2107c6b587c0db0c0b26bbe7b89bead2a3a1d383a95df8238183da0c"
   },
   {
    "path": "data/registry.json",
@@ -1697,7 +1778,7 @@
     "CC-BY-4.0"
    ],
    "bytes": 788,
-   "sha256": "6d54ce8b33bca0d7752da31739910a6013a0b467dfd6a6b7befa7606a8301e82"
+   "sha256": "b9c466b8ab5995aac3da2008b8cd5f5f57f1c737eb6684be072c4fd5000614c9"
   },
   {
    "path": "data/states/AK.json",
@@ -2381,8 +2462,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 72771,
-   "sha256": "91cde6d3e955aaae8f61351b15f1897455f8397e3b82a884749de7a5dc1e4386"
+   "bytes": 76588,
+   "sha256": "bd17317601233d21e351287aecff1ca8424806abd76db857fab7654a84b77b85"
   },
   {
    "path": "data/vintages/att_beigebook_districts_naming_ai/2026.jsonl",
@@ -3430,9 +3511,9 @@
   "forecast_compare": 1,
   "forecast_grading": 1,
   "geo": 13,
-  "intl_compare": 17,
+  "intl_compare": 23,
   "intl_cross_section": 2,
-  "intl_series": 10,
+  "intl_series": 12,
   "items": 2,
   "members": 1,
   "mix": 5,

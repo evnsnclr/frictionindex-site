@@ -3555,6 +3555,190 @@
    ]
   },
   {
+   "name": "intl-wb-firm-ai-use",
+   "path": "data/intl/intl_wb_firm_ai_use.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI use by firms · World Bank survey",
+   "description": "Average of the estimates for India, Jordan, Kenya, Mexico, Nigeria and Thailand, with each economy weighted equally. Managers or owners reported use in a single 2026 survey. The United States was surveyed separately in the same study.",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "MIT-WB-IGO",
+     "title": "MIT with World Bank IGO Rider for the replication package. See NOTICES. This file contains published aggregates only.",
+     "path": "https://reproducibility.worldbank.org/catalog/712"
+    }
+   ],
+   "sources": [
+    {
+     "title": "World Bank · Adopting Fast and Slow (WPS 11531)",
+     "path": "https://reproducibility.worldbank.org/catalog/712"
+    }
+   ]
+  },
+  {
+   "name": "intl-openai-work-messages",
+   "path": "data/intl/intl_openai_work_messages.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Work-related messages on ChatGPT",
+   "description": "Share of sampled consumer ChatGPT messages classified as work-related. The sample excludes enterprise accounts and Codex. Privacy noise and small local samples can move these estimates. A message share cannot tell us how many people use AI.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OpenAI Signals · country and month",
+     "path": "https://openai.com/signals/data-download/"
+    }
+   ]
+  },
+  {
+   "name": "intl-github-ai-pushers",
+   "path": "data/intl/intl_github_ai_pushers.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "GitHub developers pushing to “ai” repositories",
+   "description": "Distinct developers who pushed to a public repository tagged “ai” during the quarter. Contributors choose tags. The two topics can overlap. GitHub omits counts below 100. IP-based location can be imprecise.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GitHub Innovation Graph · Topics",
+     "path": "https://github.com/github/innovationgraph/blob/c8b595d6901196db5e155c48f65b346615737ceb/data/topics.csv"
+    }
+   ]
+  },
+  {
+   "name": "intl-github-llm-pushers",
+   "path": "data/intl/intl_github_llm_pushers.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "GitHub developers pushing to “llm” repositories",
+   "description": "Distinct developers who pushed to a public repository tagged “llm” during the quarter. Contributors choose tags. The two topics can overlap. GitHub omits counts below 100. IP-based location can be imprecise.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GitHub Innovation Graph · Topics",
+     "path": "https://github.com/github/innovationgraph/blob/c8b595d6901196db5e155c48f65b346615737ceb/data/topics.csv"
+    }
+   ]
+  },
+  {
+   "name": "intl-itu-internet-use",
+   "path": "data/intl/intl_itu_internet_use.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Internet use in the past three months",
+   "description": "Share of the population that used the internet from any location. ITU figures can include estimates. The latest year varies by economy. This gives context for who can appear in online data. It measures neither AI use nor the size of a platform’s audience.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ITU via World Bank · World Development Indicators",
+     "path": "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+    }
+   ]
+  },
+  {
+   "name": "intl-br-firm-ai-use",
+   "path": "data/intl/intl_br_firm_ai_use.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI use by firms in Brazil",
+   "description": "Share of all firms with 10+ people employed in covered sectors. Only firms with an IT department were asked in 2021 and 2023. From 2024, firms with an IT specialist also qualified. AI includes speech recognition and workflow automation. Bars show 95% intervals for each survey year.",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cetic.br · TIC Empresas, H9",
+     "path": "https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/expandido/"
+    }
+   ]
+  },
+  {
+   "name": "intl-ilo-ict-annual",
+   "path": "data/intl/intl_ilo_ict_annual.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "ICT professionals as a share of employment · annual",
+   "description": "Share of employed people working as information and communications technology professionals (ISCO-08 group 25). Annual labor force statistics use the 13th ICLS definition. The quarterly chart uses a different employment definition. Survey coverage varies. A change in share cannot establish how many jobs AI created or displaced.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "ILOSTAT-reuse",
+     "title": "ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/",
+     "path": "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ILOSTAT · Labour Force Statistics",
+     "path": "https://ilostat.ilo.org/data/bulk/"
+    }
+   ]
+  },
+  {
+   "name": "intl-ilo-clerks-annual",
+   "path": "data/intl/intl_ilo_clerks_annual.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "General and keyboard clerks as a share of employment · annual",
+   "description": "Share of employed people working as general and keyboard clerks (ISCO-08 group 41). Annual labor force statistics use the 13th ICLS definition. The quarterly chart uses a different employment definition. Survey coverage varies. A change in share cannot establish how many jobs AI created or displaced.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "ILOSTAT-reuse",
+     "title": "ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/",
+     "path": "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "ILOSTAT · Labour Force Statistics",
+     "path": "https://ilostat.ilo.org/data/bulk/"
+    }
+   ]
+  },
+  {
    "name": "overlay-releases",
    "path": "data/overlays/releases.json",
    "format": "json",
@@ -4979,6 +5163,10 @@
     {
      "name": "ILOSTAT-reuse",
      "path": "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    },
+    {
+     "name": "CC0-1.0",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
    ]
   },

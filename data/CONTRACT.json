@@ -122,7 +122,7 @@
    "partial": "true when the period is incomplete (open period, publication lag)",
    "segment": "string: definition or coverage segment",
    "n": "number: denominator or base",
-   "break": "true at a definition break",
+   "break": "true where a new segment starts after a definition change, source change or missing period. Do not draw a line or calculate a change across this boundary.",
    "definition_differs": "true when this observation's national definition differs",
    "quality": "string: upstream quality grade",
    "count": "number: numerator behind a share",
@@ -208,7 +208,11 @@
   "intl_series": {
    "$comment": "One national or international aggregate over time. A single survey wave supplies one point.",
    "keys": "as series, with geo required. Three named datasets include a breakdown verified against the aggregate.",
-   "source_snapshot": "Only intl_sg_business_ai_use. Exact UTF-8 response text for one licensed national percentage row and its public data.gov.sg query metadata. Matches source.data_sha256. Reject unexpected fields, periods or mismatched points.",
+   "source_snapshot": {
+    "intl_sg_business_ai_use": "Exact UTF-8 response text for one licensed national percentage row and its public data.gov.sg query metadata. Matches source.data_sha256. Reject unexpected fields, periods or mismatched points.",
+    "intl_br_firm_ai_use": "TIC Empresas H9 object keyed by survey year. Each wave records percent, margin_pp (95%), weighted_yes, weighted_no and files. Each table, form and method entry records the public URL and SHA-256. The sums are weighted population estimates."
+   },
+   "study": "Only intl_wb_firm_ai_use. WPS 11531 Table 1 sample and field months and Figure 2 percentages by economy (firm or employment weighted). Table 2 and Figure 7 pair the equal mean of six surveyed economies with the US. Each staffing item has its own adopter base. Includes paper, questionnaire, replication package and file hashes. One 2026 survey, outside trend coverage.",
    "breakdown": {
     "intl_br_genai_use": "Eight M1 geographic rows. Name, original Portuguese label, sheet row, percent v, 95% margin moe, endpoints ci95_low/high, weighted_yes and weighted_base (population estimates). National, area and region are different partitions.",
     "intl_govtech_ai_guidelines": "One row per covered economy. Original code, two-letter comparison key (iso2, including KSV to XK and WBG to PS), name, region, collection method (S survey or R remote research), answer (no, draft, yes) and sheet row. Only 2025 has this question.",
@@ -341,6 +345,7 @@
     "key?",
     "countries",
     "default_countries",
+    "source_snapshot?",
     "data_through?",
     "unmapped?",
     "breaks?",
@@ -351,6 +356,12 @@
    ],
    "key": "iso2 (default) or lang: which field of countries[] identifies a line",
    "countries": "[{iso2, lang?, name, article?, postings?, points: [point]}]",
+   "source_snapshot": {
+    "intl_openai_work_messages": "Exact UTF-8 work-related country-month CSV in the public OpenAI Signals ZIP, with both flag values. The extractor validates all pairs against the input checksum and published lines. A new edition replaces the entire sample.",
+    "intl_itu_internet_use": "Base64-encoded ZIP of indicator.json, metadata.json and economies.json. These are the original WDI API responses. source.data_sha256 identifies indicator.json.",
+    "intl_ilo_ict_annual": "Object with csv (UTF-8 text of the sorted both-sex survey extract for ISCO-08 25, 41 and total, including suppressed observations and notes) and csv_sha256. source.data_sha256 identifies the original ILOSTAT file.",
+    "intl_ilo_clerks_annual": "Same survey extract and file hashes as intl_ilo_ict_annual."
+   },
    "postings": "Only intl_imf_aiax_postings. Per economy, year 2025, Lightcast coverage group (1 to 4), english_pct and skills_pct (0 to 100). These describe the source sample.",
    "default_countries": "[key values]"
   },

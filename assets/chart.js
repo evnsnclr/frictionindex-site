@@ -669,13 +669,13 @@
     return [[d0, String(a)], [d1, String(b)]];
   }
 
-  function xTicks(x0, x1, plotW, fs) {
+  function xTicks(x0, x1, plotW, fs, includeLastYear) {
     var maxT = Math.max(2, Math.floor(plotW / (fs * 4.2)));
     var y0 = new Date(x0).getUTCFullYear(), y1 = new Date(x1).getUTCFullYear();
     var years = [];
     for (var yr = y0; yr <= y1; yr++) {
       var jt = Date.UTC(yr, 0, 1);
-      if (jt >= x0 && jt < x1) { years.push(yr); }
+      if (jt >= x0 && (jt < x1 || (includeLastYear && jt === x1))) { years.push(yr); }
     }
     var out = [];
     if (years.length >= 2) {
@@ -727,7 +727,8 @@
       o.push('<text x="' + r2(pl - 5) + '" y="' + r2(yy) + '" dy="0.32em" text-anchor="end" fill="' + TICK + '">' + esc(labels[i]) + '</text>');
     });
     o.push('</g><g class="fi-xaxis">');
-    var ticks = opts.ends ? endTicks(opts.endsAt ? opts.endsAt[0] : x0, opts.endsAt ? opts.endsAt[1] : x1, x0, x1) : xTicks(x0, x1, pr - pl, fs);
+    var ticks = opts.ends ? endTicks(opts.endsAt ? opts.endsAt[0] : x0, opts.endsAt ? opts.endsAt[1] : x1, x0, x1) :
+      xTicks(x0, x1, pr - pl, fs, opts.includeLastYear);
     if (opts.quarters && opts.quarters.length) {
       var room = Math.max(2, Math.floor((pr - pl) / (fs * 5.8)));
       var stride = Math.ceil((opts.quarters.length - 1) / (room - 1)) || 1;
@@ -836,6 +837,7 @@
     var mainEnd = endLab.length && series && typeof series.line_label === 'string' ? shortLine(series.line_label) : '';
     var mrLab = endLab.length ? Math.min(Math.round(W * 0.3), Math.ceil(18 + endLab.concat([mainEnd]).reduce(function (m, t) { return Math.max(m, textWidth(t, fs)); }, 0))) : 0;
     var fr = frame(W, H, x0, x1, ys, labels, fs, { mt: mtProbe, mr: mrLab || (large ? 12 : 8),
+      includeLastYear: cadence === 'annual' && chart === 'points',
       quarters: large && cadence === 'quarterly' && vis.length <= 8 ? vis : null,
       ends: !large, endsAt: vis.length ? [vis[0].t, vis[vis.length - 1].t] : null });
     var X = fr.X, Y = fr.Y, plot = fr.plot;
@@ -1152,6 +1154,11 @@
       var dotM = '';
       var d = mp.map(function (p, k) {
         var join = k && p.seg === mp[k - 1].seg;
+        // A one-point segment has no line stroke. The last point already gets a marker below.
+        if (!join && k + 1 < mp.length && p.seg !== mp[k + 1].seg && !p.partial) {
+          o.push('<circle class="fi-isolated" data-id="' + esc(l.id) + '" cx="' + r2(p.x) +
+            '" cy="' + r2(p.y) + '" r="2.4" fill="' + stl[1] + '"/>');
+        }
         if (join && (p.partial || mp[k - 1].partial)) { join = false; dotM += 'M' + r2(mp[k - 1].x) + ',' + r2(mp[k - 1].y) + 'L' + r2(p.x) + ',' + r2(p.y); }
         return (join ? 'L' : 'M') + r2(p.x) + ',' + r2(p.y);
       }).join('');

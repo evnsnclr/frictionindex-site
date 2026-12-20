@@ -1,0 +1,152 @@
+{
+ "id": "intl_br_firm_ai_use",
+ "title": "AI use by firms in Brazil",
+ "subtitle": "Share of all firms with 10+ people employed in covered sectors. Only firms with an IT department were asked in 2021 and 2023. From 2024, firms with an IT specialist also qualified. AI includes speech recognition and workflow automation. Bars show 95% intervals for each survey year.",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "firms in covered sectors with 10 or more people employed in Brazil, TIC Empresas",
+ "measure_kind": "survey_share",
+ "geo": "BR",
+ "cadence": "annual",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 2,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2021-01-01",
+   "v": 12.91,
+   "segment": "IT department required",
+   "moe": 1.515,
+   "ci95_low": 11.395,
+   "ci95_high": 14.425
+  },
+  {
+   "t": "2023-01-01",
+   "v": 12.93,
+   "break": true,
+   "segment": "No 2022 edition. IT department required",
+   "moe": 1.366,
+   "ci95_low": 11.564,
+   "ci95_high": 14.296
+  },
+  {
+   "t": "2024-01-01",
+   "v": 12.94,
+   "segment": "Firms with an IT specialist also qualified",
+   "moe": 1.344,
+   "ci95_low": 11.596,
+   "ci95_high": 14.284
+  },
+  {
+   "t": "2025-01-01",
+   "v": 17.46,
+   "segment": "Firms with an IT specialist also qualified",
+   "moe": 1.72,
+   "ci95_low": 15.74,
+   "ci95_high": 19.18
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2024-01-01"
+  }
+ ],
+ "source": {
+  "name": "Cetic.br · TIC Empresas, H9",
+  "url": "https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/expandido/",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "CGI.br / NIC.br, Cetic.br, TIC Empresas. Friction Index selected the national H9 row, checked it against weighted totals and calculated interval endpoints from the published margins of error.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "02487e4bd2f80466689bd1268bd853bde5b73e67180415b5366b3202498f30cd"
+ },
+ "refresh": "Monthly check for a new annual survey or revised latest tables.",
+ "pipeline": "pipelines/intl_br_enterprises.py",
+ "updated": "2026-12-20",
+ "source_snapshot": {
+  "2021": {
+   "percent": 12.91,
+   "margin_pp": 1.515,
+   "weighted_yes": 65707,
+   "weighted_no": 443342,
+   "files": {
+    "table": {
+     "url": "https://cetic.br/media/microdados/648/tic_empresas_2021_tabelas_ods_v1.0.zip",
+     "sha256": "a7fc1e6d2ccc0d4ea663477f594c3538d336416a7d2a89975f7a7fad6e5c137e"
+    },
+    "form": {
+     "url": "https://cetic.br/media/microdados/647/tic_empresas_2021_questionario_v1.0.odt",
+     "sha256": "7bc1fc2be0787d031da2b82c16655addf08b9f22693acb8a88e8d3ee967e9916"
+    },
+    "method": {
+     "url": "https://cetic.br/media/microdados/650/tic_empresas_2021_relatorio_metodologico_v1.0.odt",
+     "sha256": "a7129f4ce09068c84480f61443a025bc3a9656c817b25b5abc955a2c5c9e546e"
+    }
+   }
+  },
+  "2023": {
+   "percent": 12.93,
+   "margin_pp": 1.366,
+   "weighted_yes": 61942,
+   "weighted_no": 417051,
+   "files": {
+    "table": {
+     "url": "https://cetic.br/media/microdados/768/tic_empresas_2023_tabelas_ods_v1.0.zip",
+     "sha256": "d74817b3baf79dbceb312dad617909ab2b7cc2e8c2334f27e7f01f0e532087fa"
+    },
+    "form": {
+     "url": "https://cetic.br/media/microdados/767/tic_empresas_2023_questionario_v1.0.odt",
+     "sha256": "ea595128257cc9900f7932facdff4bc8bc78dfda12a102e9903931deb045b5ab"
+    },
+    "method": {
+     "url": "https://cetic.br/media/microdados/813/tic_empresas_2023_relatorio_metodologico_v1.0.odt",
+     "sha256": "b17bb0f8af9a4c154a787c8f6a99ce45d636b8513187a817d475fcb0baefd04d"
+    }
+   }
+  },
+  "2024": {
+   "percent": 12.94,
+   "margin_pp": 1.344,
+   "weighted_yes": 65529,
+   "weighted_no": 440962,
+   "files": {
+    "table": {
+     "url": "https://cetic.br/media/microdados/875/tic_empresas_2024_tabela_ods_v1.0.zip",
+     "sha256": "09f6f5cb66562e75af4a426e05e08dc51d9271df02eeecfc6f8b7d6916a00102"
+    },
+    "form": {
+     "url": "https://cetic.br/media/microdados/872/tic_empresas_2024_questionario_v1.0.odt",
+     "sha256": "bd584dd9d4a42633208e7934699f2799c19a2cae76f7d90fb2b423d15201c763"
+    },
+    "method": {
+     "url": "https://cetic.br/media/microdados/874/tic_empresas_2024_relatorio_metodologico_v1.0.odt",
+     "sha256": "a9b325b5dc27583b138cf7c376001d9c6e789c149894dd1800ce4bdeae73de70"
+    }
+   }
+  },
+  "2025": {
+   "percent": 17.46,
+   "margin_pp": 1.72,
+   "weighted_yes": 93475,
+   "weighted_no": 441950,
+   "files": {
+    "table": {
+     "url": "https://cetic.br/media/microdados/1039/tic_empresas_2025_tabelas_ods_v1.0.zip",
+     "sha256": "02487e4bd2f80466689bd1268bd853bde5b73e67180415b5366b3202498f30cd"
+    },
+    "form": {
+     "url": "https://cetic.br/media/microdados/1040/tic_empresas_2025_questionario_v1.0.odt",
+     "sha256": "5a430647de32579d1b2575eeaa2e984d78d79893af2ed6732e0dfd11a606a312"
+    },
+    "method": {
+     "url": "https://cetic.br/media/microdados/1084/tic_empresas_2025_relatorio_metodologico_v1.0.odt",
+     "sha256": "fe87a2226ae9e9dd6e5be301c84bc4b4ef65a1e8ae20d4c8b005e2573828e33f"
+    }
+   }
+  }
+ }
+}

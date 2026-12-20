@@ -4,6 +4,7 @@
   'use strict';
   const { $, h, store } = FI;
   const imf = 'intl_imf_aiax_postings';
+  const { platforms, internet, occupation } = window.FIIntl;
   // Multiple questions can come from the same survey of reported use.
   const surveys = new Map([
     ['intl_eurostat_genai_any', 'individuals'], ['intl_eurostat_genai_private', 'individuals'],
@@ -19,7 +20,8 @@
   function matched(sets, frame) {
     if (!frame || !Array.isArray(frame.breakdown) || !store.manifest || !Array.isArray(store.manifest.files)) { return false; }
     const required = store.manifest.files.filter(f =>
-      (f.kind === 'intl_compare' || f.kind === 'intl_cross_section') && f.id !== 'intl_wiki_ai_views_by_language');
+      (f.kind === 'intl_compare' || f.kind === 'intl_cross_section') &&
+      f.id !== 'intl_wiki_ai_views_by_language' && f.id !== internet);
     const docs = new Map(sets.map(s => [s.doc.id, s.doc]));
     const keys = frame.breakdown.map(r => r.iso2);
     const source = FI.metaOf(frame.id);
@@ -55,14 +57,14 @@
     const table = [['region', 'govtech_code', 'place_code', 'place', 'dataset_id', 'last_complete_here',
       'last_complete_anywhere', 'year_start', 'one_year_available', 'why_unavailable', 'at_latest_period',
       'sample_year', 'lightcast_group', 'postings_english_pct', 'postings_any_skills_pct',
-      'file_sha256', 'frame_sha256', 'edition_manifest_sha256', 'edition', 'ai_use_survey']];
+      'file_sha256', 'frame_sha256', 'edition_manifest_sha256', 'edition', 'ai_use_survey', 'activity_platform']];
     for (const row of rows) {
       for (const e of row.entries) {
         const profile = e.sample || {};
         table.push([row.region, row.code, row.iso2, row.name, e.doc.id, e.date, e.latest, e.from,
           e.from ? 1 : 0, e.reason, e.date && e.date === e.latest ? 1 : 0,
           profile.year, profile.group, profile.english_pct, profile.skills_pct, store.files[FI.metaOf(e.doc.id).file].sha256,
-          frameFile.sha256, meta ? meta.content : '', tag, surveys.get(e.doc.id) || '']);
+          frameFile.sha256, meta ? meta.content : '', tag, surveys.get(e.doc.id) || '', platforms.get(e.doc.id) || '']);
       }
     }
     FI.download('friction-country-coverage.csv', table.map(r => r.map(FI.csvCell).join(',')).join('\r\n') + '\r\n', 'text/csv');
@@ -96,6 +98,10 @@
     const details = $('#coverage-detail'), method = $('#coverage-method');
     const params = new URLSearchParams(location.search);
     const inScope = e => {
+      if (measure.value === 'occupations') { return occupation(e.doc.id); }
+      if (measure.value === 'platforms') { return platforms.has(e.doc.id); }
+      if (measure.value === 'without-platforms') { return !platforms.has(e.doc.id); }
+      if (measure.value === 'without-platforms-imf') { return !platforms.has(e.doc.id) && e.doc.id !== imf; }
       if (measure.value === 'use-surveys') { return surveys.has(e.doc.id); }
       if (groups.has(measure.value)) { return surveys.get(e.doc.id) === measure.value; }
       return measure.value === 'all' || measure.value === 'limited-imf' ||
@@ -105,6 +111,10 @@
     const current = e => time.value === 'local' || e.date === e.latest;
     measure.add(option('all', 'All ' + sorted.length + ' measures'));
     for (const [key, label] of groups) { measure.add(option(key, label)); }
+    measure.add(option('platforms', 'ChatGPT and GitHub activity'));
+    measure.add(option('occupations', 'Occupational employment shares'));
+    measure.add(option('without-platforms', 'Exclude ChatGPT and GitHub'));
+    measure.add(option('without-platforms-imf', 'Exclude ChatGPT, GitHub and IMF job ads'));
     if (sorted.some(s => s.doc.id === imf)) {
       measure.add(option('without-imf', 'Exclude IMF job postings'));
       measure.add(option('limited-imf', 'Limit IMF to Lightcast groups 1–2'));
@@ -184,8 +194,21 @@
       };
       if (measure.value === 'all') {
         const use = count(included, e => current(e) && surveys.has(e.doc.id));
+        const rest = count(included, e => current(e) && !platforms.has(e.doc.id));
+        host.append(h('p', {}, ['For ' + (annual - rest.annual) + ', the only year comparisons come from ',
+          filtered('platforms', 'ChatGPT or GitHub'), '. ', filtered('without-platforms', 'Exclude both'),
+          ' to see the other ' + rest.annual + '.']));
         host.append(h('p', {}, [use.annual + ' economies have a year comparison from ',
           filtered('use-surveys', 'surveys of AI use'), '.']));
+      }
+      if (measure.value === 'occupations' || occupation(measure.value)) {
+        host.append(h('p', { class: 'geo-caption', text: 'Annual and quarterly ILO figures use different employment definitions. We count a year of change only within one series and survey. The shares describe occupations across industries.' }));
+      }
+      if (measure.value === 'platforms' || platforms.has(measure.value)) {
+        host.append(h('p', { class: 'geo-caption' }, [
+          'ChatGPT counts messages classified as work-related. GitHub counts developers by repository tag. ',
+          'Neither measures population adoption. ', filtered('use-surveys', 'See surveys of AI use'), '.'
+        ]));
       }
       if (measure.value === 'use-surveys') {
         const people = count(included, e => current(e) && surveys.get(e.doc.id) === 'individuals').annual;
@@ -200,9 +223,9 @@
         host.append(h('p', { class: 'geo-caption', text: scope[measure.value] +
           ' The surveys can overlap. Counts show where a comparison is possible, regardless of the direction of change.' }));
         host.append(h('p', { class: 'geo-caption' }, [h('a', { href: '#national', text: 'National studies' }),
-          ' use different questions and stay outside these counts.']));
+          ' and the ', h('a', { href: '#firms', text: 'World Bank firm survey' }), ' stay outside these counts.']));
       }
-      if (measure.value === 'all' && only) {
+      if (['all', 'without-platforms'].includes(measure.value) && only) {
         host.append(h('p', {}, ['For ' + only + ', the only year-to-year comparison uses ',
           h('a', { href: '#' + imf, text: 'IMF job postings' }), '.']));
       }

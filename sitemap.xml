@@ -78,6 +78,7 @@
   <url><loc>https://frictionindex.org/s/imp_nvd_ai_cves.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_anthropic_aui.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_br_bills_ai.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_br_firm_ai_use.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_br_genai_use.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ca_business_ai_use.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_epoch_ai_dc_power_non_us.html</loc></url>
@@ -87,22 +88,29 @@
   <url><loc>https://frictionindex.org/s/intl_eurostat_genai_education.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_eurostat_genai_private.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_eurostat_genai_work.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_github_ai_pushers.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_github_llm_pushers.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_gov_releases_naming_ai.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_govtech_ai_guidelines.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ie_datacentre_electricity_share.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_ilo_clerks_annual.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ilo_clerks_employment.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_ilo_ict_annual.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ilo_ict_employment.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_imf_aiax_postings.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_imf_aipi.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_indeed_ai_postings.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_itu_internet_use.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ms_ai_diffusion.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_oecd_business_ai.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_oecd_individuals_genai.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_openai_work_messages.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_sg_business_ai_use.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_uk_ai_headcount.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_uk_spoken_contributions_ai.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_uk_written_questions_ai.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_un_debate_ai.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_wb_firm_ai_use.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_wiki_ai_views_by_language.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_wrp_ai_help_harm_2021.html</loc></url>
   <url><loc>https://frictionindex.org/s/law_federal_ai_bills.html</loc></url>

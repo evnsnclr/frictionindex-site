@@ -623,6 +623,172 @@
    "reason": "single-country file (SG)",
    "latest_any": null,
    "n_at_latest_any": null
+  },
+  {
+   "id": "intl_wb_firm_ai_use",
+   "file": "data/intl/intl_wb_firm_ai_use.json",
+   "kind": "intl_series",
+   "title": "AI use by firms · World Bank survey",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "irregular",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "multi-economy aggregate",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_openai_work_messages",
+   "file": "data/intl/intl_openai_work_messages.json",
+   "kind": "intl_compare",
+   "title": "Work-related messages on ChatGPT",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "monthly",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-09-01",
+   "n_at_latest_any": 149,
+   "rank": null,
+   "of": null,
+   "t": "2026-09-01",
+   "value": 33.1,
+   "reason": "platform activity"
+  },
+  {
+   "id": "intl_github_ai_pushers",
+   "file": "data/intl/intl_github_ai_pushers.json",
+   "kind": "intl_compare",
+   "title": "GitHub developers pushing to “ai” repositories",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "quarterly",
+   "format": {
+    "kind": "number",
+    "decimals": 0
+   },
+   "latest_any": "2026-04-01",
+   "n_at_latest_any": 60,
+   "rank": null,
+   "of": null,
+   "t": "2026-04-01",
+   "value": 10966,
+   "reason": "platform activity"
+  },
+  {
+   "id": "intl_github_llm_pushers",
+   "file": "data/intl/intl_github_llm_pushers.json",
+   "kind": "intl_compare",
+   "title": "GitHub developers pushing to “llm” repositories",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "quarterly",
+   "format": {
+    "kind": "number",
+    "decimals": 0
+   },
+   "latest_any": "2026-04-01",
+   "n_at_latest_any": 48,
+   "rank": null,
+   "of": null,
+   "t": "2026-04-01",
+   "value": 10386,
+   "reason": "platform activity"
+  },
+  {
+   "id": "intl_itu_internet_use",
+   "file": "data/intl/intl_itu_internet_use.json",
+   "kind": "intl_compare",
+   "title": "Internet use in the past three months",
+   "stage": "context",
+   "chain": false,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2025-01-01",
+   "n_at_latest_any": 46,
+   "rank": null,
+   "of": null,
+   "t": "2024-01-01",
+   "value": 94.69380188,
+   "reason": "internet access context"
+  },
+  {
+   "id": "intl_br_firm_ai_use",
+   "file": "data/intl/intl_br_firm_ai_use.json",
+   "kind": "intl_series",
+   "title": "AI use by firms in Brazil",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (BR)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_ilo_ict_annual",
+   "file": "data/intl/intl_ilo_ict_annual.json",
+   "kind": "intl_compare",
+   "title": "ICT professionals as a share of employment · annual",
+   "stage": "context",
+   "chain": false,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "latest_any": "2025-01-01",
+   "n_at_latest_any": 41,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_ilo_clerks_annual",
+   "file": "data/intl/intl_ilo_clerks_annual.json",
+   "kind": "intl_compare",
+   "title": "General and keyboard clerks as a share of employment · annual",
+   "stage": "context",
+   "chain": false,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "latest_any": "2025-01-01",
+   "n_at_latest_any": 48,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
   }
  ],
  "inputs": [
@@ -634,7 +800,11 @@
   "intl_imf_aipi",
   "intl_indeed_ai_postings",
   "intl_ilo_ict_employment",
-  "intl_ilo_clerks_employment"
+  "intl_ilo_clerks_employment",
+  "intl_openai_work_messages",
+  "intl_github_ai_pushers",
+  "intl_github_llm_pushers",
+  "intl_itu_internet_use"
  ],
  "pipeline": "pipelines/m_intl_rank.py",
  "updated": "2026-12-20"

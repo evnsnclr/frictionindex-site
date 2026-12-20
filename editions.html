@@ -12,10 +12,10 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
 <link rel="stylesheet" href="assets/evidence.css?v=3c880eb0dabfc053">
-<meta name="fi-manifest" content="c0e0b94c2aabc38b03e38adcfb4ceec49753ccf270ee6862c129b0b663b362d8">
+<meta name="fi-manifest" content="3c873f3faa36d5d96fbdd4b425d826893e0ddff2ed98c4b3cfad0959fce0ba89">
 <meta name="fi-day" content="2026-12-20">
-<meta name="fi-edition" content="edition-bfd8fc28a338ab4dcd662d253f214fb54c3e8a6f">
-<meta name="fi-editions" content="9e4251805ed4e33aeb12d51656c41e5858beafef43c6517b0ae65ea958fa56ae">
+<meta name="fi-edition" content="edition-fe0f0bdc650354f61c26b846ee85550f96714e2e">
+<meta name="fi-editions" content="24dc0dbbda1ef8fea105106ff4880b2bd9bb27c4dd58db79b31a93f338a791da">
 </head>
 <body data-page="editions">
 <a class="skip" href="#main">Skip to content</a>
@@ -96,10 +96,21 @@
     <div class="sec-head"><h2 class="sec-name" id="reproduce-title">Recalculate the results</h2></div>
     <div class="reader-guide">
       <p>In an unzipped edition, read <a href="reproduce.py">reproduce.py</a> and run <code>python3 -B reproduce.py</code> with Python 3.10 or later. It checks the listed files and recalculates the geographic results from the published rows. It needs no extra packages, network calls or account.</p>
-      <p>To check a download against these rows, add the matching option after the command. Keep the archives compressed. Replace the filenames below with yours.</p>
+      <p>To check a download against these rows, add the matching option after the command. Pass ZIP files directly where indicated. Replace the filenames below with yours.</p>
       <h3>Country coverage</h3>
       <p>On the <a href="world.html#coverage">World page</a>, choose <strong>All places CSV</strong>. Add <code>--coverage friction-country-coverage.csv</code> to verify every place and measure, including the <a href="world.html?coverage=use-surveys#coverage">AI use survey groups</a> and missing values. Use the CSV and code from the same edition.</p>
       <p>With <code>--archive earlier.zip</code> the program also applies this edition’s coverage rules to the older data. The resulting counts describe changes to the site’s evidence. They cannot tell you whether AI use rose or fell.</p>
+      <h3>World Bank firm survey</h3>
+      <p>For <a href="world.html#firms">adoption and staffing</a>, use <code>--firms RR_WLD_2026_809.zip --paper paper.pdf --questionnaire india.pdf</code> with the <a href="https://reproducibility.worldbank.org/catalog/712/download/2163/RR_WLD_2026_809.zip">replication package</a>, <a href="https://documents1.worldbank.org/curated/en/099222112182686499/pdf/IDU-a0f01429-1c33-4cef-85af-d962f006625a.pdf">working paper</a> and <a href="https://microdata.worldbank.org/catalog/8552/download/359725">India questionnaire</a>. These checks match files and read the adoption estimates from Table 2. Inspect Table 1 and the labels in Figures 2 and 7 yourself. A checksum cannot establish whether we read a bar correctly. <a href="review.html?task=firm-staffing#review-task">Check the staffing interpretation</a>.</p>
+      <h3>Brazilian firms</h3>
+      <p>Under <strong>Details</strong> on the <a href="series.html?id=intl_br_firm_ai_use">business survey chart</a>, download the Portuguese tables for each year. Use <code>--brazil-firms tic_empresas_*_ods_*.zip</code> in a folder containing just those enterprise archives. The check reads the H9 national percentages, margins and weighted counts. The form began including firms with an IT specialist in 2024.</p>
+      <h3>Employment by occupation</h3>
+      <p>The annual <a href="series.html?id=intl_ilo_ict_annual">ICT</a> and <a href="series.html?id=intl_ilo_clerks_annual">clerical</a> charts include the ILOSTAT rows, survey identifiers and flags. The offline check divides each occupation estimate by the total for the same survey and year. Use <code>--employment occupations.csv</code> with the saved extract from either chart or the matching <a href="https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_OC2_NB_A">annual file</a>. The quarterly charts use a different employment definition.</p>
+      <h3>Platform activity</h3>
+      <p>The <a href="series.html?id=intl_openai_work_messages">ChatGPT chart</a> preserves the original country table, including both work classifications. Check it against an <a href="https://openai.com/signals/data-download/">OpenAI Signals</a> release using <code>--signals data-download-csv.zip</code>. Later samples can revise earlier months.</p>
+      <p>Under <strong>Details</strong> on either GitHub chart, download <strong>Original topics (CSV)</strong>. Use <code>--topics topics.csv</code> to check both <a href="series.html?id=intl_github_ai_pushers">ai</a> and <a href="series.html?id=intl_github_llm_pushers">llm</a> against the same Git revision. A developer can appear under both tags.</p>
+      <h3>Internet access</h3>
+      <p>The <a href="series.html?id=intl_itu_internet_use">ITU chart</a> includes the three original World Bank responses under <strong>Details</strong>. The offline check uses the saved inputs automatically. To compare separate downloads from the same edition, use <code>--internet indicator.json economies.json</code> with the unmodified <a href="https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?source=2&amp;format=json&amp;per_page=6000&amp;date=2015:2025">2015–2025 indicator</a> and <a href="https://api.worldbank.org/v2/country?format=json&amp;per_page=400">economy list</a>. The API can revise both files. The saved ZIP keeps the originals.</p>
       <h3>Online job postings</h3>
       <p>Use <code>--postings monthly.xml sample.xml</code> with the IMF’s <a href="https://api.imf.org/external/sdmx/2.1/data/IMF.STA,WPAIAX/._T.SHARE_EMERG_AI_PCT.M">monthly percentages</a> and <a href="https://api.imf.org/external/sdmx/2.1/data/IMF.STA,WPAIAX/._T.LIGHTCAST_TIER+POSTINGS_ENGLISH+POSTINGS_SKILLS.A">annual sample indicators</a>. Save the original XML responses. The check compares percentages at three decimals and matches the 2025 coverage fields. It reports how many later observations it skipped.</p>
       <h3>Singapore businesses</h3>
@@ -110,7 +121,7 @@
       <p>Use <code>--govtech government.xlsx</code> with the <a href="https://datacatalogfiles.worldbank.org/ddh-published/0037889/DR0095721/WBG_GovTech_Dataset_Dec2025.xlsx">December 2025 World Bank workbook</a>. It compares the responses in three sheets. They share one underlying survey and desk review.</p>
       <h3>General Debate speeches</h3>
       <p>Use <code>--debate earlier.zip recent.csv</code> with the research copies for <a href="https://codeload.github.com/Phili17/Topics-in-UN-General-Debates/zip/a6370d0600ff42a8ec299854c7834d7d4cfddb2d">2010–24</a> and <a href="https://raw.githubusercontent.com/elena-urso/money-talks-ai-un/7b5ad35679d666d2e742c23df9f093195586531b/data/discorsi_2025.csv" download>2022–25</a>. The check matches the overlap and repeats the English text search. See the <a href="https://doi.org/10.7910/DVN/0TJX8Y">corpus and its authors</a>.</p>
-      <p>We check exact source hashes for Brazil, GovTech and the speech archives. The IMF regenerates files on request, so we compare its data by country, indicator and period. Investigate differences before updating a result. To evaluate definitions or challenge an interpretation, <a href="review.html">check a result independently</a>.</p>
+      <p>Use the same release as the chart. A different file hash can reflect a later publication or a change to the packaging. The IMF regenerates files on request, so we compare its data by country, indicator and period. Investigate differences before updating a result. To evaluate definitions or challenge an interpretation, <a href="review.html">check a result independently</a>.</p>
     </div>
   </section>
   <section class="sec" aria-labelledby="limits-title">
@@ -126,7 +137,7 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js?v=dcb77df5b3c0e259"></script>
+<script src="assets/chart.js?v=dd8ab4580d509064"></script>
 <script src="assets/core.js?v=6cfc228bdf07c888"></script>
 <script src="assets/archive.js?v=5f711203fb6d32dc"></script>
 <script src="assets/editions.js?v=37be1424b48a07e0"></script>
