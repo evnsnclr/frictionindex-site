@@ -166,7 +166,7 @@
   "reference_date": "2026-07-01",
   "license": "Public domain (US Government work)",
   "attribution": "U.S. Census Bureau, Population Division",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "breaks": [
   {
@@ -183,8 +183,8 @@
   "url": "https://doi.org/10.7910/DVN/RI9JFU",
   "license": "CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU)",
   "attribution": "Crowd Counting Consortium, U.S. protest event data, Harvard Dataverse",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "pipeline": "pipelines/geo_ccc_protests.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

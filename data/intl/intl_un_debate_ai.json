@@ -1,0 +1,239 @@
+{
+ "id": "intl_un_debate_ai",
+ "title": "AI at the UN General Debate",
+ "subtitle": "Share of available English speeches using “artificial intelligence”, including hyphenated forms. The broader search adds the uppercase abbreviation AI or A.I. The fixed group uses only the full phrase among 176 delegations present every year. Speeches include observers. Translations and word choices affect the counts. A mention alone says nothing about support.",
+ "stage": "attention",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "available English General Debate speeches by delegation, including observers",
+ "measure_kind": "share",
+ "denominator": "one speech per represented delegation in the annual corpus",
+ "geo": "multi",
+ "cadence": "annual",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_broad",
+   "label": "Phrase or AI",
+   "kind": "component"
+  },
+  {
+   "key": "v_fixed",
+   "label": "Same 176 delegations",
+   "kind": "component"
+  }
+ ],
+ "line_label": "Full phrase",
+ "points": [
+  {
+   "t": "2010-01-01",
+   "v": 0.0,
+   "n": 189,
+   "count": 0,
+   "v_broad": 0.0,
+   "v_fixed": 0.0,
+   "n_broad": 189,
+   "k_broad": 0,
+   "n_fixed": 176,
+   "k_fixed": 0
+  },
+  {
+   "t": "2011-01-01",
+   "v": 0.0,
+   "n": 194,
+   "count": 0,
+   "v_broad": 0.0,
+   "v_fixed": 0.0,
+   "n_broad": 194,
+   "k_broad": 0,
+   "n_fixed": 176,
+   "k_fixed": 0
+  },
+  {
+   "t": "2012-01-01",
+   "v": 0.0,
+   "n": 195,
+   "count": 0,
+   "v_broad": 0.0,
+   "v_fixed": 0.0,
+   "n_broad": 195,
+   "k_broad": 0,
+   "n_fixed": 176,
+   "k_fixed": 0
+  },
+  {
+   "t": "2013-01-01",
+   "v": 0.0,
+   "n": 193,
+   "count": 0,
+   "v_broad": 0.0,
+   "v_fixed": 0.0,
+   "n_broad": 193,
+   "k_broad": 0,
+   "n_fixed": 176,
+   "k_fixed": 0
+  },
+  {
+   "t": "2014-01-01",
+   "v": 0.0,
+   "n": 194,
+   "count": 0,
+   "v_broad": 0.0,
+   "v_fixed": 0.0,
+   "n_broad": 194,
+   "k_broad": 0,
+   "n_fixed": 176,
+   "k_fixed": 0
+  },
+  {
+   "t": "2015-01-01",
+   "v": 0.0,
+   "n": 193,
+   "count": 0,
+   "v_broad": 0.0,
+   "v_fixed": 0.0,
+   "n_broad": 193,
+   "k_broad": 0,
+   "n_fixed": 176,
+   "k_fixed": 0
+  },
+  {
+   "t": "2016-01-01",
+   "v": 1.031,
+   "n": 194,
+   "count": 2,
+   "v_broad": 1.031,
+   "v_fixed": 1.136,
+   "n_broad": 194,
+   "k_broad": 2,
+   "n_fixed": 176,
+   "k_fixed": 2
+  },
+  {
+   "t": "2017-01-01",
+   "v": 1.02,
+   "n": 196,
+   "count": 2,
+   "v_broad": 1.02,
+   "v_fixed": 0.568,
+   "n_broad": 196,
+   "k_broad": 2,
+   "n_fixed": 176,
+   "k_fixed": 1
+  },
+  {
+   "t": "2018-01-01",
+   "v": 6.122,
+   "n": 196,
+   "count": 12,
+   "v_broad": 6.122,
+   "v_fixed": 6.25,
+   "n_broad": 196,
+   "k_broad": 12,
+   "n_fixed": 176,
+   "k_fixed": 11
+  },
+  {
+   "t": "2019-01-01",
+   "v": 8.205,
+   "n": 195,
+   "count": 16,
+   "v_broad": 8.205,
+   "v_fixed": 9.091,
+   "n_broad": 195,
+   "k_broad": 16,
+   "n_fixed": 176,
+   "k_fixed": 16
+  },
+  {
+   "t": "2020-01-01",
+   "v": 5.181,
+   "n": 193,
+   "count": 10,
+   "v_broad": 5.181,
+   "v_fixed": 5.114,
+   "n_broad": 193,
+   "k_broad": 10,
+   "n_fixed": 176,
+   "k_fixed": 9
+  },
+  {
+   "t": "2021-01-01",
+   "v": 3.608,
+   "n": 194,
+   "count": 7,
+   "v_broad": 3.608,
+   "v_fixed": 3.977,
+   "n_broad": 194,
+   "k_broad": 7,
+   "n_fixed": 176,
+   "k_fixed": 7
+  },
+  {
+   "t": "2022-01-01",
+   "v": 3.109,
+   "n": 193,
+   "count": 6,
+   "v_broad": 3.109,
+   "v_fixed": 3.409,
+   "n_broad": 193,
+   "k_broad": 6,
+   "n_fixed": 176,
+   "k_fixed": 6
+  },
+  {
+   "t": "2023-01-01",
+   "v": 22.917,
+   "n": 192,
+   "count": 44,
+   "v_broad": 22.917,
+   "v_fixed": 23.295,
+   "n_broad": 192,
+   "k_broad": 44,
+   "n_fixed": 176,
+   "k_fixed": 41
+  },
+  {
+   "t": "2024-01-01",
+   "v": 28.646,
+   "n": 192,
+   "count": 55,
+   "v_broad": 31.25,
+   "v_fixed": 27.841,
+   "n_broad": 192,
+   "k_broad": 60,
+   "n_fixed": 176,
+   "k_fixed": 49
+  },
+  {
+   "t": "2025-01-01",
+   "v": 28.421,
+   "n": 190,
+   "count": 54,
+   "v_broad": 37.895,
+   "v_fixed": 27.841,
+   "n_broad": 190,
+   "k_broad": 72,
+   "n_fixed": 176,
+   "k_fixed": 49
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "UN General Debate Corpus, v14, sessions 65–80",
+  "url": "https://doi.org/10.7910/DVN/0TJX8Y",
+  "license": "CC0 1.0 for the research corpus. Only aggregate counts and shares are published.",
+  "attribution": "Jankin, Baturo and Dasandi. UN General Debate Corpus, Harvard Dataverse. Public research copies via Phili17 and elena-urso on GitHub.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "ca6e75cfeaea431fc157e5b974cc812ae62d712fecae2c93147caff7c8c952ec"
+ },
+ "refresh": "Monthly check for a new annual corpus edition. New sessions require a coverage review.",
+ "pipeline": "pipelines/intl_un_debate.py",
+ "updated": "2026-12-20"
+}

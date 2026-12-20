@@ -10,7 +10,7 @@
  "population": "forecast points of data/forecasts/ai2027.json dated on or before the run date",
  "measure_kind": "amount",
  "forecast": "ai2027",
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "inputs": [
   "ai2027",
   "tl_ai_chip_stock_h100e",
@@ -481,7 +481,7 @@
    "url": "https://epoch.ai/data/ai-chip-sales",
    "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
    "attribution": "Epoch AI, 'AI chip sales'",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-20"
   },
   {
    "id": "tl_top_lab_revenue",
@@ -505,7 +505,7 @@
    "url": "https://epoch.ai/data/ai-chip-sales",
    "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
    "attribution": "Epoch AI, 'AI chip sales'",
-   "retrieved": "2026-12-19"
+   "retrieved": "2026-12-20"
   },
   {
    "id": "ai2027_grading",
@@ -517,5 +517,5 @@
   }
  ],
  "pipeline": "pipelines/m_forecast_vs_actual.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

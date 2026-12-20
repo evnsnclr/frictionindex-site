@@ -43,6 +43,23 @@
     if (!href) { return document.createTextNode(text || ''); }
     return h('a', { href: href, rel: 'noopener noreferrer', referrerpolicy: 'no-referrer', text: text || hostOf(href) });
   }
+  /* Never copy the current URL, free-form filters, account information or private paths into public reports. */
+  function feedbackLink(kind, id, label) {
+    var chart = validId(id) && metaOf(id) ? 'https://frictionindex.org/series.html?id=' + encodeURIComponent(id) : '';
+    var proposal = kind === 'source';
+    var heading = proposal ? 'Source proposal' : 'Correction';
+    var prompts = proposal ? [
+      'What question could this answer?', 'Who and where does the source cover?',
+      'Publisher, public URL and example value', 'Update schedule, access terms and known limits'
+    ] : [
+      chart || 'Public page link', 'Place, date and measurement',
+      'What is shown and what should change?', 'Public evidence or steps to reproduce'
+    ];
+    var u = new URL('https://github.com/evnsnclr/frictionindex-site/issues/new');
+    u.searchParams.set('title', heading + (chart ? ' · ' + id : ''));
+    u.searchParams.set('body', 'This is public. Omit personal records, restricted material and credentials.\n\n' + prompts.join('\n\n'));
+    return extLink(u.href, label);
+  }
   function relPath(p) {
     if (typeof p !== 'string' || !p || /^[a-z]+:|^\/|\.\.|\\/i.test(p)) { return null; }
     return p;
@@ -128,7 +145,7 @@
         var file = relPath(e.file) || ('data/series/' + e.id + '.json');
         var ent = { id: e.id, file: file, stage: str(e.stage), tier: str(e.tier), pipeline: str(e.pipeline), schedule: str(e.schedule), idx: i, missing: false,
           chain: e.chain !== false && str(e.stage) !== 'context', names_ai: e.names_ai === true, population: str(e.population), measure_kind: str(e.measure_kind),
-          denominator: str(e.denominator), default_view: str(e.default_view), key_env: str(e.key_env), kind: 'series',
+          denominator: str(e.denominator), n_role: str(e.n_role), default_view: str(e.default_view), key_env: str(e.key_env), kind: 'series',
           /* a series that belongs to a page of its own (politics.html) and not to a stage's lists, the home page or the counts */
           section: str(e.section), sample: str(e.sample) };
         store.entries.push(ent);
@@ -146,18 +163,20 @@
         store.releases.forEach(function (r) { if (r.dark) { store.chatgpt = r.t; } });
       }));
       if (opts.qa !== false) { jobs.push(loadJSON(ROOT + 'data/qa.json').then(function (d) { store.qa = isObj(d) ? d : null; buildLagTable(); })); }
-      jobs.push(loadJSON(ROOT + 'data/site.json').then(function (d) { store.site = isObj(d) ? d : null; }));
-      jobs.push(loadJSON(ROOT + 'data/manifest.json').then(function (d) {
-        store.manifest = isObj(d) ? d : null;
-        (store.manifest && Array.isArray(store.manifest.files) ? store.manifest.files : []).forEach(function (f) { if (isObj(f) && typeof f.path === 'string') { store.files[f.path] = f; } });
-      }));
-      jobs.push(loadJSON(ROOT + 'data/vintages/index.json').then(function (d) { store.vint = isObj(d) ? d : {}; }));
+      if (opts.metadata !== false) {
+        jobs.push(loadJSON(ROOT + 'data/site.json').then(function (d) { store.site = isObj(d) ? d : null; }));
+        jobs.push(loadJSON(ROOT + 'data/manifest.json').then(function (d) {
+          store.manifest = isObj(d) ? d : null;
+          (store.manifest && Array.isArray(store.manifest.files) ? store.manifest.files : []).forEach(function (f) { if (isObj(f) && typeof f.path === 'string') { store.files[f.path] = f; } });
+        }));
+        jobs.push(loadJSON(ROOT + 'data/vintages/index.json').then(function (d) { store.vint = isObj(d) ? d : {}; }));
+      }
       if (opts.extras !== false) {
         jobs.push(loadJSON(ROOT + 'data/extras.json').then(function (d) {
           store.extras = isObj(d) ? d : null;
           (store.extras && Array.isArray(store.extras.items) ? store.extras.items : []).forEach(function (it, i) {
             if (!isObj(it) || !validId(it.id) || it.live !== true || !relPath(it.file)) { return; }
-            var x = { id: it.id, file: it.file, kind: str(it.kind), stage: str(it.stage), tier: str(it.tier), chain: it.chain !== false && str(it.stage) !== 'context',
+            var x = { id: it.id, file: it.file, kind: str(it.kind), schedule: str(it.schedule), pipeline: str(it.pipeline), stage: str(it.stage), tier: str(it.tier), chain: it.chain !== false && str(it.stage) !== 'context',
               names_ai: it.names_ai === true, population: str(it.population), measure_kind: str(it.measure_kind), title: str(it.title), licence: Array.isArray(it.licence) ? it.licence : [], idx: i,
               section: str(it.section) };
             store.items.push(x); store.itemById[x.id] = x;
@@ -353,9 +372,19 @@
     var basis = max != null ? 'qa' : 'cadence';
     if (max == null) { max = C.staleDays(cad); }
     var last = lastObserved(s);
+    if (s && Array.isArray(s.countries)) {
+      s.countries.forEach(function (c) {
+        var end = isObj(c) ? lastObserved(c) : null;
+        if (end && (!last || end.t > last.t || (end.t === last.t && !end.partial))) { last = end; }
+      });
+    }
     var ref = null;
     if (s && C.parseDate(str(s.data_through)) != null) { ref = C.parseDate(str(s.data_through)); }
-    else if (last) { ref = C.periodEnd(last.t, cad) || last.t; }
+    else if (last) {
+      // periodEnd is the exclusive upper bound used by the chart.
+      var upper = C.periodEnd(last.t, cad);
+      ref = upper == null ? last.t : Math.min(TODAY, upper - DAY);
+    }
     var lag = ref == null ? null : Math.round((TODAY - ref) / DAY);
     return { stale: lag != null && lag > max, lag: lag, max: max, basis: basis, last: last };
   }
@@ -384,7 +413,7 @@
     if (s && s._share) { kind = 'share'; }  /* the drawn view is 100 v / n, whatever the stored kind */
     if (kind) { parts.push(MEASURE[kind] || kind); }
     if (pop) { parts.push(pop); }
-    if (den) { parts.push('out of: ' + den); }
+    if (den) { parts.push(((s && s.n_role) || m.n_role) === 'context' ? 'also shown · ' + den : 'out of: ' + den); }
     return parts.join(' · ');
   }
   /* licence ids that carry conditions beyond attribution (NC, SA, ODbL) for a deployed file */
@@ -415,7 +444,11 @@
   function shareAble(raw) {
     var pts = raw && Array.isArray(raw.points) ? raw.points : [];
     var complete = pts.filter(function (p) { return isObj(p) && C.toNum(p.v) != null && p.partial !== true; });
-    return complete.length > 0 && complete.every(function (p) { return C.toNum(p.n) > 0; }) && str(raw.measure_kind) === 'count';
+    if (!complete.length || str(raw.measure_kind) !== 'count' || raw.n_role === 'context') { return false; }
+    return complete.some(function (p) { return C.toNum(p.n) > 0; }) && complete.every(function (p) {
+      var v = C.toNum(p.v), n = C.toNum(p.n);
+      return n != null && v >= 0 && v <= n;
+    });
   }
   /* count-of-n: a share whose every point has the same small n (n <= OF_N_MAX, e.g. 12 District reports) reads as
      "9 of 12" rather than a percent; the chart axis stays in percent */
@@ -461,7 +494,7 @@
       var n = C.toNum(p.n);
       if (share) {
         if (ofN != null && C.toNum(p.v) != null) { q._k = C.toNum(p.v); }
-        q.v = n > 0 && C.toNum(p.v) != null ? 100 * p.v / n : null;
+        q.v = n > 0 && C.toNum(p.v) != null && p.v >= 0 && p.v <= n ? 100 * p.v / n : null;
         keys.forEach(function (k) { if (C.toNum(p[k]) != null) { q[k] = n > 0 ? 100 * p[k] / n : null; } });
         if (q.v != null) { maxShare = Math.max(maxShare, q.v); }
       }
@@ -754,6 +787,7 @@
     }
     return s._cp;
   }
+  function isIndex(s) { return !!s && (s.measure_kind === 'index' || s.measure_kind === 'rank'); }
   function isCount(s) { return !!s && str(s.measure_kind) === 'count' && !s._share; }
   /* value text of a clean point: "9 of 12" for a share with a small fixed n (display() sets _ofN), else the format */
   function valueText(s, p) {
@@ -765,7 +799,13 @@
   }
   /* the one change phrase: "▲ 12% vs Nov 2025" / "no clear change vs Nov 2025" (C.changeParts) */
   function changeOf(s, pts, p) {
-    var ch = C.changeParts(pts, s.format || {}, s.cadence, p, { count: isCount(s), ofN: s && s._ofN != null ? s._ofN : null });
+    if (p && p.low != null && p.high != null) {
+      // A point interval does not supply the variance of a change across waves.
+      var interval = C.fmtValue(p.low, s.format) + '–' + C.fmtValue(p.high, s.format);
+      var label = '95% CI ' + interval;
+      return { text: label, full: label, cmp: '', title: 'Published 95% confidence interval', dir: 0, within: false };
+    }
+    var ch = C.changeParts(pts, s.format || {}, s.cadence, p, { count: isCount(s), index: isIndex(s), ofN: s && s._ofN != null ? s._ofN : null });
     ch.full = ch.text ? ch.text + (ch.cmp ? ' ' + ch.cmp : '') : '';
     return ch;
   }
@@ -883,9 +923,13 @@
     var raw = store.series[id];
     var e = store.byId[id] || {};
     var art = h('article', { class: 'card', id: 'card-' + id + (opts.keySuffix || ''), 'data-id': id, 'data-stage': e.stage || '' });
-    var titleText = raw ? (str(raw.title) || id) : id;
+    var fullTitle = raw ? (str(raw.title) || id) : id;
+    var titleText = ({
+      exp_state_business_names_ai: 'AI in CO/CT firm names',
+      resp_agora_us_federal_ai_enacted: 'US federal AI policy records'
+    })[id] || fullTitle;
     var href = (opts.linkBase || '') + 'series.html?id=' + encodeURIComponent(id);
-    art.appendChild(h(opts.heading || 'h3', { class: 'card-h' }, [h('a', { class: 'card-title', href: href, target: opts.target || null, title: titleText, text: titleText })]));
+    art.appendChild(h(opts.heading || 'h3', { class: 'card-h' }, [h('a', { class: 'card-title', href: href, target: opts.target || null, title: fullTitle, text: titleText })]));
     var foot = footParts();
     if (!raw) {
       art.classList.add('card-missing');
@@ -1084,28 +1128,82 @@
     var m = metaOf(id) || {};
     var out = {
       title: str(s.title) || id, subtitle: str(s.subtitle), population: popLine(m, s),
-      attribution: str(src.attribution) || str(src.name), source_url: safeUrl(src.url) || '', licence: str(src.license),
+      attribution: str(src.attribution) || str(src.name), source_sha256: str(src.data_sha256), source_url: safeUrl(src.url) || '', licence: str(src.license),
       licence_ids: licenceIds(m.file || ''), retrieved: str(src.retrieved), updated: str(s.updated), id: id
     };
     Object.keys(extra || {}).forEach(function (k) { out[k] = extra[k]; });
     return out;
   }
-  function csvCell(c) { c = String(c == null ? '' : c); return /[",\n#]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c; }
+  function csvCell(c) {
+    if (c == null) { return ''; }
+    // Spreadsheet programs interpret leading formula characters in text. Numeric
+    // cells retain their sign. Use the JSON download for exact unescaped text.
+    if (typeof c === 'string' && /^[\s]*[=+@-]/.test(c)) { c = "'" + c; }
+    c = String(c);
+    return /[",\n\r#]/.test(c) ? '"' + c.replace(/"/g, '""') + '"' : c;
+  }
+  function tabular(s) {
+    return !!s && [s.points, s.countries, s.categories, s.cells].some(function (a) { return Array.isArray(a) && a.length; }) ||
+      !!(s && isObj(s.values) && Object.keys(s.values).length);
+  }
   function csvOf(s, meta) {
-    var keys = (Array.isArray(s && s.lines) ? s.lines : []).map(function (l) { return isObj(l) ? str(l.key) : ''; }).filter(function (k) { return /^v_/.test(k); });
     var head = [];
     Object.keys(meta || {}).forEach(function (k) {
       var v = meta[k];
       if (Array.isArray(v)) { v = v.join('; '); }
       if (v !== '' && v != null) { head.push('# ' + k + ': ' + String(v).replace(/[\r\n]+/g, ' ')); }
     });
-    var cols = ['date', 'value', 'partial', 'segment', 'n', 'se'].concat(keys);
-    var rows = [cols];
-    C.cleanPoints(s).forEach(function (p) {
-      var r = [p.iso, p.v == null ? '' : String(p.v), p.partial ? 'true' : '', p.segment, p.n == null ? '' : String(p.n), p.raw && C.toNum(p.raw.se) != null ? String(p.raw.se) : ''];
-      keys.forEach(function (k) { r.push(p.raw && C.toNum(p.raw[k]) != null ? String(p.raw[k]) : ''); });
-      rows.push(r);
-    });
+    var rows = [];
+    if (Array.isArray(s.points) || Array.isArray(s.countries)) {
+      var groups = Array.isArray(s.countries) ? s.countries : [s], multi = Array.isArray(s.countries);
+      var fields = ['t', 'v', 'partial', 'segment', 'n', 'se', 'count', 'break', 'definition_differs', 'quality'];
+      groups.forEach(function (g) {
+        (g.points || []).forEach(function (p) {
+          Object.keys(p).forEach(function (k) {
+            if (/^[vnk]_[a-zA-Z0-9_]+$/.test(k) && fields.indexOf(k) < 0) { fields.push(k); }
+          });
+        });
+      });
+      rows.push((multi ? [s.key === 'lang' ? 'language' : 'country', 'name'] : []).concat(['date', 'value'], fields.slice(2)));
+      var breaks = new Set((s.breaks || []).map(function (b) { return b.t; }));
+      groups.forEach(function (g) {
+        (g.points || []).forEach(function (p) {
+          var prefix = multi ? [g.lang || g.iso2, g.name] : [];
+          rows.push(prefix.concat(fields.map(function (f) {
+            if (f === 'break') { return p.break || breaks.has(p.t); }
+            if (f === 'partial') { return !!p.partial; }
+            return p[f];
+          })));
+        });
+      });
+    } else if (isObj(s.values)) {
+      var components = Object.keys(s.components || {});
+      var harm = isObj(s.values_mostly_harm);
+      var shares = isObj(s.n) && isObj(s.k);
+      rows.push(['code', 'name', 'from', 'to', 'value', 'n', 'partial'].concat(harm ? ['mostly_harm'] : [], shares ? ['k', 'min_n', 'min_k', 'withheld'] : [], components));
+      Object.keys(s.values).sort().forEach(function (k) {
+        var period = s.period || {};
+        rows.push([k, (s.names || {})[k], period.from || s.year, period.to || s.year, s.values[k],
+          isObj(s.n) ? s.n[k] : null, !!period.partial].concat(harm ? [s.values_mostly_harm[k]] : [],
+            shares ? [s.k[k], s.suppress_below_n, s.suppress_below_k,
+              (s.n[k] != null && s.n[k] < s.suppress_below_n) || (s.k[k] != null && s.k[k] < s.suppress_below_k)] : [],
+            components.map(function (c) { return (s.components[c].values || {})[k]; })));
+      });
+    } else if (Array.isArray(s.categories)) {
+      rows.push(['period', 'category', 'label', 'value', 'n', 'partial']);
+      (s.table || [null]).forEach(function (p) {
+        s.categories.forEach(function (c) {
+          rows.push([p ? p.t : (s.period || {}).to, c.key, c.label, p ? (p.values || {})[c.key] : c.value,
+            p ? p.n : null, !!(p ? p.partial : (s.period || {}).partial)]);
+        });
+      });
+    } else if (Array.isArray(s.cells)) {
+      rows.push(['release', 'series', 'date', 'day', 'index', 'raw']);
+      s.cells.forEach(function (c) {
+        (c.days || []).forEach(function (p) { rows.push([c.release, c.series, p.t, p.d, p.v, p.raw]); });
+      });
+    }
+    if (rows.length < 2) { return ''; }
     return head.concat(rows.map(function (r) { return r.map(csvCell).join(','); })).join('\n') + '\n';
   }
   function jsonOf(s, meta) { return JSON.stringify({ export: meta, data: s }, null, 1) + '\n'; }
@@ -1212,11 +1310,11 @@
 
   var FI = window.FI = {
     C: C, ROOT: ROOT, TODAY: TODAY, DAY: DAY, $: $, $$: $$, h: h, str: str, isObj: isObj, safeUrl: safeUrl, hostOf: hostOf,
-    extLink: extLink, relPath: relPath, validId: validId, loadedText: loadedText, loadJSON: loadJSON, loadCore: loadCore, loadSeries: loadSeries,
+    extLink: extLink, feedbackLink: feedbackLink, relPath: relPath, validId: validId, loadedText: loadedText, loadJSON: loadJSON, loadCore: loadCore, loadSeries: loadSeries,
     store: store, state: state, readHash: readHash, writeHash: writeHash, hashString: hashString, onState: onState, hashExtra: null,
     view: view, summaryOf: summaryOf, headline: headline, valueText: valueText, register: register, setCross: setCross, clearCross: clearCross,
     cross: cross, announce: announce, drawInto: drawInto, onWidth: onWidth, pointReadout: pointReadout, nearestRelease: nearestRelease,
-    card: card, shell: shell, ofWhat: ofWhat, valueInto: valueInto, headNoun: headNoun, countWords: countWords, CARD_WORDS: CARD_WORDS, surveyKey: surveyKey, changeOf: changeOf, cleanOf: cleanOf, isCount: isCount, footUpdated: footUpdated, jump: jump, shortSource: shortSource, shortLicence: shortLicence, ordinal: ordinal, words: words, updaterAge: updaterAge, notChecked: notChecked, fail: fail, bindControls: bindControls, csvOf: csvOf, copyButton: copyButton, lazy: lazy,
+    card: card, shell: shell, ofWhat: ofWhat, valueInto: valueInto, headNoun: headNoun, countWords: countWords, CARD_WORDS: CARD_WORDS, surveyKey: surveyKey, changeOf: changeOf, cleanOf: cleanOf, isCount: isCount, isIndex: isIndex, footUpdated: footUpdated, jump: jump, shortSource: shortSource, shortLicence: shortLicence, ordinal: ordinal, words: words, updaterAge: updaterAge, notChecked: notChecked, fail: fail, bindControls: bindControls, csvOf: csvOf, csvCell: csvCell, tabular: tabular, copyButton: copyButton, lazy: lazy,
     metaOf: metaOf, qaOf: qaOf, qaCheck: qaCheck, minN: minN, staleInfo: staleInfo, extraRef: extraRef, popLine: popLine, licenceIds: licenceIds, licenceTags: licenceTags,
     aiShareText: aiShareText, flagShareText: flagShareText, shortLabel: shortLabel, display: display, shareAble: shareAble, checkedChanged: checkedChanged,
     partyMarks: partyMarks, stateHref: stateHref, checkSummary: checkSummary, loadVintage: loadVintage, applyVintage: applyVintage, vintageYears: vintageYears, loadText: loadText, linesKey: linesKey, swatchSvg: swatchSvg, exportMeta: exportMeta, jsonOf: jsonOf, download: download, MEASURE: MEASURE

@@ -723,12 +723,12 @@
         doc.countries.forEach(function (c) {
           if (!FI.isObj(c) || !Array.isArray(c.points)) { return; }
           var p = c.points.filter(function (q) { return FI.isObj(q) && q.t === pick.t && C.toNum(q.v) != null; })[0];
-          if (p) { arr.push({ code: FI.str(c.iso2), name: FI.str(c.name) || FI.str(c.iso2), v: C.toNum(p.v) }); }
+          if (p && !p.partial && !p.definition_differs && c.iso2 !== 'EU') { arr.push({ code: FI.str(c.iso2), name: FI.str(c.name) || FI.str(c.iso2), v: C.toNum(p.v) }); }
         });
         arr.sort(function (a, b) { return b.v - a.v || (a.code < b.code ? -1 : 1); });
         arr.forEach(function (x, i) { x.rank = i && arr[i - 1].v === x.v ? arr[i - 1].rank : i + 1; });
         var us = arr.filter(function (x) { return x.code === 'US'; })[0];
-        if (!us || arr.length < TOP) { return null; }
+        if (!us || arr.length < TOP || us.rank !== pick.rank || arr.length !== pick.of) { return null; }
         var show = arr.slice(0, TOP);
         if (show.indexOf(us) < 0) { show.push(us); }
         var max = arr[0].v > 0 ? arr[0].v : 1;

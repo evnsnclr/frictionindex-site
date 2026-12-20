@@ -41,9 +41,9 @@
   "url": "https://naiom.net/",
   "license": "No licence stated; the project says: \"You may reproduce our figures and findings with credit to the National AI Opinion Monitor, Rutgers University.\"",
   "attribution": "National AI Opinion Monitor, Rutgers University. https://naiom.net",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "monthly; new waves are discovered from the project's own list of waves",
  "pipeline": "pipelines/naiom_ai_opinion.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

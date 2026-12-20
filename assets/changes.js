@@ -52,6 +52,11 @@
   }
 
   function boot() {
+    function openCorrections() {
+      if (location.hash === '#corrections') { $('#corrections').open = true; }
+    }
+    openCorrections();
+    window.addEventListener('hashchange', openCorrections);
     FI.loadCore({ series: true, extras: false }).then(function (ok) {
       if (!ok) { FI.fail('The data registry could not be loaded.'); return null; }
       /* only request data/changes.jsonl when the manifest lists it (it is deployed only then); otherwise the feed */

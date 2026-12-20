@@ -1,7 +1,7 @@
 {
  "id": "exp_indeed_ai_postings_share_us",
  "title": "US job postings mentioning AI terms",
- "subtitle": "% of US Indeed job postings containing AI-related terms (Hiring Lab list, e.g. \"artificial intelligence\", \"machine learning\", \"data science\"), monthly mean of Hiring Lab's 7-day average",
+ "subtitle": "Share of US Indeed job postings mentioning AI terms, including machine learning and data science. Monthly mean of daily seven-day moving averages. This measures mentions in ads, regardless of whether anyone was hired.",
  "stage": "exposure",
  "tier": "A",
  "chain": true,
@@ -14,7 +14,7 @@
  "format": {
   "kind": "percent",
   "decimals": 1,
-  "suffix": ""
+  "suffix": "%"
  },
  "points": [
   {
@@ -498,10 +498,11 @@
   "name": "Indeed Hiring Lab, AI Tracker",
   "url": "https://github.com/hiring-lab/ai-tracker",
   "license": "CC BY 4.0",
-  "attribution": "Indeed Hiring Lab",
-  "retrieved": "2026-12-18"
+  "attribution": "Indeed Hiring Lab. Monthly averages by Friction Index.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "36b74436d77e8efbc4c86707c8834a295d3156bc4b93ce41ad33449d584194bc"
  },
- "refresh": "daily data, refreshed in the repository about monthly; latest month partial until its last day appears",
+ "refresh": "Daily observations published roughly monthly. Incomplete months are marked partial.",
  "pipeline": "pipelines/indeed_ai_postings.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

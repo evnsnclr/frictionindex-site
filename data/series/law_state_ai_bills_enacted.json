@@ -1,7 +1,7 @@
 {
  "id": "law_state_ai_bills_enacted",
  "title": "State bills naming AI, enacted",
- "subtitle": "Bills naming artificial intelligence in title or description that reached LegiScan status 'Passed' (enacted) per calendar year, 50 states",
+ "subtitle": "Bills naming AI in the title, description or LegiScan subject tags that reached LegiScan status 'Passed' (enacted) per calendar year, 50 states",
  "stage": "response",
  "tier": "B",
  "chain": true,

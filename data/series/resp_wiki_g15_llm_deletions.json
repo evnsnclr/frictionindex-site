@@ -99,9 +99,9 @@
   },
   {
    "t": "2026-12-01",
-   "v": 79,
+   "v": 81,
    "partial": true,
-   "n": 4409
+   "n": 4830
   }
  ],
  "breaks": [
@@ -114,9 +114,9 @@
   "url": "https://en.wikipedia.org/wiki/Wikipedia:Criteria_for_speedy_deletion#G15",
   "license": "Wikimedia Terms of Use; Wikipedia content CC BY-SA 4.0; counts derived from public log metadata",
   "attribution": "Wikipedia contributors, English Wikipedia deletion log",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "log is real-time; current month partial, refetched with the previous month each run",
  "pipeline": "pipelines/wiki_g15_deletions.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

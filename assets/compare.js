@@ -38,8 +38,8 @@
   }
   function basePoint(pts, bt) {
     var b = null;
-    for (var i = 0; i < pts.length; i++) { if (pts[i].t <= bt && pts[i].v !== 0) { b = pts[i]; } }
-    if (!b) { for (var j = 0; j < pts.length; j++) { if (pts[j].t >= bt && pts[j].v !== 0) { b = pts[j]; break; } } }
+    for (var i = 0; i < pts.length; i++) { if (pts[i].t <= bt && !pts[i].partial) { b = pts[i]; } }
+    if (!b) { for (var j = 0; j < pts.length; j++) { if (pts[j].t >= bt && !pts[j].partial) { b = pts[j]; break; } } }
     return b;
   }
   function compute() {
@@ -54,10 +54,11 @@
     var bt = C.parseDate(state.base || '');
     if (bt == null || bt < win[0] || bt > win[1]) { bt = isFinite(defBase) ? defBase : win[0]; }
     list.forEach(function (d) {
-      d.base = basePoint(d.pts, bt);
+      d.base = basePoint(d.vis, bt);
       var e = store.byId[d.id] || {};
       d.tiny = !!(d.base && !d.s._share && e.measure_kind === 'count' && Math.abs(d.base.v) < TINY);
-      d.idx = d.base ? d.vis.filter(function (p) { return p.t >= d.base.t; }).map(function (p) { return { t: p.t, v: p.v / d.base.v * 100, raw: p.v, partial: p.partial, seg: p.seg }; }) : [];
+      d.separate = FI.isIndex(d.s) || !d.base || d.base.v <= 0 || d.vis.some(function (p) { return p.v < 0 || p.seg !== d.base.seg; });
+      d.idx = !d.separate ? d.vis.filter(function (p) { return p.t >= d.base.t; }).map(function (p) { return { t: p.t, v: p.v / d.base.v * 100, raw: p.v, partial: p.partial, seg: p.seg }; }) : [];
     });
     return { list: list, win: win, bt: bt };
   }
@@ -109,6 +110,11 @@
     out.textContent = '';
     var drawn = cmp.list.filter(function (d) { return !d.tiny && d.idx.length; });
     var beneath = cmp.list.filter(function (d) { return d.tiny || !d.idx.length; });
+    if (!drawn.length) {
+      $('#cmp-read').textContent = 'These series need separate scales.';
+      renderOwn(cmp, out, '-b');
+      return;
+    }
     var box = chartBox('cmp-chart', 300);
     out.appendChild(box);
     var read = $('#cmp-read');
@@ -121,11 +127,13 @@
       });
       var res = C.renderMulti(lines, {
         width: w, height: box.clientHeight, domain: [cmp.bt, cmp.win[1]], base: 100, fmt: { kind: 'number', decimals: 0 }, ends: true, maxTicks: 4,
-        ariaLabel: 'Indexed to 100 on ' + C.dateLabel(cmp.bt) + '. ' + lines.map(function (l) { var last = l.pts[l.pts.length - 1]; return l.label + (last ? ' ' + Math.round(last.v) : ''); }).join('; ') + '.'
+        ariaLabel: 'Indexed to 100 at each series’ stated base period. ' + lines.map(function (l) { var last = l.pts[l.pts.length - 1]; return l.label + (last ? ' ' + Math.round(last.v) : ''); }).join('; ') + '.'
       });
       box.innerHTML = res.svg;
       var svg = box.querySelector('svg');
-      var def = '100 = ' + C.dateLabel(cmp.bt);
+      var def = '100 = ' + drawn.map(function (d) {
+        return (cmp.list.indexOf(d) + 1) + ' · ' + C.periodLabel(d.base.t, d.s.cadence);
+      }).join(' / ') + (beneath.length ? '. Series unsuitable for rebasing use their own scales below.' : '');
       read.textContent = def;
       var keyPts = (res.meta.lines[0] || { pts: [] }).pts;
       FI.register({
@@ -141,9 +149,8 @@
           guide.setAttribute('x1', x); guide.setAttribute('x2', x);
           g.setAttribute('visibility', 'visible');
           read.textContent = C.dateLabel(t) + ': ' + drawn.map(function (d) {
-            var best = null, bd = Infinity;
-            d.idx.forEach(function (p) { var dd = Math.abs(p.t - t); if (dd < bd) { bd = dd; best = p; } });
-            return (cmp.list.indexOf(d) + 1) + ' ' + (best ? Math.round(best.v) : '–');
+            var best = d.idx.find(function (p) { return p.t === t; });
+            return (cmp.list.indexOf(d) + 1) + ' ' + (best ? Math.round(best.v) + (best.partial ? ' (partial)' : '') : '–');
           }).join(' · ');
           FI.announce(read.textContent);
         },
@@ -169,13 +176,14 @@
     var tb = $('#cmp-rows');
     tb.textContent = '';
     cmp.list.forEach(function (d, i) {
-      var s = d.s, f = d.vis[0], l = C.latestPoint(d.vis);  /* latest complete period, as on the cards */
-      var pct = (s.format || {}).kind !== 'percent' && f && l && f.v >= TINY && l.v > 0;
+      var s = d.s, l = C.latestPoint(d.vis);
+      var f = d.vis.find(function (p) { return l && !p.partial && p.seg === l.seg; });  /* latest complete period, as on the cards */
+      var pct = !FI.isIndex(s) && (s.format || {}).kind !== 'percent' && f && l && f.v >= TINY && l.v > 0;
       var r = pct ? (l.v / f.v - 1) * 100 : 0;
-      var change = f && l && f !== l ? (pct ? (r >= 0 ? '+' : '−') + Math.abs(Math.round(r)).toLocaleString('en-US') + '%' : C.diffText(l.v, f.v, s.format || {})) + ' since ' + C.periodLabel(f.t, s.cadence) : '';
+      var change = f && l && !l.partial && f !== l ? (pct ? (r >= 0 ? '+' : '−') + Math.abs(Math.round(r)).toLocaleString('en-US') + '%' : C.diffText(l.v, f.v, s.format || {})) + ' since ' + C.periodLabel(f.t, s.cadence) : '';
       tb.appendChild(h('tr', { 'data-id': d.id }, [
         h('td', null, [h('span', { html: swatch(i) }), ' ', h('a', { href: 'series.html?id=' + encodeURIComponent(d.id), text: titleOf(d.id) })]),
-        h('td', { class: 'num', 'data-k': 'last', text: l ? C.fmtValue(l.v, s.format) + ' · ' + C.periodLabel(l.t, s.cadence) : '–' }),
+        h('td', { class: 'num', 'data-k': 'last', text: l ? C.fmtValue(l.v, s.format) + ' · ' + C.periodLabel(l.t, s.cadence) + (l.partial ? ' (partial)' : '') : '–' }),
         h('td', { class: 'num', 'data-k': 'change', text: change })
       ]));
     });

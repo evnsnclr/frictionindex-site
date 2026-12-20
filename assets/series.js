@@ -27,14 +27,14 @@
     function row(k, label, text) { if (text) { out.rows.push({ k: k, label: label, text: text }); } }
     if (!latest) { return out; }
     var isPct = fmt.kind === 'percent';
-    function rel(a, b) { return !isPct && a > 0 && b > 0 ? ' (' + signed((a / b - 1) * 100, 1) + '%)' : ''; }
+    function rel(a, b) { return !isPct && !FI.isIndex(s) && a > 0 && b > 0 ? ' (' + signed((a / b - 1) * 100, 1) + '%)' : ''; }
     function se(a, b) { return C.withinError(a, b) ? ' · no clear change' : ''; }
     row('latest', latest.partial ? 'Latest (incomplete)' : 'Latest', FI.valueText(s, latest) + ' · ' + C.periodLabel(latest.t, cad) +
       (latest.se != null ? ' (±' + C.fmtValue(1.96 * latest.se, fmt) + ', 95%)' : ''));
     /* the one change phrase (FI.changeOf, the same rule as the cards); the raw step from the previous period in Details */
     var ch = FI.changeOf(s, pts, latest);
     out.change = ch;
-    if (ch.full) { row('yoy', 'Change', ch.full); }
+    if (ch.full) { row('yoy', latest.low != null ? 'Uncertainty' : 'Change', ch.full); }
     var prev = C.prevPoint(pts, latest);
     if (prev) { row('prev', 'Previous period', FI.valueText(s, prev) + ' · ' + C.periodLabel(prev.t, cad) + se(latest, prev)); }
     var seg = comp.filter(function (p) { return p.seg === latest.seg; });
@@ -43,9 +43,9 @@
     out.segment = { n: seg.length, start: segStart, breaks: hasBreaks };
     if (chatgpt != null) {
       var base = null;
-      for (var i = comp.length - 1; i >= 0; i--) { if (comp[i].t <= chatgpt) { base = comp[i]; break; } }
+      for (var i = comp.length - 1; i >= 0; i--) { if ((C.periodEnd(comp[i].t, cad) || comp[i].t + FI.DAY) <= chatgpt) { base = comp[i]; break; } }
       if (base && base !== latest && base.seg === latest.seg) {
-        var ratio = !isPct && base.v > 0 && latest.v > 0 ? ' (×' + fix(latest.v / base.v, latest.v / base.v >= 10 ? 0 : 1) + ')' : '';
+        var ratio = !isPct && !FI.isIndex(s) && base.v > 0 && latest.v > 0 ? ' (×' + fix(latest.v / base.v, latest.v / base.v >= 10 ? 0 : 1) + ')' : '';
         /* k of n: "from 0 of 12 in Nov 2022 to 9 of 12" (no percentage points) */
         row('chatgpt', 'Since ChatGPT', s._ofN != null ? 'from ' + FI.valueText(s, base) + ' in ' + C.periodLabel(base.t, cad) + ' to ' + FI.valueText(s, latest) :
           C.diffText(latest.v, base.v, fmt) + ratio + ' from ' + FI.valueText(s, base) + ' · ' + C.periodLabel(base.t, cad));
@@ -57,8 +57,8 @@
       var since = hasBreaks && segStart ? ' since ' + C.periodLabel(segStart.t, cad) : '';
       /* a high or low among one or two points says nothing */
       if (seg.length >= 3) {
-        row('high', hasBreaks ? 'High' + since : 'All-time high', FI.valueText(s, hi) + ' · ' + C.periodLabel(hi.t, cad));
-        row('low', hasBreaks ? 'Low' + since : 'All-time low', FI.valueText(s, lo) + ' · ' + C.periodLabel(lo.t, cad));
+        row('high', hasBreaks ? 'High' + since : latest.low != null ? 'Highest estimate' : 'All-time high', FI.valueText(s, hi) + ' · ' + C.periodLabel(hi.t, cad));
+        row('low', hasBreaks ? 'Low' + since : latest.low != null ? 'Lowest estimate' : 'All-time low', FI.valueText(s, lo) + ' · ' + C.periodLabel(lo.t, cad));
       }
       out.high = hi; out.low = lo;
     }
@@ -108,6 +108,20 @@
       box.textContent = '';
       var res = C.surveyBars(sv, { width: Math.min(720, box.clientWidth || 600), uid: 'main', ariaLabel: FI.str(s.title) });
       box.insertAdjacentHTML('beforeend', res.svg);
+      if (sv.exclusive && sv.answers.length > 1) {
+        var newest = sv.waves[sv.waves.length - 1];
+        var rounding = sv.waves.some(function (w) {
+          var sum = w.vals.reduce(function (a, v) { return a + (v || 0); }, 0);
+          return Math.abs(sum - 100) > 0.005 && Math.abs(sum - 100) <= 1.5;
+        });
+        var label = C.cmpLabel(newest.t, s.cadence === 'irregular' ? 'monthly' : s.cadence);
+        var explanation = 'Shares for ' + label + '.' + (rounding ? ' Rounded shares may not add to 100%.' : '');
+        box.appendChild(h('p', { class: 'sv-note', title: explanation, 'aria-label': explanation,
+          text: label + (rounding ? ' · rounded' : '') }));
+        res.key.forEach(function (item, i) {
+          if (newest.vals[i] != null) { item.label += ' · ' + C.fmtValue(newest.vals[i], sv.fmt); }
+        });
+      }
       box.appendChild(FI.surveyKey(res.key));
       chartView = null;
       defaults();
@@ -233,7 +247,7 @@
       if (lq) { add(more, 'line-' + l.key, FI.shortLabel(l.label), C.fmtValue(lq.v, s.format) + ' · ' + C.periodLabel(lq.t, s.cadence) + (lq.partial ? ' (incomplete)' : ''), l.label); }
     });
     if (s._share) { add(more, 'view', 'Drawn as', 'share: 100 × value ÷ ' + (FI.str(doc.denominator) || 'the total')); }
-    else if (FI.str(doc.denominator)) { add(more, 'denominator', 'Out of', FI.str(doc.denominator)); }
+    else if (FI.str(doc.denominator)) { add(more, 'denominator', doc.n_role === 'context' ? 'Also shown' : 'Out of', FI.str(doc.denominator)); }
     if (FI.str(doc.data_through)) { add(more, 'data_through', 'Data through', C.dateLabel(C.parseDate(doc.data_through))); }
     var ai = FI.aiShareText(doc);
     if (ai && !chain) { add(more, 'ai_named_share', 'Records naming AI', ai.text.replace(/^records naming AI: /, ''), ai.title); }
@@ -346,7 +360,10 @@
 
   function renderShare(d, svgOf) {
     $('#citation').textContent = citation(d);
-    var perm = function () { return baseUrl() + '?id=' + encodeURIComponent(id) + FI.hashString(FI.hashExtra); };
+    var perm = function () {
+      var focus = d._focus ? '&country=' + encodeURIComponent(d._focus) : '';
+      return baseUrl() + '?id=' + encodeURIComponent(id) + focus + FI.hashString(FI.hashExtra);
+    };
     var emb = function () {
       var u = baseUrl().replace(/series\.html$/, 'embed.html') + '?id=' + encodeURIComponent(id) + (asofInfo && asofInfo.vintage ? '&asof=' + asofInfo.vintage : '') + FI.hashString(FI.hashExtra);
       return '<iframe src="' + u + '" width="100%" height="380" title="' + C.esc(FI.str(d.title) || id) + '" loading="lazy" style="border:0"></iframe>';
@@ -359,9 +376,11 @@
     var png = $('#dl-png');
     png.onclick = function () { var el = svgOf(); if (el && window.FIExport) { window.FIExport.png(el, info(), id + stamp + '.png').catch(function () { FI.fail('PNG export failed in this browser.'); }); } };
     var head = function () { return FI.exportMeta(id, d, { citation: citation(d), as_of: asofInfo && asofInfo.vintage ? asofInfo.vintage : '' }); };
+    $('#dl-csv').hidden = !FI.tabular(d);
     $('#dl-csv').onclick = function () {
-      if (!Array.isArray(d.points)) { var hd = head(); FI.download(id + stamp + '.csv', Object.keys(hd).map(function (k) { return '# ' + k + ': ' + hd[k]; }).join('\n') + '\n', 'text/csv'); return; }
-      FI.download(id + stamp + '.csv', FI.csvOf(d, head()), 'text/csv');
+      var content = FI.csvOf(d, head());
+      if (!content) { FI.fail('No table available. Use the JSON download for this file.'); return; }
+      FI.download(id + stamp + '.csv', content, 'text/csv');
     };
     /* Details: JSON, SVG, earlier versions, compare, all checks */
     var ml = $('#more-links');
@@ -393,10 +412,12 @@
     var keys = (s._lines || []).map(function (l) { return l; });
     var hasN = pts.some(function (p) { return p.raw && C.toNum(p.raw.n) != null; });
     var hasSe = pts.some(function (p) { return p.se != null; });
+    var hasCi = pts.some(function (p) { return p.low != null && p.high != null; });
     var hr = $('#points-head');
     hr.textContent = '';
     [['Date', ''], ['Value', 'num']].concat(keys.map(function (l) { return [FI.shortLabel(l.label), 'num']; }))
-      .concat(hasN ? [['Base', 'num']] : []).concat(hasSe ? [['±95%', 'num']] : []).concat([['Note', '']])
+      .concat(hasN ? [[s.n_role === 'context' ? s.denominator : 'Base', 'num']] : []).concat(hasSe ? [['±95%', 'num']] : [])
+      .concat(hasCi ? [['95% interval', 'num']] : []).concat([['Note', '']])
       .forEach(function (c) { hr.appendChild(h('th', { scope: 'col', class: c[1] || null, text: c[0] })); });
     $('#points-sum').textContent = 'Data points (' + pts.length + ')';
     var tb = $('#points-rows');
@@ -411,6 +432,11 @@
       keys.forEach(function (l) { cells.push(h('td', { class: 'num', text: p.raw && C.toNum(p.raw[l.key]) != null ? C.fmtValue(p.raw[l.key], s.format) : '' })); });
       if (hasN) { cells.push(h('td', { class: 'num', text: p.raw && C.toNum(p.raw.n) != null ? C.fmtValue(p.raw.n, { kind: 'number' }) : '' })); }
       if (hasSe) { cells.push(h('td', { class: 'num', text: p.se != null ? C.fmtValue(1.96 * p.se, s.format) : '' })); }
+      if (hasCi) {
+        cells.push(h('td', { class: 'num', text: p.low != null && p.high != null ?
+          C.fmtValue(p.low, s.format) + '–' + C.fmtValue(p.high, s.format) : '' }));
+      }
+      if (p.raw && p.raw.wave) { fl.push('Wave ' + p.raw.wave + ' · ' + p.raw.field_start + ' to ' + p.raw.field_end); }
       cells.push(h('td', { class: 'grey', text: fl.join(', ') }));
       tb.appendChild(h('tr', null, cells));
     });
@@ -492,6 +518,10 @@
     function noPaths(x) { return x.replace(/,?\s*\b(?:(?:in|from|see)\s+)?(?:data|pipelines)\/[^\s),;]+(?:\s+rules)?/g, '').replace(/\(\s*[,;]?\s*\)/g, '').replace(/\(\s*[,;]\s*/g, '(').replace(/\s{2,}/g, ' ').trim(); }
     short = noPaths(short);
     var full = noPaths(sub);
+    if (Array.isArray(d.points) && d.points.some(function (p) { return p.ci95_low != null; })) {
+      short = full;
+      $('#subtitle').classList.add('survey-scope');
+    }
     $('#subtitle').textContent = short;
     if (full !== short) { $('#subtitle').title = full; }
     $('#subtitle-full').textContent = full;
@@ -600,6 +630,11 @@
           var sum = h('div');
           sum.innerHTML = window.FIWindows.summary(d, band, function (o) { return cardOf[o.series_id] ? 'series.html?id=' + encodeURIComponent(cardOf[o.series_id]) : null; });
           host.appendChild(sum);
+          if (Array.isArray(d.date_comparisons) && d.date_comparisons.length) {
+            var pair = d.date_comparisons[d.date_comparisons.length - 1];
+            host.appendChild(h('p', { class: 'links-line' }, ['Epoch catalog dates can differ from access. ',
+              h('a', { href: 'timeline.html?model=' + encodeURIComponent(pair.id) + '&timing=1', text: 'Compare dates →' })]));
+          }
           var block = $('#extra-block'), w = h('div');
           block.hidden = false;
           block.appendChild(w);
@@ -617,7 +652,20 @@
         done = window.FIList.mount(host, [meta], { heading: 'h2' }).then(function (el) { if (el) { var hd = el.querySelector('.wl-h'); if (hd) { hd.parentNode.removeChild(hd); } } });
         ['#dl-png', '#act-embed', '#dl-csv'].forEach(function (s) { var b = $(s); if (b) { b.hidden = true; } });
       }
-      else if (k === 'intl_compare') { var art = window.FIIntl.card(d, { item: meta, large: true, heading: 'h2' }); dropHead(art); host.appendChild(art); }
+      else if (k === 'intl_compare') {
+        var country = param('country');
+        var match = country && d.key !== 'lang' && (d.countries || []).some(function (c) { return c.iso2 === country; });
+        if (match) { Object.defineProperty(d, '_focus', { value: country, writable: true, enumerable: false }); }
+        var art = window.FIIntl.card(d, { item: meta, large: true, heading: 'h2', countries: match ? [country] : null });
+        dropHead(art);
+        host.appendChild(art);
+        if (!art._fiStrip) { art.appendChild(window.FIIntl.picker(d, art)); }
+        if (d.key !== 'lang') {
+          host.appendChild(h('p', { class: 'links-line' }, [h('a', {
+            href: 'world.html' + (match ? '?country=' + encodeURIComponent(country) : '') + '#' + id,
+            text: 'Compare countries →' })]));
+        }
+      }
       sourceLine(d);
       var dl = $('#meta'); dl.textContent = ''; sourceRows(dl, d);
       $('#viewtoggle').hidden = true;
@@ -646,7 +694,18 @@
       /* files with a page of their own */
       var own = { members: 'politics.html#members', forecast: 'forecast.html', forecast_grading: 'forecast.html#graded', forecast_compare: 'forecast.html' }[meta.kind];
       if (own) { location.replace(own); return; }
-      return isSeriesLike(meta) ? seriesFlow() : extraFlow();
+      var chart = isSeriesLike(meta) ? seriesFlow() : extraFlow();
+      var guide = FI.loadJSON(FI.ROOT + 'data/reading_notes.json').then(function (notes) {
+        if (!FI.isObj(notes) || !FI.isObj(notes.by_id) || typeof notes.by_id[id] !== 'string') { return; }
+        $('#reading-text').textContent = notes.by_id[id];
+        $('#reading-date').textContent = FI.str(notes.reviewed);
+        var report = h('p', { class: 'small' }, [
+          FI.feedbackLink('correction', id, 'Report an error on GitHub'), ' · Public. Omit private information.'
+        ]);
+        $('#reading-note').append(report);
+        $('#reading-note').hidden = false;
+      });
+      return Promise.all([chart, guide]);
     }).catch(function (err) { FI.fail('Part of the page could not be drawn: ' + (err && err.message || 'error')); document.documentElement.classList.add('fi-ready'); });
   }
 

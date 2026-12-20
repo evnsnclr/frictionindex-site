@@ -1283,9 +1283,9 @@
   "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/",
   "license": "CC0 1.0 (Wikimedia Analytics API access policy)",
   "attribution": "Wikimedia Foundation",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "AQS publishes a month in the first days of the next month",
  "pipeline": "pipelines/wiki_ai_labs_views.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

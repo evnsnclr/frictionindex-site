@@ -1,7 +1,7 @@
 {
  "id": "release_windows",
- "title": "Attention around flagship AI releases",
- "subtitle": "Daily values from 14 days before to 14 days after each flagship AI release (day 0 = release date, UTC), indexed so the mean of the 14 days before is 100 (tone: difference from that mean); the percentile ranks the change over the two weeks from release against 1,000 random dates in the same calendar month and weekday, more than 28 days from any flagship release",
+ "title": "Attention around selected model dates",
+ "subtitle": "Day zero is the publication date in Epoch’s catalog or the ChatGPT announcement. The prior 14 days average 100. We compare days 0 to 13 with days −14 to −1. Day 14 is shown only. The percentile uses 1,000 draws with replacement from dates matching month and weekday, excluding dates within 28 days of selected catalog events.",
  "stage": "attention",
  "tier": "A",
  "chain": true,
@@ -169,11 +169,11 @@
    "subtitle": "Daily user pageviews, English Wikipedia article 'Artificial general intelligence', worldwide",
    "effect_kind": "log_ratio",
    "first": "2015-07-01",
-   "last": "2026-12-17",
-   "n_obs": 4188,
+   "last": "2026-12-18",
+   "n_obs": 4189,
    "source": {
     "name": "Wikimedia Foundation, Wikipedia pageviews (daily)",
-    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026121700",
+    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026121900",
     "license": "CC0 1.0 (Wikimedia pageview data)",
     "attribution": "Wikimedia Foundation pageview statistics"
    }
@@ -185,11 +185,11 @@
    "subtitle": "Daily user pageviews, English Wikipedia article 'Existential risk from artificial intelligence' plus its former title 'Existential risk from artificial general intelligence', worldwide",
    "effect_kind": "log_ratio",
    "first": "2015-11-06",
-   "last": "2026-12-17",
-   "n_obs": 3978,
+   "last": "2026-12-18",
+   "n_obs": 3979,
    "source": {
     "name": "Wikimedia Foundation, Wikipedia pageviews (daily)",
-    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026121700",
+    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026121900",
     "license": "CC0 1.0 (Wikimedia pageview data)",
     "attribution": "Wikimedia Foundation pageview statistics"
    }
@@ -12737,6 +12737,248 @@
    "coverage_drop": false
   }
  ],
+ "date_comparisons": [
+  {
+   "id": "gpt-35-api",
+   "model": "GPT-3.5 Turbo",
+   "catalog_date": "2023-06-13",
+   "access_date": "2023-03-01",
+   "source": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
+   "audience": "Developers could use the initial gpt-3.5-turbo model through the ChatGPT API. A later update used a June model identifier.",
+   "totals": {
+    "hn_ai_stories_daily": {
+     "catalog": [
+      813.0,
+      767.0
+     ],
+     "access": [
+      680.0,
+      580.0
+     ]
+    },
+    "wiki_agi_views_daily": {
+     "catalog": [
+      33012.0,
+      24455.0
+     ],
+     "access": [
+      28916.0,
+      25119.0
+     ]
+    },
+    "wiki_ai_risk_views_daily": {
+     "catalog": [
+      18687.0,
+      8117.0
+     ],
+     "access": [
+      9340.0,
+      7780.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "gpt-4",
+   "model": "GPT-4 (Mar 2023)",
+   "catalog_date": "2023-03-15",
+   "access_date": "2023-03-14",
+   "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "audience": "ChatGPT Plus subscribers gained access to GPT-4 with a usage cap.",
+   "totals": {
+    "hn_ai_stories_daily": {
+     "catalog": [
+      580.0,
+      795.0
+     ],
+     "access": [
+      579.0,
+      783.0
+     ]
+    },
+    "wiki_agi_views_daily": {
+     "catalog": [
+      25119.0,
+      62092.0
+     ],
+     "access": [
+      25029.0,
+      56362.0
+     ]
+    },
+    "wiki_ai_risk_views_daily": {
+     "catalog": [
+      7780.0,
+      10242.0
+     ],
+     "access": [
+      7816.0,
+      10089.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "gemini-ultra",
+   "model": "Gemini 1.0 Ultra",
+   "catalog_date": "2023-12-06",
+   "access_date": "2024-02-08",
+   "source": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
+   "audience": "Gemini Advanced offered Ultra 1.0 in English in more than 150 countries and territories, through Google One AI Premium.",
+   "totals": {
+    "hn_ai_stories_daily": {
+     "catalog": [
+      777.0,
+      843.0
+     ],
+     "access": [
+      731.0,
+      765.0
+     ]
+    },
+    "wiki_agi_views_daily": {
+     "catalog": [
+      124039.0,
+      45985.0
+     ],
+     "access": [
+      26762.0,
+      37526.0
+     ]
+    },
+    "wiki_ai_risk_views_daily": {
+     "catalog": [
+      13384.0,
+      6951.0
+     ],
+     "access": [
+      5783.0,
+      6188.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "gemini-15",
+   "model": "Gemini 1.5 Pro",
+   "catalog_date": "2024-02-15",
+   "access_date": "2024-05-14",
+   "source": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-may-2024/",
+   "audience": "Google made 1.5 Pro available to Gemini Advanced subscribers. The model had been announced earlier.",
+   "totals": {
+    "hn_ai_stories_daily": {
+     "catalog": [
+      700.0,
+      889.0
+     ],
+     "access": [
+      794.0,
+      1004.0
+     ]
+    },
+    "wiki_agi_views_daily": {
+     "catalog": [
+      24422.0,
+      46304.0
+     ],
+     "access": [
+      33283.0,
+      39955.0
+     ]
+    },
+    "wiki_ai_risk_views_daily": {
+     "catalog": [
+      5351.0,
+      7418.0
+     ],
+     "access": [
+      5759.0,
+      8829.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "gpt-5",
+   "model": "GPT-5 Pro",
+   "catalog_date": "2025-10-07",
+   "access_date": "2025-08-07",
+   "source": "https://openai.com/index/introducing-gpt-5/",
+   "audience": "OpenAI began the ChatGPT rollout for Free, Plus, Pro and Team users. GPT-5 Pro was offered on the Pro plan. Enterprise and Edu were set to follow.",
+   "totals": {
+    "hn_ai_stories_daily": {
+     "catalog": [
+      1337.0,
+      1321.0
+     ],
+     "access": [
+      1398.0,
+      1390.0
+     ]
+    },
+    "wiki_agi_views_daily": {
+     "catalog": [
+      25293.0,
+      30872.0
+     ],
+     "access": [
+      30885.0,
+      38168.0
+     ]
+    },
+    "wiki_ai_risk_views_daily": {
+     "catalog": [
+      11142.0,
+      12566.0
+     ],
+     "access": [
+      9932.0,
+      11510.0
+     ]
+    }
+   }
+  },
+  {
+   "id": "fable-51",
+   "model": "Claude Fable 5.1",
+   "catalog_date": "2026-09-01",
+   "access_date": "2026-09-15",
+   "source": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+   "audience": "Anthropic announced general availability of Fable 5.1. Its announcement is dated September 15. Epoch’s model table records September 1.",
+   "totals": {
+    "hn_ai_stories_daily": {
+     "catalog": [
+      1735.0,
+      1979.0
+     ],
+     "access": [
+      1979.0,
+      2020.0
+     ]
+    },
+    "wiki_agi_views_daily": {
+     "catalog": [
+      19827.0,
+      84775.0
+     ],
+     "access": [
+      84775.0,
+      35487.0
+     ]
+    },
+    "wiki_ai_risk_views_daily": {
+     "catalog": [
+      8046.0,
+      81883.0
+     ],
+     "access": [
+      81883.0,
+      33352.0
+     ]
+    }
+   }
+  }
+ ],
  "pipeline": "pipelines/event_study_cards.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

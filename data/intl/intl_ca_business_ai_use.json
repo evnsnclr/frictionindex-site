@@ -39,9 +39,9 @@
   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701",
   "license": "Statistics Canada Open Licence",
   "attribution": "Statistics Canada, Canadian Survey on Business Conditions",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "monthly check; annual (Q2 survey, released late May)",
  "pipeline": "pipelines/intl_statcan_ai_use.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

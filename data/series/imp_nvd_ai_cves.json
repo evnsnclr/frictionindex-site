@@ -1,6 +1,6 @@
 {
  "id": "imp_nvd_ai_cves",
- "title": "AI software security flaws",
+ "title": "Public CVE records mentioning AI terms",
  "subtitle": "CVE records published in the NVD per month whose English description contains 'artificial intelligence', 'large language model(s)', 'LLM(s)', 'prompt injection' or 'machine learning', excluding Linux kernel fix records",
  "stage": "impact",
  "tier": "A",
@@ -556,7 +556,7 @@
    "t": "2026-12-01",
    "v": 69,
    "partial": true,
-   "n": 14237
+   "n": 14724
   }
  ],
  "breaks": [],
@@ -565,9 +565,9 @@
   "url": "https://nvd.nist.gov/developers/vulnerabilities",
   "license": "US-Government-Work (NIST); CVE records (c) MITRE, CVE Terms of Use permit reproduction with attribution. This product uses data from the NVD API but is not endorsed or certified by the NVD.",
   "attribution": "NIST National Vulnerability Database (NVD)",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "NVD publishes CVEs daily; the current month is partial",
  "pipeline": "pipelines/nvd_ai_cves.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

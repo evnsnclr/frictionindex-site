@@ -88,7 +88,7 @@
     if (sp) {
       used.push(sp);
       var all = C.cleanPoints(sp).filter(function (p) { return p.v != null; }), last = all[all.length - 1];
-      var pl = partyLines(sp).filter(function (l) { return l.party === 'd' || l.party === 'r'; });
+      var pl = partyLines(sp);
       $('#congress-sub').textContent = FI.str(sp.population).replace(/\s*\([^)]*\)\s*$/, '');
       var c = cell(FI.str(sp.title), S.sponsor, 'pol-c-sponsor');
       var yr = C.periodLabel(last.t, sp.cadence);
@@ -123,6 +123,17 @@
         var tot = (sp.lines || []).filter(function (l) { return FI.isObj(l) && l.chamber === ch && !l.party; })[0];
         if (cl.length < 2) { return; }
         var ls = cl.map(function (l) { return partyLine(sp, l); });
+        // Chamber totals include sponsors outside the two major parties.
+        if (tot) {
+          var other = partyLine(sp, { key: tot.key, party: 'other' });
+          other.id = tot.key + '_other';
+          other.pts = other.pts.filter(function (p) {
+            return cl.every(function (l) { return C.toNum(p.raw[l.key]) != null; });
+          }).map(function (p) {
+            return { t: p.t, v: p.v - cl.reduce(function (sum, l) { return sum + p.raw[l.key]; }, 0), partial: p.partial };
+          });
+          if (other.pts.some(function (p) { return p.v > 0; })) { ls.push(other); }
+        }
         ls.forEach(function (l) { l.pts.forEach(function (p) { chamberMax = Math.max(chamberMax, p.v); }); });
         chambers.push({ ch: ch, lines: ls, total: tot });
       });
@@ -626,16 +637,21 @@
 
   function key() {
     var ul = $('#pol-key');
-    ['d', 'r', 'i'].forEach(function (p) { ul.appendChild(h('li', null, [B.partyLabel(p)])); });
+    ['d', 'r', 'i'].forEach(function (p) {
+      var item = h('li', null, [B.partyLabel(p)]);
+      if (p === 'i') { item.append(' and others'); }
+      ul.appendChild(item);
+    });
   }
 
   function boot() {
     var ids = [S.sponsor, S.both, S.support, S.orders].concat(S.feelings, S.trust);
-    FI.loadCore({ series: ids }).then(function (ok) {
+    FI.loadCore({ series: ids, metadata: false, qa: false }).then(function (ok) {
       if (!ok) { FI.fail('The data registry could not be loaded.'); B.ready(); return; }
       function extra(id) { var it = store.itemById[id]; return it ? FI.loadJSON(FI.ROOT + it.file) : Promise.resolve(null); }
-      return Promise.all([extra(X.members), extra(X.map), extra(X.mix)]).then(function (res) {
+      return Promise.all([extra(X.members), extra(X.map), extra(X.mix), extra(window.FIDebate.id)]).then(function (res) {
         key();
+        window.FIDebate.mount(res[3]);
         var used = congress();
         policyAreas(res[2]);
         if (!used.length && !res[2]) { $('#congress').hidden = true; } else { sources($('#congress-src'), used.concat([res[2]])); }
@@ -646,9 +662,9 @@
         sources($('#whitehouse-src'), wh);
         return stateCards();
       }).then(function () {
-        B.jump([{ id: 'congress', label: 'Congress' }, { id: 'members', label: 'Members' }, { id: 'public', label: 'The public' }, { id: 'whitehouse', label: 'White House' }]);
+        B.jump([{ id: 'diplomacy', label: 'UN speeches' }, { id: 'congress', label: 'Congress' }, { id: 'members', label: 'Members' }, { id: 'public', label: 'The public' }, { id: 'whitehouse', label: 'White House' }]);
         B.ready();
-        if (/^#(congress|members|public|whitehouse)$/.test(location.hash)) { var el = document.getElementById(location.hash.slice(1)); if (el) { el.scrollIntoView({ block: 'start' }); } }
+        if (/^#(diplomacy|congress|members|public|whitehouse)$/.test(location.hash)) { var el = document.getElementById(location.hash.slice(1)); if (el) { el.scrollIntoView({ block: 'start' }); } }
       });
     }).catch(function (err) { FI.fail('Part of the page could not be drawn: ' + (err && err.message || 'error')); B.ready(); });
   }

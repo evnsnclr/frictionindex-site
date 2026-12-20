@@ -333,7 +333,7 @@
   {
    "t": "2004-04-01",
    "v": 3,
-   "n": 10000,
+   "n": 966,
    "v_alt": 0
   },
   {
@@ -1730,9 +1730,9 @@
   },
   {
    "t": "2023-09-01",
-   "v": 215,
+   "v": 212,
    "n": 1468,
-   "v_alt": 0
+   "v_alt": 4
   },
   {
    "t": "2023-10-01",
@@ -1966,10 +1966,10 @@
   },
   {
    "t": "2026-12-01",
-   "v": 97,
+   "v": 100,
    "partial": true,
-   "n": 223,
-   "v_alt": 61
+   "n": 230,
+   "v_alt": 66
   }
  ],
  "breaks": [],
@@ -1978,9 +1978,9 @@
   "url": "https://www.research.gov/common/webapi/awardapisearch-v1.htm",
   "license": "US federal government data, public domain (17 U.S.C. 105)",
   "attribution": "U.S. National Science Foundation",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
- "refresh": "NSF posts awards continuously; the current month and the 2 before it are partial",
+ "refresh": "All searches restrict the agency to NSF. Weekly checks revisit 24 months. The current month and the 2 before it are partial.",
  "pipeline": "pipelines/api_nsf_awards_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

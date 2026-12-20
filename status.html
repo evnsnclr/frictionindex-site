@@ -8,9 +8,9 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Status · Friction Index</title>
-<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<meta name="description" content="Track AI use, work, public opinion and politics alongside frontier model releases, in the US and around the world.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
 </head>
 <body data-page="status">
 <a class="skip" href="#main">Skip to content</a>
@@ -31,8 +31,20 @@
   </div>
   <p id="status-summary" class="st-summary" aria-live="polite"></p>
   <p id="load-error" class="notice" role="alert" hidden></p>
+  <p class="catalog-guide" id="st-guide">Latest shows the newest observation, which can differ by country. Current means the last check succeeded and the observation is within the expected lag. Snapshots have a fixed scope and no lag test. Select a row for dates and details.</p>
+  <p id="st-coverage" class="catalog-guide"></p>
+  <div class="catalog-filters" role="search" aria-label="Update history">
+    <label>Find a dataset<input id="st-search" type="search" autocomplete="off"></label>
+    <label>Show<select id="st-show">
+      <option value="">All updates</option><option value="review">Needs attention</option>
+      <option value="warnings">Quality warnings</option><option value="waiting">Waiting</option>
+      <option value="overdue">Overdue</option><option value="failed">Failed</option>
+      <option value="missing">Missing</option><option value="snapshot">Snapshots</option>
+      <option value="current">Current</option></select></label>
+    <span id="st-count" role="status" aria-live="polite"></span>
+  </div>
   <table class="st-table" id="st-series-table">
-    <thead><tr><th scope="col">Series</th><th scope="col" class="num">Latest</th><th scope="col">State</th></tr></thead>
+    <thead><tr><th scope="col">Dataset</th><th scope="col" class="num">Latest</th><th scope="col">State</th></tr></thead>
     <tbody id="st-series"></tbody>
   </table>
 </main>
@@ -41,8 +53,8 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js"></script>
-<script src="assets/core.js"></script>
-<script src="assets/status.js"></script>
+<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
+<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
+<script src="assets/status.js?v=73f7b8b729bd3d2f"></script>
 </body>
 </html>

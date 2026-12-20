@@ -1,0 +1,79 @@
+{
+ "id": "intl_uk_ai_headcount",
+ "title": "UK businesses reporting staff reductions linked to AI",
+ "subtitle": "Among UK businesses with 10+ employees using AI or unsure of use, the share reporting AI reduced overall headcount. Bars show the published 95% confidence intervals. Quarter of survey start.",
+ "stage": "impact",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "UK businesses with at least 10 employees, still active or temporarily closed, using AI or unsure of use (BICS)",
+ "measure_kind": "survey_share",
+ "geo": "GB",
+ "cadence": "quarterly",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2025-07-01",
+   "v": 4.9,
+   "field_start": "2025-09-15",
+   "field_end": "2025-09-28",
+   "ci95_low": 3.6,
+   "ci95_high": 6.2,
+   "wave": 141
+  },
+  {
+   "t": "2025-10-01",
+   "v": 7.2,
+   "field_start": "2025-12-15",
+   "field_end": "2025-12-28",
+   "ci95_low": 5.6,
+   "ci95_high": 8.8,
+   "wave": 147
+  },
+  {
+   "t": "2026-01-01",
+   "v": 6.6,
+   "field_start": "2026-03-16",
+   "field_end": "2026-03-29",
+   "ci95_low": 5.3,
+   "ci95_high": 7.9,
+   "wave": 153
+  },
+  {
+   "t": "2026-04-01",
+   "v": 5.0,
+   "field_start": "2026-06-15",
+   "field_end": "2026-06-28",
+   "ci95_low": 3.9,
+   "ci95_high": 6.1,
+   "wave": 159
+  },
+  {
+   "t": "2026-07-01",
+   "v": 5.8,
+   "field_start": "2026-09-21",
+   "field_end": "2026-10-04",
+   "ci95_low": 4.5,
+   "ci95_high": 7.0,
+   "wave": 165
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-10-04",
+ "source": {
+  "name": "Office for National Statistics, Business Insights and Conditions Survey",
+  "url": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomyconfidenceintervals",
+  "license": "Open Government Licence v3.0",
+  "attribution": "Office for National Statistics, BICS Wave 165, AI Impact on Headcount. Contains public sector information licensed under the Open Government Licence v3.0.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "4a3518839ae73c284929f53b4036470372e7029ce061d3b565fb5bd766893587"
+ },
+ "refresh": "Monthly check of a rotating quarterly module. Survey estimates weighted by business count. Official statistics in development.",
+ "pipeline": "pipelines/intl_uk_bics_headcount.py",
+ "updated": "2026-12-20"
+}

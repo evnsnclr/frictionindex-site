@@ -177,7 +177,7 @@
   },
   {
    "t": "2026-09-01",
-   "v": 5292,
+   "v": 5271,
    "v_accounts": 914
   },
   {
@@ -187,14 +187,14 @@
   },
   {
    "t": "2026-11-01",
-   "v": 5002,
-   "v_accounts": 912
+   "v": 4971,
+   "v_accounts": 910
   },
   {
    "t": "2026-12-01",
-   "v": 3016,
+   "v": 3149,
    "partial": true,
-   "v_accounts": 543
+   "v_accounts": 575
   }
  ],
  "breaks": [],
@@ -203,9 +203,9 @@
   "url": "https://huggingface.co/datasets?other=LeRobot",
   "license": "Hugging Face Hub terms of service; repository metadata (ids, creation dates) only",
   "attribution": "Hugging Face",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "live listing; counts for past months shrink slightly as repositories are deleted",
  "pipeline": "pipelines/hf_lerobot.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

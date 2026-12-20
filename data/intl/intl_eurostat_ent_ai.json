@@ -1088,11 +1088,11 @@
  "source": {
   "name": "Eurostat, Enterprises using AI technologies, by type of AI technology and size class",
   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_e_aits/default/table",
-  "license": "CC BY 4.0 (Eurostat copyright notice and free re-use of data)",
-  "attribution": "Eurostat",
-  "retrieved": "2026-12-18"
+  "license": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
+  "attribution": "Eurostat. Friction Index selected and reformatted the data. Eurostat is not responsible for the resulting analysis or presentation.",
+  "retrieved": "2026-12-20"
  },
  "refresh": "monthly check; annual release",
  "pipeline": "pipelines/intl_eurostat_ent_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

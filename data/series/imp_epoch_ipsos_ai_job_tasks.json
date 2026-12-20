@@ -74,9 +74,9 @@
   "url": "https://epoch.ai/data/polling",
   "license": "CC BY 4.0",
   "attribution": "Epoch AI, in collaboration with Ipsos",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
- "refresh": "monthly; new waves are discovered from the dataset selector",
+ "refresh": "Weekly check for new monthly survey waves.",
  "pipeline": "pipelines/b1_epoch_ipsos_polling.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

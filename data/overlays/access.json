@@ -1,0 +1,301 @@
+{
+ "title": "Selected AI access milestones",
+ "reviewed": "2026-12-20",
+ "method": "Provider-documented dates when a named audience could start using a model, product or weights. These examples span different access channels. They are selected editorially and do not establish first worldwide availability or adoption.",
+ "milestones": [
+  {
+   "id": "chatgpt",
+   "date": "2022-11-30",
+   "name": "ChatGPT",
+   "provider": "OpenAI",
+   "channel": "Free preview",
+   "access": "OpenAI invited users to try ChatGPT free during its research preview.",
+   "source": "https://openai.com/index/chatgpt/"
+  },
+  {
+   "id": "gpt-35-api",
+   "date": "2023-03-01",
+   "name": "GPT-3.5 Turbo",
+   "provider": "OpenAI",
+   "channel": "API",
+   "access": "Developers could use the initial gpt-3.5-turbo model through the ChatGPT API. A later update used a June model identifier.",
+   "source": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
+   "catalog_model": "GPT-3.5 Turbo"
+  },
+  {
+   "id": "gpt-4",
+   "date": "2023-03-14",
+   "name": "GPT-4",
+   "provider": "OpenAI",
+   "channel": "Paid chat",
+   "access": "ChatGPT Plus subscribers gained access to GPT-4 with a usage cap.",
+   "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "catalog_model": "GPT-4 (Mar 2023)"
+  },
+  {
+   "id": "claude-2",
+   "date": "2023-07-11",
+   "name": "Claude 2",
+   "provider": "Anthropic",
+   "channel": "Public beta",
+   "access": "Anthropic opened its chat beta to users in the US and UK.",
+   "source": "https://www.anthropic.com/news/claude-2"
+  },
+  {
+   "id": "llama-2",
+   "date": "2023-07-18",
+   "name": "Llama 2",
+   "provider": "Meta",
+   "channel": "Downloadable weights",
+   "access": "Meta released Llama 2 for research and commercial use subject to the model license.",
+   "source": "https://about.fb.com/news/2023/07/llama-2/"
+  },
+  {
+   "id": "gemini-ultra",
+   "date": "2024-02-08",
+   "name": "Gemini Ultra 1.0",
+   "provider": "Google",
+   "channel": "Paid chat",
+   "access": "Gemini Advanced offered Ultra 1.0 in English in more than 150 countries and territories, through Google One AI Premium.",
+   "source": "https://blog.google/products-and-platforms/products/gemini/bard-gemini-advanced-app/",
+   "catalog_model": "Gemini 1.0 Ultra"
+  },
+  {
+   "id": "claude-3",
+   "date": "2024-03-04",
+   "name": "Claude 3",
+   "provider": "Anthropic",
+   "channel": "Free and paid chat",
+   "access": "Claude.ai offered Sonnet to free users and Opus to Pro subscribers.",
+   "source": "https://www.anthropic.com/news/claude-3-family"
+  },
+  {
+   "id": "gpt-4o",
+   "date": "2024-05-13",
+   "name": "GPT-4o",
+   "provider": "OpenAI",
+   "channel": "Staged rollout",
+   "access": "Text and image access began rolling out on ChatGPT Free and Plus. The new voice experience came later.",
+   "source": "https://openai.com/index/hello-gpt-4o/"
+  },
+  {
+   "id": "gemini-15",
+   "date": "2024-05-14",
+   "name": "Gemini 1.5 Pro",
+   "provider": "Google",
+   "channel": "Paid chat",
+   "access": "Google made 1.5 Pro available to Gemini Advanced subscribers. The model had been announced earlier.",
+   "source": "https://blog.google/products-and-platforms/products/gemini/google-gemini-update-may-2024/",
+   "catalog_model": "Gemini 1.5 Pro"
+  },
+  {
+   "id": "llama-31",
+   "date": "2024-07-23",
+   "name": "Llama 3.1",
+   "provider": "Meta",
+   "channel": "Downloadable weights",
+   "access": "Meta made Llama 3.1 weights available under its community license and offered US users a way to try the 405B model in Meta AI.",
+   "source": "https://ai.meta.com/blog/meta-llama-3-1/"
+  },
+  {
+   "id": "o1-preview",
+   "date": "2024-09-12",
+   "name": "o1-preview",
+   "provider": "OpenAI",
+   "channel": "Paid preview",
+   "access": "ChatGPT Plus and Team users could select o1-preview and o1-mini, with weekly usage limits.",
+   "source": "https://openai.com/index/introducing-openai-o1-preview/"
+  },
+  {
+   "id": "deepseek-r1",
+   "date": "2025-01-20",
+   "name": "DeepSeek-R1",
+   "provider": "DeepSeek",
+   "channel": "Web and API",
+   "access": "DeepSeek announced R1 through its DeepThink chat option, developer API and downloadable model weights.",
+   "source": "https://api-docs.deepseek.com/news/news250120"
+  },
+  {
+   "id": "le-chat",
+   "date": "2025-02-06",
+   "name": "Le Chat mobile",
+   "provider": "Mistral AI",
+   "channel": "Mobile app",
+   "access": "Mistral launched its assistant on iOS and Android. This date marks a new way to use the product.",
+   "source": "https://mistral.ai/news/all-new-le-chat/"
+  },
+  {
+   "id": "qwen3",
+   "date": "2025-04-29",
+   "name": "Qwen3",
+   "provider": "Qwen Team",
+   "channel": "Downloadable weights",
+   "access": "Qwen published trained models and base weights for download through model repositories.",
+   "source": "https://qwenlm.github.io/blog/qwen3/"
+  },
+  {
+   "id": "gpt-5",
+   "date": "2025-08-07",
+   "name": "GPT-5",
+   "provider": "OpenAI",
+   "channel": "Staged rollout",
+   "access": "OpenAI began the ChatGPT rollout for Free, Plus, Pro and Team users. GPT-5 Pro was offered on the Pro plan. Enterprise and Edu were set to follow.",
+   "source": "https://openai.com/index/introducing-gpt-5/",
+   "catalog_model": "GPT-5 Pro"
+  },
+  {
+   "id": "k2-think",
+   "date": "2025-09-09",
+   "name": "K2 Think",
+   "provider": "MBZUAI and G42",
+   "channel": "Web and weights",
+   "access": "The UAE research team made its reasoning system available on k2think.ai and Hugging Face.",
+   "source": "https://mbzuai.ac.ae/news-events/news/mbzuai-g42-launch-k2-think-leading-open-source-system-advanced-ai-reasoning"
+  },
+  {
+   "id": "gemini-3",
+   "date": "2025-11-18",
+   "name": "Gemini 3",
+   "provider": "Google",
+   "channel": "Gemini app",
+   "access": "Google began offering Gemini 3 through the Gemini app. Additional agent features had a narrower rollout.",
+   "source": "https://blog.google/products-and-platforms/products/gemini/gemini-3-gemini-app/"
+  },
+  {
+   "id": "mistral-3",
+   "date": "2025-12-02",
+   "name": "Mistral 3",
+   "provider": "Mistral AI",
+   "channel": "API and weights",
+   "access": "Mistral released a family of models through AI Studio, Hugging Face and cloud partners.",
+   "source": "https://mistral.ai/news/mistral-3/"
+  },
+  {
+   "id": "gpt-52",
+   "date": "2025-12-11",
+   "name": "GPT-5.2",
+   "provider": "OpenAI",
+   "channel": "Paid chat",
+   "access": "OpenAI began rolling out GPT-5.2 Instant, Thinking and Pro in ChatGPT, starting with paid plans.",
+   "source": "https://openai.com/index/introducing-gpt-5-2/"
+  },
+  {
+   "id": "opus-46",
+   "date": "2026-02-05",
+   "name": "Claude Opus 4.6",
+   "provider": "Anthropic",
+   "channel": "Chat and API",
+   "access": "Anthropic offered Opus 4.6 on Claude.ai, through its API and via cloud providers.",
+   "source": "https://www.anthropic.com/news/claude-opus-4-6"
+  },
+  {
+   "id": "gemini-31",
+   "date": "2026-02-19",
+   "name": "Gemini 3.1 Pro",
+   "provider": "Google",
+   "channel": "Developer preview",
+   "access": "Google offered a preview of Gemini 3.1 Pro to developers through the Gemini API and AI Studio.",
+   "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/"
+  },
+  {
+   "id": "gpt-54",
+   "date": "2026-03-05",
+   "name": "GPT-5.4",
+   "provider": "OpenAI",
+   "channel": "Chat, API and Codex",
+   "access": "GPT-5.4 began rolling out in ChatGPT as GPT-5.4 Thinking, alongside releases in the API and Codex.",
+   "source": "https://openai.com/index/introducing-gpt-5-4/"
+  },
+  {
+   "id": "sarvam",
+   "date": "2026-03-06",
+   "name": "Sarvam 30B and 105B",
+   "provider": "Sarvam AI",
+   "channel": "Downloadable weights",
+   "access": "The Indian developer offered both models’ weights through AI Kosh and Hugging Face. It also offered API access.",
+   "source": "https://www.sarvam.ai/blogs/sarvam-30b-105b"
+  },
+  {
+   "id": "opus-47",
+   "date": "2026-04-16",
+   "name": "Claude Opus 4.7",
+   "provider": "Anthropic",
+   "channel": "General release",
+   "access": "Anthropic announced general availability of Opus 4.7 for Claude users and developers.",
+   "source": "https://www.anthropic.com/news/claude-opus-4-7"
+  },
+  {
+   "id": "gpt-55",
+   "date": "2026-04-23",
+   "name": "GPT-5.5",
+   "provider": "OpenAI",
+   "channel": "Paid chat and Codex",
+   "access": "OpenAI began rolling out GPT-5.5 to Plus, Pro, Business and Enterprise users. The API followed on April 24.",
+   "source": "https://openai.com/index/introducing-gpt-5-5/"
+  },
+  {
+   "id": "deepseek-v4",
+   "date": "2026-04-24",
+   "name": "DeepSeek V4",
+   "provider": "DeepSeek",
+   "channel": "API",
+   "access": "DeepSeek added V4-Pro and V4-Flash to its API. This marks the initial release of those endpoints.",
+   "source": "https://api-docs.deepseek.com/updates/"
+  },
+  {
+   "id": "fable-5",
+   "date": "2026-06-09",
+   "name": "Claude Fable 5",
+   "provider": "Anthropic",
+   "channel": "API and staged plans",
+   "access": "Anthropic opened API access and began a staged subscription rollout. It reported suspending access on June 12 and restoring it July 1.",
+   "source": "https://www.anthropic.com/news/claude-fable-5-mythos-5"
+  },
+  {
+   "id": "gpt-56",
+   "date": "2026-07-09",
+   "name": "GPT-5.6 Sol",
+   "provider": "OpenAI",
+   "channel": "ChatGPT rollout",
+   "access": "OpenAI began rolling out GPT-5.6 Sol in ChatGPT.",
+   "source": "https://help.openai.com/en/articles/9624314-model-release-notes"
+  },
+  {
+   "id": "astra",
+   "date": "2026-09-03",
+   "name": "GPT-6 Astra",
+   "provider": "OpenAI",
+   "channel": "Limited rollout",
+   "access": "OpenAI initially enabled Astra for selected organizations. General availability had yet to begin.",
+   "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "id": "fable-51",
+   "date": "2026-09-15",
+   "name": "Claude Fable 5.1",
+   "provider": "Anthropic",
+   "channel": "General release",
+   "access": "Anthropic announced general availability of Fable 5.1. Its announcement is dated September 15. Epoch’s model table records September 1.",
+   "source": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+   "catalog_model": "Claude Fable 5.1"
+  },
+  {
+   "id": "fable-52",
+   "date": "2026-11-09",
+   "name": "Claude Fable 5.2",
+   "provider": "Anthropic",
+   "channel": "Paid plans and API",
+   "access": "Anthropic offered Fable 5.2 through eligible subscriptions, the Claude Platform and cloud partners. Mythos 5.2 had separate access restrictions.",
+   "source": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  },
+  {
+   "id": "astra-63",
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra",
+   "provider": "OpenAI",
+   "channel": "Staged rollout",
+   "access": "OpenAI began enabling Astra in ChatGPT Work and Codex for eligible Plus, Pro, Business, Enterprise and Edu accounts.",
+   "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  }
+ ]
+}

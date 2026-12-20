@@ -565,12 +565,12 @@
   },
   {
    "t": "2026-12-01",
-   "v": 477626122,
+   "v": 505966216,
    "partial": true,
    "segment": "sum of openai, @anthropic-ai/sdk, @google/genai",
-   "v_openai": 172414510,
-   "v_anthropic_sdk": 208611911,
-   "v_google_genai": 96599701
+   "v_openai": 182524605,
+   "v_anthropic_sdk": 221101842,
+   "v_google_genai": 102339769
   }
  ],
  "breaks": [
@@ -586,9 +586,9 @@
   "url": "https://github.com/npm/registry/blob/main/docs/download-counts.md",
   "license": "npm public download-count data; npm Open-Source Terms (docs.npmjs.com/policies/open-source-terms)",
   "attribution": "npm, Inc. (GitHub)",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "daily counts, about one day lag; current month partial",
  "pipeline": "pipelines/npm_ai_sdk_downloads.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

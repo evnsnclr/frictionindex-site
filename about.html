@@ -8,9 +8,9 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>About · Friction Index</title>
-<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<meta name="description" content="Track AI use, work, public opinion and politics alongside frontier model releases, in the US and around the world.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
 </head>
 <body data-page="about">
 <a class="skip" href="#main">Skip to content</a>
@@ -34,6 +34,36 @@
   <p id="load-error" class="notice" role="alert" hidden></p>
   <h2 class="section-label" id="chain-h">Stages</h2>
   <ol id="chain-list" class="stage-list" aria-labelledby="chain-h"></ol>
+  <details class="more" id="methods">
+    <summary>How to read the evidence</summary>
+    <div class="reader-guide">
+      <h3>What changed, and for whom?</h3>
+      <p>Each chart tracks one measure. The stages organize related questions. They do not form a score or establish a sequence of causes. Start with the population, place, date and unit in the chart details.</p>
+      <p>A job ad naming AI tells you what employers advertise. Hiring, wages and displacement require other data. A bill mentioning AI records legislative attention. Its title alone tells you little about the sponsor’s position or the bill’s eventual effect.</p>
+      <h3>Which date matters?</h3>
+      <p>The <a href="timeline.html">model access timeline</a> records when a provider said a particular audience could start using a model. Plans and locations can differ. The <a href="series.html?id=release_windows">publication charts</a> use Epoch AI model dates and a separate ChatGPT milestone. A model can be announced before people can use it.</p>
+      <p>Look for an existing trend, other releases, elections, seasonal patterns and changes in reporting. A before-and-after difference cannot isolate the effect of one model. For example, a surge in reports can reflect better detection.</p>
+      <h3>How large is a change?</h3>
+      <p>A rise from 4% to 5% is one percentage point (pp). The <a href="https://epoch.ai/eci">Epoch Capabilities Index</a> uses points. Epoch can revise previous scores as it updates the index. Changes in its level have no direct conversion to adoption or economic impact.</p>
+      <p>Survey estimates depend on whom the survey reached and how it asked the question. Where a source supplies uncertainty estimates, use them alongside the point estimate. Short chart labels are descriptive. They cannot establish statistical significance.</p>
+      <h3>Which observations belong together?</h3>
+      <p>Compare complete periods and watch for changes in wording or coverage. The <a href="world.html">country table</a> uses a shared period where possible. The number of reporting countries varies. A place in the table depends on who reported that period.</p>
+      <p>The <a href="status.html">status page</a> distinguishes the last successful check from the observation period. When a source fails, we keep the previous valid file. An unusual value can warrant review even when it is correct. See <a href="changes.html#corrections">corrections</a>, <a href="changes.html">recent revisions</a> and the <a href="data.html">data catalogue</a> for original sources and downloads.</p>
+    </div>
+  </details>
+  <details class="more" id="contribute">
+    <summary>Report an error or suggest a source</summary>
+    <div class="reader-guide">
+      <p>Check <a href="changes.html#corrections">recent corrections</a> and <a href="https://github.com/evnsnclr/frictionindex-site/issues" rel="noreferrer">existing reports</a> first. GitHub reports are public and require sign-in. Leave out personal records, private correspondence and restricted material.</p>
+      <h3>Check a result</h3>
+      <p>Give the chart, place, period, value and a public source. For an inaccessible chart, tell us the device and the step that failed. The report link in any chart’s Details includes the chart address.</p>
+      <p id="correction-link"></p>
+      <h3>Extend coverage</h3>
+      <p>A useful source answers a question we cannot answer yet. Include the original language, population, one value we can reproduce, update frequency and reuse terms. You can also check a translation or point out which groups a measure misses.</p>
+      <p id="source-link"></p>
+      <p>We compare reports with the original evidence. Confirmed corrections belong in the change log. Include a public credit name only if you want one listed.</p>
+    </div>
+  </details>
   <details class="more" id="sources">
     <summary id="src-sum">Sources</summary>
     <ul class="plain-list" id="src-list"></ul>
@@ -49,8 +79,8 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js"></script>
-<script src="assets/core.js"></script>
-<script src="assets/about.js"></script>
+<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
+<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
+<script src="assets/about.js?v=dc35af853befbe4e"></script>
 </body>
 </html>

@@ -982,9 +982,9 @@
   "url": "https://data-explorer.oecd.org/",
   "license": "CC BY 4.0 (OECD terms and conditions)",
   "attribution": "OECD, ICT Access and Usage",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "monthly check",
  "pipeline": "pipelines/intl_oecd_ict_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

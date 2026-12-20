@@ -1793,9 +1793,9 @@
   "url": "https://www.eia.gov/electricity/data/eia861m/",
   "license": "Public domain (U.S. government work); EIA asks users to acknowledge EIA as the source with the publication date (https://www.eia.gov/about/copyrights_reuse.php)",
   "attribution": "U.S. Energy Information Administration, Form EIA-861M",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "monthly; recent months are EIA preliminary estimates and are revised",
  "pipeline": "pipelines/full_eia_residential_price.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

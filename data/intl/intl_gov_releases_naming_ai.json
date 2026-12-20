@@ -352,9 +352,9 @@
     },
     {
      "t": "2026-10-01",
-     "v": 2.524,
+     "v": 2.486,
      "partial": true,
-     "n": 1585,
+     "n": 1609,
      "count": 40
     }
    ]
@@ -551,9 +551,9 @@
     },
     {
      "t": "2026-10-01",
-     "v": 2.309,
+     "v": 2.23,
      "partial": true,
-     "n": 866,
+     "n": 897,
      "count": 20
     }
    ]
@@ -846,9 +846,9 @@
     },
     {
      "t": "2026-10-01",
-     "v": 1.757,
+     "v": 1.746,
      "partial": true,
-     "n": 626,
+     "n": 630,
      "count": 11
     }
    ]
@@ -865,9 +865,9 @@
   "url": "https://www.gov.uk/api/search.json",
   "license": "Crown copyright, non-commercial use for the Canada line (canada.ca terms: reproduction for non-commercial purposes); UK line: Open Government Licence v3.0; EU line: CC BY 4.0 (European Union)",
   "attribution": "Government of Canada; contains public sector information licensed under the Open Government Licence v3.0; European Union (CC BY 4.0)",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "weekly; the current quarter is partial",
  "pipeline": "pipelines/gov_releases_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

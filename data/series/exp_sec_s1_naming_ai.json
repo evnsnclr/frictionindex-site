@@ -174,21 +174,21 @@
   },
   {
    "t": "2026-10-01",
-   "v": 97,
+   "v": 99,
    "partial": true,
-   "n": 176
+   "n": 179
   }
  ],
  "breaks": [],
- "data_through": "2026-12-17",
+ "data_through": "2026-12-19",
  "source": {
   "name": "US Securities and Exchange Commission, EDGAR",
   "url": "https://www.sec.gov/edgar/search/",
   "license": "Public domain (US government work; EDGAR filings are public records); SEC fair-access policy: declared User-Agent, at most 10 requests/second",
   "attribution": "US Securities and Exchange Commission, EDGAR",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "EDGAR full-text search updates within a day of filing; the form index nightly",
  "pipeline": "pipelines/sec_ai_filings.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

@@ -544,11 +544,11 @@
  "breaks": [],
  "source": {
   "name": "Wikimedia Foundation, Wikipedia pageviews",
-  "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/monthly/",
+  "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html",
   "license": "CC0 1.0 (per https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/documentation/access-policy.html)",
   "attribution": "Wikimedia Foundation pageview data, English Wikipedia",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-20"
  },
  "pipeline": "pipelines/wikipedia.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

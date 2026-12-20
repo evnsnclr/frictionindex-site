@@ -764,9 +764,9 @@
   "url": "https://incidentdatabase.ai/research/snapshots/",
   "license": "CC BY-SA, share-alike (version not stated; AI Incident Database Terms of Use, Data License: incidents and classifications collections)",
   "attribution": "AI Incident Database, Responsible AI Collaborative",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "AIID publishes a new export every Monday; the latest twelve months are partial",
  "pipeline": "pipelines/aiid_incidents.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

@@ -8,13 +8,14 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Politics · Friction Index</title>
-<meta name="description" content="AI in US politics by party: bills in Congress and who put their names to them, public opinion, executive orders.">
+<meta name="description" content="AI in UN speeches and US politics by party, bills in Congress and who put their names to them, public opinion, executive orders.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/tilemap.css">
-<link rel="stylesheet" href="assets/brief.css">
-<link rel="stylesheet" href="assets/party.css">
-<link rel="stylesheet" href="assets/politics.css">
+<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
+<link rel="stylesheet" href="assets/tilemap.css?v=c8a18979a122800c">
+<link rel="stylesheet" href="assets/brief.css?v=467e193b8f088e4f">
+<link rel="stylesheet" href="assets/party.css?v=b3e4ad957e03fcc7">
+<link rel="stylesheet" href="assets/politics.css?v=ec5d21e121780c82">
+<link rel="stylesheet" href="assets/debate.css?v=2bf6c6eea3a637ab">
 </head>
 <body data-page="politics">
 <a class="skip" href="#main">Skip to content</a>
@@ -33,13 +34,14 @@
 <main id="main" class="page">
   <div class="page-head">
     <h1 class="page-title">Politics</h1>
-    <ul class="page-aside bx-key" id="pol-key" aria-label="Party marks"></ul>
+    <p class="page-aside"><a href="#congress">US politics ↓</a></p>
   </div>
   <noscript><p class="notice">This page needs JavaScript. Data: <a href="data.html">data.html</a>.</p></noscript>
   <p id="load-error" class="notice" role="alert" hidden></p>
 
-  <section class="sec sec-lead" id="congress" aria-labelledby="congress-h" tabindex="-1">
-    <div class="sec-head"><h2 class="sec-name" id="congress-h">Congress</h2><span class="sec-sub" id="congress-sub"></span></div>
+  <section class="sec sec-lead" id="diplomacy" aria-labelledby="debate-title" tabindex="-1" hidden></section>
+  <section class="sec" id="congress" aria-labelledby="congress-h" tabindex="-1">
+    <div class="sec-head"><h2 class="sec-name" id="congress-h">US Congress</h2><ul class="bx-key" id="pol-key" aria-label="Party marks"></ul><span class="sec-sub" id="congress-sub"></span></div>
     <div class="bx-grid bx-grid-lead" id="pol-lead"></div>
     <div class="bx-grid bx-grid-3 pol-row" id="pol-row"></div>
     <div id="congress-src"></div>
@@ -94,10 +96,11 @@
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
-<script src="assets/chart.js"></script>
-<script src="assets/core.js"></script>
-<script src="assets/tilemap.js"></script>
-<script src="assets/brief.js"></script>
-<script src="assets/politics.js"></script>
+<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
+<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
+<script src="assets/tilemap.js?v=9f156bcc88b373a9"></script>
+<script src="assets/brief.js?v=9480c7a097ccde7a"></script>
+<script src="assets/debate.js?v=1ea39dfe0039b164"></script>
+<script src="assets/politics.js?v=496266e556becf44"></script>
 </body>
 </html>

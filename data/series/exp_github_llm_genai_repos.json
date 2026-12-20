@@ -362,7 +362,7 @@
   "attribution": "GitHub",
   "retrieved": "2026-12-18"
  },
- "refresh": "recomputed monthly; past months shift as repos are deleted or re-tagged; current month partial",
+ "refresh": "Recomputed weekly. Deletions and topic changes can revise previous months. The current month is partial.",
  "pipeline": "pipelines/github_llm_repos.py",
  "updated": "2026-12-18"
 }

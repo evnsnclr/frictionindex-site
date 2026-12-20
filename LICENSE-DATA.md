@@ -3,7 +3,7 @@
 | scope | licence |
 |---|---|
 | code | MIT (`LICENSE`) |
-| project files (`data/registry.json`, `data/extras.json`, `data/CONTRACT.json`, `data/status.json`, `data/qa.json`, `data/site.json`, `data/manifest.json`, `data/vintages/index.json`) | CC-BY-4.0 |
+| project files (`data/overlays/access.json`, `data/reading_notes.json`, `data/registry.json`, `data/extras.json`, `data/CONTRACT.json`, `data/status.json`, `data/qa.json`, `data/site.json`, `data/manifest.json`, `data/vintages/index.json`) | CC-BY-4.0 |
 
 | licence | files | url |
 |---|---|---|
@@ -12,16 +12,18 @@
 | CC-BY-SA-4.0 | 7 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | CC-BY-SA | 3 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | ODbL-1.0 | 8 | https://opendatacommons.org/licenses/odbl/1-0/ |
-| CC-BY-4.0 | 120 | https://creativecommons.org/licenses/by/4.0/ |
+| CC-BY-4.0 | 121 | https://creativecommons.org/licenses/by/4.0/ |
 | CC-BY | 60 | https://creativecommons.org/licenses/ |
-| CC0-1.0 | 87 | https://creativecommons.org/publicdomain/zero/1.0/ |
+| CC0-1.0 | 88 | https://creativecommons.org/publicdomain/zero/1.0/ |
 | MIT | 55 | https://opensource.org/license/mit |
 | OPL-3.0 | 2 | https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/ |
-| OGL-UK-3.0 | 1 | https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ |
+| OGL-UK-3.0 | 2 | https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ |
+| Eurostat-reuse | 6 | https://ec.europa.eu/eurostat/help/copyright-notice |
+| ILOSTAT-reuse | 3 | https://ilostat.ilo.org/about/dissemination-and-analysis/ |
 | StatCan-Open-Licence | 1 | https://www.statcan.gc.ca/en/terms-conditions/open-licence |
 | IMF-Copyright-and-Usage | 3 | https://www.imf.org/en/About/copyright-and-terms |
 | US-Government-Work | 126 | https://www.copyright.gov/title17/92chap1.html#105 |
-| upstream-terms | 53 |  |
+| upstream-terms | 54 |  |
 | no-licence-stated | 3 |  |
 
 ## Non-commercial (NC) files: reuse must be non-commercial (CC BY-NC, or Government of Canada Crown copyright terms)
@@ -181,17 +183,18 @@
 | CC-BY-4.0 | `data/geo/geo_state_ai_bills_introduced_all.json` | LegiScan | CC BY 4.0 (as stated by LegiScan) |
 | CC-BY-4.0 | `data/geo/geo_state_ai_bills_introduced_ytd.json` | LegiScan | CC BY 4.0 (as stated by LegiScan) |
 | CC-BY-4.0 | `data/intl/intl_epoch_ai_dc_power_non_us.json` | Epoch AI, AI data centers | CC BY 4.0 (Epoch AI licensing note in the dataset download) |
-| CC-BY-4.0 | `data/intl/intl_eu_datacentre_electricity_share.json` | Eurostat, data centres' electricity consumption and electricity balances | CC BY 4.0 (Eurostat copyright notice and free re-use of data) |
-| CC-BY-4.0 | `data/intl/intl_eurostat_ent_ai.json` | Eurostat, Enterprises using AI technologies, by type of AI technology and size class | CC BY 4.0 (Eurostat copyright notice and free re-use of data) |
 | CC-BY-4.0 | `data/intl/intl_ie_datacentre_electricity_share.json` | Central Statistics Office Ireland, Data Centres Metered Electricity Consumption | CC BY 4.0 (CSO copyright policy: statistical information licensed under Creative Commons Attribution 4.0) |
+| CC-BY-4.0 | `data/intl/intl_indeed_ai_postings.json` | Indeed Hiring Lab, AI Tracker | CC BY 4.0 |
 | CC-BY-4.0 | `data/intl/intl_oecd_business_ai.json` | OECD, ICT Access and Usage database | CC BY 4.0 (OECD terms and conditions) |
 | CC-BY-4.0 | `data/intl/intl_oecd_individuals_genai.json` | OECD, ICT Access and Usage database | CC BY 4.0 (OECD terms and conditions) |
 | CC-BY-4.0 | `data/items/resp_cyber_agency_ai_items.json` | National Cyber Security Centre (New Zealand) | CC BY 4.0 |
 | CC-BY-4.0 | `data/mix/mix_dc_moratoria_duration_kind.json` | Moratorium Nation: U.S. Infrastructure Moratorium Data | CC-BY-4.0 (data); MIT (code) |
 | CC-BY-4.0 | `data/mix/mix_dc_moratoria_jurisdiction_type.json` | Moratorium Nation: U.S. Infrastructure Moratorium Data | CC-BY-4.0 (data); MIT (code) |
 | CC-BY-4.0 | `data/mix/mix_dc_moratoria_status.json` | Moratorium Nation: U.S. Infrastructure Moratorium Data | CC-BY-4.0 (data); MIT (code) |
+| CC-BY-4.0 | `data/overlays/access.json` | project compilation | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/overlays/releases.json` | release overlay | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/qa.json` | project compilation | as assigned in data/manifest.json |
+| CC-BY-4.0 | `data/reading_notes.json` | project compilation | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/registry.json` | project compilation | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/series/exp_epoch_arxiv_llm_ack_share.json` | Epoch AI, AI use in research | CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit) |
 | CC-BY-4.0 | `data/series/exp_indeed_ai_postings_share_us.json` | Indeed Hiring Lab, AI Tracker | CC BY 4.0 |
@@ -359,8 +362,9 @@
 | CC0-1.0 | `data/geo/geo_ccc_ai_protests_all.json` | Crowd Counting Consortium (Harvard Ash Center / University of Connecticut) | CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU) |
 | CC0-1.0 | `data/geo/geo_ccc_dc_protests_12m.json` | Crowd Counting Consortium (Harvard Ash Center / University of Connecticut) | CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU) |
 | CC0-1.0 | `data/geo/geo_ccc_dc_protests_all.json` | Crowd Counting Consortium (Harvard Ash Center / University of Connecticut) | CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU) |
-| CC0-1.0 | `data/geo/geo_meetings_datacenters_12m.json` | Rauh, Reece & Simko, replication data (Harvard Dataverse) | CC0 1.0 (Harvard Dataverse dataset license) |
-| CC0-1.0 | `data/geo/geo_meetings_datacenters_all.json` | Rauh, Reece & Simko, replication data (Harvard Dataverse) | CC0 1.0 (Harvard Dataverse dataset license) |
+| CC0-1.0 | `data/geo/geo_meetings_datacenters_12m.json` | LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko | CC0 1.0 (Harvard Dataverse dataset license) |
+| CC0-1.0 | `data/geo/geo_meetings_datacenters_all.json` | LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko | CC0 1.0 (Harvard Dataverse dataset license) |
+| CC0-1.0 | `data/intl/intl_un_debate_ai.json` | UN General Debate Corpus, v14, sessions 65–80 | CC0 1.0 for the research corpus. Only aggregate counts and shares are published. |
 | CC0-1.0 | `data/intl/intl_wiki_ai_views_by_language.json` | Wikimedia Foundation, Wikipedia pageviews and Wikidata | CC0 1.0 (pageview data, AQS access policy; Wikidata) |
 | CC0-1.0 | `data/mix/mix_ccc_ai_protest_categories_by_year.json` | Crowd Counting Consortium (Harvard Ash Center / University of Connecticut) | CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU) |
 | CC0-1.0 | `data/series/att_openalex_ai_ethics_works.json` | OpenAlex (OurResearch) | CC0 1.0 (OpenAlex data) |
@@ -494,7 +498,17 @@
 | MIT | `data/states/index.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | OPL-3.0 | `data/intl/intl_uk_spoken_contributions_ai.json` | UK Parliament, Hansard | Open Parliament Licence v3.0 |
 | OPL-3.0 | `data/intl/intl_uk_written_questions_ai.json` | UK Parliament, Written questions, answers and statements | Open Parliament Licence v3.0 |
+| OGL-UK-3.0 | `data/intl/intl_uk_ai_headcount.json` | Office for National Statistics, Business Insights and Conditions Survey | Open Government Licence v3.0 |
 | OGL-UK-3.0 | `data/items/resp_cyber_agency_ai_items.json` | National Cyber Security Centre (UK) | Open Government Licence v3.0 |
+| Eurostat-reuse | `data/intl/intl_eu_datacentre_electricity_share.json` | Eurostat, data centres' electricity consumption and electricity balances | Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice |
+| Eurostat-reuse | `data/intl/intl_eurostat_ent_ai.json` | Eurostat, Enterprises using AI technologies, by type of AI technology and size class | Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice |
+| Eurostat-reuse | `data/intl/intl_eurostat_genai_any.json` | Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAI) | Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice |
+| Eurostat-reuse | `data/intl/intl_eurostat_genai_education.json` | Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIFE) | Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice |
+| Eurostat-reuse | `data/intl/intl_eurostat_genai_private.json` | Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIPR) | Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice |
+| Eurostat-reuse | `data/intl/intl_eurostat_genai_work.json` | Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIWP) | Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice |
+| ILOSTAT-reuse | `data/analysis/intl_us_rank.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
+| ILOSTAT-reuse | `data/intl/intl_ilo_clerks_employment.json` | International Labour Organization, ILOSTAT | ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/ |
+| ILOSTAT-reuse | `data/intl/intl_ilo_ict_employment.json` | International Labour Organization, ILOSTAT | ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/ |
 | StatCan-Open-Licence | `data/intl/intl_ca_business_ai_use.json` | Statistics Canada, Canadian Survey on Business Conditions | Statistics Canada Open Licence |
 | IMF-Copyright-and-Usage | `data/analysis/intl_us_rank.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | IMF-Copyright-and-Usage | `data/intl/intl_imf_aiax_postings.json` | International Monetary Fund, AI Adoption Index | IMF Copyright and Usage, Data Usage section: reuse permitted with attribution to the IMF |
@@ -525,7 +539,7 @@
 | US-Government-Work | `data/series/exp_usaspending_ai_awards.json` | USAspending.gov (US Department of the Treasury, Bureau of the Fiscal Service) | US federal government data, public domain (17 U.S.C. 105) |
 | US-Government-Work | `data/series/imp_fda_ai_devices.json` | US Food and Drug Administration, List of Super Intelligence-Enabled (formerly Artificial Intelligence-Enabled) Medical Devices | US federal government work; public domain in the US (17 U.S.C. 105) |
 | US-Government-Work | `data/series/imp_federal_register_ai_docs.json` | FederalRegister.gov (Office of the Federal Register, National Archives and Records Administration) | Works of the U.S. federal government (17 U.S.C. 105; not copyrighted). FederalRegister.gov is not the official legal edition of the Federal Register. |
-| US-Government-Work | `data/series/imp_lobbying_reports_naming_ai.json` | LDA.gov, Lobbying Disclosure Act filings (U.S. Senate Office of Public Records) | U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Data retrieved from LDA.gov on 2026-12-18. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov. |
+| US-Government-Work | `data/series/imp_lobbying_reports_naming_ai.json` | LDA.gov, Lobbying Disclosure Act filings (U.S. Senate Office of Public Records) | U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Latest retrieval from LDA.gov on 2026-12-20. Previously collected quarters are retained. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov. |
 | US-Government-Work | `data/series/law_federal_ai_bills.json` | US Government Publishing Office, GovInfo Congressional Bills | Works of the US federal government (17 U.S.C. 105) |
 | US-Government-Work | `data/series/law_federal_ai_bills_title.json` | US Government Publishing Office, GovInfo Congressional Bills | Works of the US federal government (17 U.S.C. 105) |
 | US-Government-Work | `data/series/pol_exec_orders_ai_share.json` | FederalRegister.gov API v1 (Office of the Federal Register, National Archives and Records Administration) | Works of the U.S. federal government (17 U.S.C. 105; not copyrighted). |
@@ -630,6 +644,7 @@
 | upstream-terms | `data/analysis/release_window_tally.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | upstream-terms | `data/analysis/release_windows.json` | Hacker News Search by Algolia | No explicit data license; free public search service. Counts only. |
 | upstream-terms | `data/feed.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
+| upstream-terms | `data/intl/intl_br_bills_ai.json` | Câmara dos Deputados, Dados Abertos, Proposições | Câmara dos Deputados open data. See https://dadosabertos.camara.leg.br/howtouse/sobre-dados-abertos.html |
 | upstream-terms | `data/series/att_hn_ai_stories.json` | Hacker News Search by Algolia | No explicit data license; free public search service provided by Algolia for Hacker News (Y Combinator). Counts only; no story content is republished. |
 | upstream-terms | `data/series/att_mc_datacenter_protest_articles.json` | Media Cloud (online news search) | Counts from Media Cloud under its terms of use; article texts belong to their publishers |
 | upstream-terms | `data/series/att_mc_flock_camera_damage_articles.json` | Media Cloud (online news search) | Counts from Media Cloud under its terms of use; article texts belong to their publishers |

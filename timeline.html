@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Model access · Friction Index</title>
+<meta name="description" content="Track AI use, work, public opinion and politics alongside frontier model releases, in the US and around the world.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
+<link rel="stylesheet" href="assets/timeline.css?v=8e79bc1effe8fb51">
+</head>
+<body data-page="timeline">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+    <a href="politics.html">Politics</a>
+    <a href="forecast.html">Forecasts</a>
+  </nav>
+  <div class="mast-rule" aria-hidden="true"></div>
+</header>
+<main id="main" class="page page-whole">
+  <div class="page-head">
+    <h1 class="page-title">Model access</h1>
+    <p class="page-aside"><a href="compare.html">Choose your own charts →</a></p>
+  </div>
+  <p class="notice" id="load-error" role="alert" hidden></p>
+  <p class="tl-intro">Compare the months before and after an AI rollout. Timing alone cannot establish cause.</p>
+  <div id="timeline-body" hidden>
+    <div class="tl-choices">
+      <label>Access milestone<select id="tl-model"></select></label>
+      <label>Measures<select id="tl-view">
+        <option value="overview">Society at a glance</option>
+        <option value="policy">Politics in the US and UK</option>
+        <option value="jobs">AI in job postings</option>
+        <option value="attention">Attention and reported harm</option>
+      </select></label>
+      <label id="tl-market-box" hidden>Indeed market<select id="tl-market"></select></label>
+      <label>Months on each side<select id="tl-span">
+        <option value="3">3 months</option><option value="6">6 months</option><option value="12">12 months</option>
+      </select></label>
+    </div>
+    <section class="tl-access" aria-labelledby="tl-heading" aria-live="polite">
+      <div><p id="tl-date"></p><h2 id="tl-heading"></h2></div>
+      <div><p id="tl-scope"></p><p id="tl-cite"></p></div>
+    </section>
+    <details id="tl-timing" hidden>
+      <summary id="tl-timing-summary">Compare dates</summary>
+      <p>Each column compares 14 days before its date with 14 days starting on that date, in UTC. The arrow shows the two totals. These measures cover general AI topics. Many events can change them.</p>
+      <div id="tl-impact" aria-live="polite"></div>
+      <p><a href="series.html?id=release_windows">All publication windows</a> · <a href="https://epoch.ai/data/ai-models">Epoch AI model catalog</a></p>
+    </details>
+    <p class="tl-key" id="tl-key"></p>
+    <div id="tl-plots"></div>
+    <details class="more" id="tl-data">
+      <summary>Monthly values and coverage</summary>
+      <p><button type="button" class="btn" id="tl-export">Download these months as CSV</button></p>
+      <div class="tl-scroll" role="region" aria-label="Monthly observations" tabindex="0"><table id="tl-table"></table></div>
+    </details>
+    <details class="more" id="tl-method">
+      <summary>How to read these comparisons</summary>
+      <div class="tl-text">
+        <p>Dates come from providers’ accounts of when a specified audience could try a product or download weights. Access can vary by country and plan. The separate <a href="series.html?id=release_windows">publication windows</a> use model dates from Epoch AI and an added ChatGPT milestone.</p>
+        <p>Each row has its own scale. The blue line marks the selected access date. The shaded month is excluded from both means. Thin ticks above the plot mark other selected milestones. Uneven rollout, elections, recesses, reporting delays and other releases can all affect a comparison.</p>
+        <p>The two means give each calendar month equal weight. A change of one percentage point (pp) takes a share from 4% to 5%. Percentages are averaged across months. Differences use the stored values before the display rounds them. An incomplete window, a gap or a change in definition prevents a paired comparison. A dash means data are unavailable. Hollow circles mark partial observations.</p>
+        <p>Each title links to a chart with its own source and definitions. The <a href="data/overlays/access.json">access list</a> is a selection reviewed by hand. Checking for new access dates is separate from the automatic indicator updates.</p>
+      </div>
+    </details>
+    <details class="more">
+      <summary id="tl-sources-heading">Milestones and sources</summary>
+      <ol id="tl-sources" class="tl-text"></ol>
+    </details>
+  </div>
+  <noscript><p>Interactive charts need JavaScript. <a href="data/overlays/access.json">Download the milestone list</a>.</p></noscript>
+</main>
+
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
+<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
+<script src="assets/timeline.js?v=6c719e56b198bf9e"></script>
+</body>
+</html>

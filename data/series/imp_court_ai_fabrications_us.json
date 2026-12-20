@@ -1,6 +1,6 @@
 {
  "id": "imp_court_ai_fabrications_us",
- "title": "US rulings on AI hallucinations",
+ "title": "US rulings on AI fabrications",
  "subtitle": "US court decisions per month (by decision date) that address hallucinated content in a filing, as logged in the AI Hallucination Cases database (US cases; entries marked 'Alleged' excluded)",
  "stage": "impact",
  "tier": "C",
@@ -199,9 +199,9 @@
   "url": "https://www.damiencharlotin.com/hallucinations/",
   "license": "CC BY 4.0 (stated on the database page and in damiencharlotin.com/llms.txt)",
   "attribution": "AI Hallucination Cases Database, Damien Charlotin, https://www.damiencharlotin.com/hallucinations/",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-20"
  },
  "refresh": "daily; months within the measured 95th-percentile logging lag (68 days) of the latest decision are partial",
  "pipeline": "pipelines/full_hallucination_cases.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

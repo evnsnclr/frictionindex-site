@@ -565,9 +565,9 @@
   "url": "https://arxiv.org/stats/monthly_submissions",
   "license": "arXiv metadata CC0 1.0 (arXiv API terms of use)",
   "attribution": "arXiv.org, Cornell University",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "monthly; current month partial until it closes; listing re-read for the last three months each run",
  "pipeline": "pipelines/arxiv_ai_share.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

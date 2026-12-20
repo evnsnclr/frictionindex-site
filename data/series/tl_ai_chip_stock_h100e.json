@@ -130,15 +130,19 @@
    "n": 1
   }
  ],
- "breaks": [],
+ "breaks": [
+  {
+   "t": "2024-01-01"
+  }
+ ],
  "source": {
   "name": "Epoch AI, AI chip sales",
   "url": "https://epoch.ai/data/ai-chip-sales",
   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
   "attribution": "Epoch AI, 'AI chip sales'",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-20"
  },
  "refresh": "Epoch revises estimates as company filings arrive; recent quarters are flagged incomplete",
  "pipeline": "pipelines/epoch_chip_stock.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

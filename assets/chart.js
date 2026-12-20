@@ -229,7 +229,8 @@
       out.push({
         t: t, iso: p.t, v: toNum(p.v), partial: p.partial === true,
         segment: p.segment == null ? '' : String(p.segment), n: toNum(p.n), seg: 0, brk: p.break === true,
-        se: seOf(p), count: toNum(p.count), dd: p.definition_differs === true, quality: typeof p.quality === 'string' ? p.quality : '', raw: p
+        se: seOf(p), low: toNum(p.ci95_low), high: toNum(p.ci95_high),
+        count: toNum(p.count), dd: p.definition_differs === true, quality: typeof p.quality === 'string' ? p.quality : '', raw: p
       });
     }
     out.sort(function (a, b) { return a.t - b.t; });
@@ -367,6 +368,7 @@
   }
   function moveMode(pts, fmt, opts) {
     if (fmt && fmt.kind === 'percent') { return 'pp'; }
+    if (opts && opts.index) { return 'diff'; }
     if (opts && opts.count) { return 'log1p'; }
     return pts.every(function (p) { return p.v == null || p.v > 0; }) ? 'log' : 'diff';
   }
@@ -457,6 +459,9 @@
     } else if (fmt.kind === 'percent') {
       if (Math.round(Math.abs(diff) * Math.pow(10, dec)) === 0) { out.text = 'no change'; return out; }
       body = withCommas(Math.abs(diff), dec) + ' pp';
+    } else if (opts.index) {
+      if (Math.round(Math.abs(diff) * Math.pow(10, dec)) === 0) { out.text = 'no change'; return out; }
+      body = withCommas(Math.abs(diff), dec) + ' pts';
     } else if (ya.v > 0 && latest.v >= 0 && (!opts.count || ya.v >= COUNT_FLOOR)) {
       var pct = (latest.v / ya.v - 1) * 100;
       var pd = Math.abs(pct) < 10 ? 1 : 0;
@@ -720,6 +725,12 @@
     });
     o.push('</g><g class="fi-xaxis">');
     var ticks = opts.ends ? endTicks(opts.endsAt ? opts.endsAt[0] : x0, opts.endsAt ? opts.endsAt[1] : x1, x0, x1) : xTicks(x0, x1, pr - pl, fs);
+    if (opts.quarters && opts.quarters.length) {
+      var room = Math.max(2, Math.floor((pr - pl) / (fs * 5.8)));
+      var stride = Math.ceil((opts.quarters.length - 1) / (room - 1)) || 1;
+      ticks = opts.quarters.filter(function (p, i) { return i % stride === 0 || i === opts.quarters.length - 1; })
+        .map(function (p) { return [p.t, periodLabel(p.t, 'quarterly')]; });
+    }
     var lastRight = -Infinity;
     ticks.forEach(function (tk) {
       var xx = X(tk[0]);
@@ -809,6 +820,9 @@
     var mtProbe = Math.ceil(fs * 0.7) + 2 + (large ? 4 : 0) + (sm.on ? Math.ceil(fs * 1.1) : 0);
     var plotHGuess = H - mtProbe - (fs * 1.75 + 6);
     var extra = [];
+    vis.forEach(function (p) {
+      if (p.v != null && p.low != null && p.high != null) { extra.push(p.low, p.high); }
+    });
     (opts.lines || []).forEach(function (ln) { (ln.pts || []).forEach(function (q) { if (q.v != null && isFinite(q.v) && q.t >= x0 && q.t <= x1) { extra.push(q.v); } }); });
     var zeroBased = isZeroBased(series, vis);
     var ys = yScaleCap(vis.map(function (p) { return p.v; }).concat(extra), zeroBased, Math.min(large ? 4 : 3, Math.max(2, Math.floor(plotHGuess / (fs * 2.2)))));
@@ -818,7 +832,9 @@
     /* the main line gets an end label too when the file names it (series.line_label) */
     var mainEnd = endLab.length && series && typeof series.line_label === 'string' ? shortLine(series.line_label) : '';
     var mrLab = endLab.length ? Math.min(Math.round(W * 0.3), Math.ceil(18 + endLab.concat([mainEnd]).reduce(function (m, t) { return Math.max(m, textWidth(t, fs)); }, 0))) : 0;
-    var fr = frame(W, H, x0, x1, ys, labels, fs, { mt: mtProbe, mr: mrLab || (large ? 12 : 8), ends: !large, endsAt: vis.length ? [vis[0].t, vis[vis.length - 1].t] : null });
+    var fr = frame(W, H, x0, x1, ys, labels, fs, { mt: mtProbe, mr: mrLab || (large ? 12 : 8),
+      quarters: large && cadence === 'quarterly' && vis.length <= 8 ? vis : null,
+      ends: !large, endsAt: vis.length ? [vis[0].t, vis[vis.length - 1].t] : null });
     var X = fr.X, Y = fr.Y, plot = fr.plot;
     var pl = plot.left, pr = plot.right, pt = plot.top, pb = plot.bottom;
     meta.plot = plot;
@@ -955,6 +971,12 @@
       });
       nonNullVis.forEach(function (p, idx) {
         var cx = X(p.t), cy = Y(p.v);
+        if (p.low != null && p.high != null) {
+          var cap = large ? 5 : 3, top = r2(Y(p.high)), bottom = r2(Y(p.low));
+          data.push('<path class="fi-ci95" d="M' + r2(cx) + ',' + top + 'V' + bottom +
+            'M' + r2(cx - cap) + ',' + top + 'h' + (2 * cap) + 'M' + r2(cx - cap) + ',' + bottom +
+            'h' + (2 * cap) + '" fill="none" stroke="#575757" stroke-width="1.2"/>');
+        }
         var isLast = p === lastVis;
         var nxt = nonNullVis[idx + 1], prv = nonNullVis[idx - 1];
         var isolated = (!prv || prv.seg !== p.seg) && (!nxt || nxt.seg !== p.seg);
@@ -1166,9 +1188,8 @@
 
   /* ---------- survey answer split: one horizontal bar per wave ----------
      survey_share files with at most SURVEY_WAVES complete waves. The answer named in the subtitle's quotes (else the
-     title) is v; every declared line is another answer. Exclusive answers (shares of a wave sum to at most 101.5) are
-     stacked 0-100% with the remainder, when the file leaves one, as "other answers"; select-all-that-apply answers
-     (sum over 101.5) get one bar each for the latest wave, with the previous wave as a tick. */
+     title) is v. Stack exclusive answers only. Independent ratings, groups and multiple-response questions
+     can sum to less than 100 as well as more. Give them separate bars with a previous-wave tick. */
   var SURVEY_WAVES = 6;
   var SURVEY_FILLS = ['#000', '#555', '#8c8c8c', '#bdbdbd', 'hatch', '#e6e6e6'];
   /* the answer the main value counts, when the file gives one: series.line_label, else the latest segment's
@@ -1190,7 +1211,9 @@
   function surveyModel(s, maxWaves, opts) {
     if (!s || s.measure_kind !== 'survey_share') { return null; }
     var comp = cleanPoints(s).filter(function (p) { return p.v != null && !p.partial; });
-    if (!comp.length || comp.length > (maxWaves || SURVEY_WAVES)) { return null; }
+    // Keep published interval endpoints visible, including for short survey histories.
+    if (!comp.length || comp.length > (maxWaves || SURVEY_WAVES) ||
+        comp.some(function (p) { return p.low != null && p.high != null; })) { return null; }
     var card = !!(opts && opts.card);
     var lines = (Array.isArray(s.lines) ? s.lines : []).filter(function (l) { return l && /^v_[A-Za-z0-9_]+$/.test(String(l.key)); });
     var answers = [{ key: 'v', label: answerLabel(s) }].concat(lines.map(function (l) { return { key: l.key, label: String(l.label || l.key) }; }));
@@ -1198,8 +1221,17 @@
       return { t: p.t, seg: p.seg, se: p.se, vals: answers.map(function (a) { return a.key === 'v' ? p.v : toNum(p.raw && p.raw[a.key]); }) };
     });
     var sums = waves.map(function (w) { return w.vals.reduce(function (m, v) { return m + (v || 0); }, 0); });
-    var exclusive = sums.every(function (x) { return x <= 101.5; });
+    var separate = /_by_party$/.test(s.id || '') || s.id === 'sen_naiom_ai_worried' ||
+      s.id === 'imp_epoch_ipsos_ai_job_tasks' || /select all that apply/i.test(s.subtitle || '');
+    var exclusive = !separate && sums.every(function (x) { return x <= 101.5; });
     if (card) {
+      if (exclusive && answers.length > 1) {
+        waves.forEach(function (w) {
+          w.breakdown = answers.slice(1).map(function (a, i) {
+            return w.vals[i + 1] == null ? '' : a.label + ' ' + fmtValue(w.vals[i + 1], s.format || { kind: 'percent', decimals: 1 });
+          }).filter(Boolean).join(', ');
+        });
+      }
       answers = answers.slice(0, 1);
       waves.forEach(function (w) { w.vals = w.vals.slice(0, 1); });
       if (!exclusive) { waves = waves.slice(-1); }
@@ -1224,14 +1256,21 @@
       m.waves.forEach(function (w, wi) {
         if (wi && w.seg !== m.waves[wi - 1].seg) { o.push('<line class="fi-sv-break" x1="' + r2(x0) + '" x2="' + r2(x1) + '" y1="' + r2(y - gap / 2) + '" y2="' + r2(y - gap / 2) + '" stroke="#777" stroke-width="0.75" stroke-dasharray="2 2"/>'); }
         o.push(txt(0, y + rowH / 2, labs[wi], null, TICK));
+        /* A source may round each category separately (e.g. 42 + 28 + 31).
+           Fit the bar to the available width without altering any printed percentage. */
+        var rowSum = w.vals.reduce(function (total, v) { return total + (v || 0); }, 0);
+        var scale = rowSum >= 98.5 && rowSum <= 101.5 && m.answers.length > 1 ? rowSum : 100;
         var x = x0;
         w.vals.forEach(function (v, ai) {
           if (v == null || !(v > 0)) { return; }
-          var a = m.answers[ai], wd = (x1 - x0) * Math.min(100, v) / 100;
+          var a = m.answers[ai], wd = (x1 - x0) * Math.min(100, v) / scale;
           o.push('<rect class="fi-sv-seg" data-key="' + esc(a.key) + '" x="' + r2(x) + '" y="' + r2(y) + '" width="' + r2(Math.max(0, wd)) + '" height="' + r2(rowH) +
-            '" fill="' + surveyFill(ai, uid, a.rest) + '" stroke="' + (a.rest ? '#999' : '#fff') + '" stroke-width="' + (a.rest ? 0.75 : 0.5) + '"><title>' + esc(a.label + ': ' + fmtValue(v, fmt) + ', ' + labs[wi]) + '</title></rect>');
+            '" fill="' + surveyFill(ai, uid, a.rest) + '" stroke="' + (a.rest ? '#999' : '#fff') + '" stroke-width="' + (a.rest ? 0.75 : 0.5) + '"><title>' + esc((a.rest && m.card ? 'All other answers' : a.label) + ': ' + fmtValue(v, fmt) + ', ' + labs[wi]) + '</title></rect>');
           var t = fmtValue(v, fmt);
-          if (a.rest) {
+          if (a.rest && m.card) {
+            /* With no legend a numeric complement can be mistaken for the opposite answer. */
+            t = 'Other';
+          } else if (a.rest) {
             /* the remainder is labelled from the values as printed, so a row's labels add to 100 */
             var dec = decimalsOf(fmt), shown = 0;
             w.vals.forEach(function (ov, oi) { if (oi !== ai && ov != null) { shown += parseFloat(ov.toFixed(dec)); } });
@@ -1286,7 +1325,8 @@
     }
     H = Math.max(24, Math.ceil(H));
     var aria = (opts.ariaLabel || 'Survey answers') + '. ' + m.waves.map(function (w) {
-      return cmpLabel(w.t, 'monthly') + ': ' + m.answers.map(function (a, ai) { return w.vals[ai] == null ? '' : a.label + ' ' + fmtValue(w.vals[ai], fmt); }).filter(Boolean).join(', ');
+      return cmpLabel(w.t, 'monthly') + ': ' + m.answers.map(function (a, ai) { return w.vals[ai] == null ? '' : a.label + ' ' + fmtValue(w.vals[ai], fmt); }).filter(Boolean).join(', ') +
+        (w.breakdown ? ' (including ' + w.breakdown + ')' : '');
     }).join('. ') + '.';
     return { svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + r2(W) + ' ' + r2(H) + '" width="' + r2(W) + '" height="' + r2(H) + '" class="fi-chart fi-survey" font-size="' + fs +
       '" role="img" aria-label="' + esc(aria) + '">' + defs + o.join('') + '</svg>', key: key, height: H };

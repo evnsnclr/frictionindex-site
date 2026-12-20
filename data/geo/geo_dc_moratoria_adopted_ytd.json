@@ -156,15 +156,15 @@
   "reference_date": "2026-07-01",
   "license": "Public domain (US Government work)",
   "attribution": "U.S. Census Bureau, Population Division",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "source": {
   "name": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
   "url": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13",
   "license": "CC-BY-4.0 (data); MIT (code)",
   "attribution": "Michael J. Bommarito, Moratorium Nation: U.S. Infrastructure Moratorium Data",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "pipeline": "pipelines/geo_dc_moratoria.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

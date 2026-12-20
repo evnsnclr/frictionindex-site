@@ -251,9 +251,10 @@
   "url": "https://epoch.ai/benchmarks",
   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
   "attribution": "Epoch AI, 'Capabilities & benchmarking'",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-20",
+  "data_sha256": "1801d2f56f3fcd40f2056326b31dbd1c70be772330d60591c90137c6e6ef8232"
  },
  "refresh": "Epoch adds models as it evaluates them or as publishers report scores",
- "pipeline": "pipelines/epoch_benchmarks.py",
- "updated": "2026-12-19"
+ "pipeline": "pipelines/epoch_eci_frontier.py",
+ "updated": "2026-12-20"
 }

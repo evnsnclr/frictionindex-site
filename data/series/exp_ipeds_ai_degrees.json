@@ -9,6 +9,7 @@
  "population": "degrees and certificates awarded by US postsecondary institutions (IPEDS)",
  "measure_kind": "count",
  "denominator": "institutions reporting",
+ "n_role": "context",
  "cadence": "annual",
  "chart": "bars",
  "format": {
@@ -92,7 +93,7 @@
  "breaks": [],
  "source": {
   "name": "National Center for Education Statistics, IPEDS Completions survey",
-  "url": "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx",
+  "url": "https://nces.ed.gov/Ipeds/help/complete-data-files",
   "license": "US federal government data, public domain (17 U.S.C. 105)",
   "attribution": "U.S. Department of Education, National Center for Education Statistics, IPEDS",
   "retrieved": "2026-12-18"

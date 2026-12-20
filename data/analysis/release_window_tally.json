@@ -5,7 +5,7 @@
  "inputs": [
   "release_windows"
  ],
- "source_updated": "2026-12-18",
+ "source_updated": "2026-12-20",
  "n_releases": 22,
  "n_series": 3,
  "n_cells_scored": 66,
@@ -148,5 +148,5 @@
   }
  },
  "pipeline": "pipelines/m_release_tally.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

@@ -95,15 +95,15 @@
   }
  ],
  "breaks": [],
- "data_through": "2026-12-18",
+ "data_through": "2026-12-20",
  "source": {
   "name": "Labor Action Tracker (Cornell University ILR School and University of Illinois LER School)",
   "url": "https://striketracker.ilr.cornell.edu/",
   "license": "No licence stated; the tracker asks to be cited as: Kallas, J., Iyer, D. K., & Friedman, E. (2024). \"Labor Action Tracker.\" Cornell University ILR School & University of Illinois LER School",
   "attribution": "Kallas, J., Iyer, D. K., & Friedman, E. (2024). Labor Action Tracker. Cornell University ILR School & University of Illinois LER School",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "weekly; a quarter is partial until 90 days after it ends",
  "pipeline": "pipelines/labor_actions_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

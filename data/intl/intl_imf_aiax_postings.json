@@ -17985,9 +17985,9 @@
   "url": "https://data.imf.org/en/datasets/IMF.STA:WPAIAX",
   "license": "IMF Copyright and Usage, Data Usage section: reuse permitted with attribution to the IMF",
   "attribution": "International Monetary Fund, AI Adoption Index; underlying postings data from Lightcast",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "monthly",
  "pipeline": "pipelines/intl_imf_aiax.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

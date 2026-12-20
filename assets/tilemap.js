@@ -186,9 +186,12 @@
     var supList = opts.field === 'rates' && isObj(data.rates) && Array.isArray(data.rates.suppressed) ? data.rates.suppressed : [];
     var supThr = opts.field === 'rates' && isObj(data.rates) ? toNum(data.rates.suppress_below_events) : null;
     var nThr = toNum(data.suppress_below_n), nMap = isObj(data.n) ? data.n : null;
+    var kThr = toNum(data.suppress_below_k), kMap = isObj(data.k) ? data.k : null;
     var tiles = STATES.map(function (s) {
       var v = toNum(keysUpper[s[0]]);
-      var sp = supList.indexOf(s[0]) >= 0 || (nThr != null && nMap && toNum(nMap[s[0]]) != null && toNum(nMap[s[0]]) < nThr && v == null);
+      var n = nMap && toNum(nMap[s[0]]), k = kMap && toNum(kMap[s[0]]);
+      var sp = supList.indexOf(s[0]) >= 0 || (nThr != null && n != null && n < nThr) ||
+        (kThr != null && k != null && k < kThr);
       return { code: s[0], name: s[1], col: s[2], row: s[3], v: sp || (v != null && v < 0) ? null : v, sup: sp, level: 0, cls: -1 };
     });
     var reported = tiles.filter(function (t) { return t.v != null; });
@@ -265,14 +268,11 @@
       period: periodText(data.period), source: isObj(data.source) ? data.source : {}, flags: []
     };
     if (isObj(data.period) && data.period.partial === true) { m.flags.push('partial'); }
-    var sup = toNum(data.suppress_below_n);
-    if (sup != null && isObj(data.n)) {
-      var ns = 0;
-      STATES.forEach(function (st) { var nv = toNum(data.n[st[0]]); if (nv != null && nv < sup) { ns++; } });
-      if (ns) { m.suppressed = ns; }
-    }
     var nsup = tiles.filter(function (t) { return t.sup; }).length;
-    if (nsup) { m.nulls -= nsup; m.ratesSuppressed = nsup; }
+    if (nsup) {
+      m.nulls -= nsup;
+      if (opts.field === 'rates') { m.ratesSuppressed = nsup; } else { m.suppressed = nsup; }
+    }
     m.supThr = supThr;
     m.left = leftText(m);
     m.right = rightText(m);

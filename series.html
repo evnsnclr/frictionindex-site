@@ -8,12 +8,12 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Series · Friction Index</title>
-<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<meta name="description" content="Track AI use, work, public opinion and politics alongside frontier model releases, in the US and around the world.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/tilemap.css">
-<link rel="stylesheet" href="assets/extras.css">
-<link rel="stylesheet" href="assets/party.css">
+<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
+<link rel="stylesheet" href="assets/tilemap.css?v=c8a18979a122800c">
+<link rel="stylesheet" href="assets/extras.css?v=b6506da7e4151328">
+<link rel="stylesheet" href="assets/party.css?v=b3e4ad957e03fcc7">
 </head>
 <body data-page="series">
 <a class="skip" href="#main">Skip to content</a>
@@ -70,6 +70,11 @@
     <summary>Details</summary>
     <div class="more-body">
       <p class="subtitle-full" id="subtitle-full"></p>
+      <div class="block" id="reading-note" hidden>
+        <h2>How to read this chart</h2>
+        <p class="prose" id="reading-text"></p>
+        <p class="small">Note reviewed <time id="reading-date"></time> · <a href="changes.html#corrections">Corrections</a></p>
+      </div>
       <div class="ranges viewtoggle" id="viewtoggle" role="group" aria-label="View" hidden>
         <button type="button" data-view="share" aria-pressed="false">Share</button>
         <button type="button" data-view="count" aria-pressed="false">Count</button>
@@ -78,6 +83,7 @@
       <div class="block" id="breaks-block" hidden><h2>Breaks in the series</h2><ul id="breaks" class="small"></ul></div>
       <div class="block" id="rel-block" hidden>
         <h2>Model releases <span class="grey" id="rel-count"></span></h2>
+        <p class="small">Markers use Epoch AI publication dates and the ChatGPT announcement. Check <a href="timeline.html">access by audience</a> for rollout dates.</p>
         <ul class="rel-list" id="rel-list"></ul>
       </div>
       <div class="block"><h2>Source</h2><dl class="meta" id="meta"></dl></div>
@@ -103,14 +109,14 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js"></script>
-<script src="assets/core.js"></script>
-<script src="assets/lists.js"></script>
-<script src="assets/intl.js"></script>
-<script src="assets/tilemap.js"></script>
-<script src="assets/mix.js"></script>
-<script src="assets/windows.js"></script>
-<script src="assets/export.js"></script>
-<script src="assets/series.js"></script>
+<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
+<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
+<script src="assets/lists.js?v=aa076c0932d828bb"></script>
+<script src="assets/intl.js?v=8bf8c8ec513998ae"></script>
+<script src="assets/tilemap.js?v=9f156bcc88b373a9"></script>
+<script src="assets/mix.js?v=c75c06a7458c46b8"></script>
+<script src="assets/windows.js?v=81fe07233d032d49"></script>
+<script src="assets/export.js?v=193bb981d6e2abe8"></script>
+<script src="assets/series.js?v=9e1f0411c1de3b55"></script>
 </body>
 </html>

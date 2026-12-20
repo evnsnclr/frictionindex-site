@@ -71,9 +71,9 @@
   "url": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
   "license": "US federal government work (public domain, 17 U.S.C. 105)",
   "attribution": "Internal Revenue Service",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "IRS refreshes the file monthly; the current year is partial",
  "pipeline": "pipelines/irs_exempt_orgs_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

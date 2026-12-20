@@ -14,8 +14,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 38663,
-   "sha256": "91a3082a022ffa02334425dfb6aa351c844481596c4a1b48b1d3c3a0e728a17e"
+   "bytes": 40312,
+   "sha256": "989a09706f9cee56d9c9eaa08393efa69feee66446ea77ce177e3788f2d1b6d0"
   },
   {
    "path": "data/analysis/forecast_vs_actual.json",
@@ -26,7 +26,7 @@
    ],
    "bytes": 14517,
    "id": "forecast_vs_actual",
-   "sha256": "9e696b305b43e0c38f51e3eeaa717dc04c4362f87489ca82190b366eb8390f23"
+   "sha256": "f0198fbca367d44fb484278f32157e36e0b4434c546a964dc6c4c0d758fce7a3"
   },
   {
    "path": "data/analysis/intl_us_rank.json",
@@ -36,10 +36,11 @@
     "MIT",
     "CC-BY",
     "CC-BY-4.0",
-    "CC-BY-SA-4.0"
+    "CC-BY-SA-4.0",
+    "ILOSTAT-reuse"
    ],
-   "bytes": 8760,
-   "sha256": "5313451c03832434ee9b2a0965ae6790dc2b2b3fae3a349da848106441677b9a"
+   "bytes": 13712,
+   "sha256": "fba94c9414b8686f7f70cbe96d8adf7e8f5f9c9742088dc964be1201886d550f"
   },
   {
    "path": "data/analysis/movers.json",
@@ -55,8 +56,8 @@
     "CC-BY",
     "CC-BY-SA"
    ],
-   "bytes": 118120,
-   "sha256": "038a9d8b7b45565d3c8ac820d588fa67e3e4c70e03bfb47528ba01f27068110b"
+   "bytes": 114651,
+   "sha256": "a989510499061e41800c8242e8dba143ff89219af23adbef2b13f851679bb580"
   },
   {
    "path": "data/analysis/pol_members_ai_bills.json",
@@ -77,7 +78,7 @@
     "CC0-1.0"
    ],
    "bytes": 4601,
-   "sha256": "65ea8104bba8f3de5a3caf1b165e2ffce634643831f625007ae622fa5bd4b6ef"
+   "sha256": "4d7b48f97cebd2d23cc88f1e75fce6323d0d5d0a197dd8aceec24d480624a88b"
   },
   {
    "path": "data/analysis/release_windows.json",
@@ -86,9 +87,9 @@
     "upstream-terms",
     "CC0-1.0"
    ],
-   "bytes": 192607,
+   "bytes": 197343,
    "id": "release_windows",
-   "sha256": "85b7d18082c18cb6468195bec02d0cf1e1f32d9050d4adb161c9ce9676b1918e"
+   "sha256": "e870527181963c0669d1cd1c33a18fd4d045eef89f0d969b70a37f0233ee6511"
   },
   {
    "path": "data/extras.json",
@@ -96,8 +97,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 27258,
-   "sha256": "e463269db190e2b501a04436b365d8af95d479498e1c8afb18f62263cc7c655a"
+   "bytes": 33850,
+   "sha256": "7d99d56c7eda70f024c518f69f3f07308fe458386cd27243489832c41dba1811"
   },
   {
    "path": "data/feed.json",
@@ -109,8 +110,8 @@
     "ODbL-1.0",
     "CC-BY-4.0"
    ],
-   "bytes": 14993,
-   "sha256": "09239e09cc0ef26d6144265f12089c3e50d87d8a3dc2154504fea31d8ff60f90"
+   "bytes": 20032,
+   "sha256": "ce1d901742bbfa69c2c4e6560c349b11bba85d72be3603e23c494e79da059547"
   },
   {
    "path": "data/forecasts/ai2027.json",
@@ -138,9 +139,9 @@
    "licence": [
     "CC-BY"
    ],
-   "bytes": 36897,
+   "bytes": 36914,
    "id": "geo_anthropic_aui_states",
-   "sha256": "a7cab4ce5ed1571345c54bf1e6f84df1037fda8db461052b876a393134245baa"
+   "sha256": "c04948f0fa4fae27a61cab7dfd85ba8b9ca008eed12aa0ddfeb11f6572460f1f"
   },
   {
    "path": "data/geo/geo_ccc_ai_protests_12m.json",
@@ -150,7 +151,7 @@
    ],
    "bytes": 3559,
    "id": "geo_ccc_ai_protests_12m",
-   "sha256": "2a9a8640ae1805ae41bc499ad59dffb80de134d80fddef6bf29d2a746ef7a2c4"
+   "sha256": "ff306b77d89f92de62cdcca4a4aa6d1e9b56fd5cad9ed3e38e8a8e7abb87e858"
   },
   {
    "path": "data/geo/geo_ccc_ai_protests_all.json",
@@ -160,7 +161,7 @@
    ],
    "bytes": 3572,
    "id": "geo_ccc_ai_protests_all",
-   "sha256": "4b4ffba36a7643f962e439a98924ecc0459f373d9516dba2324476461ab4836a"
+   "sha256": "e46043d3bf342dc03d595517267cd673aa106ce275a953232cf231dd78d0de76"
   },
   {
    "path": "data/geo/geo_ccc_dc_protests_12m.json",
@@ -170,7 +171,7 @@
    ],
    "bytes": 3408,
    "id": "geo_ccc_dc_protests_12m",
-   "sha256": "4803b7ba3364c51b758b96eb4b0da141bbe537991de07899477f6f9d3c66a01b"
+   "sha256": "79337026f1a4da52c62216f21b102ed1c195b0004c2a04f49a203fbce2b4c5ac"
   },
   {
    "path": "data/geo/geo_ccc_dc_protests_all.json",
@@ -180,7 +181,7 @@
    ],
    "bytes": 3453,
    "id": "geo_ccc_dc_protests_all",
-   "sha256": "96662e097e4c0d29f2e7949d3f921081c0b95d8deb17912d5b8f6434cf2d28db"
+   "sha256": "e63490d81f5a40dfe46b2dc569d0e13da00f4562685d2a5e75ada46592d5e3ea"
   },
   {
    "path": "data/geo/geo_dc_moratoria_adopted_all.json",
@@ -188,9 +189,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 3278,
+   "bytes": 3277,
    "id": "geo_dc_moratoria_adopted_all",
-   "sha256": "bdcea3475fbef84f898fc441697cffe7e2e214efc2af9f06c8dfe21ba087c3cd"
+   "sha256": "d7d682c17e1e5f599a14e024edc511e40eefc3e45a11e5148b3e183e28f3dc4a"
   },
   {
    "path": "data/geo/geo_dc_moratoria_adopted_ytd.json",
@@ -200,7 +201,7 @@
    ],
    "bytes": 3308,
    "id": "geo_dc_moratoria_adopted_ytd",
-   "sha256": "9dcb6c70e8d348b69b9f315bcea7864a4b87221e776f2ac7afc89014c825199c"
+   "sha256": "ea3179d6b23c3e7d1a7bcf261d3ced6661ac0e4ce9fca455aff7407cf69a9017"
   },
   {
    "path": "data/geo/geo_meetings_datacenters_12m.json",
@@ -208,9 +209,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 3315,
+   "bytes": 3624,
    "id": "geo_meetings_datacenters_12m",
-   "sha256": "65ee0e328c358111b1f63006e66d0f5a5f098429de2254f5c7d8c610497d9c27"
+   "sha256": "3d9e71dce65cf400f8036f5cd2794f9b1ad2e7cf5bef6df77cf9eb7a4a46ee9a"
   },
   {
    "path": "data/geo/geo_meetings_datacenters_all.json",
@@ -218,9 +219,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 3368,
+   "bytes": 3675,
    "id": "geo_meetings_datacenters_all",
-   "sha256": "b5e5147b508687607b3c8cf88de39c13d94ec23facae609da4314c5a397cdb99"
+   "sha256": "878f33d973c74fef8023420d5e9e32c9782a3e3076ea562ba1a1e61f72b167ca"
   },
   {
    "path": "data/geo/geo_ms_ai_user_share_states.json",
@@ -230,7 +231,7 @@
    ],
    "bytes": 1763,
    "id": "geo_ms_ai_user_share_states",
-   "sha256": "7824a19e05435f5bf8b24fae6db488f83efa2b40d0788a3ad0d83bc02ea5b918"
+   "sha256": "7305a5b43037d2801ae14567b777617cd2ff0ae3381a80665f3c66783ed55960"
   },
   {
    "path": "data/geo/geo_pol_delegation_ai_bills.json",
@@ -268,9 +269,19 @@
    "licence": [
     "CC-BY"
    ],
-   "bytes": 387061,
+   "bytes": 387106,
    "id": "intl_anthropic_aui",
-   "sha256": "67c6d71063844ddcc0c391fa7e8c0b7efa1f90b3f61522fe0aeb0ca99a274da9"
+   "sha256": "17c25bc947e629a07592f6be1da7bb2bb60c7a0eca7ac2a6ee8a5f0811df421a"
+  },
+  {
+   "path": "data/intl/intl_br_bills_ai.json",
+   "kind": "intl_series",
+   "licence": [
+    "upstream-terms"
+   ],
+   "bytes": 2012,
+   "id": "intl_br_bills_ai",
+   "sha256": "81bbb45d672b59fbda75390e158dd225bedc3709680bd15d7ae04446ea3bfdfa"
   },
   {
    "path": "data/intl/intl_ca_business_ai_use.json",
@@ -280,7 +291,7 @@
    ],
    "bytes": 1289,
    "id": "intl_ca_business_ai_use",
-   "sha256": "a77a71e053d340a7cef5cb1faf0a4376d4db1ca15a0fc1a3275e498da691e064"
+   "sha256": "795dabb3b4d4172bf97cbdbfea731baf8a6a19f03eeba4f83a1ad40294e67189"
   },
   {
    "path": "data/intl/intl_epoch_ai_dc_power_non_us.json",
@@ -290,27 +301,67 @@
    ],
    "bytes": 35384,
    "id": "intl_epoch_ai_dc_power_non_us",
-   "sha256": "f6c3706bbe0c06539fc7a38e2a016fa4aa7be0a0d7a90247e59c3c6344753056"
+   "sha256": "f9be405d65c0b6a46ab79e5655ba43751bac79c185f3fbf7b7580a0cc2293878"
   },
   {
    "path": "data/intl/intl_eu_datacentre_electricity_share.json",
    "kind": "intl_compare",
    "licence": [
-    "CC-BY-4.0"
+    "Eurostat-reuse"
    ],
-   "bytes": 8215,
+   "bytes": 8423,
    "id": "intl_eu_datacentre_electricity_share",
-   "sha256": "854ae3f57130a6acdcc6bbebd7f14c3dbe8c00a8db3f8fcc3841c750a15011fe"
+   "sha256": "17992c6979f3958e8e33d19cd42d9690033146e97692d77672e443329ac2d62a"
   },
   {
    "path": "data/intl/intl_eurostat_ent_ai.json",
    "kind": "intl_compare",
    "licence": [
-    "CC-BY-4.0"
+    "Eurostat-reuse"
    ],
-   "bytes": 24184,
+   "bytes": 24392,
    "id": "intl_eurostat_ent_ai",
-   "sha256": "b089dc82566af5c939b33f4cdae3396645838cac4c37cd2abc971a0aa909fc1e"
+   "sha256": "2235e1fdf3fe7bff2b8b6fdab60c6091cb782d4c5fe95f741a2bef2e2c4b763d"
+  },
+  {
+   "path": "data/intl/intl_eurostat_genai_any.json",
+   "kind": "intl_compare",
+   "licence": [
+    "Eurostat-reuse"
+   ],
+   "bytes": 6653,
+   "id": "intl_eurostat_genai_any",
+   "sha256": "e3275aaec07eb99e01501d8d55c64b7bcced9115da6df890720b4b30fa959bce"
+  },
+  {
+   "path": "data/intl/intl_eurostat_genai_education.json",
+   "kind": "intl_compare",
+   "licence": [
+    "Eurostat-reuse"
+   ],
+   "bytes": 6655,
+   "id": "intl_eurostat_genai_education",
+   "sha256": "be2e762edd2bf119a3d859c362b4dbed7e588375bde8153ff456f90fcf98f94a"
+  },
+  {
+   "path": "data/intl/intl_eurostat_genai_private.json",
+   "kind": "intl_compare",
+   "licence": [
+    "Eurostat-reuse"
+   ],
+   "bytes": 6674,
+   "id": "intl_eurostat_genai_private",
+   "sha256": "b9aae8a40171871979b1ad0a31f7312ffefd43739909f287398caa5107ad52c1"
+  },
+  {
+   "path": "data/intl/intl_eurostat_genai_work.json",
+   "kind": "intl_compare",
+   "licence": [
+    "Eurostat-reuse"
+   ],
+   "bytes": 6649,
+   "id": "intl_eurostat_genai_work",
+   "sha256": "9a1e4e0460e49d69da73f023a555bc7b212d454d29ca97c68d805fbfa6eff8ae"
   },
   {
    "path": "data/intl/intl_gov_releases_naming_ai.json",
@@ -318,9 +369,9 @@
    "licence": [
     "Canada-Crown-Copyright-NC"
    ],
-   "bytes": 13440,
+   "bytes": 13439,
    "id": "intl_gov_releases_naming_ai",
-   "sha256": "f8887b6b98a39e162911d98fab523cc5ccf3209e9e401a5fff9173ae7cfb70f9"
+   "sha256": "6fc01662712f1334af720a6dffdc2c6cf899398e50083905283b0c51b0effebb"
   },
   {
    "path": "data/intl/intl_ie_datacentre_electricity_share.json",
@@ -330,7 +381,27 @@
    ],
    "bytes": 4825,
    "id": "intl_ie_datacentre_electricity_share",
-   "sha256": "8f10f54be3ed79f9eb77f8af1b654b12aff61fb039eb8ea2ec25cda38ef54224"
+   "sha256": "5259d0c4d8b536b245dfd1b585ae003659fcc7df9e8897acf0bc9de1a0482785"
+  },
+  {
+   "path": "data/intl/intl_ilo_clerks_employment.json",
+   "kind": "intl_compare",
+   "licence": [
+    "ILOSTAT-reuse"
+   ],
+   "bytes": 183692,
+   "id": "intl_ilo_clerks_employment",
+   "sha256": "93542265f7c178668edd993168e593c74cab45bff8ac1f72e7b8f46d3106c9bb"
+  },
+  {
+   "path": "data/intl/intl_ilo_ict_employment.json",
+   "kind": "intl_compare",
+   "licence": [
+    "ILOSTAT-reuse"
+   ],
+   "bytes": 171992,
+   "id": "intl_ilo_ict_employment",
+   "sha256": "d2fcd909348de722446e9e70e232bb2a3ab033fb6b515179df9afaf9af719c9c"
   },
   {
    "path": "data/intl/intl_imf_aiax_postings.json",
@@ -340,7 +411,7 @@
    ],
    "bytes": 234300,
    "id": "intl_imf_aiax_postings",
-   "sha256": "59f2e54fc544bc77f8c49be5daec23e1cff88dcb19ef2fa7ed9fa05b7dceb9d8"
+   "sha256": "b102063b383e912b624ef72a80d51c6c57954823e724e9f38478834cfced0aa6"
   },
   {
    "path": "data/intl/intl_imf_aipi.json",
@@ -350,7 +421,17 @@
    ],
    "bytes": 20120,
    "id": "intl_imf_aipi",
-   "sha256": "f85eeb0cf87ff22cbdd51446c315d8be04c4ca02b5675b4dd629b284b771dae0"
+   "sha256": "4f136e07a26d22db73f4fa818284c93c3bd4a2f4d74bfe7f9f0d656e389eaf4a"
+  },
+  {
+   "path": "data/intl/intl_indeed_ai_postings.json",
+   "kind": "intl_compare",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 59012,
+   "id": "intl_indeed_ai_postings",
+   "sha256": "62249bb00c79bb17e4bec19ae8c655e2210897d0bfd01de152ca02d25cf7b4be"
   },
   {
    "path": "data/intl/intl_ms_ai_diffusion.json",
@@ -358,9 +439,9 @@
    "licence": [
     "MIT"
    ],
-   "bytes": 64677,
+   "bytes": 64685,
    "id": "intl_ms_ai_diffusion",
-   "sha256": "f6bd094b1aef256fb4023ed3f43a66b4fc92cfe91cb31af2f889481039f62248"
+   "sha256": "1ed0ada7efdb3b2c77d909daaad73b5f36cb96c644e8a7be86d385f74e310589"
   },
   {
    "path": "data/intl/intl_oecd_business_ai.json",
@@ -370,7 +451,7 @@
    ],
    "bytes": 13313,
    "id": "intl_oecd_business_ai",
-   "sha256": "ab83787f0cabbc173817dffc14ad5dfcc277a866cd210a24502faa7391950d97"
+   "sha256": "8f3fdbdf050019112f2d5ab623b7c44f9e50584b4fa4311f601afa486878c693"
   },
   {
    "path": "data/intl/intl_oecd_individuals_genai.json",
@@ -380,7 +461,17 @@
    ],
    "bytes": 5545,
    "id": "intl_oecd_individuals_genai",
-   "sha256": "10381bc4a03d5e396aac98e949341f4ccc6682a8a3bea4ae0a99f7f0e9310f40"
+   "sha256": "826f37d66d4c8a6e2b6a48b21306d8be0a59381b702d80e0e36a0603448e3d2c"
+  },
+  {
+   "path": "data/intl/intl_uk_ai_headcount.json",
+   "kind": "intl_series",
+   "licence": [
+    "OGL-UK-3.0"
+   ],
+   "bytes": 2344,
+   "id": "intl_uk_ai_headcount",
+   "sha256": "fadb948be0344e76e77b0a6984a0ce4954ca6bd77584ee4bbc49588c05a051fe"
   },
   {
    "path": "data/intl/intl_uk_spoken_contributions_ai.json",
@@ -390,7 +481,7 @@
    ],
    "bytes": 17759,
    "id": "intl_uk_spoken_contributions_ai",
-   "sha256": "4e01f9c92a2a9c8c6984e7018dea2cc730aeb5838761c22dbba5dfa939c7056c"
+   "sha256": "8d29e13b8f569734fca3a7e7e4051f27b47c7f5f949451d0f9b92f2071fa36d1"
   },
   {
    "path": "data/intl/intl_uk_written_questions_ai.json",
@@ -398,9 +489,19 @@
    "licence": [
     "OPL-3.0"
    ],
-   "bytes": 10568,
+   "bytes": 10673,
    "id": "intl_uk_written_questions_ai",
-   "sha256": "43e843649b2a8f910632b5b30d98e864b6641c8c990e2653e4ebac582936d272"
+   "sha256": "73b1d5350da2abc05afb597d3c0a6db89388448b26798adb14ab434c90c3cef7"
+  },
+  {
+   "path": "data/intl/intl_un_debate_ai.json",
+   "kind": "intl_series",
+   "licence": [
+    "CC0-1.0"
+   ],
+   "bytes": 4740,
+   "id": "intl_un_debate_ai",
+   "sha256": "766ac392f6f72c7ea79dace7baae176570acedbfbfc9678f43681d429369b0e3"
   },
   {
    "path": "data/intl/intl_wiki_ai_views_by_language.json",
@@ -410,7 +511,7 @@
    ],
    "bytes": 112649,
    "id": "intl_wiki_ai_views_by_language",
-   "sha256": "954c1d1f68f78a1b4e55f5895967004c3c4ca2d9e44d8ff5836dd476c40a443f"
+   "sha256": "11ad9fdb847402a29169249e55ca46e0fd85f7bc7c7860947b120435145ccc2d"
   },
   {
    "path": "data/intl/intl_wrp_ai_help_harm_2021.json",
@@ -420,7 +521,7 @@
    ],
    "bytes": 8864,
    "id": "intl_wrp_ai_help_harm_2021",
-   "sha256": "27238b9a06642906410da6d1603cebfdaa632a007cd5d35882412c8c622f9716"
+   "sha256": "40a59983fac7b55067e01d88de1dcc136756a0b4c8f9e96da9163059b735d9bd"
   },
   {
    "path": "data/items/resp_ca_cyber_centre_ai_items.json",
@@ -430,7 +531,7 @@
    ],
    "bytes": 8653,
    "id": "resp_ca_cyber_centre_ai_items",
-   "sha256": "edd6c6a2870f0b193c6e260d3b5915824f31271ea7f1e5068ce1096c19ddf500"
+   "sha256": "10698d0e698990a19e40bc14ecf83927bbc62102adcd3b979551fdd90415cf19"
   },
   {
    "path": "data/items/resp_cyber_agency_ai_items.json",
@@ -442,7 +543,7 @@
    ],
    "bytes": 8732,
    "id": "resp_cyber_agency_ai_items",
-   "sha256": "03d0abbf053440a89c2f1230f65c07fa7c19c003ee7c7f9c9b182e84aa29f83e"
+   "sha256": "7cf75af64e56423d627f8f7d52283d6f4f518bce24c9b16651cc3516c5c7a584"
   },
   {
    "path": "data/mix/mix_ccc_ai_protest_categories_by_year.json",
@@ -452,7 +553,7 @@
    ],
    "bytes": 3305,
    "id": "mix_ccc_ai_protest_categories_by_year",
-   "sha256": "d63f54420c2994a50870f519868e753aa7c45970f6d88e1957002283b30e4fb7"
+   "sha256": "81694ac17dd3dde38ab6b83eeae6aa88e0be60dd22404f107cb9aef9758652dd"
   },
   {
    "path": "data/mix/mix_dc_moratoria_duration_kind.json",
@@ -462,7 +563,7 @@
    ],
    "bytes": 1359,
    "id": "mix_dc_moratoria_duration_kind",
-   "sha256": "739c679784d504941a8576f85dbae40e8516d1a58ab6be05be623a23c56f040b"
+   "sha256": "99c241d74fe3027ef43fa633854abde1a88523b80b3f4c13c53896795cd6e4d0"
   },
   {
    "path": "data/mix/mix_dc_moratoria_jurisdiction_type.json",
@@ -472,7 +573,7 @@
    ],
    "bytes": 1526,
    "id": "mix_dc_moratoria_jurisdiction_type",
-   "sha256": "6416a4859032a427d0b9ddbb27f58686b03162628c1ff6caff8942537f5a9062"
+   "sha256": "11bc389310e9e33c57311ccd1cf72a948974febf8d04c342e6dde8235c7e9f81"
   },
   {
    "path": "data/mix/mix_dc_moratoria_status.json",
@@ -482,7 +583,7 @@
    ],
    "bytes": 1481,
    "id": "mix_dc_moratoria_status",
-   "sha256": "b7350cc903a62297a52805ade02bd4e9ec69cf767338b16a7e1640b9b4a3656c"
+   "sha256": "a202703c20a08301de639cb6bea7e7a323ac03055e90e0275c20b6fcc558643e"
   },
   {
    "path": "data/mix/mix_pol_fed_ai_bills_policy_area.json",
@@ -495,13 +596,22 @@
    "sha256": "9a48eac86b808ac60a1997285071a1e7fd068753b7fad9d23a7aff48b32843e1"
   },
   {
+   "path": "data/overlays/access.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 10942,
+   "sha256": "1dac7d3800f309488e8d42120a7080062bc312965dfb557949196ac88da862f4"
+  },
+  {
    "path": "data/overlays/releases.json",
    "kind": "overlay",
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 9392,
-   "sha256": "6807dd74c6d105c8440302d38e6fcc5a08013570bafb27ab88e524c3ce0ad9ad"
+   "bytes": 9528,
+   "sha256": "5351f0ceb3cd0b78a214bb2014a791d36b873eceadc3ee634867afbd5a54c92b"
   },
   {
    "path": "data/qa.json",
@@ -509,8 +619,17 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 892731,
-   "sha256": "c35abfdc55c763b5a67464c42f29acb32cd7576e46dd9664415c7c5bf3fef982"
+   "bytes": 938657,
+   "sha256": "62f50941dec4f74f8a721bfaf0b36b23ecfac0f990191294387e89029f57d2b4"
+  },
+  {
+   "path": "data/reading_notes.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 28329,
+   "sha256": "f7e5c87175d8e3f2cdd320174ec6d3cf1cf799281d99d9b07e73a1cad7b5ad61"
   },
   {
    "path": "data/registry.json",
@@ -518,8 +637,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 76704,
-   "sha256": "61efd081efce4ed66c29c245fc5342b1c1fec3f4dbc0c416286b2117e61240b3"
+   "bytes": 76748,
+   "sha256": "6dc894630ecb31f28e9e26a0a7bb7e695c2b2001b0833717711df517af9e751f"
   },
   {
    "path": "data/series/att_beigebook_districts_naming_ai.json",
@@ -537,9 +656,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 14797,
+   "bytes": 14834,
    "id": "att_hn_ai_stories",
-   "sha256": "3a75a6d6639ace2df769c403107d54ddc43a329605f6e931788b48b99ea8cc51"
+   "sha256": "008473fa69c099594ab9d39250a1d4903522ed822e611ef21fc7771562495c2f"
   },
   {
    "path": "data/series/att_mc_datacenter_protest_articles.json",
@@ -577,9 +696,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 4132,
+   "bytes": 4213,
    "id": "att_openalex_ai_ethics_works",
-   "sha256": "2cb75cd372f2705f19fe59bc8d93a45d80ff88b0af807b408e8c03158178dbbd"
+   "sha256": "fd0bba7f7ecd34f1be6a9f06caa8a20dbbd55437d01c24f408dc7154c1b93069"
   },
   {
    "path": "data/series/att_wiki_ai_labs_views.json",
@@ -589,7 +708,7 @@
    ],
    "bytes": 24082,
    "id": "att_wiki_ai_labs_views",
-   "sha256": "3bb6a8163bafe650009f9e6197e822c8b44009fb9783be41466ff58b7d403a4a"
+   "sha256": "c0e39ac62175613b633affa3766951b10bfc3ad84df6339f72b31172f9d0c493"
   },
   {
    "path": "data/series/ccc_datacenter_protests.json",
@@ -599,7 +718,7 @@
    ],
    "bytes": 4884,
    "id": "ccc_datacenter_protests",
-   "sha256": "cb9bd33aaf62278962ea3cef90b2703b7a0781b2a329003b0a0c888f8d7b22d4"
+   "sha256": "d4b38d1af8a977bba2306fef65c2650f9c880a0e5eac05370e0c9d9574f3fc7c"
   },
   {
    "path": "data/series/ccc_protests_dc_av_camera_only.json",
@@ -609,7 +728,7 @@
    ],
    "bytes": 5032,
    "id": "ccc_protests_dc_av_camera_only",
-   "sha256": "29d9b360f51f8e22a4e4e3e9495df248d1e4c12638a20d84d74fe54c801499bd"
+   "sha256": "81cf4d604104d5f18c9bc7c596a05f8666592b7a7fb1cc93d9cf1c8822a0f8b0"
   },
   {
    "path": "data/series/ccc_protests_naming_ai.json",
@@ -619,7 +738,7 @@
    ],
    "bytes": 4885,
    "id": "ccc_protests_naming_ai",
-   "sha256": "dff5ab229fe92462ebd63584cf3887232db59c39d25cd8178833fe82263c2961"
+   "sha256": "9da753828dd6a372931dc3f1845274c4956f589560607dd9b7c34a53020b2b26"
   },
   {
    "path": "data/series/ctx_eto_us_ai_investment.json",
@@ -669,7 +788,7 @@
    ],
    "bytes": 20919,
    "id": "ctx_residential_electricity_price",
-   "sha256": "0098bd7452e7f619677d0f54e0b33b60c27755b7afc8c8aa47bd3cdd7de74d62"
+   "sha256": "c41400564150cb461759d68c09a9b0ff99ad2ca749d3b6c0a00aedc9e1dd4632"
   },
   {
    "path": "data/series/ctx_sec_top10_capex.json",
@@ -699,7 +818,7 @@
    ],
    "bytes": 11138,
    "id": "ctx_stackoverflow_questions",
-   "sha256": "fbcfbb43a2431407ff46936fedb2ac82adb5901d7a5f77e92f483a02f8a70763"
+   "sha256": "f6b9d6132a162cad7d8ca679c87edb3eb60561331fc6d2ad9cbc9831e947dbd2"
   },
   {
    "path": "data/series/exp_btos_ai_expect.json",
@@ -707,9 +826,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 12806,
+   "bytes": 12843,
    "id": "exp_btos_ai_expect",
-   "sha256": "e4029c4438f5c10620f068d6dc36bdafd4952c72fadd5321bcbd1eb4f835fa33"
+   "sha256": "72d58fbfee3116c41a714852ef0608cedb6607e70e44ab0dffe7877f76bc9fea"
   },
   {
    "path": "data/series/exp_btos_ai_use.json",
@@ -717,9 +836,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 12779,
+   "bytes": 12836,
    "id": "exp_btos_ai_use",
-   "sha256": "6e42b3a83810fb064c3e80cc4dbd9fb9b22559327698ae52d69b63874e58fa03"
+   "sha256": "0704a1368c600e78b650f85df04314d34a1647ce4f2d07cc1c9ba929d323cad0"
   },
   {
    "path": "data/series/exp_btos_genai_staff.json",
@@ -729,7 +848,7 @@
    ],
    "bytes": 1661,
    "id": "exp_btos_genai_staff",
-   "sha256": "89812c35d2bed96304c6a70275f3b79203cf84e5ddf388860c4a39cb570da08c"
+   "sha256": "1e6393214a092343bcfdc961d7ed9e9774cb57a0fd9f369499310e5bc0ce32cd"
   },
   {
    "path": "data/series/exp_cn_ai_writer_notes.json",
@@ -739,7 +858,7 @@
    ],
    "bytes": 12362,
    "id": "exp_cn_ai_writer_notes",
-   "sha256": "0994df0bbb498ecb142c159e4d9c4542e0241ee0d2713aebbadf37e63e287af7"
+   "sha256": "1dd014947359f97891ac3da5beca0b51aadede1f7afc2b70a27eff558ed3cf59"
   },
   {
    "path": "data/series/exp_epoch_arxiv_llm_ack_share.json",
@@ -759,7 +878,7 @@
    ],
    "bytes": 1784,
    "id": "exp_exempt_orgs_naming_ai",
-   "sha256": "28b1b6225d7968d29545214c5c68b142d5429bd96f1c04d52a71c3009600e231"
+   "sha256": "bf192790ecf73547ced1a1ca539fcb32c41e4729826528244bef0b22e8fc5539"
   },
   {
    "path": "data/series/exp_github_llm_genai_repos.json",
@@ -767,9 +886,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 4643,
+   "bytes": 4653,
    "id": "exp_github_llm_genai_repos",
-   "sha256": "7c5bb4609448176b9001af47072f6b4633d9c3ab4e736c657b64da3fcf16fe9c"
+   "sha256": "9a9e409bff254304543bd96806744e6ca9848dea332f4cfa57a8f98d200bdd5d"
   },
   {
    "path": "data/series/exp_hf_lerobot_datasets.json",
@@ -779,7 +898,7 @@
    ],
    "bytes": 3388,
    "id": "exp_hf_lerobot_datasets",
-   "sha256": "c8444aeacf73b15f6fb8d378add222cee2b76edc2a164feaa1b525ed9bbd4f8e"
+   "sha256": "54ff9ec8cab0a6447a91864eaf915edaa27612f0bc00442afef8e897721e4fab"
   },
   {
    "path": "data/series/exp_hf_lerobot_models.json",
@@ -787,9 +906,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 3043,
+   "bytes": 3044,
    "id": "exp_hf_lerobot_models",
-   "sha256": "88ff66f1d43b640b43e2e7e5cf23e04aa2f1ed7a53039d18eff7d2f0aa5ff7a4"
+   "sha256": "283e3e5be6575d2e67d8d69bf5d240c972429e696e08d12e34a638fe7cb27069"
   },
   {
    "path": "data/series/exp_indeed_ai_postings_share_us.json",
@@ -797,9 +916,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 6442,
+   "bytes": 6572,
    "id": "exp_indeed_ai_postings_share_us",
-   "sha256": "e107f00326373cb8fa011362bb50330c695f45f5749226ae067d0a7a66b5c35c"
+   "sha256": "cc31dfab126683c522c59657885d0b9972549705cc672a6470e30fea795fce24"
   },
   {
    "path": "data/series/exp_ipeds_ai_degrees.json",
@@ -807,9 +926,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 2086,
+   "bytes": 2107,
    "id": "exp_ipeds_ai_degrees",
-   "sha256": "f8adf67542af10fbef1b1b30ee4ef18e3fce741ba49f3bbfcff0cbbf39ea6b5c"
+   "sha256": "3e79fabe6375fba2ff02063847a8e026d5e919f6501300e94a39df0641309548"
   },
   {
    "path": "data/series/exp_nih_ai_new_awards.json",
@@ -827,9 +946,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 12668,
+   "bytes": 12669,
    "id": "exp_npm_ai_sdk_downloads",
-   "sha256": "50e4282585e1a8ceb1fe0df22901aa0b85e7587a4af2f07843c85875ba5e8818"
+   "sha256": "e9412640c79c9caa734c0020885f48bc8bc92994403c9609b4029373a4542678"
   },
   {
    "path": "data/series/exp_nsf_ai_awards.json",
@@ -837,9 +956,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 23991,
+   "bytes": 24034,
    "id": "exp_nsf_ai_awards",
-   "sha256": "4e98f6d9e6d53f4d614fb3435ed017f4ae4d1bb10ce875c29e746d1e4c21c5f3"
+   "sha256": "18b8730d3a38ec9036e2d960b20cb790d784254e9ae824d8f5a494c7f3f4453b"
   },
   {
    "path": "data/series/exp_rps_genai_adults.json",
@@ -859,7 +978,7 @@
    ],
    "bytes": 2998,
    "id": "exp_sec_10k_naming_ai",
-   "sha256": "ec8f872b9e577c8676fcf2a2c4fcbd7915fa08bab4f66a2e03551963dbe27ecc"
+   "sha256": "ab4206d43c55a6943bcf1282d4eb2d6029839bfd91f0eef758756899d3161a6a"
   },
   {
    "path": "data/series/exp_sec_8k_naming_ai.json",
@@ -869,7 +988,7 @@
    ],
    "bytes": 6654,
    "id": "exp_sec_8k_naming_ai",
-   "sha256": "4cf99b8d72e0ddf3b39eb4a97158687c61d9206d75a06f2c2b5c65550018c619"
+   "sha256": "f92296851f350279eaaf07fef7365bd0f827c190fcc4423af00c49937194519d"
   },
   {
    "path": "data/series/exp_sec_s1_naming_ai.json",
@@ -879,7 +998,7 @@
    ],
    "bytes": 2993,
    "id": "exp_sec_s1_naming_ai",
-   "sha256": "2cbe8c8af888d7adb2bc4284b76ad30c6ac2c054c5c55a46c8107d21071a9e66"
+   "sha256": "37384a43d7ba5240e322f5d91b978ad8b0dc4c63a4b99a3f3ecd0f6518ed3b03"
   },
   {
    "path": "data/series/exp_shed_genai_at_work.json",
@@ -907,9 +1026,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 14367,
+   "bytes": 14378,
    "id": "exp_state_business_names_ai",
-   "sha256": "e1aaa2a4bc605e2533453bfba249fed70bbcfa666e5e43183fd8a266d5a73f84"
+   "sha256": "7892067bc071f69e03015cd9f8be99ce44ad673f19093523da58f4261faeaf03"
   },
   {
    "path": "data/series/exp_usaspending_ai_awards.json",
@@ -917,9 +1036,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 18059,
+   "bytes": 18058,
    "id": "exp_usaspending_ai_awards",
-   "sha256": "8ff1f3c47ad56b5df351ea92abcf7cd5be413336ef039bf6bbbae97c6dfee684"
+   "sha256": "0684c13163d6a7d3e75b160a4e1133765e9853d38862501fef063c3a3174b52b"
   },
   {
    "path": "data/series/imp_aiid_incidents.json",
@@ -929,7 +1048,7 @@
    ],
    "bytes": 10127,
    "id": "imp_aiid_incidents",
-   "sha256": "6ee6c08db18aae4980063f32aec632a7505ddf21149851f59a8d565689231d38"
+   "sha256": "285bf152df4314eabca0a74d8906627924a21a1561455930894fb26068441798"
   },
   {
    "path": "data/series/imp_court_ai_fabrications_us.json",
@@ -937,9 +1056,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 3058,
+   "bytes": 3056,
    "id": "imp_court_ai_fabrications_us",
-   "sha256": "112aed144ad4aa6f47dc7f9f52efbc7b443af5b908f1c9247e75772df21cc160"
+   "sha256": "a5f64f81415a896c054dbf738c6a79ea203405cdbb9edb3268ae608a31977f4b"
   },
   {
    "path": "data/series/imp_epoch_ipsos_ai_job_tasks.json",
@@ -947,9 +1066,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 2301,
+   "bytes": 2284,
    "id": "imp_epoch_ipsos_ai_job_tasks",
-   "sha256": "ccbddf6477a07ecea534c33d6ed14bf67c86a82eb848c70c740625d220325bc5"
+   "sha256": "f21f1d33ff9ed74159ecaec3fa85154f5f02d94c9018bc0ade83bc16903bc451"
   },
   {
    "path": "data/series/imp_fda_ai_devices.json",
@@ -957,9 +1076,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 2418,
+   "bytes": 2580,
    "id": "imp_fda_ai_devices",
-   "sha256": "d6d09f4f27361e2f4cf8ec9c15223ae1a2a377aed23d886dd3e5742ce39ba1fd"
+   "sha256": "8dad0c8199d12024a0eb62b238dab7da44288fec28f0b90f67c11574c3f19db3"
   },
   {
    "path": "data/series/imp_federal_register_ai_docs.json",
@@ -977,9 +1096,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 7098,
+   "bytes": 7175,
    "id": "imp_lobbying_reports_naming_ai",
-   "sha256": "4bfd85dbe2338f19516f4d7ba1e5890d10a6b956852d4130a2bc826045576abd"
+   "sha256": "deed6613fcf5501f536c8a318f71dfe953741881b4e5b7a67bd3825b85e94c99"
   },
   {
    "path": "data/series/imp_nvd_ai_cves.json",
@@ -987,9 +1106,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 7301,
+   "bytes": 7313,
    "id": "imp_nvd_ai_cves",
-   "sha256": "2b3634366217a0cd8691ca6fba621da342d57247c0a1c805b06579615327db81"
+   "sha256": "40ecbb2656ae846d02eaac6632bfe0bdce2a10d435d304d013c8718b8739ddcb"
   },
   {
    "path": "data/series/law_federal_ai_bills.json",
@@ -1017,9 +1136,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 2249,
+   "bytes": 2255,
    "id": "law_state_ai_bills_enacted",
-   "sha256": "77e45b01aeea68b687d29ee61e8e24ac3839d48e17b91909d6914b335e9b5898"
+   "sha256": "4d01e47f8e904f1b1d53c1bedd2eb83e890b9957c44c52f6e4fc54114bba8ceb"
   },
   {
    "path": "data/series/law_state_ai_bills_introduced.json",
@@ -1027,9 +1146,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 13843,
+   "bytes": 13819,
    "id": "law_state_ai_bills_introduced",
-   "sha256": "87f07a5c7d0753de842581ea553cbd587aae7c32a9f8fa3d15f24fb333ed81f4"
+   "sha256": "766a74a54f44550f03404cbd836efde0dad19ec9b1c20b2b2d782e201228e04c"
   },
   {
    "path": "data/series/pol_ai_support_by_party.json",
@@ -1047,9 +1166,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 3640,
+   "bytes": 3603,
    "id": "pol_exec_orders_ai_share",
-   "sha256": "7008002744504f6a9aa77246ea482a9534df84e56c8b01e5864446c36548d37e"
+   "sha256": "f60f846af80841bb41a129c5ff0d367a180d62a332f418a79387700ec3b344e5"
   },
   {
    "path": "data/series/pol_fed_ai_bills_bipartisan_share.json",
@@ -1137,9 +1256,9 @@
    "licence": [
     "CC-BY-NC-4.0"
    ],
-   "bytes": 1897,
+   "bytes": 1878,
    "id": "resp_agora_us_federal_ai_enacted",
-   "sha256": "ae0fda648067c0f84744116a98291c67749c3f7ec6f7eeac310155b164371958"
+   "sha256": "83b98672608de807f47f6277c5a5515793493a6c21a7d73bd55e5a651e8fa111"
   },
   {
    "path": "data/series/resp_cn_notes_name_ai_media.json",
@@ -1149,7 +1268,7 @@
    ],
    "bytes": 14018,
    "id": "resp_cn_notes_name_ai_media",
-   "sha256": "b57ebcdf2204db7e787703849019c6b5ed5153f18d969713d2abce40cbb0804c"
+   "sha256": "7c40abc6ad441642102741279c7bd660bfc4e3c476876292b9b5e6416a6d09aa"
   },
   {
    "path": "data/series/resp_congress_hearings_ai.json",
@@ -1179,7 +1298,7 @@
    ],
    "bytes": 2420,
    "id": "resp_labor_actions_ai",
-   "sha256": "e4a6044c58449c50d34e3bd8d278fc8d1340fb46f61f9f99923a04bcd801cd1b"
+   "sha256": "13ae522ab30c45424602bb56fe152b068852359a406742f52096c4256f98831a"
   },
   {
    "path": "data/series/resp_local_dc_moratoria_adopted.json",
@@ -1189,7 +1308,7 @@
    ],
    "bytes": 8349,
    "id": "resp_local_dc_moratoria_adopted",
-   "sha256": "d37fcd4d80607462dfd1454f127c0bc1d01db645b3e593ebdaf4ab85fa4281ca"
+   "sha256": "9d703dd748336fcd8aa859f26e909030a6a63a5f50e455567e3ec6981c74563a"
   },
   {
    "path": "data/series/resp_meetings_mentioning_datacenters.json",
@@ -1197,9 +1316,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 14950,
+   "bytes": 15246,
    "id": "resp_meetings_mentioning_datacenters",
-   "sha256": "ed0f49cb9b7b1f50673ade895540273d8ae1850963c42fbfc553f804dfa5360e"
+   "sha256": "73e1aa8e99206d06318db34e371779f70976f4693b0ed54d291a8b5c75cf1490"
   },
   {
    "path": "data/series/resp_news_sites_blocking_ai_crawlers.json",
@@ -1259,7 +1378,7 @@
    ],
    "bytes": 12149,
    "id": "resp_us_cyber_agency_docs_ai",
-   "sha256": "a64c045ff909d0537c8d0bfd25bfa41569696024cdada2ce72b25759dbe65770"
+   "sha256": "ce8a1aa097dc5356a9fe4444b2384da1784d20f0fe1fc68fc30cbd78c4d8170b"
   },
   {
    "path": "data/series/resp_wiki_g15_llm_deletions.json",
@@ -1269,7 +1388,7 @@
    ],
    "bytes": 2165,
    "id": "resp_wiki_g15_llm_deletions",
-   "sha256": "a6666b17b8238eff0df6acb333e939767c93ba1692abdfdad07d04524ca0932a"
+   "sha256": "85eed79255a12238b49d94e20b0995ceb34682db3502831516c965f1630610a4"
   },
   {
    "path": "data/series/resp_wiki_llmprod_deletions.json",
@@ -1279,7 +1398,7 @@
    ],
    "bytes": 1638,
    "id": "resp_wiki_llmprod_deletions",
-   "sha256": "28ba56ab19d3a0ffcb2325a32bff423a6214a6cf1560412d2c722a72ebeaf38d"
+   "sha256": "44214943b2de13e3c07aac22a552a0fec3f478ad569b9032f837f51ae0626ea9"
   },
   {
    "path": "data/series/sen_ai_daily_support_ai.json",
@@ -1289,7 +1408,7 @@
    ],
    "bytes": 5392,
    "id": "sen_ai_daily_support_ai",
-   "sha256": "cecc4d37968cab5bd9d01632030824608c071e935b0c9031e337c5e91994dea0"
+   "sha256": "a66e14c70db1533c601860d07d899dc47dd9cb988e2248cef45660e57c120044"
   },
   {
    "path": "data/series/sen_epoch_ipsos_ai_concerned.json",
@@ -1297,9 +1416,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 1967,
+   "bytes": 1950,
    "id": "sen_epoch_ipsos_ai_concerned",
-   "sha256": "f0d5eb7581a4ebeadd09784e0958b371ef9f11ea8e74880e373ac117ffcf21ca"
+   "sha256": "fc90d1d4c2b2135c01d867c97008b8a2b8f77eae4b1bb7b86ed61b7462732153"
   },
   {
    "path": "data/series/sen_naiom_ai_confidence.json",
@@ -1309,7 +1428,7 @@
    ],
    "bytes": 1726,
    "id": "sen_naiom_ai_confidence",
-   "sha256": "879ab24ebe11c589b0b9b3f519f30a7c32fbb5ca714c258c346b019b4e6273bf"
+   "sha256": "56aa8befdec6f688aef6352c98b5e68a8a5c17daf7d8ef6095c1016077063d4e"
   },
   {
    "path": "data/series/sen_naiom_ai_worried.json",
@@ -1319,7 +1438,7 @@
    ],
    "bytes": 2682,
    "id": "sen_naiom_ai_worried",
-   "sha256": "0bc4cd1cbed9fd4a291220c555e506eee050c569238716a9978d79cdcd149b7f"
+   "sha256": "5403c0a3ecfe3bb996b11812f7658c7557ab941cb777a44cc8d412ad0378530d"
   },
   {
    "path": "data/series/sen_shed_ai_replace_job_worry.json",
@@ -1367,9 +1486,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 2610,
+   "bytes": 2641,
    "id": "tl_ai_chip_power_gw",
-   "sha256": "d5cb6f198965bc3ad6467519329698633f8d07510816ea513094305093799568"
+   "sha256": "55416db012f6b209931fc05e9091d1a93a8ecc09969c2966e15dab9692475fc5"
   },
   {
    "path": "data/series/tl_ai_chip_sales_h100e.json",
@@ -1379,7 +1498,7 @@
    ],
    "bytes": 1845,
    "id": "tl_ai_chip_sales_h100e",
-   "sha256": "7902b62109187fca5149f36473b6340beeb3c99e5a2f66d76cebd1c62e2f5569"
+   "sha256": "1ed5983ef12a6713b21001974b5968db66d744093e6d8ec35f74ea7bb1f8c4fb"
   },
   {
    "path": "data/series/tl_ai_chip_stock_h100e.json",
@@ -1387,9 +1506,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 2620,
+   "bytes": 2651,
    "id": "tl_ai_chip_stock_h100e",
-   "sha256": "1700e81aa27697acb4874615ef15813e46e7cd947949678e774bd5dc48448e9f"
+   "sha256": "2077d08dc29fafddc388ef0e872c487ae252099b52e52fd329cfffed223bffe2"
   },
   {
    "path": "data/series/tl_arxiv_ai_ml_nlp_share.json",
@@ -1399,7 +1518,7 @@
    ],
    "bytes": 7553,
    "id": "tl_arxiv_ai_ml_nlp_share",
-   "sha256": "24aa30f98e3868814ef10bfcfbe97aa514292b171546983092aa64759221f2af"
+   "sha256": "5fa7dad627e3f39637c52351c7e23f22fe2c8c2c495248dec20d41c3d22bbd2b"
   },
   {
    "path": "data/series/tl_bench_frontiermath.json",
@@ -1407,9 +1526,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 4107,
+   "bytes": 4194,
    "id": "tl_bench_frontiermath",
-   "sha256": "7fd387d33eb0a74c08bb71ac6d84f59f8274b18497fcf78df2648139eec9ba0c"
+   "sha256": "65dab69da8d3ab5774e78d75de34b2fec3ad46309748e577791917fab4a21ca4"
   },
   {
    "path": "data/series/tl_bench_gpqa_diamond.json",
@@ -1417,9 +1536,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 4937,
+   "bytes": 5024,
    "id": "tl_bench_gpqa_diamond",
-   "sha256": "d678db4f133e284c5d23cb9f81fcfca5f55440bd8ba07841cc4af8d4b727ece1"
+   "sha256": "b15dd8b7217d556f7ce22613ca014164b92379dcbb169a36d0059123b76c1212"
   },
   {
    "path": "data/series/tl_bench_swe_bench_verified.json",
@@ -1427,9 +1546,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 2626,
+   "bytes": 2713,
    "id": "tl_bench_swe_bench_verified",
-   "sha256": "495f6e440505354df5f6dd5a3aeecd545759506c9428112f5eb5bc4a5d25625b"
+   "sha256": "77c6484d98c4f02a07207642fd6e4a737506eb61eeb2af5416cce1e742c6e152"
   },
   {
    "path": "data/series/tl_eci_frontier.json",
@@ -1437,9 +1556,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 3217,
+   "bytes": 3317,
    "id": "tl_eci_frontier",
-   "sha256": "36432eea2d30c50d8d228673953125dca5633399d91df9bbbf1ddf868bfe08f8"
+   "sha256": "785e60bbbed12f6f5afe455378f0e342e4110856230d16e553999dec70f1d637"
   },
   {
    "path": "data/series/tl_eci_open_gap.json",
@@ -1447,9 +1566,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 3759,
+   "bytes": 3848,
    "id": "tl_eci_open_gap",
-   "sha256": "95763e66d4c0cef7583b36e47347ee9433fedda55865e875360c8e18dccdbfa6"
+   "sha256": "807d536535806ac49c2d6d5b22ab918a1b3873784a2a9ac3c395bbb17930ebb3"
   },
   {
    "path": "data/series/tl_eci_open_lag_months.json",
@@ -1457,9 +1576,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 2916,
+   "bytes": 3005,
    "id": "tl_eci_open_lag_months",
-   "sha256": "47c7339825f1d7ba80328a6d29a6f9e3f6fc76c755171b846fde8fb6c54bb782"
+   "sha256": "8fad8f419da250ecf650826906ad8030a2e14cfaff9d46e916873f824c406719"
   },
   {
    "path": "data/series/tl_epoch_large_scale_models_cum.json",
@@ -1467,9 +1586,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 5628,
+   "bytes": 5650,
    "id": "tl_epoch_large_scale_models_cum",
-   "sha256": "3423f92e1d787ca2d67119b6e49241c78c55dc44ddc4bfb9584b48d8aa3fc6a5"
+   "sha256": "b764d3f9b1711f373c91b9a4e822fa5d464e24bda30e9f2b1af307f3449b3b82"
   },
   {
    "path": "data/series/tl_epoch_us_ai_dc_power_mw.json",
@@ -1497,9 +1616,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 2350,
+   "bytes": 2462,
    "id": "tl_robot_papers_ai_share",
-   "sha256": "628ce6c313b63aa0690ca96ef37a94f4108f25a0825aa344def2c806241aa35d"
+   "sha256": "82fe27f490a3686542c3204cfcff6665fd1634d99b556b9363ed756658022863"
   },
   {
    "path": "data/series/tl_top_lab_revenue.json",
@@ -1527,9 +1646,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 7159,
+   "bytes": 7119,
    "id": "wiki_agi_views",
-   "sha256": "5fcbafaae00a81b961b1923a76e78a581bc868febbd6eb2edb789f5542274262"
+   "sha256": "3b09cb9c6576f29bfaa59ce46aa409126d65ba7bb6a3dc8081977bd9c6a40fed"
   },
   {
    "path": "data/series/wiki_ai_risk_views.json",
@@ -1537,9 +1656,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 6872,
+   "bytes": 6818,
    "id": "wiki_ai_risk_views",
-   "sha256": "68a8755588b7bfa46fb0d46333bc1c89e9fc0f0c09465076e7b4a3417a94abd7"
+   "sha256": "5a6b1a8ea9d0744ceb369d1f7ed0c33e17c976d8743ed3368fd538e8e22befd5"
   },
   {
    "path": "data/site.json",
@@ -1547,8 +1666,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 728,
-   "sha256": "24b289387c9ee1f3377f21c33e53b9115e619751fc72213a3693c9a0661da1dc"
+   "bytes": 787,
+   "sha256": "5c5bcddefea47214f4d96c0d97a209ef3d284faa0a6383e24120f58437f39dc1"
   },
   {
    "path": "data/states/AK.json",
@@ -1561,7 +1680,7 @@
     "US-Government-Work"
    ],
    "bytes": 20729,
-   "sha256": "6f4d969cc93bf9ce5e825b593781fa3fb675e89e767a33a8064fb3ef63fe174c"
+   "sha256": "f06074dc7ed96582c10621b41b881f4a4ec6898a63bd47aa28545670e34e3f9a"
   },
   {
    "path": "data/states/AL.json",
@@ -1574,7 +1693,7 @@
     "US-Government-Work"
    ],
    "bytes": 20760,
-   "sha256": "9337b365d85484da83f938148ff7c51b73048f357e0d5d94cf4e2d45260a23c2"
+   "sha256": "05421b0ad4457788c58a751366c27896b2e90fa819e247be63aca7f55d6f5939"
   },
   {
    "path": "data/states/AR.json",
@@ -1587,7 +1706,7 @@
     "US-Government-Work"
    ],
    "bytes": 20733,
-   "sha256": "988431c1b709730ff8c0e6db6611bcc4c55153d383138847a09d9615b3bdf9c1"
+   "sha256": "33e203fc884af708ebf41f748e88286c8d3b8fca83c12130f4b8d326c775e208"
   },
   {
    "path": "data/states/AZ.json",
@@ -1600,7 +1719,7 @@
     "US-Government-Work"
    ],
    "bytes": 20774,
-   "sha256": "bc6f58d408cceb0f160ac34a5012ffde70d567a7ac45fec643bc96712ce5ebce"
+   "sha256": "8d9645ff1537ba17a7ad14ae9d4dfdd2278f6c8fd149a9d54f3bf26bbdde2285"
   },
   {
    "path": "data/states/CA.json",
@@ -1612,8 +1731,8 @@
     "MIT",
     "US-Government-Work"
    ],
-   "bytes": 20875,
-   "sha256": "49066d469407a244ef155db5da551407505d81fddd542468efa94453343e6a31"
+   "bytes": 20874,
+   "sha256": "d92048cb54de8a90b3e5efefb191900951593ab55a77eddf89cfa213a7f36d5a"
   },
   {
    "path": "data/states/CO.json",
@@ -1626,7 +1745,7 @@
     "US-Government-Work"
    ],
    "bytes": 20772,
-   "sha256": "2e05726cfcbdf6244aa14f44d6913ffbe8cab280105200514b0af33e81950d84"
+   "sha256": "c03f036f532395a431aee98733c5795c3329d7ea214b98a0a00c8dc48eb381da"
   },
   {
    "path": "data/states/CT.json",
@@ -1639,7 +1758,7 @@
     "US-Government-Work"
    ],
    "bytes": 20734,
-   "sha256": "b7cc1516ea26862514728287820716cb80764ec968e069606d0b1c00f3e865bd"
+   "sha256": "fea6650b56cf74e878bd702336fc11df75efa26857c83cb3e4f64972cf9822bc"
   },
   {
    "path": "data/states/DC.json",
@@ -1652,7 +1771,7 @@
     "US-Government-Work"
    ],
    "bytes": 15094,
-   "sha256": "64589c7cbe4cecbec151b1bd6990c291664a27c41a014378e12ac8c64b6d96f9"
+   "sha256": "235f997103a5c13094d11f4727dfd9708e8f4a8679c439e3a9d05ee3be96fd54"
   },
   {
    "path": "data/states/DE.json",
@@ -1665,7 +1784,7 @@
     "US-Government-Work"
    ],
    "bytes": 20733,
-   "sha256": "dd81926e43d606d404bb307f6ba933e71d097fd09ae00033a4d5d0819464d58e"
+   "sha256": "7b78d1cbcf80ac9508485201cee19e1be906687f1d8a38b5e519199be82140ce"
   },
   {
    "path": "data/states/FL.json",
@@ -1678,7 +1797,7 @@
     "US-Government-Work"
    ],
    "bytes": 20636,
-   "sha256": "ee2de93a84a6101b319ccb8b03b13433d9e90305c78238b8ea51d4f62b73ae53"
+   "sha256": "062f91d537ba85f377983182cbc4829a163b3830736cf88702a78a3330efb9d7"
   },
   {
    "path": "data/states/GA.json",
@@ -1691,7 +1810,7 @@
     "US-Government-Work"
    ],
    "bytes": 20748,
-   "sha256": "327eb99a4ac58e9f71156ce5df2cb25200e62c7a055ca0810ef47403fcfb769b"
+   "sha256": "d8e0843c5b73c27a5c54265eb16b8a6be8bbb3522bc5af3993aaefa8e155901c"
   },
   {
    "path": "data/states/HI.json",
@@ -1704,7 +1823,7 @@
     "US-Government-Work"
    ],
    "bytes": 20696,
-   "sha256": "f867fc4cac082d55841078a32fecb0e78018550b609d107ac8fb06d477855f51"
+   "sha256": "ff01392d26ecc74702260e46138670a5cff0d0a55bfaf26bd4991b2198bd72ba"
   },
   {
    "path": "data/states/IA.json",
@@ -1717,7 +1836,7 @@
     "US-Government-Work"
    ],
    "bytes": 20750,
-   "sha256": "3b2107ccafc41a564b0e5eb5f489635f692dc3f984f10674a99052d8986c1995"
+   "sha256": "fc4238bbd3a6f9948bf69c00c05cd454648dbd6776a64df034aca33be45ed92a"
   },
   {
    "path": "data/states/ID.json",
@@ -1730,7 +1849,7 @@
     "US-Government-Work"
    ],
    "bytes": 20763,
-   "sha256": "d50db98517b6cdc6fdedc49e74ddf72c63284636de52e1e0787b8c35a595a0c2"
+   "sha256": "9f815d1c83b6e36f16ca0237b872b853fd14a3d325d3030d2c14185d2dc4e32b"
   },
   {
    "path": "data/states/IL.json",
@@ -1743,7 +1862,7 @@
     "US-Government-Work"
    ],
    "bytes": 20751,
-   "sha256": "262df9955e258707780d8235182e893e8d5c8b939353e07beabe0a0ae90b964e"
+   "sha256": "72c30bd99ac29d17ac4653fade4edeaa7268be5974d3f7233dc11d32ec44b7a5"
   },
   {
    "path": "data/states/IN.json",
@@ -1756,7 +1875,7 @@
     "US-Government-Work"
    ],
    "bytes": 20710,
-   "sha256": "a8be9be28b4e1fbade028adb2192351f5c3e31feb4535af54af416b9d7ae2e87"
+   "sha256": "e0e03dfd93b2ffa0f7d981d246a6f9c4b4107e043815fb2b6de61c982e99c165"
   },
   {
    "path": "data/states/KS.json",
@@ -1769,7 +1888,7 @@
     "US-Government-Work"
    ],
    "bytes": 20632,
-   "sha256": "79bf64fd942eaf6ab0e826d89228b352c7ae603e4a6010c6012e16aaa0d59859"
+   "sha256": "22633abd7633d4c76fdd8a528beada0bd7db7d05ba4980cc0686e3efd3af0480"
   },
   {
    "path": "data/states/KY.json",
@@ -1782,7 +1901,7 @@
     "US-Government-Work"
    ],
    "bytes": 20626,
-   "sha256": "3872d95faa4bc08f9fdddb275ae75fa3def9b81603373d77992b85ef7cfde637"
+   "sha256": "369dd49a4700c93adaee09d18f6802679d501ef46fe82dbb280a82ccf5502bca"
   },
   {
    "path": "data/states/LA.json",
@@ -1795,7 +1914,7 @@
     "US-Government-Work"
    ],
    "bytes": 20677,
-   "sha256": "2748255feedaa9cc927ca7fefd3bf21344e1e297297750d692f5c7351bd2fc2f"
+   "sha256": "db2fc76763ce9fa69e2442ebb79e0144088d09aa26d69e88bd847aab5d418b46"
   },
   {
    "path": "data/states/MA.json",
@@ -1808,7 +1927,7 @@
     "US-Government-Work"
    ],
    "bytes": 20765,
-   "sha256": "0b2220c8a58070939d3c2e1e37706ed642c79665406db39c0177998c9a648748"
+   "sha256": "a75912eff38ae334a1b1284163eec47c047d3b544309647a5648e5d2cdefaf1d"
   },
   {
    "path": "data/states/MD.json",
@@ -1821,7 +1940,7 @@
     "US-Government-Work"
    ],
    "bytes": 20699,
-   "sha256": "dcd01b7705cce7cb29f3e439b2ff44f64fc7bfe2d96eb7729d06ff830c38e5e6"
+   "sha256": "0db569bc1af0848a3f3b980b6c7a3658021b9dcd42e0e23a76406ab06cd8488d"
   },
   {
    "path": "data/states/ME.json",
@@ -1834,7 +1953,7 @@
     "US-Government-Work"
    ],
    "bytes": 20696,
-   "sha256": "6370dbf0c0e1a7d8fad38bf7c84360ee601ff1e742bce89f2b196a9bf1e8d506"
+   "sha256": "efa40e63d70eb62df015301bc30962ba607af4ca4b1c2a3f1cc16a38949f22cb"
   },
   {
    "path": "data/states/MI.json",
@@ -1846,8 +1965,8 @@
     "MIT",
     "US-Government-Work"
    ],
-   "bytes": 20806,
-   "sha256": "4701d61d3fc639187f3038c2030bfa92ac2d5c77ca404d8bba6670f785974ec3"
+   "bytes": 20802,
+   "sha256": "5a7148f5f260341c26cf851b554acb89c21faa6fe53efeb41e40723b978abef9"
   },
   {
    "path": "data/states/MN.json",
@@ -1860,7 +1979,7 @@
     "US-Government-Work"
    ],
    "bytes": 20819,
-   "sha256": "554b20609e16cb5b8c845fd8573dfef8d3d57b8f922c5cba8a52c3eb59be723b"
+   "sha256": "127c247ab5de0a9e8a2af9034fc0d25fca661ae057c5cb76af6d77f323027f86"
   },
   {
    "path": "data/states/MO.json",
@@ -1873,7 +1992,7 @@
     "US-Government-Work"
    ],
    "bytes": 20750,
-   "sha256": "9afb12a7a3d32b72e9962e5bf3fd9a5826680c6f1d0ef5f7a630a4beb045e106"
+   "sha256": "36782ccc987563523f2791a5f80ef7180ccf0d437d55af72651138fea0c956c6"
   },
   {
    "path": "data/states/MS.json",
@@ -1886,7 +2005,7 @@
     "US-Government-Work"
    ],
    "bytes": 20689,
-   "sha256": "1b1909d8671a248fe7af2a6b5212769f2059a8307d3547446be5ead957042440"
+   "sha256": "cc7edb3f5e9e5ecf5678dc2d7ea2ee4255301fc9e5df00e50cf00a711a69f1d4"
   },
   {
    "path": "data/states/MT.json",
@@ -1899,7 +2018,7 @@
     "US-Government-Work"
    ],
    "bytes": 20695,
-   "sha256": "c19c563599612c2b235e94d0fcc09dc9726f8ff84be4f456d7b0ffbbd4aa8f19"
+   "sha256": "9a4f34fcbdb8f5f92623b307b378cdc041f46f847ba973a06f37fc7d9abb37fe"
   },
   {
    "path": "data/states/NC.json",
@@ -1912,7 +2031,7 @@
     "US-Government-Work"
    ],
    "bytes": 20872,
-   "sha256": "07a9c154fae59e6500e57869487819a699b06d702157b1c69f648dab4006a064"
+   "sha256": "452945fdc043be7412076c99916dcb93b02bb9eb6ea4736c0bc289b3969a2882"
   },
   {
    "path": "data/states/ND.json",
@@ -1925,7 +2044,7 @@
     "US-Government-Work"
    ],
    "bytes": 20679,
-   "sha256": "03525e001e559677663276fc0975ba1222f27983098f38d19681aac0b3a2a75b"
+   "sha256": "d31d5b4a1e4d02a400f8c08d5f2896ffcee6f7ab1c90e68f75556bc03c057b77"
   },
   {
    "path": "data/states/NE.json",
@@ -1938,7 +2057,7 @@
     "US-Government-Work"
    ],
    "bytes": 20776,
-   "sha256": "32ed3e4932c21173c95b6adb16259976aa02f48e6563a0ba454b316caaa358f6"
+   "sha256": "8fd2027c5e15ca0d8b04c6283bf9e6717104fe47e4e12e6f5336c0fb82026d83"
   },
   {
    "path": "data/states/NH.json",
@@ -1951,7 +2070,7 @@
     "US-Government-Work"
    ],
    "bytes": 20806,
-   "sha256": "7cb7ff18261f4be32668b65c8086a5452563bbe75621533c28e3830ea8537410"
+   "sha256": "395b7604204d44c4c2fb54835459132b9789f850361c59e97176a7efa3faffef"
   },
   {
    "path": "data/states/NJ.json",
@@ -1964,7 +2083,7 @@
     "US-Government-Work"
    ],
    "bytes": 20835,
-   "sha256": "ff8311bcc97553933457b55d14f3e60c605e5aa82fef841b153733388e999cbb"
+   "sha256": "d6e8464f3167593d7e2ba1be4caf257403128ade38abfc0c025242e6f7a9ba8f"
   },
   {
    "path": "data/states/NM.json",
@@ -1977,7 +2096,7 @@
     "US-Government-Work"
    ],
    "bytes": 20705,
-   "sha256": "8b79c4c4272046f59ad3de19cac98087a4cb5d8cbfaa65743e1b4ed82e8da611"
+   "sha256": "502a61ed441243f13c8a8aaead62152c58141b9351f484ef57fc43fc46c662c7"
   },
   {
    "path": "data/states/NV.json",
@@ -1990,7 +2109,7 @@
     "US-Government-Work"
    ],
    "bytes": 20682,
-   "sha256": "42d10538421a69465949b9dffedeb7ede8c3ae935f83c16053fc493affa875e9"
+   "sha256": "ccf96e0e6b92a55265c4b77220b249d8ab92bf74efbb2c0de70a2877b65b5d7f"
   },
   {
    "path": "data/states/NY.json",
@@ -2003,7 +2122,7 @@
     "US-Government-Work"
    ],
    "bytes": 20749,
-   "sha256": "6f2cfdfe1b5f4b32ceab7609d2a5b6bd67996aa51b7ffc3a322e2c4c8439b0b2"
+   "sha256": "c75047312f4d6eba843390fa02431b824c49ba6e0792131e5bc84ac14497dd6f"
   },
   {
    "path": "data/states/OH.json",
@@ -2016,7 +2135,7 @@
     "US-Government-Work"
    ],
    "bytes": 20882,
-   "sha256": "54b126819a53b01dc327e1ff0fdd59dce42760ad830bb763d3dd3e00e95d1a14"
+   "sha256": "b1d495a1ef3d68639a49da3b45629635e67ef6b2821d9666a2db6ce1c5d6ec4c"
   },
   {
    "path": "data/states/OK.json",
@@ -2028,8 +2147,8 @@
     "MIT",
     "US-Government-Work"
    ],
-   "bytes": 20769,
-   "sha256": "14ab5764957bf02b607ecd82f803d84f859acdbbe5715cd0d53dbea7b50a7e46"
+   "bytes": 20765,
+   "sha256": "e1371c8d003e6e31522f2eae237290bf050c38741e7c556925a15879777208da"
   },
   {
    "path": "data/states/OR.json",
@@ -2042,7 +2161,7 @@
     "US-Government-Work"
    ],
    "bytes": 20815,
-   "sha256": "fafe3a402fe72e3109962b13f82881085db11f3b19c4e1d238ebd3d8455daea5"
+   "sha256": "13b652ade10b7ab0f585baec103b5f1140248dcdf6ed74bd5005e9f871a38509"
   },
   {
    "path": "data/states/PA.json",
@@ -2055,7 +2174,7 @@
     "US-Government-Work"
    ],
    "bytes": 20749,
-   "sha256": "8c6921f79fcad0474e5293954a549a5cc6024e13d38a071cc332f8bef5d209b6"
+   "sha256": "ce22991d97dd5c5c40c81582eed689ea4e3e9742cf0e5d3539ef235d16e9160d"
   },
   {
    "path": "data/states/RI.json",
@@ -2068,7 +2187,7 @@
     "US-Government-Work"
    ],
    "bytes": 20754,
-   "sha256": "1ed13506b53d9db4771698c65e961b30d0aa452ee625a7fc37e7cfeee226f6ae"
+   "sha256": "481234d891dc00ffdf3082dfef6e5e0e5dfe5f37f6f12cdc21ba639e90349da1"
   },
   {
    "path": "data/states/SC.json",
@@ -2080,8 +2199,8 @@
     "MIT",
     "US-Government-Work"
    ],
-   "bytes": 20768,
-   "sha256": "27af0f562d3d9c75f139dcf71a54bab549268e6314800ec14d02174adcb234f5"
+   "bytes": 20769,
+   "sha256": "40e08e5ad04fa9b45099b138cbc0f55ef36a93e0dbd72a07c3e0a6b1bae2ec7d"
   },
   {
    "path": "data/states/SD.json",
@@ -2094,7 +2213,7 @@
     "US-Government-Work"
    ],
    "bytes": 20796,
-   "sha256": "5c8ee9a3e3829babcc2ece939c406132ea1c4ab06f200771be1f43fb6cb7fc8d"
+   "sha256": "a485fb8be2e57a173bc5249666abf483accd667b9c46c590ec8d77a56521ed60"
   },
   {
    "path": "data/states/TN.json",
@@ -2107,7 +2226,7 @@
     "US-Government-Work"
    ],
    "bytes": 20787,
-   "sha256": "1d2f8281b5cfe593cbc5ab821b7ac750005daf6eb1503136c51ffa10e180361b"
+   "sha256": "5afb923cd7c1f880e1ad6bb0606aa7a7a7304e1760eac3dbd184ce6f55c84b7c"
   },
   {
    "path": "data/states/TX.json",
@@ -2120,7 +2239,7 @@
     "US-Government-Work"
    ],
    "bytes": 20825,
-   "sha256": "d1ed3a04ac3afd3c2c16806117a7472feef9d02fa399afd6dfea48806f67d2c0"
+   "sha256": "92e86baf671045ecb77e803f94de2720a04a5249ae3aa9553f568a7dcbdc2851"
   },
   {
    "path": "data/states/UT.json",
@@ -2133,7 +2252,7 @@
     "US-Government-Work"
    ],
    "bytes": 20754,
-   "sha256": "b3a8294b66949c14eeea4928412ee6980c37e706c63ea98d88524e0bffbaa81b"
+   "sha256": "cd160d02f68a1f2f3007243e000aafa5898ffea3ccd3fdc361213e92a0908059"
   },
   {
    "path": "data/states/VA.json",
@@ -2145,8 +2264,8 @@
     "MIT",
     "US-Government-Work"
    ],
-   "bytes": 20747,
-   "sha256": "80b1b8c3b17bdeca4e4904a91ff4573ed24d59a3d030ecc50e89c159eb578ae3"
+   "bytes": 20748,
+   "sha256": "433d82c62d6cc01bcc9212aeb0a2ac9e7ce4248266281b8c96834af1db721613"
   },
   {
    "path": "data/states/VT.json",
@@ -2159,7 +2278,7 @@
     "US-Government-Work"
    ],
    "bytes": 20793,
-   "sha256": "df0d7ceaba63aca59baaffffdc30554db6a4344100eb422ab79525ce446bbbf8"
+   "sha256": "f4cdcf84b610e7a2f3f410edd665dd4a27c6ce376894f4867eef1809a97674b5"
   },
   {
    "path": "data/states/WA.json",
@@ -2172,7 +2291,7 @@
     "US-Government-Work"
    ],
    "bytes": 20746,
-   "sha256": "04e29273ed066954d1b26aefe3042d4b3e7e7a72db6907e45e7cda9f48921eab"
+   "sha256": "2352bb79a2861b7327eeb52c3669d4c9a7ec2f0b19bd51f6677acc96fe1d6260"
   },
   {
    "path": "data/states/WI.json",
@@ -2185,7 +2304,7 @@
     "US-Government-Work"
    ],
    "bytes": 20682,
-   "sha256": "973d28b70b3a227cad269fbf26af9876042e89ea0ab71c490bffcf1684baadc9"
+   "sha256": "aac15eb37fed63a9b6d043e7bd4d3ff97e25ebd33ba14185cc8426781ae7234d"
   },
   {
    "path": "data/states/WV.json",
@@ -2198,7 +2317,7 @@
     "US-Government-Work"
    ],
    "bytes": 20702,
-   "sha256": "a75abe90926a014287f90b2b880075a4b750e3bfe88410fbae86802579f2eb4c"
+   "sha256": "3ab3b934e672dba121ee20ac8265f10f02a2ebe135685b3f33d412fb015b5468"
   },
   {
    "path": "data/states/WY.json",
@@ -2211,7 +2330,7 @@
     "US-Government-Work"
    ],
    "bytes": 20712,
-   "sha256": "e8a9633e8d3da63d2de247d2758d5db919aa9ebdc1c3f9b654d27470f554e15d"
+   "sha256": "df0e7cc3b3417073265fbc98c1791579af73bc0bf63b0d661e6d99ede8691b4a"
   },
   {
    "path": "data/states/index.json",
@@ -2223,8 +2342,8 @@
     "MIT",
     "US-Government-Work"
    ],
-   "bytes": 14182,
-   "sha256": "e16ae84bf9ff40db44c4b89c037a2b6f33cc57cd43f1fc5da33a03fcb2b7bd0e"
+   "bytes": 14045,
+   "sha256": "0d39f8eccb764d9b36573e95eb33fbd008aa1fb9fc52a42fce0c5c766924b08f"
   },
   {
    "path": "data/status.json",
@@ -2232,8 +2351,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 65313,
-   "sha256": "1a3ad4ca713aaf7293dd2da4693f70fbb95b73fc6ecdf2894ddf7d9164917fa9"
+   "bytes": 71023,
+   "sha256": "02e78c9f89bf6b026befd4fa995dcd273b2b7eb9b1f529b5cb0b3b993fbe2218"
   },
   {
    "path": "data/vintages/att_beigebook_districts_naming_ai/2026.jsonl",
@@ -2251,9 +2370,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 11764,
+   "bytes": 11958,
    "id": "att_hn_ai_stories",
-   "sha256": "298ea74210dff1ceb9101c9482a6887e2261b6f97673d5c63c1e83ce91c221f2"
+   "sha256": "7c096cfb803c90e4af86450e0e9c47c83af54a4ac56664e0141212b8106c4fc1"
   },
   {
    "path": "data/vintages/att_mc_datacenter_protest_articles/2026.jsonl",
@@ -2291,9 +2410,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 5401,
+   "bytes": 7091,
    "id": "att_openalex_ai_ethics_works",
-   "sha256": "bb3680998382cd49282d5f0e5ef5ffb62dc93ac9c02b4a51e573e422764ff8ef"
+   "sha256": "fc723f5047c1b4233f6ec7e1ccd422f1e9647e0ed96cce5d1a5a5a9b9fdc9c5e"
   },
   {
    "path": "data/vintages/att_wiki_ai_labs_views/2026.jsonl",
@@ -2411,9 +2530,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 6887,
+   "bytes": 7661,
    "id": "ctx_stackoverflow_questions",
-   "sha256": "70474bc7d2b35cad0c34dc71d81b96a524f363725665c8165f88d3eb3e05a022"
+   "sha256": "87d74bd57dd733217b7ebf3d9b80c540dea38615bedf696a773e588c2d29a209"
   },
   {
    "path": "data/vintages/exp_btos_ai_expect/2026.jsonl",
@@ -2451,9 +2570,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 12109,
+   "bytes": 17546,
    "id": "exp_cn_ai_writer_notes",
-   "sha256": "15411d16198d7b74e1ff0facb24f7ac9bd6b9464185315d2b21da431729f699a"
+   "sha256": "45953341363d39580e9782018abf69b1db4c1846e519420054f640151d40b435"
   },
   {
    "path": "data/vintages/exp_epoch_arxiv_llm_ack_share/2026.jsonl",
@@ -2491,9 +2610,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 1416,
+   "bytes": 1646,
    "id": "exp_hf_lerobot_datasets",
-   "sha256": "84f507e3ac3adec1406746e4615251f68689b9be96b653439d2192a24550b4c1"
+   "sha256": "92082cc7a53bfa965fc1e76444678c63d77464db1051a434ff1e5355252a4a7b"
   },
   {
    "path": "data/vintages/exp_hf_lerobot_models/2026.jsonl",
@@ -2501,9 +2620,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 1273,
+   "bytes": 1595,
    "id": "exp_hf_lerobot_models",
-   "sha256": "34041623d9a65177f71b1e798b0105238975bfe6044e45154f22c89ac63b979c"
+   "sha256": "8fe8b12f7952d0ec8e2a5eee9a538ae38b95d4c9bb32a78854b9a92c37b21a36"
   },
   {
    "path": "data/vintages/exp_indeed_ai_postings_share_us/2026.jsonl",
@@ -2541,9 +2660,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 5316,
+   "bytes": 5559,
    "id": "exp_npm_ai_sdk_downloads",
-   "sha256": "fd8f91a0f8b3a2f92e1a49f449a035e9972c11a28799b61e4b7663efaf3227c7"
+   "sha256": "8a85e02050bc5c4923f315d38ebe3dbedffe0eacf1fe2edd5a50689b6abc4562"
   },
   {
    "path": "data/vintages/exp_nsf_ai_awards/2026.jsonl",
@@ -2551,9 +2670,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 9654,
+   "bytes": 10058,
    "id": "exp_nsf_ai_awards",
-   "sha256": "11c315f4bc62d979822792e2aedb1a7e2c7f597f91cbe5956dd97ce85193576b"
+   "sha256": "962128f1ba17d4f99164adc8334f50f012fc7a903916405df4f3bc79d06488a6"
   },
   {
    "path": "data/vintages/exp_rps_genai_adults/2024.jsonl",
@@ -2581,9 +2700,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 1271,
+   "bytes": 1493,
    "id": "exp_sec_10k_naming_ai",
-   "sha256": "d98551f71cb3d03a9d24083c0288ab33a2a04116ce47f621b05d55b39319fba5"
+   "sha256": "ea53e348c1194a59f3bb3194d3398922575c38f2545063b6ddbb7b24cb7be95b"
   },
   {
    "path": "data/vintages/exp_sec_8k_naming_ai/2026.jsonl",
@@ -2591,9 +2710,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 3377,
+   "bytes": 3569,
    "id": "exp_sec_8k_naming_ai",
-   "sha256": "3ccc3139824883b493a7cd0d55b7f72bb20168d73d3c7d8fe0d71e5ce10addee"
+   "sha256": "c1361adae2ac08217af85fe5c5cd87fe457c5340790970f357677278663c545b"
   },
   {
    "path": "data/vintages/exp_sec_s1_naming_ai/2026.jsonl",
@@ -2601,9 +2720,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 1438,
+   "bytes": 1628,
    "id": "exp_sec_s1_naming_ai",
-   "sha256": "72d9e54bbb097b127fddc186b708c87377fdb63b715bdf2a882312be644e0de6"
+   "sha256": "36ac224184cb10089cc6e60e5d27ee907f529855727b9020cee0c249b6e69b23"
   },
   {
    "path": "data/vintages/exp_shed_genai_at_work/2026.jsonl",
@@ -2631,9 +2750,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 4694,
+   "bytes": 6322,
    "id": "exp_state_business_names_ai",
-   "sha256": "30863450aa0391172e7781dd14b4cf5dcbb6c1c75992afefad7049a2a1211b2f"
+   "sha256": "6c04ad6b30572f352c240e946f44385ae862c40ba9577f17edcce8f2222ee05b"
   },
   {
    "path": "data/vintages/exp_usaspending_ai_awards/2026.jsonl",
@@ -2641,9 +2760,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 8231,
+   "bytes": 15037,
    "id": "exp_usaspending_ai_awards",
-   "sha256": "b6c12ea44c9116a0727e56d60705a428a314b58fd4ff169e088091c59cfdb8f6"
+   "sha256": "dada302cef91d259d14fa6df3d204cb2aaef3251e9baf69acd09fc21f58fa184"
   },
   {
    "path": "data/vintages/imp_aiid_incidents/2026.jsonl",
@@ -2701,9 +2820,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 3614,
+   "bytes": 3872,
    "id": "imp_lobbying_reports_naming_ai",
-   "sha256": "90f7046702ac5ae2d5729396cac591b1aa728f9a55efe587b5cc8a2f6f4fcbd4"
+   "sha256": "ada574c4c38f2ba22a5f250e505fd4165d915d4f1479aadc916e5a93f9023bbb"
   },
   {
    "path": "data/vintages/imp_nvd_ai_cves/2026.jsonl",
@@ -2711,9 +2830,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 3601,
+   "bytes": 3793,
    "id": "imp_nvd_ai_cves",
-   "sha256": "8973efefb6a415e2783e1cf44d4d855a05a1e5ea37071242739dc96cda424e7f"
+   "sha256": "7261ee66c471ca63b8783dbd9f9c901118e0405707b415a6f853d0cc6c7ffcba"
   },
   {
    "path": "data/vintages/index.json",
@@ -2721,8 +2840,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 23556,
-   "sha256": "fc2142f2763e0addee7e72c8cd97c8d91442b0284535d3cc43b5a94e25faaa1f"
+   "bytes": 23576,
+   "sha256": "0395e429ad3931f2db84661382dc3df8d7b3dad155bcf7ec0ebc5cd1af4e1019"
   },
   {
    "path": "data/vintages/law_federal_ai_bills/2026.jsonl",
@@ -2880,9 +2999,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 12187,
+   "bytes": 17665,
    "id": "resp_cn_notes_name_ai_media",
-   "sha256": "b00c0bda3b15909b0e3097fe8416f998a65d1f542392097a158c9aa0a90239b8"
+   "sha256": "c3e00d55b8386900fe6f2bb5ca2499852d0bdf5cdfcc4480df371e72fa6849ee"
   },
   {
    "path": "data/vintages/resp_congress_hearings_ai/2026.jsonl",
@@ -2990,9 +3109,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 5448,
+   "bytes": 5636,
    "id": "resp_us_cyber_agency_docs_ai",
-   "sha256": "ac7b11d0a1f729750872f5cc87d3b058ae0f3410e70eb18a6f6ca270d19d9870"
+   "sha256": "78256f6aa9593ecbf52e89f4bd924953f270af690822e216bd5db50fb133150d"
   },
   {
    "path": "data/vintages/resp_wiki_g15_llm_deletions/2026.jsonl",
@@ -3000,9 +3119,9 @@
    "licence": [
     "CC-BY-SA-4.0"
    ],
-   "bytes": 1227,
+   "bytes": 1418,
    "id": "resp_wiki_g15_llm_deletions",
-   "sha256": "7e34be28b68714158d9ade39e3a231342ad7f13b2379415c91fda9de8d9e8c86"
+   "sha256": "9656842b3631b28f4780023771925a12893b40fe40149334c00d76e3eb158ed6"
   },
   {
    "path": "data/vintages/resp_wiki_llmprod_deletions/2026.jsonl",
@@ -3010,9 +3129,9 @@
    "licence": [
     "CC-BY-SA-4.0"
    ],
-   "bytes": 1004,
+   "bytes": 1196,
    "id": "resp_wiki_llmprod_deletions",
-   "sha256": "c877f1351dd29be7d81cfcb4a4e3e63bbac8c7281418a523916233190cf05736"
+   "sha256": "6c8aba37896ed67f5e8b06bab57b31816fe8cc3ff6e7059b367d3b95bcc97afb"
   },
   {
    "path": "data/vintages/sen_ai_daily_support_ai/2026.jsonl",
@@ -3020,9 +3139,9 @@
    "licence": [
     "CC-BY"
    ],
-   "bytes": 1232,
+   "bytes": 1425,
    "id": "sen_ai_daily_support_ai",
-   "sha256": "463cc9a294b942255205896ead4c064f2c479fa2d3fa7967bd97db027a340210"
+   "sha256": "5b2536d82c2627d701d43ddb3c433efe687d3eaa49bd20d805cc0e14f5f6f238"
   },
   {
    "path": "data/vintages/sen_epoch_ipsos_ai_concerned/2026.jsonl",
@@ -3180,9 +3299,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 1506,
+   "bytes": 2994,
    "id": "tl_eci_open_gap",
-   "sha256": "fae4aac4f96da8512683342adcaf0919e749eb848f5c855a49756032305a6154"
+   "sha256": "e5d94653e5d9e14f805bc1b9d379fc1c13d31315a544d75c00b4283f215438db"
   },
   {
    "path": "data/vintages/tl_eci_open_lag_months/2026.jsonl",
@@ -3190,9 +3309,9 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 1025,
+   "bytes": 1216,
    "id": "tl_eci_open_lag_months",
-   "sha256": "2c7ba98025aed873d419e1d1c55cc8cab6bf704a26faebb8ba23f416c83213f4"
+   "sha256": "350721518911c6716e3bcd9e075d46ccd4002980fc32673368aa658146d737e8"
   },
   {
    "path": "data/vintages/tl_epoch_large_scale_models_cum/2026.jsonl",
@@ -3230,9 +3349,9 @@
    "licence": [
     "CC0-1.0"
    ],
-   "bytes": 547,
+   "bytes": 1105,
    "id": "tl_robot_papers_ai_share",
-   "sha256": "55ac87b95e077d66eed1c91b0e7f733e0baa0b5e9207f888b665b258abec7a6c"
+   "sha256": "a4eec0bfa2df1a236de329e06f3b5aeb523030e7e8e36b457db22745ddc5c5bc"
   },
   {
    "path": "data/vintages/tl_top_lab_revenue/2026.jsonl",
@@ -3281,14 +3400,14 @@
   "forecast_compare": 1,
   "forecast_grading": 1,
   "geo": 13,
-  "intl_compare": 10,
+  "intl_compare": 17,
   "intl_cross_section": 2,
-  "intl_series": 4,
+  "intl_series": 7,
   "items": 2,
   "members": 1,
   "mix": 5,
   "overlay": 1,
-  "project": 7,
+  "project": 9,
   "series": 102,
   "vintage": 103,
   "windows": 1

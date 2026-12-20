@@ -15,7 +15,7 @@
 
   function keyOf(doc) { return doc && doc.key === 'lang' ? 'lang' : 'iso2'; }
   function codeOf(doc, c) { return String(c[keyOf(doc)] || '').trim(); }
-  function emph(doc) { return keyOf(doc) === 'iso2' ? 'US' : null; }
+  function emph(doc) { return keyOf(doc) === 'iso2' ? (doc._focus || 'US') : null; }
   function up(x) { return String(x); }
 
   function countriesOf(doc) {
@@ -126,7 +126,11 @@
 
   function head(doc, item, opts) {
     var title = String(doc.title || doc.id || 'International');
-    var hd = h(opts.heading || 'h3', { class: 'card-h' }, [opts.link ? h('a', { class: 'card-title', href: opts.link, text: title }) : document.createTextNode(title)]);
+    var compact = ({
+      intl_ilo_ict_employment: 'ICT professionals’ share',
+      intl_ilo_clerks_employment: 'General and keyboard clerks'
+    })[doc.id] || title;
+    var hd = h(opts.heading || 'h3', { class: 'card-h' }, [opts.link ? h('a', { class: 'card-title', href: opts.link, title: title, text: compact }) : document.createTextNode(title)]);
     return [hd];
   }
 
@@ -150,7 +154,7 @@
     countriesOf(doc).forEach(function (c) {
       var code = codeOf(doc, c);
       names[code] = String(c.name || code);
-      c.points.forEach(function (p) { var v = p && C.toNum(p.v); if (v == null || typeof p.t !== 'string') { return; } (byT[p.t] = byT[p.t] || {})[code] = v; });
+      c.points.forEach(function (p) { var v = p && C.toNum(p.v); if (v == null || typeof p.t !== 'string' || p.partial || p.definition_differs || code === 'EU') { return; } (byT[p.t] = byT[p.t] || {})[code] = v; });
     });
     var ts = Object.keys(byT).sort();
     if (e) { ts.forEach(function (t) { if (byT[t][e] != null) { ref = t; } }); }
@@ -165,7 +169,7 @@
     head(doc, opts.item, { heading: opts.heading, link: opts.link }).forEach(function (n) { art.appendChild(n); });
     if (!lineMode(doc)) {
       var pv = periodValues(doc);
-      var sd = { id: doc.id, title: doc.title, key: doc.key, format: doc.format, default_countries: doc.default_countries, names: pv.names };
+      var sd = { _focus: doc._focus, id: doc.id, title: doc.title, key: doc.key, format: doc.format, default_countries: doc.default_countries, names: pv.names };
       art.classList.add('intl-cross');
       art.appendChild(strip(sd, pv.values, pv.t ? C.periodLabel(C.parseDate(pv.t), doc.cadence) : '', { fmt: fmtOf(doc), compact: opts.compact }));
       art._fiStrip = true;
@@ -217,7 +221,8 @@
       });
     }
     q.addEventListener('input', build);
-    build(); syncSum();
+    m.syncPicker = function () { build(); syncSum(); };
+    m.syncPicker();
     return det;
   }
 
@@ -289,7 +294,9 @@
   /* one strip with keyboard / pointer readout */
   function strip(doc, values, label, opts) {
     var fmt = opts.fmt || fmtOf(doc);
-    var arr = ranked(values);
+    var countryValues = {};
+    Object.keys(values || {}).forEach(function (k) { if (k !== 'EU') { countryValues[k] = values[k]; } });
+    var arr = ranked(countryValues);
     var e = emph(doc) || 'US';
     var hasE = arr.some(function (r) { return r.code === e; });
     if (!hasE) { var dc = (Array.isArray(doc.default_countries) ? doc.default_countries : []).map(up).filter(function (k) { return arr.some(function (r) { return r.code === k; }); })[0]; e = dc || (arr[0] && arr[0].code); }
@@ -351,7 +358,7 @@
     var art = h('article', { class: 'card intl-card intl-cross', 'data-id': doc.id || '' });
     head(doc, opts.item, { heading: opts.heading, link: opts.link }).forEach(function (n) { art.appendChild(n); });
     var survey = FI.isObj(doc.values_mostly_harm);
-    art.appendChild(strip(doc, doc.values, '', opts));
+    art.appendChild(strip(doc, doc.values, doc.year ? String(doc.year) : '', opts));
     /* the other response shares and the index components, one tap away */
     var parts = [];
     if (survey) { parts.push(function () { return strip(doc, doc.values_mostly_harm, responseLabel(doc, 'values_mostly_harm'), opts); }); }
@@ -402,6 +409,16 @@
   window.FIIntl = {
     card: card, picker: picker, pick: pick, crossSection: crossSection, strip: strip, ranked: ranked, rankText: rankText,
     seriesCard: seriesCard, mini: mini, MAX: MAX, keyOf: keyOf, lineMode: lineMode, LINE_MIN: LINE_MIN,
+    focus: function (art, focus, peer) {
+      var m = art && art._fiIntl;
+      if (!m || keyOf(m.doc) !== 'iso2') { return; }
+      var codes = countriesOf(m.doc).map(function (c) { return c.iso2; });
+      var choice = [focus, peer].filter(function (k) { return codes.indexOf(k) !== -1; });
+      m.doc._focus = choice[0] || null;
+      m.chosen = choice.length ? choice : null;
+      if (m.syncPicker) { m.syncPicker(); }
+      draw(m);
+    },
     redrawAll: function () { mounted = mounted.filter(function (m) { return m.box.isConnected; }); mounted.forEach(draw); }
   };
 })();

@@ -2,8 +2,10 @@
  "maintainer": "Evan Smith",
  "funding": "none",
  "composite_index": false,
+ "catalog_count": 153,
  "series": {
   "live": 92,
+  "all": 102,
   "by_stage": {
    "timeline": 16,
    "exposure": 22,
@@ -21,21 +23,21 @@
   }
  },
  "extras": {
-  "live": 41,
+  "live": 51,
   "by_kind": {
    "forecast": 1,
    "forecast_compare": 1,
    "forecast_grading": 1,
    "geo": 13,
-   "intl_compare": 10,
+   "intl_compare": 17,
    "intl_cross_section": 2,
-   "intl_series": 4,
+   "intl_series": 7,
    "items": 2,
    "members": 1,
    "mix": 5,
    "windows": 1
   }
  },
- "line": "92 series · no composite index is computed",
+ "line": "153 datasets · 102 time series · no composite index is computed",
  "pipeline": "pipelines/build_site_manifest.py"
 }

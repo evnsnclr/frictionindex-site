@@ -2,11 +2,99 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://frictionindex.org/">
   <title>Friction Index: what changed</title>
   <id>urn:uuid:fd85933a-c2c6-51be-a204-ee7cbdc661c3</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <author><name>Evan Smith</name></author>
   <link rel="self" href="https://frictionindex.org/feed.xml"/>
   <link rel="alternate" href="https://frictionindex.org/"/>
   <generator>pipelines/m_build_feed.py</generator>
+  <entry>
+    <title>Robotics papers naming AI models: 2025 revised from 3.1% to 3.1%; 3 periods revised</title>
+    <id>urn:uuid:d38dde6e-3d84-564c-9472-ebbb7866a7ef</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=tl_robot_papers_ai_share"/>
+    <category term="revision"/>
+    <summary>Robotics papers naming AI models: 2025 revised from 3.1% to 3.1%; 3 periods revised</summary>
+  </entry>
+  <entry>
+    <title>Gap: closed vs open-weights AI: history revised (44 periods changed)</title>
+    <id>urn:uuid:1823f555-acdd-57ad-b14a-0f9559c5ce60</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=tl_eci_open_gap"/>
+    <category term="revision"/>
+    <summary>Gap: closed vs open-weights AI: history revised (44 periods changed)</summary>
+  </entry>
+  <entry>
+    <title>Community Notes on AI-made media: Nov 2023 revised from 545 to 544</title>
+    <id>urn:uuid:e7a4e8c2-3734-5984-bb62-a0fe06c021a1</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=resp_cn_notes_name_ai_media"/>
+    <category term="revision"/>
+    <summary>Community Notes on AI-made media: Nov 2023 revised from 545 to 544</summary>
+  </entry>
+  <entry>
+    <title>New federal awards mentioning AI: Aug 2026 revised from 854 to 856; 2 periods revised</title>
+    <id>urn:uuid:76924784-46f2-5c9b-a164-ae0fdcee5709</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_usaspending_ai_awards"/>
+    <category term="revision"/>
+    <summary>New federal awards mentioning AI: Aug 2026 revised from 854 to 856; 2 periods revised</summary>
+  </entry>
+  <entry>
+    <title>AI in Colorado and Connecticut firm names: Aug 2026 revised from 71 to 75; 41 periods revised</title>
+    <id>urn:uuid:929500a0-1f1b-5f70-9793-317b6315b4d2</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_state_business_names_ai"/>
+    <category term="revision"/>
+    <summary>AI in Colorado and Connecticut firm names: Aug 2026 revised from 71 to 75; 41 periods revised</summary>
+  </entry>
+  <entry>
+    <title>10-K annual reports naming AI: Q1 2026 revised from 3,203 to 3,201</title>
+    <id>urn:uuid:8f91bb26-b05f-5e5e-9d34-0102f5df7ba0</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_sec_10k_naming_ai"/>
+    <category term="revision"/>
+    <summary>10-K annual reports naming AI: Q1 2026 revised from 3,203 to 3,201</summary>
+  </entry>
+  <entry>
+    <title>NSF awards naming AI: Sep 2023 revised from 215 to 212</title>
+    <id>urn:uuid:bce0153f-a60f-5e35-81bb-26afaded0836</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_nsf_ai_awards"/>
+    <category term="revision"/>
+    <summary>NSF awards naming AI: Sep 2023 revised from 215 to 212</summary>
+  </entry>
+  <entry>
+    <title>New LeRobot models: Nov 2026 revised from 2,146 to 2,130; 6 periods revised</title>
+    <id>urn:uuid:491fc0de-4c75-5931-b309-e7cea861440f</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_hf_lerobot_models"/>
+    <category term="revision"/>
+    <summary>New LeRobot models: Nov 2026 revised from 2,146 to 2,130; 6 periods revised</summary>
+  </entry>
+  <entry>
+    <title>New LeRobot datasets: Nov 2026 revised from 5,002 to 4,971; 2 periods revised</title>
+    <id>urn:uuid:09443e0a-b3ec-5aa4-b7d6-313744623f60</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_hf_lerobot_datasets"/>
+    <category term="revision"/>
+    <summary>New LeRobot datasets: Nov 2026 revised from 5,002 to 4,971; 2 periods revised</summary>
+  </entry>
+  <entry>
+    <title>New Stack Overflow questions: Nov 2026 revised from 725 to 721; 25 periods revised</title>
+    <id>urn:uuid:e6bfd4c6-f8ee-5a55-a029-b7c382828c01</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=ctx_stackoverflow_questions"/>
+    <category term="revision"/>
+    <summary>New Stack Overflow questions: Nov 2026 revised from 725 to 721; 25 periods revised</summary>
+  </entry>
+  <entry>
+    <title>US research on AI ethics: 2021 revised from 0.12% to 0.12%</title>
+    <id>urn:uuid:40ecce6b-d0a8-5b01-b547-e0c5867d293f</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=att_openalex_ai_ethics_works"/>
+    <category term="revision"/>
+    <summary>US research on AI ethics: 2021 revised from 0.12% to 0.12%</summary>
+  </entry>
   <entry>
     <title>AI capability frontier: history revised (40 periods changed)</title>
     <id>urn:uuid:9b562adb-ec1b-58a5-8121-069653f979f2</id>
@@ -40,12 +128,12 @@
     <summary>New Stack Overflow questions: Dec 2020 revised from 133.9k to 133.8k; 25 periods revised</summary>
   </entry>
   <entry>
-    <title>US rulings on AI hallucinations: Mar 2026 revised from 135 to 136</title>
+    <title>US rulings on AI fabrications: Mar 2026 revised from 135 to 136</title>
     <id>urn:uuid:f1c72f83-1647-5310-b2fa-ebe21a98cca0</id>
     <updated>2026-12-18T00:00:00Z</updated>
     <link href="https://frictionindex.org/series.html?id=imp_court_ai_fabrications_us"/>
     <category term="revision"/>
-    <summary>US rulings on AI hallucinations: Mar 2026 revised from 135 to 136</summary>
+    <summary>US rulings on AI fabrications: Mar 2026 revised from 135 to 136</summary>
   </entry>
   <entry>
     <title>New LeRobot models: Oct 2025 revised from 1,009 to 1,006; 4 periods revised</title>
@@ -80,12 +168,12 @@
     <summary>New Stack Overflow questions: Oct 2026 revised from 828 to 826; 2 periods revised</summary>
   </entry>
   <entry>
-    <title>US rulings on AI hallucinations: 79 (Sep 2026), −15 vs Aug 2026</title>
+    <title>US rulings on AI fabrications: 79 (Sep 2026), −15 vs Aug 2026</title>
     <id>urn:uuid:429cba9b-f59b-5678-90de-5e802a557e43</id>
     <updated>2026-12-17T00:00:00Z</updated>
     <link href="https://frictionindex.org/series.html?id=imp_court_ai_fabrications_us"/>
     <category term="new_point"/>
-    <summary>US rulings on AI hallucinations: 79 (Sep 2026), −15 vs Aug 2026</summary>
+    <summary>US rulings on AI fabrications: 79 (Sep 2026), −15 vs Aug 2026</summary>
   </entry>
   <entry>
     <title>Firms whose staff use generative AI: 27.8% (Nov 16, 2026), −0.1 pp vs Nov 2, 2026</title>

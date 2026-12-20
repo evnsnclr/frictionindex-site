@@ -8,10 +8,10 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Changes · Friction Index</title>
-<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<meta name="description" content="Track AI use, work, public opinion and politics alongside frontier model releases, in the US and around the world.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
-<link rel="stylesheet" href="assets/extras.css">
+<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
+<link rel="stylesheet" href="assets/extras.css?v=b6506da7e4151328">
 <link rel="alternate" type="application/atom+xml" title="Friction Index: what changed" href="feed.xml">
 </head>
 <body data-page="changes">
@@ -32,6 +32,21 @@
     <h1 class="page-title">Changes</h1>
   </div>
   <p id="load-error" class="notice" role="alert" hidden></p>
+  <details class="more" id="corrections">
+    <summary>Corrections · December 20, 2026</summary>
+    <div class="reader-guide">
+      <p>These examples compare the December 19 edition with our December 20 review. Source updates can revise the figures again. The daily feed below also includes routine updates.</p>
+      <p><a href="about.html#contribute">Report an error or suggest a source</a></p>
+      <h3>Model scores and dates</h3>
+      <p>Some charts used different editions of Epoch’s data. Using a single edition changed the November 2026 <a href="series.html?id=tl_eci_open_gap">open-weight gap</a> from 11.16 to 11.41 index points. The <a href="timeline.html">access timeline</a> now distinguishes rollout to a particular audience from the date in the model catalogue.</p>
+      <h3>Registration and award counts</h3>
+      <p>Searching only for the letters “AI” missed <a href="series.html?id=exp_state_business_names_ai">business names</a> spelling out “artificial intelligence”. Expanding the search added 48 registrations in Colorado and 13 in Connecticut on the same source snapshot.</p>
+      <p>An unfiltered awards search returned the reporting limit of 10,000 results for April 2004. Restricting the search to the <a href="series.html?id=exp_nsf_ai_awards">National Science Foundation</a> gave 966 awards that month, including three matching the keyword search.</p>
+      <h3>Maps and percentages</h3>
+      <p>A check on the <a href="series.html?id=geo_dc_moratoria_adopted_all">moratorium map</a> counted the first five actions twice. We corrected the check and aligned council meeting totals with the transcripts searched. Small samples now stay hidden on state pages too.</p>
+      <p>We removed a misleading percentage option for <a href="series.html?id=exp_ipeds_ai_degrees">degrees</a>. The second number is a count of institutions. When a true denominator is zero, a share is undefined.</p>
+    </div>
+  </details>
   <div id="chg-days"></div>
   <p class="small"><a href="feed.xml" type="application/atom+xml">Atom feed</a></p>
 </main>
@@ -40,8 +55,8 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js"></script>
-<script src="assets/core.js"></script>
-<script src="assets/changes.js"></script>
+<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
+<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
+<script src="assets/changes.js?v=5216d2010176d408"></script>
 </body>
 </html>

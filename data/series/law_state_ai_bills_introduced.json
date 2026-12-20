@@ -1,7 +1,7 @@
 {
  "id": "law_state_ai_bills_introduced",
  "title": "State bills naming AI, introduced",
- "subtitle": "Bills introduced per month in the 50 state legislatures whose title or description names artificial intelligence (found by a full-text search for \"artificial intelligence\", then a title and description filter)",
+ "subtitle": "US state bills introduced each month. Within LegiScan’s full-text results for “artificial intelligence”, we count bills naming AI in the title, description or LegiScan subject tags.",
  "stage": "response",
  "tier": "B",
  "chain": true,

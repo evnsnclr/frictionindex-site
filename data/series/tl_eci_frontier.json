@@ -1,7 +1,7 @@
 {
  "id": "tl_eci_frontier",
  "title": "AI capability frontier (Epoch ECI)",
- "subtitle": "Highest Epoch Capabilities Index score among AI models released by each month's end (index; Claude 3.5 Sonnet = 130, GPT-5 = 150)",
+ "subtitle": "Highest Epoch Capabilities Index score among models released by month end. Epoch re-estimates earlier scores when it updates the index. Changes are in index points.",
  "stage": "timeline",
  "tier": "A",
  "chain": true,
@@ -209,12 +209,13 @@
  "breaks": [],
  "source": {
   "name": "Epoch AI, Capabilities & benchmarking",
-  "url": "https://epoch.ai/data/benchmark_data.zip",
+  "url": "https://epoch.ai/eci",
   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
   "attribution": "Epoch AI, 'Capabilities & benchmarking', epoch.ai/benchmarks",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20",
+  "data_sha256": "1801d2f56f3fcd40f2056326b31dbd1c70be772330d60591c90137c6e6ef8232"
  },
  "refresh": "irregular, usually within days to weeks of a notable model release; the zip is regenerated on each update",
  "pipeline": "pipelines/epoch_eci_frontier.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

@@ -1035,7 +1035,7 @@
    "t": "2026-12-01",
    "v": 1,
    "partial": true,
-   "n": 16
+   "n": 17
   }
  ],
  "breaks": [
@@ -1043,15 +1043,15 @@
    "t": "2022-08-01"
   }
  ],
- "data_through": "2026-12-17",
+ "data_through": "2026-12-18",
  "source": {
   "name": "CISA advisories and news; FBI IC3 public service announcements",
   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
   "license": "US federal government work (public domain, 17 U.S.C. 105)",
   "attribution": "CISA; FBI IC3",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "listings update daily; the current month is partial",
  "pipeline": "pipelines/us_cyber_agencies_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

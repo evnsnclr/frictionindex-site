@@ -8,9 +8,9 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>Compare · Friction Index</title>
-<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<meta name="description" content="Track AI use, work, public opinion and politics alongside frontier model releases, in the US and around the world.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
 </head>
 <body data-page="compare">
 <a class="skip" href="#main">Skip to content</a>
@@ -28,6 +28,7 @@
 <main id="main" class="page page-whole">
   <div class="page-head">
     <h1 class="page-title">Compare</h1>
+    <p class="page-aside"><a href="timeline.html">Compare around a model launch →</a></p>
   </div>
   <p id="load-error" class="notice" role="alert" hidden></p>
   <div class="cmp-bar">
@@ -55,7 +56,8 @@
   <details class="more" id="cmp-more">
     <summary>More</summary>
     <div class="more-body">
-      <p><label for="base">Start both at 100 on </label><input type="date" id="base" class="field"></p>
+      <p><label for="base">Target date for a base of 100 </label><input type="date" id="base" class="field"></p>
+      <p class="small">Each line uses its last complete observation on or before the target date, or the first available after it. Index scores, changes of definition, nonpositive bases and small counts use separate axes. Change is measured from the first complete point in the latest segment shown.</p>
       <div id="cmp-multiples" class="autogrid"></div>
     </div>
   </details>
@@ -65,8 +67,8 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js"></script>
-<script src="assets/core.js"></script>
-<script src="assets/compare.js"></script>
+<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
+<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
+<script src="assets/compare.js?v=084d97cbd27eab4c"></script>
 </body>
 </html>

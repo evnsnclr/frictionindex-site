@@ -9,6 +9,7 @@
  "population": "AI models on Epoch AI's large-scale list (training compute over 10^23 FLOP), worldwide",
  "measure_kind": "count",
  "denominator": "models added to the list that month",
+ "n_role": "context",
  "cadence": "monthly",
  "chart": "line",
  "format": {

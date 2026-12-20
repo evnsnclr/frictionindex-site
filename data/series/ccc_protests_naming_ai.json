@@ -354,9 +354,9 @@
   "url": "https://doi.org/10.7910/DVN/RI9JFU",
   "license": "Phase 3: CC0 1.0; Phase 2: CC0 1.0 (as shown in Dataverse metadata)",
   "attribution": "Crowd Counting Consortium, U.S. protest event data, Harvard Dataverse, doi:10.7910/DVN/RI9JFU (2025-) and doi:10.7910/DVN/9MMYDI (2021-2024).",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-19"
  },
  "refresh": "CCC Dataverse releases (Phase 3 v18.0); the file ends 2026-05-31",
  "pipeline": "pipelines/ccc.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }

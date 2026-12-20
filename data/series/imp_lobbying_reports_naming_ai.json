@@ -461,20 +461,20 @@
   {
    "t": "2026-01-01",
    "v": 1777,
-   "n": 22557,
+   "n": 22561,
    "v_alt": 10
   },
   {
    "t": "2026-04-01",
    "v": 1869,
-   "n": 22776,
+   "n": 22780,
    "v_alt": 11
   },
   {
    "t": "2026-07-01",
    "v": 1951,
    "partial": true,
-   "n": 22542,
+   "n": 22565,
    "v_alt": 16
   }
  ],
@@ -482,11 +482,11 @@
  "source": {
   "name": "LDA.gov, Lobbying Disclosure Act filings (U.S. Senate Office of Public Records)",
   "url": "https://lda.gov/api/v1/filings/",
-  "license": "U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Data retrieved from LDA.gov on 2026-12-18. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
+  "license": "U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Latest retrieval from LDA.gov on 2026-12-20. Previously collected quarters are retained. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
   "attribution": "U.S. Senate Office of Public Records, LDA.gov",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
- "refresh": "weekly; LD-2 reports are due 20 days after quarter end and late filings keep arriving",
+ "refresh": "LD-2 reports are due 20 days after quarter end. Quarters ending in the last 400 days are rechecked for late filings.",
  "pipeline": "pipelines/full_lda_ai_union.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

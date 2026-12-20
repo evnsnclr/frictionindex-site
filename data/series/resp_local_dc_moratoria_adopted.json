@@ -575,9 +575,9 @@
   "url": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13",
   "license": "CC-BY-4.0 (data); MIT (code)",
   "attribution": "Michael J. Bommarito, Moratorium Nation: U.S. Infrastructure Moratorium Data",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "irregular GitHub releases by a single maintainer (latest v2026.11.11.post13, research cutoff 2026-11-07); records are added retrospectively, so months from Sep 2026 on are partial",
  "pipeline": "pipelines/full_bommarito_dc_moratoria.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

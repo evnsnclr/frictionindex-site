@@ -1,7 +1,7 @@
 {
  "id": "imp_fda_ai_devices",
- "title": "FDA-authorized AI medical devices",
- "subtitle": "Medical devices per calendar year (by date of final FDA decision) on FDA's list of AI-enabled (now 'SI-enabled') devices authorized for US marketing",
+ "title": "FDA decisions on AI medical devices",
+ "subtitle": "Entries on FDA’s list of AI-enabled devices authorized for US marketing, by final decision year. Updates to one product can count more than once. The list is incomplete and does not measure patient outcomes.",
  "stage": "impact",
  "tier": "A",
  "chain": true,
@@ -149,11 +149,12 @@
  "breaks": [],
  "source": {
   "name": "US Food and Drug Administration, List of Super Intelligence-Enabled (formerly Artificial Intelligence-Enabled) Medical Devices",
-  "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+  "url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices",
   "license": "US federal government work; public domain in the US (17 U.S.C. 105)",
   "attribution": "US Food and Drug Administration",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20",
+  "data_sha256": "3fc7963e003a2fffaa27d23282fb757fb22d773c1cef3bd1b74b568ab5109f1e"
  },
  "pipeline": "pipelines/fda_ai_devices.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

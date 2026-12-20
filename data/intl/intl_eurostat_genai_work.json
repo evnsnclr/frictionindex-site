@@ -1,0 +1,455 @@
+{
+ "id": "intl_eurostat_genai_work",
+ "title": "Generative AI at work, Europe",
+ "subtitle": "Share of all people aged 16–74 who used generative AI for work in the previous three months. Respondents could report multiple purposes. The EU figure is Eurostat’s aggregate.",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "People aged 16–74 in the EU and EFTA countries covered by Eurostat",
+ "measure_kind": "survey_share",
+ "cadence": "annual",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "countries": [
+  {
+   "iso2": "AT",
+   "name": "Austria",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 21.2
+    },
+    {
+     "t": "2026-01-01",
+     "v": 28.35
+    }
+   ]
+  },
+  {
+   "iso2": "BE",
+   "name": "Belgium",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 20.82
+    },
+    {
+     "t": "2026-01-01",
+     "v": 26.53
+    }
+   ]
+  },
+  {
+   "iso2": "BG",
+   "name": "Bulgaria",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 8.43
+    },
+    {
+     "t": "2026-01-01",
+     "v": 14.43
+    }
+   ]
+  },
+  {
+   "iso2": "CH",
+   "name": "Switzerland",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 34.4
+    }
+   ]
+  },
+  {
+   "iso2": "CY",
+   "name": "Cyprus",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 22.65
+    },
+    {
+     "t": "2026-01-01",
+     "v": 30.49
+    }
+   ]
+  },
+  {
+   "iso2": "CZ",
+   "name": "Czechia",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 13.58
+    },
+    {
+     "t": "2026-01-01",
+     "v": 24.11
+    }
+   ]
+  },
+  {
+   "iso2": "DE",
+   "name": "Germany",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 15.79
+    },
+    {
+     "t": "2026-01-01",
+     "v": 19.41
+    }
+   ]
+  },
+  {
+   "iso2": "DK",
+   "name": "Denmark",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 27.17
+    },
+    {
+     "t": "2026-01-01",
+     "v": 36.54
+    }
+   ]
+  },
+  {
+   "iso2": "EE",
+   "name": "Estonia",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 25.12
+    },
+    {
+     "t": "2026-01-01",
+     "v": 36.93
+    }
+   ]
+  },
+  {
+   "iso2": "GR",
+   "name": "Greece",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 16.07
+    },
+    {
+     "t": "2026-01-01",
+     "v": 20.57
+    }
+   ]
+  },
+  {
+   "iso2": "ES",
+   "name": "Spain",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 17.94
+    },
+    {
+     "t": "2026-01-01",
+     "v": 27.63
+    }
+   ]
+  },
+  {
+   "iso2": "EU",
+   "name": "European Union (27)",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 15.36
+    },
+    {
+     "t": "2026-01-01",
+     "v": 22.63
+    }
+   ]
+  },
+  {
+   "iso2": "FI",
+   "name": "Finland",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 25.11
+    },
+    {
+     "t": "2026-01-01",
+     "v": 46.88
+    }
+   ]
+  },
+  {
+   "iso2": "FR",
+   "name": "France",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 18.44
+    },
+    {
+     "t": "2026-01-01",
+     "v": 29.59
+    }
+   ]
+  },
+  {
+   "iso2": "HR",
+   "name": "Croatia",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 9.01
+    },
+    {
+     "t": "2026-01-01",
+     "v": 20.48
+    }
+   ]
+  },
+  {
+   "iso2": "HU",
+   "name": "Hungary",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 14.86
+    },
+    {
+     "t": "2026-01-01",
+     "v": 24.05
+    }
+   ]
+  },
+  {
+   "iso2": "IE",
+   "name": "Ireland",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 22.44
+    },
+    {
+     "t": "2026-01-01",
+     "v": 29.88
+    }
+   ]
+  },
+  {
+   "iso2": "IT",
+   "name": "Italy",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 8.0
+    },
+    {
+     "t": "2026-01-01",
+     "v": 12.25
+    }
+   ]
+  },
+  {
+   "iso2": "LT",
+   "name": "Lithuania",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 18.84
+    },
+    {
+     "t": "2026-01-01",
+     "v": 27.37
+    }
+   ]
+  },
+  {
+   "iso2": "LU",
+   "name": "Luxembourg",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 24.87
+    },
+    {
+     "t": "2026-01-01",
+     "v": 31.51
+    }
+   ]
+  },
+  {
+   "iso2": "LV",
+   "name": "Latvia",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 14.7
+    },
+    {
+     "t": "2026-01-01",
+     "v": 23.65
+    }
+   ]
+  },
+  {
+   "iso2": "MT",
+   "name": "Malta",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 29.52
+    },
+    {
+     "t": "2026-01-01",
+     "v": 40.47
+    }
+   ]
+  },
+  {
+   "iso2": "NL",
+   "name": "The Netherlands",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 26.56
+    },
+    {
+     "t": "2026-01-01",
+     "v": 35.26
+    }
+   ]
+  },
+  {
+   "iso2": "NO",
+   "name": "Norway",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 35.44
+    },
+    {
+     "t": "2026-01-01",
+     "v": 47.07
+    }
+   ]
+  },
+  {
+   "iso2": "PL",
+   "name": "Poland",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 8.36
+    },
+    {
+     "t": "2026-01-01",
+     "v": 14.08
+    }
+   ]
+  },
+  {
+   "iso2": "PT",
+   "name": "Portugal",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 19.93
+    },
+    {
+     "t": "2026-01-01",
+     "v": 30.72
+    }
+   ]
+  },
+  {
+   "iso2": "RO",
+   "name": "Romania",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 5.24
+    },
+    {
+     "t": "2026-01-01",
+     "v": 10.58
+    }
+   ]
+  },
+  {
+   "iso2": "SE",
+   "name": "Sweden",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 20.99
+    },
+    {
+     "t": "2026-01-01",
+     "v": 28.22
+    }
+   ]
+  },
+  {
+   "iso2": "SI",
+   "name": "Slovenia",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 15.24
+    },
+    {
+     "t": "2026-01-01",
+     "v": 23.05
+    }
+   ]
+  },
+  {
+   "iso2": "SK",
+   "name": "Slovakia",
+   "points": [
+    {
+     "t": "2025-01-01",
+     "v": 10.95
+    },
+    {
+     "t": "2026-01-01",
+     "v": 18.39
+    }
+   ]
+  }
+ ],
+ "default_countries": [
+  "EU",
+  "DE",
+  "FR",
+  "IT",
+  "ES",
+  "PL"
+ ],
+ "source": {
+  "name": "Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIWP)",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table",
+  "license": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
+  "attribution": "Eurostat, isoc_ai_iaiu, I_IUAIWP, PC_IND, IND_TOTAL. Friction Index selected and reformatted the data. Eurostat is not responsible for the resulting analysis or presentation.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "878134ad7e5bcaebcd21c2319664d9c7cac5090962eab29870ad56952966a09e"
+ },
+ "refresh": "Annual survey, checked monthly. EU and EFTA countries with data are shown.",
+ "pipeline": "pipelines/intl_eurostat_genai.py",
+ "updated": "2026-12-20"
+}

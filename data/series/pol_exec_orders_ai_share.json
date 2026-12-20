@@ -1,7 +1,7 @@
 {
  "id": "pol_exec_orders_ai_share",
  "title": "Executive orders naming AI",
- "subtitle": "Executive orders signed in each year of a presidential term (20 January to 19 January) whose full text contains \"artificial intelligence\", beside all executive orders signed in that year; each point carries its administration, and a new administration starts a new segment",
+ "subtitle": "Orders containing the phrase “artificial intelligence” in the Federal Register full-text search, as a share or count of orders per presidential year (January 20 to January 19). Publication date is used if the signing date is missing.",
  "stage": "response",
  "tier": "A",
  "chain": true,
@@ -163,9 +163,9 @@
   "url": "https://www.federalregister.gov/developers/documentation/api/v1",
   "license": "Works of the U.S. federal government (17 U.S.C. 105; not copyrighted).",
   "attribution": "Office of the Federal Register via FederalRegister.gov. FederalRegister.gov is not the official legal edition of the Federal Register.",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-20"
  },
  "refresh": "weekly; the Federal Register publishes an order within days of its signing; the current year of the term is partial",
  "pipeline": "pipelines/pol_exec_orders_ai.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

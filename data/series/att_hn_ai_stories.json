@@ -1210,9 +1210,9 @@
   },
   {
    "t": "2026-12-01",
-   "v": 2750,
+   "v": 2816,
    "partial": true,
-   "n": 21276
+   "n": 21723
   }
  ],
  "breaks": [],
@@ -1221,9 +1221,9 @@
   "url": "https://hn.algolia.com/api",
   "license": "No explicit data license; free public search service provided by Algolia for Hacker News (Y Combinator). Counts only; no story content is republished.",
   "attribution": "Hacker News, via HN Search by Algolia",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-20"
  },
- "refresh": "continuous; the last complete month is final about a day after month end",
+ "refresh": "Current and previous month plus one rotating historical month rechecked per run. The search index may change.",
  "pipeline": "pipelines/full_hn_ai_stories.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

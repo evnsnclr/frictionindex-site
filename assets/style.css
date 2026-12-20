@@ -231,6 +231,7 @@ details.more { margin: 18px 0 0; border-top: 1px solid #000; padding-top: 4px; }
 /* a phone's first screen: title, chart, value line. The Latest and Change rows repeat the value line, and the
    one-line subtitle (cut short at this width) is read whole in Details */
 @media (max-width: 559px) { .readout .echo, body[data-page="series"] #subtitle { display: none; } }
+body[data-page="series"] #subtitle.survey-scope { display: block; overflow: visible; white-space: normal; line-height: 1.35; max-width: 54em; }
 dl.meta { display: grid; grid-template-columns: fit-content(11em) minmax(0, 1fr); gap: 3px 14px; margin: 0; font-size: 15px; }
 dl.meta dt { color: #555; }
 dl.meta dd { margin: 0; font-variant-numeric: tabular-nums; }
@@ -409,6 +410,7 @@ main .wl a.wl-link { display: inline; min-height: 0; min-width: 0; line-height: 
 /* survey answer split */
 .chart.chart-survey { aspect-ratio: auto; height: auto !important; display: block; }
 .chart-survey svg { width: auto; height: auto; cursor: default; max-width: 100%; }
+.sv-note { margin: 10px 0 0; font-size: 14px; color: #555; }
 .sv-key { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; color: #333; }
 .sv-key li, .lines-key li { display: inline-flex; align-items: center; gap: 5px; }
 .sv-key svg, .lines-key svg { display: block; flex: none; }
@@ -421,3 +423,105 @@ main .wl a.wl-link { display: inline; min-height: 0; min-width: 0; line-height: 
 .rs-row { display: flex; flex-wrap: wrap; gap: 3px; max-width: 30em; }
 .rs-sq { display: inline-block; width: 12px; height: 12px; border: 1px solid #000; background: #fff; }
 .rs-sq.on { background: #000; }
+
+/* World comparisons. The marks carry the same two observations as the text columns. */
+.country-lens { border-top: var(--mid) solid; padding-top: 14px; }
+.country-picks { display: flex; flex-wrap: wrap; gap: 12px var(--gap); align-items: end; }
+.country-picks label { font-size: var(--fs-small); min-width: 0; }
+.country-views { display: inline-flex; align-items: stretch; gap: 0; }
+.country-views button { padding: 7px 12px; border: 1px solid; min-height: 42px; font: 17px var(--serif); color: #111; background: white; cursor: pointer; }
+.country-views button + button { border-left: 0; }
+.country-views button[aria-pressed="true"] { color: white; background: #111; border-color: #111; }
+.country-tools, .world-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 12px; flex-wrap: wrap; }
+.country-tools .btn { flex: none; }
+.country-endpoints { display: block; font-weight: normal; font-size: 14px; color: #555; white-space: normal; }
+.world-heading h2 { font: inherit; margin: 0; font-weight: bold; }
+#chart-finder { min-width: 0; display: flex; gap: 10px; flex: 0 1 32em; align-items: center; font-size: 17px; }
+#chart-finder label { flex-shrink: 0; }
+#chart-choice { min-width: 0; flex: 1; width: 100%; padding: 6px 4px; color: #111; background: white; font: inherit; border: 1px solid; border-radius: 0; }
+.country-picks select { display: block; min-height: 38px; min-width: 0; width: min(18em, 100%); font: 18px var(--serif); color: #111; background: #fff; border: 1px solid; border-radius: 0; padding: 7px 4px; margin-top: 3px; }
+.country-examples { margin: 10px 0; font-size: 16px; }
+.country-desc { font-size: 19px; margin: 16px 0 10px; }
+.country-lens .us-table { max-width: none; margin-top: 10px; font-size: 17px; font-variant-numeric: tabular-nums; }
+.country-lens tbody th { font-style: normal; border-color: #ddd; padding: 8px 12px 8px 0; }
+.country-period { display: block; font-size: 15px; color: #555; }
+.country-lens td { vertical-align: middle; }
+.country-lens tr:hover { background: #f6f6f6; }
+.country-lens .distribution { width: 26%; text-align: center; }
+.distribution svg { display: block; width: 100%; height: 32px; }
+.country-value, #country-name { font-weight: bold; }
+.country-mark { fill: #000; }
+#country-name::before { content: '● '; }
+#peer-name::before { content: '□ '; font-weight: bold; }
+.country-guide { max-width: 76em; margin: 10px 0; font-size: var(--fs-small); color: #484848; }
+.national, .world-heading { margin: var(--sec-gap) 0 0; padding-top: 8px; border-top: var(--mid) solid; }
+.national h2, .world-heading { font-size: var(--fs-head); }
+.national h2 { margin: 0 0 10px; }
+.national ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px var(--gap); grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); }
+.national li span { display: block; font-variant-numeric: tabular-nums; color: #484848; }
+@media (max-width: 850px) {
+  .country-lens .distribution { display: none; }
+  .country-picks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .country-picks select { width: 100%; font-size: 16px; }
+  .country-views { grid-column: 1 / -1; }
+  .country-views button { width: 50%; flex: 1 1 auto; min-height: 44px; padding: 5px 1px; }
+  .country-tools .country-desc { flex: 1 1 12em; }
+  .country-endpoints { font-size: 13px; max-width: 7em; }
+  #chart-choice, #chart-finder .btn { min-height: 44px; }
+}
+@media (max-width: 600px) {
+  .country-lens .us-table, .country-desc { font-size: 16px; }
+  .country-lens tbody th { padding-right: 4px; overflow-wrap: anywhere; }
+  .country-lens .num { padding-right: 0; padding-left: 8px; font-size: 15px; }
+  .country-lens .num:last-child { white-space: normal; }
+  .country-period, .country-examples { font-size: 14px; }
+}
+@media (max-width: 850px) {
+  .country-desc { margin: 5px 0; }
+  body[data-page="world"] .page-aside { display: none; }
+  .country-lens .us-table { margin-top: 4px; }
+  .country-lens { padding-top: 7px; }
+  .country-picks { gap: 4px 10px; }
+}
+@media (min-width: 680px) and (max-width: 1100px) {
+  .country-picks { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; gap: 12px; }
+  .country-picks select { width: 100%; }
+  .country-views { grid-column: auto; }
+  .country-views button { width: auto; white-space: nowrap; font-size: 16px; padding: 6px 9px; }
+}
+
+.catalog-guide { max-width: 50em; margin: 6px 0 10px; }
+.catalog-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 10px 18px; padding: 12px 0; margin-top: 16px; border-top: 3px solid; }
+.catalog-filters label { display: block; min-width: 0; font-size: var(--fs-small); }
+.catalog-filters label:first-child { flex: 1 1 260px; max-width: 34em; }
+.catalog-filters input, .catalog-filters select { font: 17px var(--serif); padding: 6px; margin-top: 3px; border-radius: 0; min-height: 38px; display: block; width: 100%; border: 1px solid; color: #111; background: #fff; }
+.catalog-filters .btn { min-height: 38px; }
+#data-count, #st-count { font-size: 16px; margin: 2px 0 8px; }
+#data-table { font-size: 17px; }
+#data-table td { vertical-align: middle; padding-block: 8px; }
+#data-table tr:hover, #st-series > tr:hover { background-color: #f6f6f6; }
+#data-table td:first-child { width: 84%; overflow-wrap: anywhere; }
+.catalog-meta, .st-warning { display: block; color: #515151; font-size: 15px; }
+.st-warning { font-style: italic; }
+@media (max-width: 600px) {
+  .catalog-filters { gap: 7px; }
+  .catalog-filters label:not(:first-child) { flex: 1 1 42%; }
+  .catalog-filters label:first-child { flex-basis: 100%; }
+  .catalog-filters select { font-size: 16px; }
+  #data-table td { padding-right: 4px; }
+  .st-table td.num { white-space: normal; overflow-wrap: anywhere; }
+}
+
+.reader-guide { max-width: 44em; font-size: 18px; line-height: 1.48; }
+.reader-guide h3 { margin: 1em 0 .3em; font-size: 1.2em; }
+.reader-guide p { margin: .45em 0 .8em; }
+
+/* Native menus in iOS WebKit can disregard height and padding. Keep the native picker on tap. */
+.country-picks select, .catalog-filters select, .tl-choices label select, .un-legend .un-hint {
+  -webkit-appearance: none; appearance: none; cursor: pointer;
+  box-sizing: border-box; height: 42px; padding-right: 22px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23111' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 5px center;
+}
+@media (forced-colors: active) {
+  .country-picks select, .catalog-filters select, .tl-choices label select, .un-legend .un-hint { appearance: auto; background-image: none; }
+}

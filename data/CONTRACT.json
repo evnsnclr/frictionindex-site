@@ -28,6 +28,7 @@
    "population": "short factual string: what is counted, in the source's wording",
    "measure_kind": "count|share|index|rank|price|survey_share|amount|rate",
    "denominator": "string or null: what n counts on each point (required when points carry n)",
+   "n_role": "optional 'context' for a count with a companion number that cannot be used as a percentage base",
    "default_view": "'share' or null: 'share' = draw 100*v/n by default (measure_kind count, n on every complete point); null = draw v",
    "sample": "survey_share only: probability|non_probability|not_stated (how respondents were selected, as the source states it)",
    "section": "optional, 'politics': a breakdown series shown on its own page (politics.html). It keeps its stage and has a series page, a vintage and a manifest row, but is left out of stage listings, the home page, the movers and the series counts in data/site.json; never a stage lead. An extras item may carry the same field: a state layer with it is on the US page and politics.html but is not the home page's map"
@@ -97,7 +98,7 @@
    "tier": "from contract",
    "pipeline": "string",
    "updated": "YYYY-MM-DD",
-   "source": "{name, url, license, attribution?, retrieved}",
+   "source": "{name, url, license, attribution?, retrieved, data_sha256?}. Optional data_sha256 identifies the source file used to calculate the series, before normalization.",
    "chain": "from contract (injected by normalize.py; must equal the entry)",
    "names_ai": "from contract (injected by normalize.py; must equal the entry)",
    "population": "from contract (injected by normalize.py; must equal the entry)",
@@ -125,7 +126,12 @@
    "definition_differs": "true when this observation's national definition differs",
    "quality": "string: upstream quality grade",
    "count": "number: numerator behind a share",
-   "se": "number >= 0: standard error published by the source, same unit as v (draw v +/- 1.96*se; 'within sampling error' when two points' intervals overlap)",
+   "se": "Non-negative published standard error in the units of v. The change calculation uses 1.96 times the root of the sum of squared standard errors, assuming independent estimates.",
+   "ci95_low": "Published lower endpoint of the 95% confidence interval for v, in the same units. Always paired with ci95_high.",
+   "ci95_high": "Published upper endpoint. These limits can be asymmetric. They are not used to infer a standard error or test a change.",
+   "wave": "Positive integer survey wave. Requires the actual field_start and field_end dates.",
+   "field_start": "ISO date. First day of the survey field period.",
+   "field_end": "ISO date. Last day of the survey field period.",
    "moe": "number >= 0: margin of error published by the source (90% unless the source says otherwise)",
    "v_<name>": "number: value of a second line declared in the series' lines (e.g. v_alt, v_verified, v_fulltext, v_openai)",
    "party": "d|r|i|other: party of the administration of the period (the site colours a mark by this field; colours are never data)",
@@ -154,6 +160,7 @@
     "population",
     "measure_kind",
     "denominator?",
+    "n_role?",
     "default_view?",
     "geo?",
     "cadence",
@@ -184,6 +191,7 @@
    },
    "line_label": "short end label (<= 24 characters) for the main line v when the file declares lines (e.g. 'all naming AI media' beside 'written by AI'); absent = the main line is named by the title",
    "denominator": "label of n (what n counts); present whenever points carry n",
+   "n_role": "'context' disables division by n, including when v is smaller than n",
    "default_view": "'share': draw 100*v/n (and 100*v_alt/n) by default; v stays available as the count view",
    "data_through": "YYYY-MM-DD: last date the upstream data covers (may lag the last point's t)",
    "ai_named_share": {
@@ -219,6 +227,7 @@
     "rates?",
     "k?",
     "suppress_below_n?",
+    "suppress_below_k?",
     "n_adopted_undated?",
     "n_cache_stale?",
     "n_unresolved?",
@@ -293,6 +302,7 @@
     "releases",
     "series",
     "cells",
+    "date_comparisons?",
     "crosscheck?",
     "pipeline",
     "updated"
@@ -305,6 +315,7 @@
    "releases": "[{label, date, org}]",
    "series": "[{id, label, subtitle, effect_kind, source}]",
    "cells": "[{release, series, days: [{d: int, t, v: number|null, raw}], pre_mean, post_mean, effect_kind, effect, percentile: 0..100, n_pre, n_post, n_placebo_pool, n_placebo_draws, coverage_drop}]",
+   "date_comparisons": "Selected access.json matches. For each measure, catalog and access each contain [prior 14-day total, total for days 0 through 13] or null for missing coverage. Excluded from the main tally.",
    "licence": "per input series: series[].source.license"
   },
   "intl_compare": {
@@ -618,6 +629,15 @@
    "pipeline": "string"
   },
   "rule": "the deploy copies data/manifest.json and exactly the files it lists; vintages inherit their series' licence; row-level event files, staging, review, raw and archive are never listed"
+ },
+ "reading_notes": {
+  "file": "data/reading_notes.json",
+  "reviewed": "ISO date of editorial review. Independent of the source retrieval date.",
+  "by_id": "Plain text interpretation limits, keyed by series and extra IDs. A new dataset can be ingested before its note is written."
+ },
+ "access": {
+  "file": "data/overlays/access.json",
+  "review": "Manual. A dated provider source, provider, audience and channel are required. Optional catalog_model joins a specific access event to a named Epoch record before analysis."
  },
  "overlay": {
   "file": "registry.overlay (data/overlays/releases.json)",

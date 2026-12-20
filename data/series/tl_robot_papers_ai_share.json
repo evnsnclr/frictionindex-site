@@ -1,7 +1,7 @@
 {
  "id": "tl_robot_papers_ai_share",
  "title": "Robotics papers naming AI models",
- "subtitle": "Percent of works with an abstract and 'robot' (stemmed) in the title whose title or abstract names embodied AI, vision-language-action, large language model or foundation model, worldwide",
+ "subtitle": "Percent of works with an abstract and 'robot' (stemmed) in the title whose title or abstract names embodied AI, vision-language-action, large language model or foundation model, worldwide. The numerator excludes the phrase ‘robotic process automation’. Counts can be revised as indexing changes.",
  "stage": "timeline",
  "tier": "A",
  "chain": true,
@@ -21,75 +21,75 @@
   {
    "t": "2015-01-01",
    "v": 0.022,
-   "n": 13645,
+   "n": 13642,
    "count": 3
   },
   {
    "t": "2016-01-01",
    "v": 0.014,
-   "n": 14113,
+   "n": 14119,
    "count": 2
   },
   {
    "t": "2017-01-01",
    "v": 0.013,
-   "n": 15742,
+   "n": 15746,
    "count": 2
   },
   {
    "t": "2018-01-01",
-   "v": 0.023,
-   "n": 17767,
+   "v": 0.022,
+   "n": 17787,
    "count": 4
   },
   {
    "t": "2019-01-01",
    "v": 0.051,
-   "n": 19622,
+   "n": 19666,
    "count": 10
   },
   {
    "t": "2020-01-01",
    "v": 0.034,
-   "n": 20725,
+   "n": 20743,
    "count": 7
   },
   {
    "t": "2021-01-01",
    "v": 0.028,
-   "n": 21571,
+   "n": 21594,
    "count": 6
   },
   {
    "t": "2022-01-01",
    "v": 0.074,
-   "n": 23041,
+   "n": 23028,
    "count": 17
   },
   {
    "t": "2023-01-01",
    "v": 0.419,
-   "n": 26276,
+   "n": 26240,
    "count": 110
   },
   {
    "t": "2024-01-01",
-   "v": 1.626,
-   "n": 30930,
+   "v": 1.628,
+   "n": 30903,
    "count": 503
   },
   {
    "t": "2025-01-01",
-   "v": 3.124,
-   "n": 37382,
-   "count": 1168
+   "v": 3.103,
+   "n": 37384,
+   "count": 1160
   },
   {
    "t": "2026-01-01",
-   "v": 5.666,
+   "v": 5.675,
    "partial": true,
-   "n": 43540,
-   "count": 2467
+   "n": 44056,
+   "count": 2500
   }
  ],
  "breaks": [],
@@ -98,9 +98,9 @@
   "url": "https://api.openalex.org/works?filter=title.search%3Arobot%2Chas_abstract%3Atrue%2Ctitle_and_abstract.search%3A%28%22embodied+AI%22+OR+%22embodied+artificial+intelligence%22+OR+%22vision-language-action%22+OR+%22large+language+model%22+OR+%22foundation+model%22%29+NOT+%22robotic+process+automation%22&group_by=publication_year",
   "license": "CC0 1.0 (OpenAlex data)",
   "attribution": "OpenAlex (OurResearch)",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "OpenAlex adds works continuously; the current year fills in over the following months",
  "pipeline": "pipelines/openalex_robot_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

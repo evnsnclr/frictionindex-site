@@ -3,13 +3,13 @@
   "name": "Epoch AI, 'Data on AI models' (frontier and notable model CSVs)",
   "url": "https://epoch.ai/data/ai-models",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
-  "attribution": "Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource]. Accessed 16 Dec 2026.",
-  "retrieved": "2026-12-17"
+  "attribution": "Epoch AI, Data on AI models. Dates refer to publication. ChatGPT uses OpenAI’s announcement.",
+  "retrieved": "2026-12-20"
  },
  "counts": {
   "frontier": 35,
-  "flagship": 22,
-  "total": 46
+  "flagship": 23,
+  "total": 47
  },
  "flagship_rule": "pipelines/flagship_rule.json",
  "releases": [
@@ -19,7 +19,7 @@
    "org": "OpenAI",
    "frontier": true,
    "flagship": true,
-   "src": "https://platform.openai.com/docs/models/gpt-3-5"
+   "src": "https://epoch.ai/data/ai-models"
   },
   {
    "date": "2022-04-04",
@@ -76,7 +76,7 @@
    "org": "SenseTime",
    "frontier": true,
    "flagship": false,
-   "src": "https://www.sensetime.com/en/news-detail/51166397?categoryId=1072"
+   "src": "https://www.sensetime.com/en/news/51166397"
   },
   {
    "date": "2023-05-10",
@@ -92,7 +92,7 @@
    "org": "OpenAI",
    "frontier": false,
    "flagship": true,
-   "src": "https://platform.openai.com/docs/models/gpt-3.5-turbo"
+   "src": "https://openai.com/index/function-calling-and-other-api-updates/"
   },
   {
    "date": "2023-06-13",
@@ -100,7 +100,7 @@
    "org": "OpenAI",
    "frontier": true,
    "flagship": false,
-   "src": "https://arxiv.org/abs/2303.08774"
+   "src": "https://openai.com/index/function-calling-and-other-api-updates/"
   },
   {
    "date": "2023-07-11",
@@ -124,7 +124,7 @@
    "org": "Amazon",
    "frontier": true,
    "flagship": false,
-   "src": "https://aws.amazon.com/bedrock/titan/"
+   "src": "https://aws.amazon.com/about-aws/whats-new/2023/09/amazon-titan-embeddings-generally-available/"
   },
   {
    "date": "2023-09-28",
@@ -148,7 +148,7 @@
    "org": "Inflection AI",
    "frontier": true,
    "flagship": true,
-   "src": "https://inflection.ai/inflection-2"
+   "src": "https://epoch.ai/data/ai-models"
   },
   {
    "date": "2023-12-06",
@@ -180,7 +180,7 @@
    "org": "Anthropic",
    "frontier": true,
    "flagship": true,
-   "src": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf"
+   "src": "https://www.anthropic.com/news/claude-3-family"
   },
   {
    "date": "2024-04-09",
@@ -220,7 +220,7 @@
    "org": "Meta AI",
    "frontier": true,
    "flagship": false,
-   "src": "https://ai.meta.com/research/publications/the-llama-3-herd-of-models/"
+   "src": "https://ai.meta.com/blog/meta-llama-3-1/"
   },
   {
    "date": "2024-08-06",
@@ -236,7 +236,7 @@
    "org": "xAI",
    "frontier": true,
    "flagship": false,
-   "src": "https://x.ai/blog/grok-2"
+   "src": "https://x.ai/news/grok-2"
   },
   {
    "date": "2024-08-29",
@@ -292,7 +292,7 @@
    "org": "xAI",
    "frontier": true,
    "flagship": false,
-   "src": "https://x.ai/blog/grok-3"
+   "src": "https://x.ai/news/grok-3"
   },
   {
    "date": "2025-02-27",
@@ -372,7 +372,7 @@
    "org": "OpenAI",
    "frontier": true,
    "flagship": true,
-   "src": "https://epoch.ai/data/frontier_ai_models.csv"
+   "src": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
   },
   {
    "date": "2026-11-09",
@@ -381,8 +381,16 @@
    "frontier": false,
    "flagship": true,
    "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  },
+  {
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://openai.com/index/introducing-gpt-6-3-astra/"
   }
  ],
  "pipeline": "pipelines/epoch.py",
- "updated": "2026-12-17"
+ "updated": "2026-12-20"
 }

@@ -8,9 +8,10 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <title>World · Friction Index</title>
-<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<meta name="description" content="Compare countries on AI use, work, public attitudes and government activity using dated, source-linked observations.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
+<link rel="stylesheet" href="assets/debate.css?v=2bf6c6eea3a637ab">
 </head>
 <body data-page="world">
 <a class="skip" href="#main">Skip to content</a>
@@ -28,17 +29,52 @@
 <main id="main" class="page page-whole">
   <div class="page-head">
     <h1 class="page-title">World</h1>
+    <p class="page-aside"><a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#national">National sources</a></p>
   </div>
   <p id="load-error" class="notice" role="alert" hidden></p>
-  <table class="us-table" id="us-table" hidden>
-    <thead><tr><th scope="col">Measure</th><th scope="col" class="num">US</th><th scope="col" class="num">Place</th></tr></thead>
-    <tbody id="us-rows"></tbody>
-  </table>
+  <section class="country-lens" aria-label="Compare countries" hidden>
+    <div class="country-picks">
+      <label for="country">Country or region <select id="country"></select></label>
+      <label for="peer">Compare with <select id="peer"></select></label>
+      <div class="country-views" role="group" aria-label="Comparison">
+        <button type="button" id="country-level" aria-pressed="true">Latest values</button>
+        <button type="button" id="country-annual" aria-pressed="false">One-year change</button>
+      </div>
+    </div>
+    <table class="us-table" id="us-table" aria-describedby="country-guide">
+      <thead><tr><th scope="col">Measure and period</th><th scope="col" class="distribution" id="country-scale">Reporting countries</th>
+        <th scope="col" class="num" id="country-name"></th><th scope="col" class="num" id="peer-name"></th>
+        <th scope="col" class="num" id="country-place">Place</th></tr></thead>
+      <tbody id="us-rows"></tbody>
+    </table>
+    <div class="country-tools">
+      <p class="country-desc" id="country-desc" aria-live="polite"></p>
+      <button type="button" class="btn" id="country-save" aria-label="Download this country table as CSV">Save table</button>
+    </div>
+    <p class="country-guide" id="annual-guide" hidden>Each row uses the latest complete period shared by the pair when possible and the same period a year earlier. A rise from 4% to 5% is +1 percentage point (pp). Changes use unrounded inputs. Gaps, unfinished periods, quality flags and changed definitions can prevent a comparison. A dash means there is no comparable change. These comparisons cannot establish the effect of AI.</p>
+    <p class="country-examples">Try <a href="?country=DE&amp;peer=FR">Germany and France</a> · <a href="?country=BR&amp;peer=IN">Brazil and India</a></p>
+    <p class="country-guide" id="country-guide">Each row uses the latest complete period shared by the pair when possible.
+      A dash means no comparable observation. Place counts from the highest reported value, with ties sharing a place.
+      Ranks exclude regional totals, employment context, government press offices and figures with different definitions. Coverage and methods vary by source.</p>
+    <p id="country-gaps" class="small"></p>
+  </section>
+  <section class="sec" id="diplomacy" aria-labelledby="debate-title" tabindex="-1" hidden></section>
+  <section class="national" id="national" hidden>
+    <h2>National sources</h2>
+    <ul id="national-links"></ul>
+  </section>
+  <div class="world-heading">
+    <h2>Across countries</h2>
+    <form id="chart-finder" hidden>
+      <label for="chart-choice">Find a chart</label>
+      <select id="chart-choice"></select><button class="btn" type="submit">Go</button>
+    </form>
+  </div>
   <div class="world-cards" id="world"></div>
   <div class="world-cards world-strips" id="world-strips" hidden></div>
   <div class="list-host" id="world-list" hidden></div>
   <details class="more world-other" id="world-other" hidden>
-    <summary id="world-other-sum">Other countries</summary>
+    <summary id="world-other-sum">National charts in full</summary>
     <div class="autogrid" id="world-other-grid"></div>
   </details>
 </main>
@@ -47,10 +83,11 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js"></script>
-<script src="assets/core.js"></script>
-<script src="assets/lists.js"></script>
-<script src="assets/intl.js"></script>
-<script src="assets/world.js"></script>
+<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
+<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
+<script src="assets/lists.js?v=aa076c0932d828bb"></script>
+<script src="assets/intl.js?v=8bf8c8ec513998ae"></script>
+<script src="assets/debate.js?v=1ea39dfe0039b164"></script>
+<script src="assets/world.js?v=115a1fc6a88295b5"></script>
 </body>
 </html>

@@ -24,7 +24,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "AI capability frontier (Epoch ECI)",
-   "description": "Highest Epoch Capabilities Index score among AI models released by each month's end (index; Claude 3.5 Sonnet = 130, GPT-5 = 150)",
+   "description": "Highest Epoch Capabilities Index score among models released by month end. Epoch re-estimates earlier scores when it updates the index. Changes are in index points.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -36,7 +36,7 @@
    "sources": [
     {
      "title": "Epoch AI, Capabilities & benchmarking",
-     "path": "https://epoch.ai/data/benchmark_data.zip"
+     "path": "https://epoch.ai/eci"
     }
    ]
   },
@@ -139,7 +139,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "Firms using AI (Census BTOS)",
-   "description": "% of US employer businesses answering Yes: used AI in any business function in the prior two weeks (biweekly)",
+   "description": "US employer businesses reporting AI use in the prior two weeks. The question broadened from production of goods or services to any business function in November 2025.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -162,7 +162,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "Firms expecting to use AI in 6 months",
-   "description": "% of US employer businesses answering Yes: expect to use AI in any business function during the next six months",
+   "description": "US employer businesses expecting to use AI in the next six months. The question broadened from production to any business function in November 2025.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -276,7 +276,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "US job postings mentioning AI terms",
-   "description": "% of US Indeed job postings containing AI-related terms (Hiring Lab list, e.g. \"artificial intelligence\", \"machine learning\", \"data science\"), monthly mean of Hiring Lab's 7-day average",
+   "description": "Share of US Indeed job postings mentioning AI terms, including machine learning and data science. Monthly mean of daily seven-day moving averages. This measures mentions in ads, regardless of whether anyone was hired.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -469,7 +469,7 @@
    "sources": [
     {
      "title": "National Center for Education Statistics, IPEDS Completions survey",
-     "path": "https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx"
+     "path": "https://nces.ed.gov/Ipeds/help/complete-data-files"
     }
    ]
   },
@@ -479,7 +479,7 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "title": "US rulings on AI hallucinations",
+   "title": "US rulings on AI fabrications",
    "description": "US court decisions per month (by decision date) that address hallucinated content in a filing, as logged in the AI Hallucination Cases database (US cases; entries marked 'Alleged' excluded)",
    "profile": "friction-index-series-v1",
    "licenses": [
@@ -502,8 +502,8 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "title": "FDA-authorized AI medical devices",
-   "description": "Medical devices per calendar year (by date of final FDA decision) on FDA's list of AI-enabled (now 'SI-enabled') devices authorized for US marketing",
+   "title": "FDA decisions on AI medical devices",
+   "description": "Entries on FDA’s list of AI-enabled devices authorized for US marketing, by final decision year. Updates to one product can count more than once. The list is incomplete and does not measure patient outcomes.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -515,7 +515,7 @@
    "sources": [
     {
      "title": "US Food and Drug Administration, List of Super Intelligence-Enabled (formerly Artificial Intelligence-Enabled) Medical Devices",
-     "path": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices"
+     "path": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices"
     }
    ]
   },
@@ -652,7 +652,7 @@
    "sources": [
     {
      "title": "Wikimedia Foundation, Wikipedia pageviews",
-     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/monthly/"
+     "path": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html"
     }
    ]
   },
@@ -675,7 +675,7 @@
    "sources": [
     {
      "title": "Wikimedia Foundation, Wikipedia pageviews",
-     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/monthly/"
+     "path": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/reference/page-views.html"
     }
    ]
   },
@@ -686,7 +686,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "US research on AI ethics",
-   "description": "Percent of US-authored journal articles, conference papers, book chapters and reviews per publication year whose OpenAlex primary topic is 'Ethics and Social Impacts of AI'",
+   "description": "Percent of journal articles, conference papers, book chapters and reviews with at least one US affiliation per publication year classified by OpenAlex under the primary topic ‘Ethics and Social Impacts of AI’. The index can revise historical counts.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -732,7 +732,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "State bills naming AI, introduced",
-   "description": "Bills introduced per month in the 50 state legislatures whose title or description names artificial intelligence (found by a full-text search for \"artificial intelligence\", then a title and description filter)",
+   "description": "US state bills introduced each month. Within LegiScan’s full-text results for “artificial intelligence”, we count bills naming AI in the title, description or LegiScan subject tags.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -755,7 +755,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "State bills naming AI, enacted",
-   "description": "Bills naming artificial intelligence in title or description that reached LegiScan status 'Passed' (enacted) per calendar year, 50 states",
+   "description": "Bills naming AI in the title, description or LegiScan subject tags that reached LegiScan status 'Passed' (enacted) per calendar year, 50 states",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -984,8 +984,8 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "title": "US federal AI policies enacted",
-   "description": "Documents in ETO's AGORA collection (laws, NDAA provisions, executive orders, agency rules and policies) issued by US federal authorities whose most recent activity is 'Enacted', by year of that activity; records later marked defunct (e.g. revoked orders) not counted; 55 enacted federal records whose name and text never name AI excluded; one law can contribute several provisions",
+   "title": "US federal AI policy documents in AGORA",
+   "description": "Records marked ‘Enacted’ in AGORA, including laws, provisions, executive orders and agency policies. One law can contribute several records. Counts use the latest activity year and exclude revoked records, 55 documents without matching terms in the title or text and 0 undated matches. The collection is selective and recent years can be incomplete.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -1013,7 +1013,7 @@
    "licenses": [
     {
      "name": "US-Government-Work",
-     "title": "U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Data retrieved from LDA.gov on 2026-12-18. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
+     "title": "U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Latest retrieval from LDA.gov on 2026-12-20. Previously collected quarters are retained. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
      "path": "https://www.copyright.gov/title17/92chap1.html#105"
     }
    ],
@@ -1258,7 +1258,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "Local meetings mentioning data centers",
-   "description": "Percent of US local-government meetings (LocalView, recorded on YouTube) uploaded that month whose caption transcript mentions 'data center', 'data centre' or 'server farm'",
+   "description": "Share of US local-government meetings uploaded to YouTube that month with a LocalView transcript file mentioning ‘data center’, ‘data centre’ or ‘server farm’. The denominator includes placeholder files. A mention does not establish opposition or an AI project.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -1620,7 +1620,7 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "title": "New AI-named firms, two states",
+   "title": "AI in Colorado and Connecticut firm names",
    "description": "Business entities formed or registered per month in Colorado and Connecticut whose registered name contains 'AI' as a separate word or 'artificial intelligence'",
    "profile": "friction-index-series-v1",
    "licenses": [
@@ -1919,7 +1919,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "Robotics papers naming AI models",
-   "description": "Percent of works with an abstract and 'robot' (stemmed) in the title whose title or abstract names embodied AI, vision-language-action, large language model or foundation model, worldwide",
+   "description": "Percent of works with an abstract and 'robot' (stemmed) in the title whose title or abstract names embodied AI, vision-language-action, large language model or foundation model, worldwide. The numerator excludes the phrase ‘robotic process automation’. Counts can be revised as indexing changes.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -2054,7 +2054,7 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "title": "AI software security flaws",
+   "title": "Public CVE records mentioning AI terms",
    "description": "CVE records published in the NVD per month whose English description contains 'artificial intelligence', 'large language model(s)', 'LLM(s)', 'prompt injection' or 'machine learning', excluding Linux kernel fix records",
    "profile": "friction-index-series-v1",
    "licenses": [
@@ -2190,7 +2190,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "Executive orders naming AI",
-   "description": "Executive orders signed in each year of a presidential term (20 January to 19 January) whose full text contains \"artificial intelligence\", beside all executive orders signed in that year; each point carries its administration, and a new administration starts a new segment",
+   "description": "Orders containing the phrase “artificial intelligence” in the Federal Register full-text search, as a share or count of orders per presidential year (January 20 to January 19). Publication date is used if the signing date is missing.",
    "profile": "friction-index-series-v1",
    "licenses": [
     {
@@ -2576,7 +2576,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "Meetings naming data centers, 12 months",
-   "description": "Percent of US local-government meetings (LocalView, recorded on YouTube) uploaded Aug 2025 to 27 Jul 2026 whose caption transcript mentions 'data center', 'data centre' or 'server farm'; state of the first listed locality; states with fewer than 50 meetings not shown",
+   "description": "Share of LocalView meetings uploaded Aug 2025 to 25 Jul 2026 with a transcript file that mentions ‘data center’, ‘data centre’ or ‘server farm’. Includes placeholder files in the denominator. Same monthly sources as the US series, assigned to the first listed locality. Shares require at least 50 meetings and 5 mentions. A mention may express support or opposition.",
    "profile": "friction-index-geo-v1",
    "licenses": [
     {
@@ -2587,8 +2587,8 @@
    ],
    "sources": [
     {
-     "title": "Rauh, Reece & Simko, replication data (Harvard Dataverse)",
-     "path": "https://doi.org/10.7910/DVN/8GTN9H"
+     "title": "LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko",
+     "path": "https://doi.org/10.7910/DVN/NJTBEM"
     }
    ]
   },
@@ -2599,7 +2599,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "title": "Meetings naming data centers, since 2015",
-   "description": "Percent of US local-government meetings (LocalView, recorded on YouTube) uploaded Jan 2015 to 27 Jul 2026 whose caption transcript mentions 'data center', 'data centre' or 'server farm'; state of the first listed locality; states with fewer than 50 meetings not shown",
+   "description": "Share of LocalView meetings uploaded Jan 2015 to 25 Jul 2026 with a transcript file that mentions ‘data center’, ‘data centre’ or ‘server farm’. Includes placeholder files in the denominator. Same monthly sources as the US series, assigned to the first listed locality. Shares require at least 50 meetings and 5 mentions. A mention may express support or opposition.",
    "profile": "friction-index-geo-v1",
    "licenses": [
     {
@@ -2610,8 +2610,8 @@
    ],
    "sources": [
     {
-     "title": "Rauh, Reece & Simko, replication data (Harvard Dataverse)",
-     "path": "https://doi.org/10.7910/DVN/8GTN9H"
+     "title": "LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko",
+     "path": "https://doi.org/10.7910/DVN/NJTBEM"
     }
    ]
   },
@@ -2713,8 +2713,8 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "title": "Attention around flagship AI releases",
-   "description": "Daily values from 14 days before to 14 days after each flagship AI release (day 0 = release date, UTC), indexed so the mean of the 14 days before is 100 (tone: difference from that mean); the percentile ranks the change over the two weeks from release against 1,000 random dates in the same calendar month and weekday, more than 28 days from any flagship release",
+   "title": "Attention around selected model dates",
+   "description": "Day zero is the publication date in Epoch’s catalog or the ChatGPT announcement. The prior 14 days average 100. We compare days 0 to 13 with days −14 to −1. Day 14 is shown only. The percentile uses 1,000 draws with replacement from dates matching month and weekday, excluding dates within 28 days of selected catalog events.",
    "profile": "friction-index-windows-v1",
    "licenses": [
     {
@@ -2734,11 +2734,11 @@
     },
     {
      "title": "Wikimedia Foundation, Wikipedia pageviews (daily)",
-     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026121700"
+     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026121900"
     },
     {
      "title": "Wikimedia Foundation, Wikipedia pageviews (daily)",
-     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026121700"
+     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026121900"
     }
    ]
   },
@@ -2822,9 +2822,9 @@
    "profile": "friction-index-intl_compare-v1",
    "licenses": [
     {
-     "name": "CC-BY-4.0",
-     "title": "CC BY 4.0 (Eurostat copyright notice and free re-use of data)",
-     "path": "https://creativecommons.org/licenses/by/4.0/"
+     "name": "Eurostat-reuse",
+     "title": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
+     "path": "https://ec.europa.eu/eurostat/help/copyright-notice"
     }
    ],
    "sources": [
@@ -3029,9 +3029,9 @@
    "profile": "friction-index-intl_compare-v1",
    "licenses": [
     {
-     "name": "CC-BY-4.0",
-     "title": "CC BY 4.0 (Eurostat copyright notice and free re-use of data)",
-     "path": "https://creativecommons.org/licenses/by/4.0/"
+     "name": "Eurostat-reuse",
+     "title": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
+     "path": "https://ec.europa.eu/eurostat/help/copyright-notice"
     }
    ],
    "sources": [
@@ -3253,6 +3253,235 @@
     {
      "title": "congress-legislators (the @unitedstates project): current members of Congress",
      "path": "https://github.com/unitedstates/congress-legislators"
+    }
+   ]
+  },
+  {
+   "name": "intl-br-bills-ai",
+   "path": "data/intl/intl_br_bills_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Bills naming AI in Brazil’s lower house",
+   "description": "Share of ordinary bills (PL) whose Portuguese summary contains “inteligência artificial”, by bill numbering year. Each bill counts once. Blank summaries are excluded. This measures legislative attention, regardless of whether a bill passed.",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "upstream-terms",
+     "title": "Câmara dos Deputados open data. See https://dadosabertos.camara.leg.br/howtouse/sobre-dados-abertos.html"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Câmara dos Deputados, Dados Abertos, Proposições",
+     "path": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=staticfiles"
+    }
+   ]
+  },
+  {
+   "name": "intl-eurostat-genai-any",
+   "path": "data/intl/intl_eurostat_genai_any.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Use of generative AI, Europe",
+   "description": "Share of all people aged 16–74 who used generative AI for any purpose in the previous three months. Respondents could report multiple purposes. The EU figure is Eurostat’s aggregate.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "Eurostat-reuse",
+     "title": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
+     "path": "https://ec.europa.eu/eurostat/help/copyright-notice"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAI)",
+     "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table"
+    }
+   ]
+  },
+  {
+   "name": "intl-eurostat-genai-education",
+   "path": "data/intl/intl_eurostat_genai_education.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Generative AI in education, Europe",
+   "description": "Share of all people aged 16–74 who used generative AI for formal education in the previous three months. Respondents could report multiple purposes. The EU figure is Eurostat’s aggregate.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "Eurostat-reuse",
+     "title": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
+     "path": "https://ec.europa.eu/eurostat/help/copyright-notice"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIFE)",
+     "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table"
+    }
+   ]
+  },
+  {
+   "name": "intl-eurostat-genai-private",
+   "path": "data/intl/intl_eurostat_genai_private.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Personal use of generative AI, Europe",
+   "description": "Share of all people aged 16–74 who used generative AI for private purposes in the previous three months. Respondents could report multiple purposes. The EU figure is Eurostat’s aggregate.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "Eurostat-reuse",
+     "title": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
+     "path": "https://ec.europa.eu/eurostat/help/copyright-notice"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIPR)",
+     "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table"
+    }
+   ]
+  },
+  {
+   "name": "intl-eurostat-genai-work",
+   "path": "data/intl/intl_eurostat_genai_work.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Generative AI at work, Europe",
+   "description": "Share of all people aged 16–74 who used generative AI for work in the previous three months. Respondents could report multiple purposes. The EU figure is Eurostat’s aggregate.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "Eurostat-reuse",
+     "title": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
+     "path": "https://ec.europa.eu/eurostat/help/copyright-notice"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Eurostat, ICT survey of households and individuals (isoc_ai_iaiu, I_IUAIWP)",
+     "path": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table"
+    }
+   ]
+  },
+  {
+   "name": "intl-indeed-ai-postings",
+   "path": "data/intl/intl_indeed_ai_postings.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Job postings mentioning AI (Indeed)",
+   "description": "Share of Indeed job postings mentioning AI terms, including machine learning and data science. Monthly mean of daily seven-day moving averages. This measures mentions in ads, regardless of whether anyone was hired.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Indeed Hiring Lab, AI Tracker",
+     "path": "https://github.com/hiring-lab/ai-tracker"
+    }
+   ]
+  },
+  {
+   "name": "intl-ilo-ict-employment",
+   "path": "data/intl/intl_ilo_ict_employment.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "ICT professionals as a share of employment",
+   "description": "Estimated share of employed people working as information and communications technology professionals (ISCO-08 group 25). ILOSTAT, 19th ICLS definition. Both sexes. In downloads, count and n are estimated employment in thousands. Unreliable estimates and open quarters are omitted. Seasonality and survey changes can affect these figures. They do not measure jobs lost to AI.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "ILOSTAT-reuse",
+     "title": "ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/",
+     "path": "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "International Labour Organization, ILOSTAT",
+     "path": "https://ilostat.ilo.org/data/bulk/"
+    }
+   ]
+  },
+  {
+   "name": "intl-ilo-clerks-employment",
+   "path": "data/intl/intl_ilo_clerks_employment.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "General and keyboard clerks as a share of employment",
+   "description": "Estimated share of employed people working as general and keyboard clerks (ISCO-08 group 41). ILOSTAT, 19th ICLS definition. Both sexes. In downloads, count and n are estimated employment in thousands. Unreliable estimates and open quarters are omitted. Seasonality and survey changes can affect these figures. They do not measure jobs lost to AI.",
+   "profile": "friction-index-intl_compare-v1",
+   "licenses": [
+    {
+     "name": "ILOSTAT-reuse",
+     "title": "ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/",
+     "path": "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "International Labour Organization, ILOSTAT",
+     "path": "https://ilostat.ilo.org/data/bulk/"
+    }
+   ]
+  },
+  {
+   "name": "intl-un-debate-ai",
+   "path": "data/intl/intl_un_debate_ai.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI at the UN General Debate",
+   "description": "Share of available English speeches using “artificial intelligence”, including hyphenated forms. The broader search adds the uppercase abbreviation AI or A.I. The fixed group uses only the full phrase among 176 delegations present every year. Speeches include observers. Translations and word choices affect the counts. A mention alone says nothing about support.",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "CC0-1.0",
+     "title": "CC0 1.0 for the research corpus. Only aggregate counts and shares are published.",
+     "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "UN General Debate Corpus, v14, sessions 65–80",
+     "path": "https://doi.org/10.7910/DVN/0TJX8Y"
+    }
+   ]
+  },
+  {
+   "name": "intl-uk-ai-headcount",
+   "path": "data/intl/intl_uk_ai_headcount.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "UK businesses reporting staff reductions linked to AI",
+   "description": "Among UK businesses with 10+ employees using AI or unsure of use, the share reporting AI reduced overall headcount. Bars show the published 95% confidence intervals. Quarter of survey start.",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "OGL-UK-3.0",
+     "title": "Open Government Licence v3.0",
+     "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Office for National Statistics, Business Insights and Conditions Survey",
+     "path": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomyconfidenceintervals"
     }
    ]
   },
@@ -4677,6 +4906,10 @@
     {
      "name": "CC-BY-SA-4.0",
      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+     "name": "ILOSTAT-reuse",
+     "path": "https://ilostat.ilo.org/about/dissemination-and-analysis/"
     }
    ]
   },
@@ -6213,6 +6446,32 @@
     {
      "name": "US-Government-Work",
      "path": "https://www.copyright.gov/title17/92chap1.html#105"
+    }
+   ]
+  },
+  {
+   "name": "model-access",
+   "path": "data/overlays/access.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Selected model access milestones with primary sources",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "reading-notes",
+   "path": "data/reading_notes.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Interpretation and coverage limits by dataset",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ]
   },

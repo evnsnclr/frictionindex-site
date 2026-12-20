@@ -71,7 +71,9 @@
     if (!FI.isObj(d)) { return false; }
     if (fieldOf(L) === 'rates') { return Array.isArray(d.rates.suppressed) && d.rates.suppressed.indexOf(st) >= 0; }
     var cell = stateDocs[st] && FI.isObj(stateDocs[st].layers) ? stateDocs[st].layers[L.id] : null;
-    return !!(cell && cell.suppressed === true && fieldOf(L) === 'rates');
+    var n = FI.isObj(d.n) ? C.toNum(d.n[st]) : null, k = FI.isObj(d.k) ? C.toNum(d.k[st]) : null;
+    return d.unit === 'percent' && !!((cell && cell.suppressed === true) ||
+      (n != null && n < d.suppress_below_n) || (k != null && k < d.suppress_below_k));
   }
   function place(L, st) {
     var vals = valuesOf(L), v = C.toNum(vals[st]);
@@ -175,7 +177,8 @@
   /* Monthly shares with k (numerator) and n: months below the events threshold are withheld (v null). When more than
      a third of the months with n are withheld, the card pools them by calendar year: 100 * sum k / sum n, withheld
      again below the same threshold (index.rules.suppress_rate_below_events); the current year is marked incomplete. */
-  function pooledYears(sd, cad, through) {
+  function pooledYears(sd, cad, through, key) {
+    var minN = key === 'meetings_datacenters' ? C.toNum(index.rules && index.rules.meetings_min_n) : 1;
     var thr = C.toNum(index.rules && index.rules.suppress_rate_below_events);
     var withN = sd.points.filter(function (p) { return FI.isObj(p) && C.toNum(p.n) > 0 && C.toNum(p.k) != null; });
     if (cad !== 'monthly' || thr == null || withN.length < 12) { return null; }
@@ -190,7 +193,7 @@
     return order.map(function (y) {
       var b = by[y];
       var full = through != null && through >= Date.UTC(+y, 11, 31);
-      return { t: y + '-01-01', v: b.k >= thr && b.n > 0 ? 100 * b.k / b.n : null, partial: !full };
+      return { t: y + '-01-01', v: b.k >= thr && b.n >= (minN || 1) ? 100 * b.k / b.n : null, partial: !full };
     });
   }
 
@@ -204,7 +207,7 @@
       if (through != null && pe != null && pe - FI.DAY > through) { q.partial = true; }
       return q;
     });
-    var pooled = meta.unit === 'percent' ? pooledYears(sd, cad, through) : null;
+    var pooled = meta.unit === 'percent' ? pooledYears(sd, cad, through, key) : null;
     if (pooled) { pts = pooled; cad = 'annual'; }
     var s = { id: 'st-' + key, title: topicName(meta.title), cadence: cad, format: fmtS, chart: meta.unit === 'count' ? 'bars' : 'line', points: pts,
       measure_kind: meta.unit === 'count' ? 'count' : meta.unit === 'percent' ? 'share' : 'index', breaks: (meta.breaks || []).map(function (t) { return { t: t }; }) };

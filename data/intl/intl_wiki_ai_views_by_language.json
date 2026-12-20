@@ -7988,9 +7988,9 @@
   "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/",
   "license": "CC0 1.0 (pageview data, AQS access policy; Wikidata)",
   "attribution": "Wikimedia Foundation pageview data",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "monthly",
  "pipeline": "pipelines/intl_wikipedia_ai_lang.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

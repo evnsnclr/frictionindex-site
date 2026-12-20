@@ -1,7 +1,7 @@
 {
  "id": "resp_agora_us_federal_ai_enacted",
- "title": "US federal AI policies enacted",
- "subtitle": "Documents in ETO's AGORA collection (laws, NDAA provisions, executive orders, agency rules and policies) issued by US federal authorities whose most recent activity is 'Enacted', by year of that activity; records later marked defunct (e.g. revoked orders) not counted; 55 enacted federal records whose name and text never name AI excluded; one law can contribute several provisions",
+ "title": "US federal AI policy documents in AGORA",
+ "subtitle": "Records marked ‘Enacted’ in AGORA, including laws, provisions, executive orders and agency policies. One law can contribute several records. Counts use the latest activity year and exclude revoked records, 55 documents without matching terms in the title or text and 0 undated matches. The collection is selective and recent years can be incomplete.",
  "stage": "response",
  "tier": "A",
  "chain": true,
@@ -64,9 +64,9 @@
   "url": "https://doi.org/10.5281/zenodo.13883066",
   "license": "CC BY-NC 4.0 (Zenodo/DataCite rights); ETO general terms of use",
   "attribution": "Emerging Technology Observatory, AGORA dataset (Arnold et al.), Center for Security and Emerging Technology, Georgetown University",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "ETO publishes a new AGORA version on Zenodo roughly monthly; records are added as screened, so the latest year (and recently enacted provisions) fill in late",
  "pipeline": "pipelines/acad_eto_agora.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

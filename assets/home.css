@@ -326,3 +326,11 @@ main a.hm-mover-stage:hover { text-decoration: underline; color: #000; }
   svg.hm-pre *, svg.hm-pre, .hm-wait .hm-vis, .hm-map .tm-tile { opacity: 1 !important; transform: none !important; animation: none !important; }
   .hm-bars.hm-pre .hm-bar { transform: none !important; }
 }
+
+.hm-explore { display: none; }
+@media (max-width: 599px) {
+  .hm-explore { display: flex; flex-wrap: wrap; justify-content: space-between; margin: 12px 0; gap: 8px; font-size: 16px; }
+}
+
+.sub-tools { margin: 0; white-space: nowrap; }
+@media (max-width: 900px) { .sub-line .sub-desc { display: none; } }

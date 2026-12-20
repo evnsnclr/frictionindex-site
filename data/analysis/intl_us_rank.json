@@ -107,14 +107,13 @@
    },
    "latest_any": "2025-01-01",
    "n_at_latest_any": 29,
-   "rank": 20,
-   "of": 34,
+   "rank": null,
+   "of": null,
    "t": "2021-01-01",
    "value": 5.7,
-   "reason": null,
+   "reason": "US definition differs",
    "definition_differs": true,
-   "break": true,
-   "text": "United States: 5.7% (2021), rank 20 of 34 with a value for 2021; US definition differs"
+   "break": true
   },
   {
    "id": "intl_oecd_individuals_genai",
@@ -236,13 +235,13 @@
     "suffix": ""
    },
    "rank": 3,
-   "of": 166,
+   "of": 165,
    "t": "2023-01-01",
    "value": 0.7713,
    "reason": null,
    "latest_any": "2023-01-01",
-   "n_at_latest_any": 166,
-   "text": "United States: 0.77 (2023), rank 3 of 166 with a value for 2023"
+   "n_at_latest_any": 165,
+   "text": "United States: 0.77 (2023), rank 3 of 165 with a value for 2023"
   },
   {
    "id": "intl_epoch_ai_dc_power_non_us",
@@ -348,6 +347,219 @@
    "t": null,
    "value": null,
    "reason": "no US value"
+  },
+  {
+   "id": "intl_br_bills_ai",
+   "file": "data/intl/intl_br_bills_ai.json",
+   "kind": "intl_series",
+   "title": "Bills naming AI in Brazil’s lower house",
+   "stage": "response",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (BR)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_eurostat_genai_any",
+   "file": "data/intl/intl_eurostat_genai_any.json",
+   "kind": "intl_compare",
+   "title": "Use of generative AI, Europe",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-01-01",
+   "n_at_latest_any": 29,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_eurostat_genai_education",
+   "file": "data/intl/intl_eurostat_genai_education.json",
+   "kind": "intl_compare",
+   "title": "Generative AI in education, Europe",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-01-01",
+   "n_at_latest_any": 29,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_eurostat_genai_private",
+   "file": "data/intl/intl_eurostat_genai_private.json",
+   "kind": "intl_compare",
+   "title": "Personal use of generative AI, Europe",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-01-01",
+   "n_at_latest_any": 29,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_eurostat_genai_work",
+   "file": "data/intl/intl_eurostat_genai_work.json",
+   "kind": "intl_compare",
+   "title": "Generative AI at work, Europe",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-01-01",
+   "n_at_latest_any": 29,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_indeed_ai_postings",
+   "file": "data/intl/intl_indeed_ai_postings.json",
+   "kind": "intl_compare",
+   "title": "Job postings mentioning AI (Indeed)",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "monthly",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-11-01",
+   "n_at_latest_any": 9,
+   "rank": 4,
+   "of": 9,
+   "t": "2026-11-01",
+   "value": 7.93,
+   "reason": null,
+   "text": "United States: 7.9% (Nov 2026), rank 4 of 9 with a value for Nov 2026"
+  },
+  {
+   "id": "intl_ilo_ict_employment",
+   "file": "data/intl/intl_ilo_ict_employment.json",
+   "kind": "intl_compare",
+   "title": "ICT professionals as a share of employment",
+   "stage": "context",
+   "chain": false,
+   "cadence": "quarterly",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "latest_any": "2026-07-01",
+   "n_at_latest_any": 4,
+   "rank": null,
+   "of": null,
+   "t": "2026-07-01",
+   "value": 3.6055,
+   "reason": "occupational context",
+   "segment": "ILOSTAT BA:453"
+  },
+  {
+   "id": "intl_ilo_clerks_employment",
+   "file": "data/intl/intl_ilo_clerks_employment.json",
+   "kind": "intl_compare",
+   "title": "General and keyboard clerks as a share of employment",
+   "stage": "context",
+   "chain": false,
+   "cadence": "quarterly",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "latest_any": "2026-07-01",
+   "n_at_latest_any": 4,
+   "rank": null,
+   "of": null,
+   "t": "2026-07-01",
+   "value": 1.9591,
+   "reason": "occupational context",
+   "segment": "ILOSTAT BA:453"
+  },
+  {
+   "id": "intl_un_debate_ai",
+   "file": "data/intl/intl_un_debate_ai.json",
+   "kind": "intl_series",
+   "title": "AI at the UN General Debate",
+   "stage": "attention",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (multi)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_uk_ai_headcount",
+   "file": "data/intl/intl_uk_ai_headcount.json",
+   "kind": "intl_series",
+   "title": "UK businesses reporting staff reductions linked to AI",
+   "stage": "impact",
+   "chain": true,
+   "cadence": "quarterly",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (GB)",
+   "latest_any": null,
+   "n_at_latest_any": null
   }
  ],
  "inputs": [
@@ -356,8 +568,11 @@
   "intl_anthropic_aui",
   "intl_oecd_business_ai",
   "intl_wrp_ai_help_harm_2021",
-  "intl_imf_aipi"
+  "intl_imf_aipi",
+  "intl_indeed_ai_postings",
+  "intl_ilo_ict_employment",
+  "intl_ilo_clerks_employment"
  ],
  "pipeline": "pipelines/m_intl_rank.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

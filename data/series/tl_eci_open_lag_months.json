@@ -172,7 +172,7 @@
    "t": "2026-12-01",
    "v": 6.0,
    "partial": true,
-   "n": 118
+   "n": 120
   }
  ],
  "breaks": [],
@@ -181,9 +181,10 @@
   "url": "https://epoch.ai/benchmarks",
   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
   "attribution": "Epoch AI, 'Capabilities & benchmarking', epoch.ai/benchmarks",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20",
+  "data_sha256": "1801d2f56f3fcd40f2056326b31dbd1c70be772330d60591c90137c6e6ef8232"
  },
  "refresh": "Epoch updates the zip several times a month; ECI values are re-estimated as models are added",
- "pipeline": "pipelines/epoch_open_gap.py",
- "updated": "2026-12-18"
+ "pipeline": "pipelines/epoch_eci_frontier.py",
+ "updated": "2026-12-20"
 }

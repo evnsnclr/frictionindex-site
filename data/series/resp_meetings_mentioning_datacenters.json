@@ -1,7 +1,7 @@
 {
  "id": "resp_meetings_mentioning_datacenters",
  "title": "Local meetings mentioning data centers",
- "subtitle": "Percent of US local-government meetings (LocalView, recorded on YouTube) uploaded that month whose caption transcript mentions 'data center', 'data centre' or 'server farm'",
+ "subtitle": "Share of US local-government meetings uploaded to YouTube that month with a LocalView transcript file mentioning ‘data center’, ‘data centre’ or ‘server farm’. The denominator includes placeholder files. A mention does not establish opposition or an AI project.",
  "stage": "context",
  "tier": "A",
  "chain": false,
@@ -868,10 +868,11 @@
   "name": "LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko",
   "url": "https://doi.org/10.7910/DVN/NJTBEM",
   "license": "CC0 1.0 (Harvard Dataverse dataset license)",
-  "attribution": "LocalView, Barari, Simko & Reece (doi:10.7910/DVN/NJTBEM)",
-  "retrieved": "2026-12-18"
+  "attribution": "LocalView, Barari, Simko & Reece (doi:10.7910/DVN/NJTBEM) v28.0. Replication data by Rauh, Reece & Simko (doi:10.7910/DVN/8GTN9H) v1.0. Digest of monthly state counts.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "32236dce403f502dfe5fb296584f387443156de11ecd5f18f5111ab9995235ac"
  },
  "refresh": "weekly Dataverse versions (Mondays, since 2026-07-21); upstream keeps data about six months behind the present, so the newest month is always partial",
  "pipeline": "pipelines/full_localview_datacenters.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

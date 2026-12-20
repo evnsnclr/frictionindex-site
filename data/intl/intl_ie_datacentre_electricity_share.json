@@ -295,9 +295,9 @@
   "url": "https://data.cso.ie/table/MEC02",
   "license": "CC BY 4.0 (CSO copyright policy: statistical information licensed under Creative Commons Attribution 4.0)",
   "attribution": "Central Statistics Office, Ireland",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "annual release (table updated 2026-07-07)",
  "pipeline": "pipelines/cso_ie_datacentre_electricity.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

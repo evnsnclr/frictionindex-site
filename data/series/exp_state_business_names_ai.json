@@ -1,6 +1,6 @@
 {
  "id": "exp_state_business_names_ai",
- "title": "New AI-named firms, two states",
+ "title": "AI in Colorado and Connecticut firm names",
  "subtitle": "Business entities formed or registered per month in Colorado and Connecticut whose registered name contains 'AI' as a separate word or 'artificial intelligence'",
  "stage": "exposure",
  "tier": "A",
@@ -297,16 +297,16 @@
   },
   {
    "t": "2018-03-01",
-   "v": 2,
+   "v": 5,
    "n": 14802,
-   "v_co": 2,
+   "v_co": 5,
    "v_ct": 0
   },
   {
    "t": "2018-04-01",
-   "v": 4,
+   "v": 5,
    "n": 13684,
-   "v_co": 3,
+   "v_co": 4,
    "v_ct": 1
   },
   {
@@ -318,9 +318,9 @@
   },
   {
    "t": "2018-06-01",
-   "v": 4,
+   "v": 6,
    "n": 12946,
-   "v_co": 3,
+   "v_co": 5,
    "v_ct": 1
   },
   {
@@ -423,30 +423,30 @@
   },
   {
    "t": "2019-09-01",
-   "v": 2,
+   "v": 3,
    "n": 12701,
-   "v_co": 2,
+   "v_co": 3,
    "v_ct": 0
   },
   {
    "t": "2019-10-01",
-   "v": 7,
-   "n": 13435,
-   "v_co": 6,
-   "v_ct": 1
-  },
-  {
-   "t": "2019-11-01",
    "v": 8,
-   "n": 11254,
+   "n": 13435,
    "v_co": 7,
    "v_ct": 1
   },
   {
+   "t": "2019-11-01",
+   "v": 9,
+   "n": 11254,
+   "v_co": 8,
+   "v_ct": 1
+  },
+  {
    "t": "2019-12-01",
-   "v": 1,
+   "v": 2,
    "n": 11417,
-   "v_co": 0,
+   "v_co": 1,
    "v_ct": 1
   },
   {
@@ -528,9 +528,9 @@
   },
   {
    "t": "2020-12-01",
-   "v": 8,
+   "v": 9,
    "n": 14719,
-   "v_co": 5,
+   "v_co": 6,
    "v_ct": 3
   },
   {
@@ -563,16 +563,16 @@
   },
   {
    "t": "2021-05-01",
-   "v": 6,
+   "v": 7,
    "n": 16468,
-   "v_co": 6,
+   "v_co": 7,
    "v_ct": 0
   },
   {
    "t": "2021-06-01",
-   "v": 7,
+   "v": 8,
    "n": 16324,
-   "v_co": 7,
+   "v_co": 8,
    "v_ct": 0
   },
   {
@@ -654,10 +654,10 @@
   },
   {
    "t": "2022-06-01",
-   "v": 5,
+   "v": 6,
    "n": 16834,
    "v_co": 4,
-   "v_ct": 1
+   "v_ct": 2
   },
   {
    "t": "2022-07-01",
@@ -703,23 +703,23 @@
   },
   {
    "t": "2023-01-01",
-   "v": 21,
+   "v": 22,
    "n": 25974,
    "v_co": 16,
-   "v_ct": 5
+   "v_ct": 6
   },
   {
    "t": "2023-02-01",
-   "v": 17,
+   "v": 18,
    "n": 20454,
-   "v_co": 14,
+   "v_co": 15,
    "v_ct": 3
   },
   {
    "t": "2023-03-01",
-   "v": 30,
+   "v": 31,
    "n": 24832,
-   "v_co": 27,
+   "v_co": 28,
    "v_ct": 3
   },
   {
@@ -731,23 +731,23 @@
   },
   {
    "t": "2023-05-01",
-   "v": 23,
+   "v": 24,
    "n": 26177,
-   "v_co": 21,
+   "v_co": 22,
    "v_ct": 2
   },
   {
    "t": "2023-06-01",
-   "v": 15,
+   "v": 19,
    "n": 19001,
-   "v_co": 14,
-   "v_ct": 1
+   "v_co": 16,
+   "v_ct": 3
   },
   {
    "t": "2023-07-01",
-   "v": 21,
+   "v": 22,
    "n": 18342,
-   "v_co": 17,
+   "v_co": 18,
    "v_ct": 4
   },
   {
@@ -759,9 +759,9 @@
   },
   {
    "t": "2023-09-01",
-   "v": 18,
+   "v": 19,
    "n": 18173,
-   "v_co": 13,
+   "v_co": 14,
    "v_ct": 5
   },
   {
@@ -780,9 +780,9 @@
   },
   {
    "t": "2023-12-01",
-   "v": 24,
+   "v": 26,
    "n": 17735,
-   "v_co": 20,
+   "v_co": 22,
    "v_ct": 4
   },
   {
@@ -794,30 +794,30 @@
   },
   {
    "t": "2024-02-01",
-   "v": 11,
+   "v": 12,
    "n": 18464,
-   "v_co": 10,
+   "v_co": 11,
    "v_ct": 1
   },
   {
    "t": "2024-03-01",
-   "v": 28,
+   "v": 29,
    "n": 19682,
    "v_co": 21,
-   "v_ct": 7
+   "v_ct": 8
   },
   {
    "t": "2024-04-01",
-   "v": 27,
+   "v": 30,
    "n": 19719,
-   "v_co": 22,
-   "v_ct": 5
+   "v_co": 24,
+   "v_ct": 6
   },
   {
    "t": "2024-05-01",
-   "v": 35,
+   "v": 36,
    "n": 19080,
-   "v_co": 32,
+   "v_co": 33,
    "v_ct": 3
   },
   {
@@ -836,24 +836,24 @@
   },
   {
    "t": "2024-08-01",
-   "v": 33,
+   "v": 35,
    "n": 17990,
-   "v_co": 23,
-   "v_ct": 10
+   "v_co": 24,
+   "v_ct": 11
   },
   {
    "t": "2024-09-01",
-   "v": 28,
+   "v": 29,
    "n": 18607,
    "v_co": 26,
-   "v_ct": 2
+   "v_ct": 3
   },
   {
    "t": "2024-10-01",
-   "v": 17,
+   "v": 19,
    "n": 18945,
-   "v_co": 14,
-   "v_ct": 3
+   "v_co": 15,
+   "v_ct": 4
   },
   {
    "t": "2024-11-01",
@@ -871,9 +871,9 @@
   },
   {
    "t": "2025-01-01",
-   "v": 37,
+   "v": 38,
    "n": 22286,
-   "v_co": 31,
+   "v_co": 32,
    "v_ct": 6
   },
   {
@@ -899,16 +899,16 @@
   },
   {
    "t": "2025-05-01",
-   "v": 54,
+   "v": 55,
    "n": 21191,
-   "v_co": 46,
+   "v_co": 47,
    "v_ct": 8
   },
   {
    "t": "2025-06-01",
-   "v": 53,
+   "v": 54,
    "n": 22526,
-   "v_co": 43,
+   "v_co": 44,
    "v_ct": 10
   },
   {
@@ -934,58 +934,58 @@
   },
   {
    "t": "2025-10-01",
-   "v": 71,
+   "v": 75,
    "n": 20130,
-   "v_co": 59,
+   "v_co": 63,
    "v_ct": 12
   },
   {
    "t": "2025-11-01",
-   "v": 53,
+   "v": 54,
    "n": 18078,
    "v_co": 38,
-   "v_ct": 15
+   "v_ct": 16
   },
   {
    "t": "2025-12-01",
-   "v": 44,
+   "v": 45,
    "n": 18662,
-   "v_co": 38,
+   "v_co": 39,
    "v_ct": 6
   },
   {
    "t": "2026-01-01",
-   "v": 66,
+   "v": 67,
    "n": 23578,
-   "v_co": 59,
+   "v_co": 60,
    "v_ct": 7
   },
   {
    "t": "2026-02-01",
-   "v": 69,
+   "v": 70,
    "n": 21567,
-   "v_co": 53,
+   "v_co": 54,
    "v_ct": 16
   },
   {
    "t": "2026-03-01",
-   "v": 87,
+   "v": 88,
    "n": 26372,
    "v_co": 72,
-   "v_ct": 15
+   "v_ct": 16
   },
   {
    "t": "2026-04-01",
-   "v": 109,
+   "v": 111,
    "n": 27232,
-   "v_co": 97,
+   "v_co": 99,
    "v_ct": 12
   },
   {
    "t": "2026-05-01",
-   "v": 87,
+   "v": 90,
    "n": 24395,
-   "v_co": 66,
+   "v_co": 69,
    "v_ct": 21
   },
   {
@@ -997,30 +997,30 @@
   },
   {
    "t": "2026-07-01",
-   "v": 67,
+   "v": 68,
    "n": 21803,
    "v_co": 48,
-   "v_ct": 19
+   "v_ct": 20
   },
   {
    "t": "2026-08-01",
-   "v": 71,
+   "v": 75,
    "n": 20791,
-   "v_co": 55,
-   "v_ct": 16
+   "v_co": 58,
+   "v_ct": 17
   },
   {
    "t": "2026-09-01",
-   "v": 49,
-   "n": 19729,
-   "v_co": 39,
+   "v": 50,
+   "n": 19728,
+   "v_co": 40,
    "v_ct": 10
   },
   {
    "t": "2026-10-01",
-   "v": 57,
-   "n": 20234,
-   "v_co": 45,
+   "v": 58,
+   "n": 20233,
+   "v_co": 46,
    "v_ct": 12
   },
   {
@@ -1032,23 +1032,23 @@
   },
   {
    "t": "2026-12-01",
-   "v": 36,
+   "v": 39,
    "partial": true,
-   "n": 12027,
-   "v_co": 27,
+   "n": 12731,
+   "v_co": 30,
    "v_ct": 9
   }
  ],
  "breaks": [],
- "data_through": "2026-12-17",
+ "data_through": "2026-12-18",
  "source": {
   "name": "Colorado Department of State; Connecticut Secretary of the State",
   "url": "https://data.colorado.gov/Business/Business-Entities-in-Colorado/4ykn-tg5h",
   "license": "Public Domain (both datasets' metadata); Colorado data terms require this disclaimer: \"The data made available here has been modified for use from its original source, which is the State of Colorado. THE STATE OF COLORADO MAKES NO REPRESENTATIONS OR WARRANTY AS TO THE COMPLETENESS, ACCURACY, TIMELINESS, OR CONTENT OF ANY DATA MADE AVAILABLE THROUGH THIS SITE. THE STATE OF COLORADO EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the Web feed is being used at one's own risk.\"",
   "attribution": "Colorado Department of State; Connecticut Secretary of the State",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "both registries refresh daily; the current month is partial",
  "pipeline": "pipelines/business_names_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }
