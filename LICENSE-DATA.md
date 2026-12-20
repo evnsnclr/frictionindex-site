@@ -3,7 +3,7 @@
 | scope | licence |
 |---|---|
 | code | MIT (`LICENSE`) |
-| project files (`data/overlays/access.json`, `data/reading_notes.json`, `data/registry.json`, `data/extras.json`, `data/CONTRACT.json`, `data/status.json`, `data/qa.json`, `data/site.json`, `data/manifest.json`, `data/vintages/index.json`) | CC-BY-4.0 |
+| project files (`data/overlays/access.json`, `data/analysis/expectations.json`, `data/analysis/intelligence-forecasts.json`, `data/reading_notes.json`, `data/registry.json`, `data/extras.json`, `data/CONTRACT.json`, `data/status.json`, `data/qa.json`, `data/site.json`, `data/manifest.json`, `data/vintages/index.json`) | CC-BY-4.0 |
 
 | licence | files | url |
 |---|---|---|
@@ -12,7 +12,7 @@
 | CC-BY-SA-4.0 | 7 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | CC-BY-SA | 3 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | ODbL-1.0 | 8 | https://opendatacommons.org/licenses/odbl/1-0/ |
-| CC-BY-4.0 | 126 | https://creativecommons.org/licenses/by/4.0/ |
+| CC-BY-4.0 | 128 | https://creativecommons.org/licenses/by/4.0/ |
 | CC-BY | 60 | https://creativecommons.org/licenses/ |
 | CC0-1.0 | 91 | https://creativecommons.org/publicdomain/zero/1.0/ |
 | MIT | 55 | https://opensource.org/license/mit |
@@ -180,8 +180,10 @@
 | ODbL-1.0 | `data/vintages/exp_so_dev_ai_use/2026.jsonl` | vintage snapshots of `exp_so_dev_ai_use` (licence of that series) | as assigned in data/manifest.json |
 | ODbL-1.0 | `data/vintages/sen_so_dev_ai_favorable/2026.jsonl` | vintage snapshots of `sen_so_dev_ai_favorable` (licence of that series) | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/CONTRACT.json` | project compilation | as assigned in data/manifest.json |
+| CC-BY-4.0 | `data/analysis/expectations.json` | project compilation | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/analysis/forecast_vs_actual.json` | Epoch AI, AI chip sales | CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit) |
 | CC-BY-4.0 | `data/analysis/forecast_vs_actual.json` | Epoch AI, Data on AI companies | CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit) |
+| CC-BY-4.0 | `data/analysis/intelligence-forecasts.json` | project compilation | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/analysis/intl_us_rank.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/analysis/movers.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | CC-BY-4.0 | `data/extras.json` | project compilation | as assigned in data/manifest.json |

@@ -1,0 +1,152 @@
+{
+  "reviewed": "2026-12-20",
+  "tracks": [
+    {
+      "family": "AGI",
+      "kind": "Research survey",
+      "source": "AI Impacts",
+      "target": "High-level machine intelligence (HLMI)",
+      "definition": "Unaided machines could outperform people at lower cost on every task except those that inherently favor humans. The question assumes continued scientific progress and concerns feasibility, regardless of adoption.",
+      "measure": "Year at which the combined probability reaches 50%",
+      "note": "The 2022 summary gives 2059. The 2023 paper uses 2060 for that round and reports a 13-year shift. Its survey covered more conferences.",
+      "observations": [
+        {
+          "asof": "2016",
+          "year": 2061,
+          "probability": 0.5,
+          "url": "https://aiimpacts.org/2022-expert-survey-on-progress-in-ai/"
+        },
+        {
+          "asof": "2022",
+          "year": 2059,
+          "later_comparison_year": 2060,
+          "probability": 0.5,
+          "url": "https://aiimpacts.org/2022-expert-survey-on-progress-in-ai/"
+        },
+        {
+          "asof": "2023",
+          "year": 2047,
+          "probability": 0.5,
+          "url": "https://aiimpacts.org/wp-content/uploads/2023/04/Thousands_of_AI_authors_on_the_future_of_AI.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "family": "ASI",
+      "kind": "Research survey",
+      "source": "AI Impacts",
+      "target": "Superintelligence after HLMI",
+      "definition": "Machines vastly outperform people in every profession through greater capability or lower cost. The clock starts when HLMI becomes feasible, whenever that happens.",
+      "measure": "Median probability within 30 years of HLMI",
+      "note": "Both surveys also asked about the first two years after HLMI. The median was 10% in both rounds.",
+      "observations": [
+        {
+          "asof": "2016",
+          "after_hlmi_years": 30,
+          "probability": 0.5,
+          "two_year_probability": 0.1,
+          "url": "https://wiki.aiimpacts.org/ai_timelines/predictions_of_human-level_ai_timelines/ai_timeline_surveys/2016_expert_survey_on_progress_in_ai"
+        },
+        {
+          "asof": "2022",
+          "after_hlmi_years": 30,
+          "probability": 0.6,
+          "two_year_probability": 0.1,
+          "url": "https://aiimpacts.org/2022-expert-survey-on-progress-in-ai/"
+        }
+      ]
+    },
+    {
+      "family": "AGI",
+      "kind": "Forecasting platform",
+      "source": "Metaculus",
+      "target": "First demonstrated AGI",
+      "definition": "Development and demonstration of a first general AI system under the platform’s question. The historical result page does not reproduce the full test criteria.",
+      "measure": "Recorded forecast date on 1 July 2022",
+      "note": "Question 4815 asked what forecasters would predict. June 2030 is its recorded result. May 2035 was the community’s guess about that prediction.",
+      "observations": [
+        {
+          "asof": "2022-07-01",
+          "month": "2030-06",
+          "url": "https://www.metaculus.com/questions/4815/"
+        }
+      ]
+    },
+    {
+      "family": "ASI",
+      "kind": "AI lab",
+      "source": "OpenAI",
+      "target": "Superintelligence in the 2020s",
+      "definition": "Systems substantially smarter than humans, beyond what the authors call AGI. They gave no numerical threshold.",
+      "measure": "Possible arrival window",
+      "note": "The authors gave no probability. Their four-year research goal concerned alignment.",
+      "observations": [
+        {
+          "asof": "2023-07-05",
+          "window": "This decade (2020s)",
+          "url": "https://openai.com/index/introducing-superalignment/"
+        }
+      ]
+    },
+    {
+      "family": "AGI",
+      "kind": "Forecasting platform",
+      "source": "Manifold",
+      "target": "AGI before 2030",
+      "market": "96yIpZtOS5",
+      "question": "Will AI achieve AGI (Artificial General Intelligence) by 2030?",
+      "criteria_sha256": "c3faa48298adf25e2ac16189e81ec9889ece6e2ab640a2f550d1a6614039fcd3",
+      "definition": "A public demonstration before 1 January 2030 of one system with expert performance across at least five domains, adaptation without retraining, autonomous multi-day work and recognition by researchers or labs or satisfaction of the specified economic test.",
+      "measure": "Probability implied by the market price",
+      "note": "Selected trade dates since May 2026, rounded to one decimal. Trading can be sparse. The market creator judges the outcome.",
+      "observations": [
+        {
+          "asof": "2026-05-20",
+          "timestamp_ms": 1779308880559,
+          "probability": 0.5447385250839437,
+          "url": "https://manifold.markets/super61/will-ai-achieve-agi-artificial-gene"
+        },
+        {
+          "asof": "2026-07-02",
+          "timestamp_ms": 1783030003698,
+          "probability": 0.47053714987444495,
+          "url": "https://manifold.markets/super61/will-ai-achieve-agi-artificial-gene"
+        }
+      ],
+      "checked": "2026-12-20"
+    },
+    {
+      "family": "ASI",
+      "kind": "Forecasting platform",
+      "source": "Manifold",
+      "target": "ASI before 2030",
+      "market": "bef64nPBEaB8w2dZsdfH",
+      "question": "Will we get ASI before 2030?",
+      "criteria_sha256": "16c14bdeec6d2db9ca0c0604abcf2692eb61fecb35a844144ddadcf07ad7ea20",
+      "definition": "Creation and public announcement before 1 January 2030 of a system surpassing the best humans across virtually all cognitive fields, including creativity and social skills.",
+      "measure": "Probability implied by the market price",
+      "note": "Selected trade dates since May 2026, rounded to one decimal. Trading can be sparse. The market creator judges the outcome.",
+      "observations": [
+        {
+          "asof": "2026-06-28",
+          "timestamp_ms": 1782671933197,
+          "probability": 0.14999999999999994,
+          "url": "https://manifold.markets/RemNi/will-we-get-asi-before-2030"
+        },
+        {
+          "asof": "2026-09-30",
+          "timestamp_ms": 1790754151681,
+          "probability": 0.12000000000000008,
+          "url": "https://manifold.markets/RemNi/will-we-get-asi-before-2030"
+        },
+        {
+          "asof": "2026-12-13",
+          "timestamp_ms": 1797138171450,
+          "probability": 0.2272550228132297,
+          "url": "https://manifold.markets/RemNi/will-we-get-asi-before-2030"
+        }
+      ],
+      "checked": "2026-12-20"
+    }
+  ]
+}

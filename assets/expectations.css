@@ -1,0 +1,30 @@
+[data-page="expectations"] .sec { line-height: 1.45; }
+[data-page="expectations"] .sec p { max-width: 85ch; margin: 10px 0; }
+[data-page="expectations"] h3 { margin: 10px 0; font: bold var(--fs-head)/1.1 var(--serif); }
+.xp-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--gap); }
+.xp-grid article { border-top:2px solid; padding-top:10px; }
+.xp-controls { display:flex; align-items:center; flex-wrap:wrap; gap:14px; margin:18px 0; }
+.xp-controls label { font-weight:bold; max-width:100%; }
+.xp-controls select, #csv { max-width:100%; font:16px var(--sans); color:var(--ink); }
+.xp-controls select { padding:8px; border:1px solid var(--muted); background:white; }
+.xp-detail, #summary, #csv-status { font-size:var(--fs-small); color:var(--muted); }
+.xp-label { font:bold 14px var(--sans); letter-spacing:.05em; text-transform:uppercase; color:var(--section); }
+.xp-history { display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin:12px 0; }
+main .xp-history a { font: bold clamp(25px,3vw,36px)/1.15 var(--serif); color:var(--signal); text-underline-offset:4px; text-decoration-thickness:1px; }
+.xp-history small { display:block; color:var(--ink); font:15px var(--sans); margin-bottom:5px; }
+#views,#trends { max-width:960px; margin:0 auto 26px; }
+#views .bx-chart,#trends .bx-chart { aspect-ratio: 3; min-height:220px; }
+.xp-read { font-variant-numeric:tabular-nums; color:var(--signal); font-weight:bold; }
+#mentions { overflow:auto; margin:16px 0; }
+#mentions table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums; }
+#mentions th,#mentions td { text-align:right; padding:9px 6px; border-bottom:1px solid var(--rule); }
+#mentions th:first-child { text-align:left; min-width:145px; }
+#mentions thead th { min-width:110px; vertical-align:bottom; }
+#mentions tbody th { font-weight:normal; }
+#mentions tfoot { font-weight:bold; border-top:2px solid; }
+#attention summary { cursor:pointer; font-weight:bold; }
+@media(max-width:740px) {
+ .xp-grid { grid-template-columns:1fr; }
+ #mentions { font-size:15px; }
+ #mentions th:first-child { position:sticky; left:0; background:var(--paper); }
+}

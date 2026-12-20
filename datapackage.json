@@ -6720,6 +6720,32 @@
    ]
   },
   {
+   "name": "expectations",
+   "path": "data/analysis/expectations.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Expectations vocabulary, Wikipedia page views and document counts",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
+   "name": "intelligence-forecasts",
+   "path": "data/analysis/intelligence-forecasts.json",
+   "format": "json",
+   "encoding": "utf-8",
+   "title": "Historical AGI and ASI forecasts and definitions",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ]
+  },
+  {
    "name": "reading-notes",
    "path": "data/reading_notes.json",
    "format": "json",

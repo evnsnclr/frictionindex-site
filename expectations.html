@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>AI expectations · Friction Index</title>
+<meta name="description" content="Track forecasts for artificial general intelligence and superintelligence, public attention and institutional response.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=97e2e773572c7e5f">
+<link rel="stylesheet" href="assets/brief.css?v=1d70eb44176409ec">
+<link rel="stylesheet" href="assets/expectations.css?v=7982c8f11111e98e">
+<meta name="fi-manifest" content="149691e672f4720f2bb5be77e1821ff26c9592b9e69477d1b9818c0503891abd">
+<meta name="fi-day" content="2026-12-20">
+<meta name="fi-edition" content="edition-b4ef85d5bdac50d19869eb68ef4d6d20b1884cad">
+</head>
+<body data-page="expectations">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top" data-issue="Sunday, December 20, 2026">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+    <a href="politics.html">Politics</a>
+    <a href="forecast.html" aria-current="true">Forecasts</a>
+  </nav>
+  <div class="mast-rule" aria-hidden="true"></div>
+</header>
+<nav class="jump" id="jump" aria-label="Sections" hidden></nav>
+<main id="main" class="page">
+  <div class="page-head">
+    <h1 class="page-title">AI expectations</h1>
+    <p class="page-aside"><a href="forecast.html">AI 2027 forecasts →</a></p>
+  </div>
+  <noscript>Enable JavaScript to explore the charts or download the two source files below.</noscript>
+  <section class="sec sec-lead" id="tracker">
+    <div class="sec-head"><h2 class="sec-name">AGI and ASI forecast tracker</h2></div>
+    <p>When might machines match people across tasks, or go far beyond them? Each forecast keeps its own definition of artificial general intelligence (AGI) or artificial superintelligence (ASI). Select a dated estimate to read its source.</p>
+    <div class="xp-controls">
+      <label>Milestone <select id="family"><option value="">Both</option><option>AGI</option><option>ASI</option></select></label>
+      <label>Source <select id="kind"><option value="">All sources</option><option>Research survey</option><option>AI lab</option><option>Forecasting platform</option></select></label>
+      <span id="summary" role="status"></span>
+    </div>
+    <div class="xp-grid" id="tracks"></div>
+  </section>
+  <section class="sec" id="attention">
+    <div class="sec-head"><h2 class="sec-name">What are people reading?</h2></div>
+    <p>Monthly views of English Wikipedia pages measure attention. A visit reveals little about what the reader expects. Some subjects, including basic income, attract readers for reasons unrelated to AI.</p>
+    <div class="xp-controls"><label>Topic <select id="topic"></select></label><label>Article <select id="article"></select></label></div>
+    <div id="views"></div>
+    <h3>Where does the language appear?</h3>
+    <p>Each column counts documents in a different sample. Dates indicate retrieval or the last count of a fixed corpus. A document counts once per row, even if it uses several terms. Select a term to explore worldwide Google search interest. Google searches for acronyms can include unrelated meanings.</p>
+    <div id="mentions"></div>
+    <h3>Google Trends · US Trending Now</h3>
+    <p id="trending-now"></p>
+    <p class="xp-detail">One daily sample captures a small list of rising searches. A missing term may still get many searches. These counts measure appearances in the list and cannot estimate search volume.</p>
+    <details><summary>Plot a Google Trends export</summary>
+      <p>Choose a single search term above and download its Interest over time CSV. The index peaks at 100 within that export. Files stay in this browser and are cleared on reload. The download covers a different measure from Trending Now.</p>
+      <label>Single-term CSV <input id="csv" type="file" accept=".csv"></label>
+      <p role="status" id="csv-status"></p><div id="trends"></div>
+    </details>
+  </section>
+  <section class="sec" id="comparison">
+    <div class="sec-head"><h2 class="sec-name">What moved first?</h2></div>
+    <p>Compare capability, business expectations, attention and legislative response from February 2023. Each panel has its own units. An earlier change alone cannot establish cause. Firms report plans for near-term use, a different question from when AGI might arrive.</p>
+    <div class="xp-grid" id="timelines"></div>
+  </section>
+  <section class="sec" id="sources">
+    <div class="sec-head"><h2 class="sec-name">Sources and limits</h2></div>
+    <p>These selected historical forecasts and text samples are a dated supplement. Survey years identify fieldwork. Other dates identify statements or platform observations. Only estimates with matching questions appear together. No common arrival date or score is calculated. Manifold observations show selected trades, which can be months apart. The collector checks prices daily. Survey and lab claims require editorial review. The linked market rules govern each outcome.</p>
+    <p>Wikipedia counts user views of each named title only, including any periods as a redirect. The first available month varies. <a href="series.html?id=wiki_ai_risk_views">AI existential risk</a> has a separate history across a title change.</p>
+    <ul>
+      <li>UN General Debate speeches in English, 2010–25.</li>
+      <li>US introduced bills and resolutions whose text contains “artificial intelligence”, searched here by display title only. Recent filings may be incomplete.</li>
+      <li>OpenAlex’s 100 most cited works per year for the last four complete years in a title search for artificial intelligence, artificial general intelligence, superintelligence, AI safety or AI alignment. This selection favors those terms.</li>
+      <li>Distinct linked headlines sampled from the first 24 pages of the Guardian’s AI topic, including opinion and related links.</li>
+    </ul>
+    <p>Ambiguous terms such as AGI and ASI require nearby AI language. Counts can miss paraphrases or include unrelated uses. A zero means no qualifying match in that sample.</p>
+    <p><a href="data/analysis/intelligence-forecasts.json" download>Forecast history (JSON)</a> · <a href="data/analysis/expectations.json" download>Page views, queries and counts (JSON)</a></p>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+<script src="assets/chart.js?v=b44fc72300522443"></script>
+<script src="assets/core.js?v=3f71e23ee76f7f94"></script>
+<script src="assets/brief.js?v=5fca62d40065053d"></script>
+<script src="assets/expectations.js?v=0e120536b1855a12"></script>
+</body>
+</html>

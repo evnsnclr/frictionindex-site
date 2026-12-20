@@ -18,6 +18,15 @@
    "sha256": "de991eae97a8cfa39496d9647a3f1f6940ca188b0b5cf9824964d5db12d34545"
   },
   {
+   "path": "data/analysis/expectations.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 65293,
+   "sha256": "e0c25206f75963cc1d3f90d2bb0c08ae386c4f361a1719073e45c99ac292c04e"
+  },
+  {
    "path": "data/analysis/forecast_vs_actual.json",
    "kind": "forecast_compare",
    "licence": [
@@ -27,6 +36,15 @@
    "bytes": 14517,
    "id": "forecast_vs_actual",
    "sha256": "f0198fbca367d44fb484278f32157e36e0b4434c546a964dc6c4c0d758fce7a3"
+  },
+  {
+   "path": "data/analysis/intelligence-forecasts.json",
+   "kind": "project",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "bytes": 6510,
+   "sha256": "b5b6372e6eb2707359d9a238e4c7e4e5c9fd3f8287e8681fe70ee2de8ec4d8c6"
   },
   {
    "path": "data/analysis/intl_us_rank.json",
@@ -3518,7 +3536,7 @@
   "members": 1,
   "mix": 5,
   "overlay": 1,
-  "project": 9,
+  "project": 11,
   "series": 102,
   "vintage": 103,
   "windows": 1
