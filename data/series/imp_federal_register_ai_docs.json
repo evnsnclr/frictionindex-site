@@ -2410,9 +2410,9 @@
   "url": "https://www.federalregister.gov/api/v1/documents/facets/monthly.json",
   "license": "Works of the U.S. federal government (17 U.S.C. 105; not copyrighted). FederalRegister.gov is not the official legal edition of the Federal Register.",
   "attribution": "Office of the Federal Register, via FederalRegister.gov",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-20"
  },
  "refresh": "daily; current month partial",
  "pipeline": "pipelines/full_federal_register_ai.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

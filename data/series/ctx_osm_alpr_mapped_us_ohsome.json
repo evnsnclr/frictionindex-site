@@ -635,7 +635,7 @@
   },
   {
    "t": "2026-12-01",
-   "v": 148892,
+   "v": 149031,
    "partial": true
   }
  ],
@@ -650,9 +650,9 @@
   "url": "https://docs.ohsome.org/ohsome-api/v2/",
   "license": "OpenStreetMap data: ODbL 1.0",
   "attribution": "Map data (c) OpenStreetMap contributors, ODbL; statistics via ohsome, HeiGIT gGmbH",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
- "refresh": "ohsome data time at this run: 2026-12-18T23:55:56+00:00",
+ "refresh": "ohsome data time at this run: 2026-12-20T20:08:53+00:00",
  "pipeline": "pipelines/full_osm_alpr_ohsome.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

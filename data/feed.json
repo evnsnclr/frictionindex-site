@@ -1,7 +1,7 @@
 {
  "id": "feed",
  "title": "What changed",
- "n": 41,
+ "n": 42,
  "items": [
   {
    "date": "2026-12-20",
@@ -156,6 +156,23 @@
    "stage": "exposure",
    "chain": true,
    "uid": "urn:uuid:09443e0a-b3ec-5aa4-b7d6-313744623f60"
+  },
+  {
+   "date": "2026-12-20",
+   "from": 24719,
+   "id": "exp_github_llm_genai_repos",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 37,
+   "t": "2026-11-01",
+   "to": 24851,
+   "title": "New GitHub repos tagged LLM/GenAI: Nov 2026 revised from 24.7k to 24.9k; 37 periods revised",
+   "series_title": "New GitHub repos tagged LLM/GenAI",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:6d46d6bd-af3e-56a4-b49c-e6cb39a2564f"
   },
   {
    "date": "2026-12-20",

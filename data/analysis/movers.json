@@ -722,7 +722,7 @@
      "n_dir": 42,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "no revisions of at least 1.0% in 5 vintages",
+     "settling_basis": "no revisions of at least 1.0% in 6 vintages",
      "text": "US plate readers on OpenStreetMap: 147,387 (Nov 2026), +2,328 vs Oct 2026; rose less than usual (against its usual monthly move in the same month of other years); deviation rank 47 of 153",
      "rank": 4
     },
@@ -794,7 +794,7 @@
      "n_dir": 78,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 3 revised period(s) in 6 vintages",
+     "settling_basis": "q90 revision lag over 3 revised period(s) in 7 vintages",
      "text": "Federal bills mentioning AI: 21 (Oct 2026), −30 vs Sep 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 41 of 405",
      "rank": 6
     },
@@ -937,7 +937,7 @@
      "n_dir": 42,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "insufficient vintages (1 < 3); partial flags only",
+     "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Presidential documents naming AI: 5 (Aug 2026), −5 vs Jul 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 56 of 210",
      "rank": 10
     },
@@ -1869,7 +1869,7 @@
      "n_dir": 116,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 6 revised period(s) in 8 vintages",
+     "settling_basis": "q90 revision lag over 7 revised period(s) in 9 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), −428 vs Oct 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 227 of 237",
      "rank": 36
     },
@@ -1977,7 +1977,7 @@
     },
     {
      "id": "exp_github_llm_genai_repos",
-     "reason": "latest settled period (2021-09-01) is older than the window allows"
+     "reason": "latest settled period (2022-01-01) is older than the window allows"
     },
     {
      "id": "exp_usaspending_ai_awards",
@@ -2679,7 +2679,7 @@
      "n_dir": 100,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 3 revised period(s) in 6 vintages",
+     "settling_basis": "q90 revision lag over 3 revised period(s) in 7 vintages",
      "text": "Federal bills mentioning AI: 21 (Oct 2026), +9 vs Oct 2025; rose more than usual (against its usual year-on-year move); deviation rank 104 of 394",
      "rank": 14
     },
@@ -3646,7 +3646,7 @@
      "n_dir": 114,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "no revisions of at least 1.0% in 5 vintages",
+     "settling_basis": "no revisions of at least 1.0% in 6 vintages",
      "text": "US plate readers on OpenStreetMap: 147,387 (Nov 2026), +94,580 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 124 of 142",
      "rank": 41
     },
@@ -3788,7 +3788,7 @@
      "n_dir": 166,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 6 revised period(s) in 8 vintages",
+     "settling_basis": "q90 revision lag over 7 revised period(s) in 9 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), +989 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 220 of 226",
      "rank": 45
     },
@@ -3860,7 +3860,7 @@
     },
     {
      "id": "exp_github_llm_genai_repos",
-     "reason": "latest settled period (2021-09-01) is older than the window allows"
+     "reason": "latest settled period (2022-01-01) is older than the window allows"
     },
     {
      "id": "exp_usaspending_ai_awards",

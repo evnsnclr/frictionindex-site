@@ -424,9 +424,9 @@
   "url": "https://www.federalreserve.gov/monetarypolicy/publications/beige-book-default.htm",
   "license": "Public domain: 'information on Board's website is in the public domain and may be copied and distributed without permission'; cite the Board as source",
   "attribution": "Board of Governors of the Federal Reserve System, Beige Book",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "eight editions a year, about two weeks before each FOMC meeting",
  "pipeline": "pipelines/beigebook_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

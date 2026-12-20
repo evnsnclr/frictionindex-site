@@ -80,6 +80,14 @@
     <summary>New LeRobot datasets: Nov 2026 revised from 5,002 to 4,971; 2 periods revised</summary>
   </entry>
   <entry>
+    <title>New GitHub repos tagged LLM/GenAI: Nov 2026 revised from 24.7k to 24.9k; 37 periods revised</title>
+    <id>urn:uuid:6d46d6bd-af3e-56a4-b49c-e6cb39a2564f</id>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_github_llm_genai_repos"/>
+    <category term="revision"/>
+    <summary>New GitHub repos tagged LLM/GenAI: Nov 2026 revised from 24.7k to 24.9k; 37 periods revised</summary>
+  </entry>
+  <entry>
     <title>New Stack Overflow questions: Nov 2026 revised from 725 to 721; 25 periods revised</title>
     <id>urn:uuid:e6bfd4c6-f8ee-5a55-a029-b7c382828c01</id>
     <updated>2026-12-20T00:00:00Z</updated>

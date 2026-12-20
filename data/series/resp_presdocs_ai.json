@@ -1302,7 +1302,7 @@
    "t": "2026-10-01",
    "v": 17,
    "partial": true,
-   "n": 89,
+   "n": 91,
    "v_title": 0
   },
   {
@@ -1319,9 +1319,9 @@
   "url": "https://api.govinfo.gov/docs/",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-20"
  },
  "refresh": "GovInfo posts documents weeks to months after their date; months ending within the last 90 days are partial",
  "pipeline": "pipelines/presidential_documents_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-20"
 }

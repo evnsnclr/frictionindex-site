@@ -448,7 +448,7 @@
    "rate_unit": null,
    "period": {
     "from": "2025-01-03",
-    "to": "2026-12-19",
+    "to": "2026-12-20",
     "partial": true
    },
    "rank_basis": "value",
@@ -632,9 +632,9 @@
    ]
   },
   "meetings": {
-   "file": "data/raw/localview/monthly_by_state.json",
-   "rows": 275951,
-   "carried": false,
+   "file": null,
+   "rows": null,
+   "carried": true,
    "series": [
     "meetings_datacenters"
    ]

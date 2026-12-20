@@ -172,9 +172,9 @@
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-20"
  },
  "refresh": "daily; a year is partial until it ends; sponsor lists of the current Congress keep growing",
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-20"
 }

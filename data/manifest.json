@@ -24,7 +24,7 @@
     "CC-BY-4.0"
    ],
    "bytes": 65293,
-   "sha256": "e0c25206f75963cc1d3f90d2bb0c08ae386c4f361a1719073e45c99ac292c04e"
+   "sha256": "7b8376114c3738e344166417158967887c8e4494ac79249b869f3c08376558cf"
   },
   {
    "path": "data/analysis/forecast_vs_actual.json",
@@ -76,7 +76,7 @@
     "CC-BY-SA"
    ],
    "bytes": 114651,
-   "sha256": "a989510499061e41800c8242e8dba143ff89219af23adbef2b13f851679bb580"
+   "sha256": "09d7b5f868a2f4f1e85739babfdfaaf707410829d18da3307ef2789735524386"
   },
   {
    "path": "data/analysis/pol_members_ai_bills.json",
@@ -87,7 +87,7 @@
    ],
    "bytes": 630081,
    "id": "pol_members_ai_bills",
-   "sha256": "5396914687c8222b96e33ceaa61178545c37a3844f8ed0198d7c3a889b4bc505"
+   "sha256": "d3cef5a5e4f657eb796114377130d43cab95d316aa574b46e6720041e434393d"
   },
   {
    "path": "data/analysis/release_window_tally.json",
@@ -129,8 +129,8 @@
     "ODbL-1.0",
     "CC-BY-4.0"
    ],
-   "bytes": 20032,
-   "sha256": "ce1d901742bbfa69c2c4e6560c349b11bba85d72be3603e23c494e79da059547"
+   "bytes": 20502,
+   "sha256": "cb553615526c30c7e332fe00cd3a7cc8c1ae5f96ac0e19d7398ad60b9d98c38b"
   },
   {
    "path": "data/forecasts/ai2027.json",
@@ -260,7 +260,7 @@
    ],
    "bytes": 3421,
    "id": "geo_pol_delegation_ai_bills",
-   "sha256": "e7bdefe84ddae6d87e0d4d9b06a0af02b386a82bce8e6232a7ea703ccf127547"
+   "sha256": "35f3826fa8271abc5e30dc709b958013da806c2f4f9a470d56a15a767d3a4d76"
   },
   {
    "path": "data/geo/geo_state_ai_bills_introduced_all.json",
@@ -722,7 +722,7 @@
    ],
    "bytes": 5177,
    "id": "mix_pol_fed_ai_bills_policy_area",
-   "sha256": "9a48eac86b808ac60a1997285071a1e7fd068753b7fad9d23a7aff48b32843e1"
+   "sha256": "14eb6c4cd4f72b07f81f5bf6b0df9f5fa55b7de02026bd4b0627d0f3766d646b"
   },
   {
    "path": "data/overlays/access.json",
@@ -748,8 +748,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 938657,
-   "sha256": "67b10f1c3a065c69a998987bcafee19bf413e218ec2085b5c7bbd691f5db37c2"
+   "bytes": 938653,
+   "sha256": "4056d034c92e13118a1ce4cab5abdcf934fac3d19cfa3ad8d02eebe06a7e95ad"
   },
   {
    "path": "data/reading_notes.json",
@@ -777,7 +777,7 @@
    ],
    "bytes": 5547,
    "id": "att_beigebook_districts_naming_ai",
-   "sha256": "d8840a819aa2e637510afd3dda5381c2d7735e0077e251855a1764265b6c2e25"
+   "sha256": "ccd80362ca69e88395be32534eed83d11842608618497a117d66fad7f3e400b8"
   },
   {
    "path": "data/series/att_hn_ai_stories.json",
@@ -787,7 +787,7 @@
    ],
    "bytes": 14834,
    "id": "att_hn_ai_stories",
-   "sha256": "008473fa69c099594ab9d39250a1d4903522ed822e611ef21fc7771562495c2f"
+   "sha256": "b67ec0119921b3ec7a9a7e8cec58369a2f1c2dcf7a6e4b20b39cd7200dc248e5"
   },
   {
    "path": "data/series/att_mc_datacenter_protest_articles.json",
@@ -907,7 +907,7 @@
    ],
    "bytes": 7732,
    "id": "ctx_osm_alpr_mapped_us_ohsome",
-   "sha256": "62a5ca433caa3732de5dbfc0d3a056f13e8b776442bc4898b023a4c785a1cbc6"
+   "sha256": "05e7ebb004df10b7ceb61b89cc3e31d4fa3202246eeb0f8b1316ded382f0f7e6"
   },
   {
    "path": "data/series/ctx_residential_electricity_price.json",
@@ -1017,7 +1017,7 @@
    ],
    "bytes": 4653,
    "id": "exp_github_llm_genai_repos",
-   "sha256": "9a9e409bff254304543bd96806744e6ca9848dea332f4cfa57a8f98d200bdd5d"
+   "sha256": "4df97c73c472e7c52ba6a3321d75b5f05c7c71fd9eaca1887ac66bf3ac547395"
   },
   {
    "path": "data/series/exp_hf_lerobot_datasets.json",
@@ -1217,7 +1217,7 @@
    ],
    "bytes": 29277,
    "id": "imp_federal_register_ai_docs",
-   "sha256": "cf58b6d720cbe4a5c361c59cd2e8304a1c35be38ba2cf1d6827a6c62bfb42f75"
+   "sha256": "bcc9f0e704ee768897bdc6ebffc9674428d7d25eab1265625263a38ed6a044ee"
   },
   {
    "path": "data/series/imp_lobbying_reports_naming_ai.json",
@@ -1247,7 +1247,7 @@
    ],
    "bytes": 29596,
    "id": "law_federal_ai_bills",
-   "sha256": "d8225c83b9f6455bbec6e1003eb444adac63545dc2f44147c94ed3e699cd64f3"
+   "sha256": "5abc8d77eaf882d56bd7065339ce03125d4d218124917d71d19cd6a1c473d764"
   },
   {
    "path": "data/series/law_federal_ai_bills_title.json",
@@ -1257,7 +1257,7 @@
    ],
    "bytes": 8115,
    "id": "law_federal_ai_bills_title",
-   "sha256": "25451bb6df07e3e4980c7d802702e78582af932e7b8d0f8c5c7b70576bfb632e"
+   "sha256": "4746e1b61eb489f747e4bbb901cbaf5f96bc30b5ca941b916458bde0f113a360"
   },
   {
    "path": "data/series/law_state_ai_bills_enacted.json",
@@ -1307,7 +1307,7 @@
    ],
    "bytes": 2798,
    "id": "pol_fed_ai_bills_bipartisan_share",
-   "sha256": "580041e00ffc17be7ed1db53dae1235fa49b05e028c770cabe998bbbd5ecc8dd"
+   "sha256": "9fc1687c467d3e18811cd14a4ba6eeac69584f8fce5cc1fceaf798203846d0e0"
   },
   {
    "path": "data/series/pol_fed_ai_bills_policy_area.json",
@@ -1317,7 +1317,7 @@
    ],
    "bytes": 4986,
    "id": "pol_fed_ai_bills_policy_area",
-   "sha256": "0937831fc339688a129e6b81643b5ece92c07e750c59a7d0c5d550d74268e89d"
+   "sha256": "1b5c59bd46132e274f055b56d2732ca5c1687a34c27192c878d315d4f96594a1"
   },
   {
    "path": "data/series/pol_fed_ai_bills_sponsor_party.json",
@@ -1327,7 +1327,7 @@
    ],
    "bytes": 4801,
    "id": "pol_fed_ai_bills_sponsor_party",
-   "sha256": "6092033212854ee08485c50bf33c5de76fd8f6a3826cc62bb2857f348bb3d487"
+   "sha256": "3f8d3c22a28dba15e33a8ececfe081e8df8d2e35c161fb56ba1554faf0cba7ec"
   },
   {
    "path": "data/series/pol_naiom_ability_trust_by_party.json",
@@ -1477,7 +1477,7 @@
    ],
    "bytes": 16488,
    "id": "resp_presdocs_ai",
-   "sha256": "0098d188b49162bde3f7f44e866f3edf6c1305f9df8b9d03d1a10c60f5ca065f"
+   "sha256": "db9f8f6cd3a8bdf7e26e9900f9c7a32dfc05eaca8a781fe1c46455708198a834"
   },
   {
    "path": "data/series/resp_regs_ai_dockets.json",
@@ -2471,8 +2471,8 @@
     "MIT",
     "US-Government-Work"
    ],
-   "bytes": 14045,
-   "sha256": "0d39f8eccb764d9b36573e95eb33fbd008aa1fb9fc52a42fce0c5c766924b08f"
+   "bytes": 14004,
+   "sha256": "2f7920024301f4844b65a36c3104c27e62d201cf2e94852e44cc5c0768e7434b"
   },
   {
    "path": "data/status.json",
@@ -2480,8 +2480,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 76588,
-   "sha256": "bd17317601233d21e351287aecff1ca8424806abd76db857fab7654a84b77b85"
+   "bytes": 76579,
+   "sha256": "6c734b128947f01a2b23d40fb84f815374e149c80347db53e88c762091d228ec"
   },
   {
    "path": "data/vintages/att_beigebook_districts_naming_ai/2026.jsonl",
@@ -2499,9 +2499,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 11958,
+   "bytes": 12152,
    "id": "att_hn_ai_stories",
-   "sha256": "7c096cfb803c90e4af86450e0e9c47c83af54a4ac56664e0141212b8106c4fc1"
+   "sha256": "7c642203494263c7026f139d072068f437d5580ec483643dcb86d24c3f57833e"
   },
   {
    "path": "data/vintages/att_mc_datacenter_protest_articles/2026.jsonl",
@@ -2619,9 +2619,9 @@
    "licence": [
     "ODbL-1.0"
    ],
-   "bytes": 4265,
+   "bytes": 4451,
    "id": "ctx_osm_alpr_mapped_us_ohsome",
-   "sha256": "8f2f54da93308cebac99242097f2ca24c458527e0feaedbdf172e094bd2f4692"
+   "sha256": "77c175d3c215e40bf20d07dcfaa4ad3bb8caf9b9d1067e0c017da8fa19c6cafe"
   },
   {
    "path": "data/vintages/ctx_residential_electricity_price/2026.jsonl",
@@ -2729,9 +2729,9 @@
    "licence": [
     "upstream-terms"
    ],
-   "bytes": 4631,
+   "bytes": 5666,
    "id": "exp_github_llm_genai_repos",
-   "sha256": "82c0d7e6581f7023ea61409957d93c7a1bb0d90086b60c32c6e2e8bd679769a7"
+   "sha256": "63a029d38a10094116120e01d00b6d1ef344449cd8980d3f5754bf347da94854"
   },
   {
    "path": "data/vintages/exp_hf_lerobot_datasets/2026.jsonl",
@@ -2970,7 +2970,7 @@
     "CC-BY-4.0"
    ],
    "bytes": 23576,
-   "sha256": "0395e429ad3931f2db84661382dc3df8d7b3dad155bcf7ec0ebc5cd1af4e1019"
+   "sha256": "0f897a6f906ad19d747697b7497c8507b93fe805c017b79c14f798c37b5d026c"
   },
   {
    "path": "data/vintages/law_federal_ai_bills/2026.jsonl",
@@ -2978,9 +2978,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 14673,
+   "bytes": 14863,
    "id": "law_federal_ai_bills",
-   "sha256": "920bb9ebd480254b7aeffaaed0b0e854f9e6f17060320cdb59c86028c5c41162"
+   "sha256": "0e3e7cfeb03acc492a8cf33bdfe7a9b7bc8ecb01405fd6aed853ffd47f7e659b"
   },
   {
    "path": "data/vintages/law_federal_ai_bills_title/2026.jsonl",
@@ -3208,9 +3208,9 @@
    "licence": [
     "US-Government-Work"
    ],
-   "bytes": 5793,
+   "bytes": 5982,
    "id": "resp_presdocs_ai",
-   "sha256": "20c1b7b4eba9485f4748b0e31f5819312b82be3c09dc01a23676f66f61959505"
+   "sha256": "4fa26109578412301758dbe8ef1749c6a61186ac8b84595adba8afcc0eb7323e"
   },
   {
    "path": "data/vintages/resp_regs_ai_dockets/2026.jsonl",

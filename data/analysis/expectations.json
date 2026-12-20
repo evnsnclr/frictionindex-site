@@ -5084,7 +5084,7 @@
   {
    "name": "US bill titles",
    "url": "https://www.govinfo.gov/app/collection/BILLS",
-   "n": 1540,
+   "n": 1541,
    "terms": {
     "artificial general intelligence": 1,
     "artificial superintelligence": 2,
@@ -5094,11 +5094,11 @@
     "Intelligence": 3
    },
    "checked": "2026-12-20",
-   "retrieved": "2026-12-18",
+   "retrieved": "2026-12-20",
    "history": [
     {
      "date": "2026-12-20",
-     "n": 1540,
+     "n": 1541,
      "groups": {
       "Intelligence": 3
      },
@@ -5191,7 +5191,7 @@
   "url": "https://trends.google.com/trending/rss?geo=US",
   "samples": [
    {
-    "checked": "2026-12-20T19:18+00:00",
+    "checked": "2026-12-20T20:23+00:00",
     "n": 10,
     "terms": {}
    }
