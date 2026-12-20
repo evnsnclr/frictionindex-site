@@ -1,0 +1,68 @@
+{
+ "id": "mix_dc_moratoria_jurisdiction_type",
+ "title": "Data center restrictions adopted, by gov type",
+ "subtitle": "Adopted (active, extended, replaced, expired or rescinded) local records whose sectors include data centers, by type of government",
+ "stage": "context",
+ "tier": "C",
+ "chain": false,
+ "names_ai": false,
+ "population": "US local moratoria and similar pauses in the Moratorium Nation inventory",
+ "measure_kind": "count",
+ "period": {
+  "from": null,
+  "to": "2026-11-07"
+ },
+ "field": "jurisdiction_type",
+ "categories": [
+  {
+   "key": "county",
+   "label": "county",
+   "value": 364
+  },
+  {
+   "key": "city",
+   "label": "city",
+   "value": 337
+  },
+  {
+   "key": "township",
+   "label": "township",
+   "value": 185
+  },
+  {
+   "key": "town",
+   "label": "town",
+   "value": 99
+  },
+  {
+   "key": "village",
+   "label": "village",
+   "value": 44
+  },
+  {
+   "key": "other",
+   "label": "other",
+   "value": 4
+  },
+  {
+   "key": "tribal",
+   "label": "tribal",
+   "value": 2
+  },
+  {
+   "key": "utility-authority",
+   "label": "utility-authority",
+   "value": 1
+  }
+ ],
+ "n": 1036,
+ "source": {
+  "name": "Moratorium Nation: U.S. Infrastructure Moratorium Data",
+  "url": "https://github.com/mjbommar/moratorium-data-2026/releases/tag/v2026.11.11.post13",
+  "license": "CC-BY-4.0 (data); MIT (code)",
+  "attribution": "Michael J. Bommarito, Moratorium Nation: U.S. Infrastructure Moratorium Data",
+  "retrieved": "2026-12-18"
+ },
+ "pipeline": "pipelines/geo_dc_moratoria.py",
+ "updated": "2026-12-18"
+}

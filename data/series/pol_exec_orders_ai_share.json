@@ -1,0 +1,171 @@
+{
+ "id": "pol_exec_orders_ai_share",
+ "title": "Executive orders naming AI",
+ "subtitle": "Executive orders signed in each year of a presidential term (20 January to 19 January) whose full text contains \"artificial intelligence\", beside all executive orders signed in that year; each point carries its administration, and a new administration starts a new segment",
+ "stage": "response",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "executive orders published in the Federal Register",
+ "measure_kind": "count",
+ "denominator": "all executive orders signed in that year of the term",
+ "default_view": "share",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "points": [
+  {
+   "t": "2009-01-20",
+   "v": 0,
+   "segment": "Barack Obama (2009-2017)",
+   "n": 44,
+   "party": "d"
+  },
+  {
+   "t": "2010-01-20",
+   "v": 0,
+   "segment": "Barack Obama (2009-2017)",
+   "n": 39,
+   "party": "d"
+  },
+  {
+   "t": "2011-01-20",
+   "v": 0,
+   "segment": "Barack Obama (2009-2017)",
+   "n": 35,
+   "party": "d"
+  },
+  {
+   "t": "2012-01-20",
+   "v": 0,
+   "segment": "Barack Obama (2009-2017)",
+   "n": 38,
+   "party": "d"
+  },
+  {
+   "t": "2013-01-20",
+   "v": 0,
+   "segment": "Barack Obama (2009-2017)",
+   "n": 24,
+   "party": "d"
+  },
+  {
+   "t": "2014-01-20",
+   "v": 0,
+   "segment": "Barack Obama (2009-2017)",
+   "n": 35,
+   "party": "d"
+  },
+  {
+   "t": "2015-01-20",
+   "v": 0,
+   "segment": "Barack Obama (2009-2017)",
+   "n": 28,
+   "party": "d"
+  },
+  {
+   "t": "2016-01-20",
+   "v": 0,
+   "segment": "Barack Obama (2009-2017)",
+   "n": 51,
+   "party": "d"
+  },
+  {
+   "t": "2017-01-20",
+   "v": 0,
+   "segment": "Donald Trump (2017-2021)",
+   "n": 58,
+   "party": "r"
+  },
+  {
+   "t": "2018-01-20",
+   "v": 1,
+   "segment": "Donald Trump (2017-2021)",
+   "n": 34,
+   "party": "r"
+  },
+  {
+   "t": "2019-01-20",
+   "v": 3,
+   "segment": "Donald Trump (2017-2021)",
+   "n": 46,
+   "party": "r"
+  },
+  {
+   "t": "2020-01-20",
+   "v": 2,
+   "segment": "Donald Trump (2017-2021)",
+   "n": 83,
+   "party": "r"
+  },
+  {
+   "t": "2021-01-20",
+   "v": 0,
+   "segment": "Joseph R. Biden Jr. (2021-2025)",
+   "n": 77,
+   "party": "d"
+  },
+  {
+   "t": "2022-01-20",
+   "v": 3,
+   "segment": "Joseph R. Biden Jr. (2021-2025)",
+   "n": 29,
+   "party": "d"
+  },
+  {
+   "t": "2023-01-20",
+   "v": 5,
+   "segment": "Joseph R. Biden Jr. (2021-2025)",
+   "n": 24,
+   "party": "d"
+  },
+  {
+   "t": "2024-01-20",
+   "v": 4,
+   "segment": "Joseph R. Biden Jr. (2021-2025)",
+   "n": 32,
+   "party": "d"
+  },
+  {
+   "t": "2025-01-20",
+   "v": 21,
+   "segment": "Donald Trump (2025-)",
+   "n": 229,
+   "party": "r"
+  },
+  {
+   "t": "2026-01-20",
+   "v": 6,
+   "partial": true,
+   "segment": "Donald Trump (2025-)",
+   "n": 70,
+   "party": "r"
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2017-01-20"
+  },
+  {
+   "t": "2021-01-20"
+  },
+  {
+   "t": "2025-01-20"
+  }
+ ],
+ "data_through": "2026-12-11",
+ "source": {
+  "name": "FederalRegister.gov API v1 (Office of the Federal Register, National Archives and Records Administration)",
+  "url": "https://www.federalregister.gov/developers/documentation/api/v1",
+  "license": "Works of the U.S. federal government (17 U.S.C. 105; not copyrighted).",
+  "attribution": "Office of the Federal Register via FederalRegister.gov. FederalRegister.gov is not the official legal edition of the Federal Register.",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "weekly; the Federal Register publishes an order within days of its signing; the current year of the term is partial",
+ "pipeline": "pipelines/pol_exec_orders_ai.py",
+ "updated": "2026-12-19"
+}

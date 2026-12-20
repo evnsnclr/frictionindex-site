@@ -1,0 +1,297 @@
+{
+ "id": "sen_ai_daily_support_ai",
+ "title": "Support further AI development",
+ "subtitle": "% of answers that agree (somewhat agree, agree or strongly agree, on a seven-point scale from strongly disagree to strongly agree) with the statement \"I support further development of artificial intelligence.\"; US adults in an online opt-in sample, about 11 new people a day, pooled by calendar month, not weighted; other lines: neither, and disagree",
+ "stage": "sentiment",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US adults recruited online through Prolific (opt-in sample, not weighted)",
+ "measure_kind": "survey_share",
+ "denominator": "answers received in the month (not weighted)",
+ "geo": "US",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_neither",
+   "label": "Neither",
+   "kind": "component"
+  },
+  {
+   "key": "v_disagree",
+   "label": "Disagree",
+   "kind": "component"
+  }
+ ],
+ "line_label": "Agree",
+ "points": [
+  {
+   "t": "2024-02-01",
+   "v": 60.67,
+   "n": 178,
+   "v_neither": 16.85,
+   "v_disagree": 22.47
+  },
+  {
+   "t": "2024-03-01",
+   "v": 70.36,
+   "n": 307,
+   "v_neither": 10.42,
+   "v_disagree": 19.22
+  },
+  {
+   "t": "2024-04-01",
+   "v": 64.77,
+   "n": 298,
+   "v_neither": 11.07,
+   "v_disagree": 24.16
+  },
+  {
+   "t": "2024-05-01",
+   "v": 73.39,
+   "n": 342,
+   "v_neither": 11.7,
+   "v_disagree": 14.91
+  },
+  {
+   "t": "2024-06-01",
+   "v": 70.93,
+   "n": 344,
+   "v_neither": 9.88,
+   "v_disagree": 19.19
+  },
+  {
+   "t": "2024-07-01",
+   "v": 73.64,
+   "n": 349,
+   "v_neither": 7.74,
+   "v_disagree": 18.62
+  },
+  {
+   "t": "2024-08-01",
+   "v": 75.29,
+   "n": 340,
+   "v_neither": 7.94,
+   "v_disagree": 16.76
+  },
+  {
+   "t": "2024-09-01",
+   "v": 74.4,
+   "n": 332,
+   "v_neither": 9.94,
+   "v_disagree": 15.66
+  },
+  {
+   "t": "2024-10-01",
+   "v": 69.68,
+   "n": 343,
+   "v_neither": 10.79,
+   "v_disagree": 19.53
+  },
+  {
+   "t": "2024-11-01",
+   "v": 74.92,
+   "n": 331,
+   "v_neither": 9.67,
+   "v_disagree": 15.41
+  },
+  {
+   "t": "2024-12-01",
+   "v": 76.54,
+   "n": 341,
+   "v_neither": 10.56,
+   "v_disagree": 12.9
+  },
+  {
+   "t": "2025-01-01",
+   "v": 72.44,
+   "n": 352,
+   "v_neither": 7.67,
+   "v_disagree": 19.89
+  },
+  {
+   "t": "2025-02-01",
+   "v": 77.99,
+   "n": 309,
+   "v_neither": 8.41,
+   "v_disagree": 13.59
+  },
+  {
+   "t": "2025-03-01",
+   "v": 76.61,
+   "n": 342,
+   "v_neither": 7.02,
+   "v_disagree": 16.37
+  },
+  {
+   "t": "2025-04-01",
+   "v": 83.64,
+   "n": 330,
+   "v_neither": 4.24,
+   "v_disagree": 12.12
+  },
+  {
+   "t": "2025-05-01",
+   "v": 77.42,
+   "n": 341,
+   "v_neither": 6.16,
+   "v_disagree": 16.42
+  },
+  {
+   "t": "2025-06-01",
+   "v": 78.85,
+   "n": 331,
+   "v_neither": 6.34,
+   "v_disagree": 14.8
+  },
+  {
+   "t": "2025-07-01",
+   "v": 73.02,
+   "n": 341,
+   "v_neither": 10.26,
+   "v_disagree": 16.72
+  },
+  {
+   "t": "2025-08-01",
+   "v": 72.97,
+   "n": 344,
+   "v_neither": 7.56,
+   "v_disagree": 19.48
+  },
+  {
+   "t": "2025-09-01",
+   "v": 71.0,
+   "n": 331,
+   "v_neither": 6.95,
+   "v_disagree": 22.05
+  },
+  {
+   "t": "2025-10-01",
+   "v": 65.88,
+   "n": 340,
+   "v_neither": 10.0,
+   "v_disagree": 24.12
+  },
+  {
+   "t": "2025-11-01",
+   "v": 60.12,
+   "n": 331,
+   "v_neither": 11.78,
+   "v_disagree": 28.1
+  },
+  {
+   "t": "2025-12-01",
+   "v": 63.55,
+   "n": 332,
+   "v_neither": 11.45,
+   "v_disagree": 25.0
+  },
+  {
+   "t": "2026-01-01",
+   "v": 60.73,
+   "n": 331,
+   "v_neither": 10.88,
+   "v_disagree": 28.4
+  },
+  {
+   "t": "2026-02-01",
+   "v": 64.17,
+   "n": 307,
+   "v_neither": 10.42,
+   "v_disagree": 25.41
+  },
+  {
+   "t": "2026-03-01",
+   "v": 60.0,
+   "n": 340,
+   "v_neither": 9.12,
+   "v_disagree": 30.88
+  },
+  {
+   "t": "2026-04-01",
+   "v": 59.06,
+   "n": 342,
+   "v_neither": 8.77,
+   "v_disagree": 32.16
+  },
+  {
+   "t": "2026-05-01",
+   "v": 58.36,
+   "n": 341,
+   "v_neither": 10.56,
+   "v_disagree": 31.09
+  },
+  {
+   "t": "2026-06-01",
+   "v": 60.3,
+   "n": 330,
+   "v_neither": 8.18,
+   "v_disagree": 31.52
+  },
+  {
+   "t": "2026-07-01",
+   "v": 66.67,
+   "n": 342,
+   "v_neither": 7.31,
+   "v_disagree": 26.02
+  },
+  {
+   "t": "2026-08-01",
+   "v": 61.82,
+   "n": 330,
+   "v_neither": 10.3,
+   "v_disagree": 27.88
+  },
+  {
+   "t": "2026-09-01",
+   "v": 54.85,
+   "n": 330,
+   "v_neither": 9.09,
+   "v_disagree": 36.06
+  },
+  {
+   "t": "2026-10-01",
+   "v": 61.29,
+   "n": 341,
+   "v_neither": 10.56,
+   "v_disagree": 28.15
+  },
+  {
+   "t": "2026-11-01",
+   "v": 66.67,
+   "n": 264,
+   "v_neither": 7.58,
+   "v_disagree": 25.76
+  },
+  {
+   "t": "2026-12-01",
+   "v": 66.13,
+   "partial": true,
+   "n": 186,
+   "v_neither": 9.68,
+   "v_disagree": 24.19
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2024-05-01"
+  }
+ ],
+ "data_through": "2026-12-17",
+ "source": {
+  "name": "AI Daily (Jason Jeffrey Jones Productions)",
+  "url": "https://jasonjones.ninja/social-science-dashboard-inator/jjjp-ai-daily-dashboard/",
+  "license": "CC BY, version not stated (the publisher: \"free for anyone to use under a Creative Commons Attribution license\")",
+  "attribution": "Jason Jeffrey Jones, AI Daily by Jason Jeffrey Jones Productions",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "weekly; the publisher adds answers every day; a month is partial until an answer dated after it arrives",
+ "pipeline": "pipelines/ai_daily_support.py",
+ "updated": "2026-12-18"
+}

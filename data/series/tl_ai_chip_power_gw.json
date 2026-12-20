@@ -1,0 +1,144 @@
+{
+ "id": "tl_ai_chip_power_gw",
+ "title": "Power of AI chips sold",
+ "subtitle": "Running total of the rated power (TDP) of AI accelerators sold worldwide since the first quarter in Epoch AI's data, in gigawatts, at quarter end; chips only, no cooling or other data-center load, no chips retired",
+ "stage": "timeline",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "AI accelerators sold worldwide, chip designers in Epoch AI's AI chip sales data",
+ "measure_kind": "amount",
+ "denominator": "chip designers with estimates that quarter",
+ "geo": "multi",
+ "cadence": "quarterly",
+ "chart": "line",
+ "format": {
+  "kind": "number",
+  "decimals": 1,
+  "suffix": " GW"
+ },
+ "points": [
+  {
+   "t": "2022-01-01",
+   "v": 0.085,
+   "segment": "fewer_designers",
+   "n": 1
+  },
+  {
+   "t": "2022-04-01",
+   "v": 0.176,
+   "segment": "fewer_designers",
+   "n": 1
+  },
+  {
+   "t": "2022-07-01",
+   "v": 0.266,
+   "segment": "fewer_designers",
+   "n": 1
+  },
+  {
+   "t": "2022-10-01",
+   "v": 0.375,
+   "partial": true,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2023-01-01",
+   "v": 0.506,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2023-04-01",
+   "v": 0.721,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2023-07-01",
+   "v": 1.036,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2023-10-01",
+   "v": 1.451,
+   "segment": "fewer_designers",
+   "n": 2
+  },
+  {
+   "t": "2024-01-01",
+   "v": 2.158,
+   "n": 6
+  },
+  {
+   "t": "2024-04-01",
+   "v": 3.03,
+   "n": 6
+  },
+  {
+   "t": "2024-07-01",
+   "v": 4.111,
+   "n": 6
+  },
+  {
+   "t": "2024-10-01",
+   "v": 5.479,
+   "n": 6
+  },
+  {
+   "t": "2025-01-01",
+   "v": 7.043,
+   "n": 6
+  },
+  {
+   "t": "2025-04-01",
+   "v": 8.675,
+   "n": 6
+  },
+  {
+   "t": "2025-07-01",
+   "v": 10.655,
+   "n": 6
+  },
+  {
+   "t": "2025-10-01",
+   "v": 13.004,
+   "n": 6
+  },
+  {
+   "t": "2026-01-01",
+   "v": 15.675,
+   "n": 6
+  },
+  {
+   "t": "2026-04-01",
+   "v": 18.897,
+   "n": 6
+  },
+  {
+   "t": "2026-07-01",
+   "v": 21.706,
+   "partial": true,
+   "n": 2
+  },
+  {
+   "t": "2026-10-01",
+   "v": 22.427,
+   "partial": true,
+   "n": 1
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "Epoch AI, AI chip sales",
+  "url": "https://epoch.ai/data/ai-chip-sales",
+  "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+  "attribution": "Epoch AI, 'AI chip sales'",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "Epoch revises estimates as company filings arrive; recent quarters are flagged incomplete",
+ "pipeline": "pipelines/epoch_chip_stock.py",
+ "updated": "2026-12-19"
+}

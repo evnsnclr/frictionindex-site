@@ -1,0 +1,189 @@
+{
+ "id": "tl_eci_open_lag_months",
+ "title": "Months open-weights AI trails closed",
+ "subtitle": "For the highest-ECI open-weights model released by month end: months from the first closed-weights model with an equal or higher ECI to that open model's release (0 if none)",
+ "stage": "timeline",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "AI models Epoch AI scores on its Capabilities Index, split by Epoch's accessibility group",
+ "measure_kind": "amount",
+ "denominator": "open-weights models scored by month end",
+ "geo": "multi",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "number",
+  "decimals": 1,
+  "suffix": " mo"
+ },
+ "points": [
+  {
+   "t": "2024-06-01",
+   "v": 4.4,
+   "n": 43
+  },
+  {
+   "t": "2024-07-01",
+   "v": 2.3,
+   "n": 48
+  },
+  {
+   "t": "2024-08-01",
+   "v": 2.3,
+   "n": 48
+  },
+  {
+   "t": "2024-09-01",
+   "v": 2.3,
+   "n": 53
+  },
+  {
+   "t": "2024-10-01",
+   "v": 2.3,
+   "n": 53
+  },
+  {
+   "t": "2024-11-01",
+   "v": 2.3,
+   "n": 53
+  },
+  {
+   "t": "2024-12-01",
+   "v": 3.4,
+   "n": 56
+  },
+  {
+   "t": "2025-01-01",
+   "v": 1.1,
+   "n": 57
+  },
+  {
+   "t": "2025-02-01",
+   "v": 1.1,
+   "n": 57
+  },
+  {
+   "t": "2025-03-01",
+   "v": 1.1,
+   "n": 60
+  },
+  {
+   "t": "2025-04-01",
+   "v": 1.1,
+   "n": 67
+  },
+  {
+   "t": "2025-05-01",
+   "v": 5.3,
+   "n": 68
+  },
+  {
+   "t": "2025-06-01",
+   "v": 5.3,
+   "n": 68
+  },
+  {
+   "t": "2025-07-01",
+   "v": 3.8,
+   "n": 73
+  },
+  {
+   "t": "2025-08-01",
+   "v": 3.8,
+   "n": 76
+  },
+  {
+   "t": "2025-09-01",
+   "v": 5.5,
+   "n": 77
+  },
+  {
+   "t": "2025-10-01",
+   "v": 5.5,
+   "n": 77
+  },
+  {
+   "t": "2025-11-01",
+   "v": 6.7,
+   "n": 78
+  },
+  {
+   "t": "2025-12-01",
+   "v": 7.5,
+   "n": 80
+  },
+  {
+   "t": "2026-01-01",
+   "v": 5.7,
+   "n": 81
+  },
+  {
+   "t": "2026-02-01",
+   "v": 5.7,
+   "n": 85
+  },
+  {
+   "t": "2026-03-01",
+   "v": 5.7,
+   "n": 85
+  },
+  {
+   "t": "2026-04-01",
+   "v": 5.0,
+   "n": 94
+  },
+  {
+   "t": "2026-05-01",
+   "v": 5.0,
+   "n": 94
+  },
+  {
+   "t": "2026-06-01",
+   "v": 6.1,
+   "n": 99
+  },
+  {
+   "t": "2026-07-01",
+   "v": 4.4,
+   "n": 103
+  },
+  {
+   "t": "2026-08-01",
+   "v": 4.4,
+   "n": 107
+  },
+  {
+   "t": "2026-09-01",
+   "v": 4.4,
+   "n": 108
+  },
+  {
+   "t": "2026-10-01",
+   "v": 6.0,
+   "n": 114
+  },
+  {
+   "t": "2026-11-01",
+   "v": 6.0,
+   "n": 117
+  },
+  {
+   "t": "2026-12-01",
+   "v": 6.0,
+   "partial": true,
+   "n": 118
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "Epoch AI, Capabilities & benchmarking",
+  "url": "https://epoch.ai/benchmarks",
+  "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+  "attribution": "Epoch AI, 'Capabilities & benchmarking', epoch.ai/benchmarks",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "Epoch updates the zip several times a month; ECI values are re-estimated as models are added",
+ "pipeline": "pipelines/epoch_open_gap.py",
+ "updated": "2026-12-18"
+}

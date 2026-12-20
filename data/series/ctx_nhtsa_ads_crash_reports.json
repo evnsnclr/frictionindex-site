@@ -1,0 +1,368 @@
+{
+ "id": "ctx_nhtsa_ads_crash_reports",
+ "title": "Automated-driving crash reports",
+ "subtitle": "Distinct crashes involving a vehicle with an Automated Driving System, reported under NHTSA's Standing General Order 2021-01 (all versions of the order), by month of crash",
+ "stage": "context",
+ "tier": "A",
+ "chain": false,
+ "names_ai": false,
+ "population": "crashes reported to NHTSA under Standing General Order 2021-01",
+ "measure_kind": "count",
+ "geo": "US",
+ "cadence": "monthly",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0,
+  "suffix": ""
+ },
+ "points": [
+  {
+   "t": "2021-07-01",
+   "v": 12,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2021-08-01",
+   "v": 14,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2021-09-01",
+   "v": 11,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2021-10-01",
+   "v": 13,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2021-11-01",
+   "v": 14,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2021-12-01",
+   "v": 8,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-01-01",
+   "v": 11,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-02-01",
+   "v": 12,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-03-01",
+   "v": 16,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-04-01",
+   "v": 19,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-05-01",
+   "v": 15,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-06-01",
+   "v": 14,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-07-01",
+   "v": 15,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-08-01",
+   "v": 21,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-09-01",
+   "v": 11,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-10-01",
+   "v": 8,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-11-01",
+   "v": 9,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2022-12-01",
+   "v": 14,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-01-01",
+   "v": 8,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-02-01",
+   "v": 16,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-03-01",
+   "v": 22,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-04-01",
+   "v": 19,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-05-01",
+   "v": 22,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-06-01",
+   "v": 24,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-07-01",
+   "v": 29,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-08-01",
+   "v": 52,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-09-01",
+   "v": 34,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-10-01",
+   "v": 31,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-11-01",
+   "v": 11,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2023-12-01",
+   "v": 21,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-01-01",
+   "v": 24,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-02-01",
+   "v": 24,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-03-01",
+   "v": 28,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-04-01",
+   "v": 22,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-05-01",
+   "v": 42,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-06-01",
+   "v": 42,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-07-01",
+   "v": 40,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-08-01",
+   "v": 46,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-09-01",
+   "v": 66,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-10-01",
+   "v": 67,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-11-01",
+   "v": 72,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2024-12-01",
+   "v": 81,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2025-01-01",
+   "v": 78,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2025-02-01",
+   "v": 78,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2025-03-01",
+   "v": 77,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2025-04-01",
+   "v": 96,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2025-05-01",
+   "v": 110,
+   "segment": "order 2021-2025"
+  },
+  {
+   "t": "2025-06-01",
+   "v": 72,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2025-07-01",
+   "v": 66,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2025-08-01",
+   "v": 61,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2025-09-01",
+   "v": 67,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2025-10-01",
+   "v": 97,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2025-11-01",
+   "v": 112,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2025-12-01",
+   "v": 109,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-01-01",
+   "v": 118,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-02-01",
+   "v": 92,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-03-01",
+   "v": 145,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-04-01",
+   "v": 142,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-05-01",
+   "v": 118,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-06-01",
+   "v": 130,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-07-01",
+   "v": 120,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-08-01",
+   "v": 130,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-09-01",
+   "v": 163,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-10-01",
+   "v": 184,
+   "partial": true,
+   "segment": "order 2025-"
+  },
+  {
+   "t": "2026-11-01",
+   "v": 35,
+   "partial": true,
+   "segment": "order 2025-"
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2025-06-01"
+  }
+ ],
+ "ai_named_share": {
+  "v": 0.3,
+  "n": 3480,
+  "basis": "distinct crashes whose report narrative contains 'artificial intelligence' or the word AI (many narratives are redacted as confidential business information)"
+ },
+ "source": {
+  "name": "National Highway Traffic Safety Administration, Standing General Order crash reports",
+  "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
+  "license": "U.S. government work (public domain)",
+  "attribution": "National Highway Traffic Safety Administration, Standing General Order 2021-01 incident report data",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "NHTSA updates the current file monthly; the latest two incident months are partial",
+ "pipeline": "pipelines/full_nhtsa_sgo_ads.py",
+ "updated": "2026-12-18"
+}

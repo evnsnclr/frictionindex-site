@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>States · Friction Index</title>
+<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/tilemap.css">
+</head>
+<body data-page="state">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html" aria-current="page">US</a>
+    <a href="world.html">World</a>
+    <a href="politics.html">Politics</a>
+    <a href="forecast.html">Forecasts</a>
+  </nav>
+</header>
+<hr class="rule">
+<main id="main">
+  <h1 class="page-title" id="st-h">United States</h1>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+  <div class="st-controls">
+    <label class="st-measure"><span class="sr-only">Measure</span><select class="field" id="st-measure"></select></label>
+    <div class="ranges" id="st-window" role="group" aria-label="Period" hidden></div>
+  </div>
+  <div class="st-map" id="st-map"></div>
+  <p class="st-readout" id="st-readout" aria-live="polite"></p>
+  <div id="st-state" hidden>
+    <table class="st-list"><thead><tr><th scope="col">Measure</th><th scope="col" class="num">Value</th><th scope="col" class="num">Place</th></tr></thead><tbody id="st-rows"></tbody></table>
+    <details class="more" id="st-over">
+      <summary id="st-over-sum">Over time</summary>
+      <div class="more-body grid" id="st-charts"></div>
+    </details>
+  </div>
+</main>
+
+<hr class="rule">
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<script src="assets/chart.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/tilemap.js"></script>
+<script src="assets/state.js"></script>
+</body>
+</html>

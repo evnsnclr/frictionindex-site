@@ -1,0 +1,220 @@
+{
+ "id": "mix_pol_fed_ai_bills_policy_area",
+ "title": "Federal AI bills by area, this Congress",
+ "subtitle": "Bills and resolutions introduced in the 119th Congress whose official title or bill-level short title contains \"artificial intelligence\", by the one policy area the Congressional Research Service assigns to each bill; table: every Congress since the 115th, dated by its first day",
+ "stage": "response",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "bills and resolutions introduced in Congress whose title names AI (GovInfo)",
+ "measure_kind": "count",
+ "period": {
+  "from": "2025-01-03",
+  "to": "2026-12-19",
+  "partial": true
+ },
+ "field": "policyArea",
+ "categories": [
+  {
+   "key": "science_technology_communications",
+   "label": "Science, Technology, Communications",
+   "value": 78
+  },
+  {
+   "key": "commerce",
+   "label": "Commerce",
+   "value": 26
+  },
+  {
+   "key": "armed_forces_and_national_security",
+   "label": "Armed Forces and National Security",
+   "value": 25
+  },
+  {
+   "key": "government_operations_and_politics",
+   "label": "Government Operations and Politics",
+   "value": 22
+  },
+  {
+   "key": "finance_and_financial_sector",
+   "label": "Finance and Financial Sector",
+   "value": 12
+  },
+  {
+   "key": "health",
+   "label": "Health",
+   "value": 12
+  },
+  {
+   "key": "labor_and_employment",
+   "label": "Labor and Employment",
+   "value": 11
+  },
+  {
+   "key": "international_affairs",
+   "label": "International Affairs",
+   "value": 10
+  },
+  {
+   "key": "education",
+   "label": "Education",
+   "value": 8
+  },
+  {
+   "key": "foreign_trade_and_international_finance",
+   "label": "Foreign Trade and International Finance",
+   "value": 7
+  },
+  {
+   "key": "crime_and_law_enforcement",
+   "label": "Crime and Law Enforcement",
+   "value": 5
+  },
+  {
+   "key": "energy",
+   "label": "Energy",
+   "value": 5
+  },
+  {
+   "key": "law",
+   "label": "Law",
+   "value": 5
+  },
+  {
+   "key": "taxation",
+   "label": "Taxation",
+   "value": 5
+  },
+  {
+   "key": "environmental_protection",
+   "label": "Environmental Protection",
+   "value": 3
+  },
+  {
+   "key": "agriculture_and_food",
+   "label": "Agriculture and Food",
+   "value": 2
+  },
+  {
+   "key": "immigration",
+   "label": "Immigration",
+   "value": 2
+  },
+  {
+   "key": "congress",
+   "label": "Congress",
+   "value": 1
+  },
+  {
+   "key": "public_lands_and_natural_resources",
+   "label": "Public Lands and Natural Resources",
+   "value": 1
+  },
+  {
+   "key": "transportation_and_public_works",
+   "label": "Transportation and Public Works",
+   "value": 1
+  },
+  {
+   "key": "unassigned",
+   "label": "No policy area assigned yet",
+   "value": 11
+  }
+ ],
+ "n": 252,
+ "table": [
+  {
+   "t": "2017-01-03",
+   "n": 6,
+   "values": {
+    "labor_and_employment": 1,
+    "science_technology_communications": 5
+   }
+  },
+  {
+   "t": "2019-01-03",
+   "n": 26,
+   "values": {
+    "armed_forces_and_national_security": 4,
+    "commerce": 5,
+    "education": 1,
+    "finance_and_financial_sector": 1,
+    "labor_and_employment": 1,
+    "science_technology_communications": 14
+   }
+  },
+  {
+   "t": "2021-01-03",
+   "n": 21,
+   "values": {
+    "armed_forces_and_national_security": 6,
+    "commerce": 1,
+    "education": 1,
+    "finance_and_financial_sector": 2,
+    "government_operations_and_politics": 6,
+    "health": 1,
+    "international_affairs": 2,
+    "labor_and_employment": 1,
+    "science_technology_communications": 1
+   }
+  },
+  {
+   "t": "2023-01-03",
+   "n": 124,
+   "values": {
+    "agriculture_and_food": 1,
+    "armed_forces_and_national_security": 16,
+    "commerce": 9,
+    "crime_and_law_enforcement": 2,
+    "education": 3,
+    "energy": 1,
+    "environmental_protection": 2,
+    "finance_and_financial_sector": 9,
+    "foreign_trade_and_international_finance": 1,
+    "government_operations_and_politics": 21,
+    "health": 9,
+    "international_affairs": 1,
+    "labor_and_employment": 1,
+    "science_technology_communications": 46,
+    "taxation": 2
+   }
+  },
+  {
+   "t": "2025-01-03",
+   "n": 252,
+   "values": {
+    "agriculture_and_food": 2,
+    "armed_forces_and_national_security": 25,
+    "commerce": 26,
+    "congress": 1,
+    "crime_and_law_enforcement": 5,
+    "education": 8,
+    "energy": 5,
+    "environmental_protection": 3,
+    "finance_and_financial_sector": 12,
+    "foreign_trade_and_international_finance": 7,
+    "government_operations_and_politics": 22,
+    "health": 12,
+    "immigration": 2,
+    "international_affairs": 10,
+    "labor_and_employment": 11,
+    "law": 5,
+    "public_lands_and_natural_resources": 1,
+    "science_technology_communications": 78,
+    "taxation": 5,
+    "transportation_and_public_works": 1,
+    "unassigned": 11
+   },
+   "partial": true
+  }
+ ],
+ "source": {
+  "name": "US Government Publishing Office, GovInfo bulk data: Bill Status (Congress.gov data)",
+  "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
+  "license": "Works of the US federal government (17 U.S.C. 105)",
+  "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
+  "retrieved": "2026-12-19"
+ },
+ "pipeline": "pipelines/pol_federal_ai_bills.py",
+ "updated": "2026-12-19"
+}

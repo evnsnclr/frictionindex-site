@@ -1,0 +1,407 @@
+/* Friction Index: international files (data/intl). Contract kinds:
+   intl_compare        {countries:[{iso2|lang, name, points}], default_countries, key?: 'iso2'|'lang'} -> multi-line chart, US emphasised,
+                       up to MAX selectable lines with a picker; breaks and definition_differs drawn as marks.
+   intl_cross_section  {values:{ISO2: n}, names?, values_mostly_harm?, components?, default_countries}  -> ranked strip with rank readout.
+   intl_series         one country's series (geo required) -> the ordinary series card.
+   All text is computed from the file. */
+(function () {
+  'use strict';
+  var FI = window.FI, C = FI.C, h = FI.h;
+  var MAX = 6;
+  var US_STYLE = ['', '#000', 2.4];
+  var OTHER_STYLE = ['', '#999', 0.9];
+  var mounted = [];
+  var uid = 0;
+
+  function keyOf(doc) { return doc && doc.key === 'lang' ? 'lang' : 'iso2'; }
+  function codeOf(doc, c) { return String(c[keyOf(doc)] || '').trim(); }
+  function emph(doc) { return keyOf(doc) === 'iso2' ? 'US' : null; }
+  function up(x) { return String(x); }
+
+  function countriesOf(doc) {
+    return (Array.isArray(doc && doc.countries) ? doc.countries : []).filter(function (c) {
+      return c && Array.isArray(c.points) && codeOf(doc, c);
+    });
+  }
+
+  /* selected lines: the emphasised country first (when present), then the chosen or default codes; at most MAX */
+  function pick(doc, chosen) {
+    var all = countriesOf(doc);
+    var by = {};
+    all.forEach(function (c) { by[codeOf(doc, c)] = c; });
+    var want = (chosen && chosen.length ? chosen : (Array.isArray(doc.default_countries) ? doc.default_countries : [])).map(up);
+    var out = [];
+    var e = emph(doc);
+    if (e && by[e] && (!chosen || chosen.indexOf(e) >= 0 || !chosen.length)) { out.push(by[e]); }
+    want.forEach(function (k) { if (by[k] && out.indexOf(by[k]) < 0 && out.length < MAX) { out.push(by[k]); } });
+    if (!out.length) { all.slice(0, Math.min(MAX, all.length)).forEach(function (c) { out.push(c); }); }
+    return out;
+  }
+
+  function linesOf(doc, list) {
+    var showOpen = FI.state.open;
+    var e = emph(doc);
+    /* no US line in the file: the lead is the first picked line (the first default), as in lineMode */
+    if (e && !list.some(function (c) { return codeOf(doc, c) === e; })) { e = null; }
+    var others = 0;
+    return list.map(function (c) {
+      var s = FI.view({ points: c.points, cadence: doc.cadence, breaks: doc.breaks }, showOpen);
+      var pts = C.cleanPoints(s).filter(function (p) { return p.v != null; });
+      var code = codeOf(doc, c);
+      var style = code === e || (!e && others++ === 0) ? US_STYLE : OTHER_STYLE;
+      return { id: code, label: String(c.name || code), short: code, pts: pts, style: style };
+    });
+  }
+
+  function fmtOf(doc) { return doc.format || { kind: 'number', decimals: 1 }; }
+
+  function draw(m) {
+    var w = Math.round(m.box.clientWidth);
+    if (!w) { return; }
+    var hgt = Math.round(m.box.clientHeight) || Math.round(w * 0.54);
+    var lines = linesOf(m.doc, pick(m.doc, m.chosen));
+    /* own extent, at most the last five years; the emphasised line drawn last (on top) */
+    var t0 = Infinity, t1 = -Infinity;
+    lines.forEach(function (l) { l.pts.forEach(function (p) { if (p.t < t0) { t0 = p.t; } if (p.t > t1) { t1 = p.t; } }); });
+    var dom = isFinite(t0) ? [Math.max(t0, C.yearsBack(t1, 5)), t1] : null;
+    var fmt = fmtOf(m.doc);
+    var lastOf = function (l) { var q = l.pts.filter(function (p) { return !dom || p.t >= dom[0]; }); return q.length ? q[q.length - 1].v : null; };
+    var withLast = lines.filter(function (l) { return lastOf(l) != null; });
+    var hiL = withLast.slice().sort(function (a, b) { return lastOf(b) - lastOf(a); })[0];
+    var loL = withLast.slice().sort(function (a, b) { return lastOf(a) - lastOf(b); })[0];
+    var leadL = lines.filter(function (l) { return l.style === US_STYLE; })[0] || lines[0];
+    /* end labels: the lead, the highest and the lowest; when the lead is itself the highest (or lowest), the next one */
+    var byLast = withLast.slice().sort(function (a, b) { return lastOf(b) - lastOf(a); });
+    if (leadL && hiL === leadL && byLast.length > 2) { hiL = byLast[1]; }
+    if (leadL && loL === leadL && byLast.length > 2) { loL = byLast[byLast.length - 2]; }
+    var labelIds = [leadL && leadL.id, hiL && hiL.id, loL && loL.id].filter(Boolean);
+    lines.sort(function (a, b) { return (a.style === US_STYLE ? 1 : 0) - (b.style === US_STYLE ? 1 : 0); });
+    var res = C.renderMulti(lines, {
+      width: w, height: hgt, domain: dom, fmt: fmt, fs: m.compact ? 11.5 : null, labelIds: labelIds, ends: true, maxTicks: 3,
+      releases: FI.state.rel ? FI.store.releases : [], ariaLabel: (m.doc.title || 'International comparison') + '. ' + lines.map(function (l) {
+        var done = l.pts.filter(function (p) { return !p.partial; });
+        var last = done.length ? done[done.length - 1] : l.pts[l.pts.length - 1];
+        return l.label + (last ? ' ' + C.fmtValue(last.v, fmt) + ' (' + C.periodLabel(last.t, m.doc.cadence) + ')' : '');
+      }).join('; ') + '.'
+    });
+    m.box.innerHTML = res.svg;
+    var svg = m.box.querySelector('svg');
+    m.lines = lines;
+    /* each country's own latest period is printed when they are not all the same */
+    var lastTs = lines.map(function (l) { var last = l.pts[l.pts.length - 1]; return last ? C.periodLabel(last.t, m.doc.cadence) : ''; });
+    var sameT = lastTs.every(function (x) { return x === lastTs[0]; });
+    var eLine = lines.filter(function (l) { return l.style === US_STYLE; })[0];
+    /* the foot names the latest complete period (an incomplete one stays drawn, hollow) */
+    var eDone = eLine ? eLine.pts.filter(function (p) { return !p.partial; }) : [];
+    var eLast = eDone.length ? eDone[eDone.length - 1] : eLine && eLine.pts.length ? eLine.pts[eLine.pts.length - 1] : null;
+    var defaultFoot = eLast ? eLine.label + ' ' + C.fmtValue(eLast.v, fmt) + ' · ' + C.periodLabel(eLast.t, m.doc.cadence) : '';
+    void sameT;
+    m.foot.textContent = defaultFoot;
+    var keyPts = ((eLine && res.meta.lines[lines.indexOf(eLine)]) || res.meta.lines[0] || { pts: [] }).pts;
+    FI.register({
+      key: 'intl-' + m.n, svg: svg,
+      snap: function (t) {
+        var best = t, bd = Infinity;
+        res.meta.lines.forEach(function (l) { l.pts.forEach(function (p) { var d = Math.abs(p.t - t); if (d < bd) { bd = d; best = p.t; } }); });
+        return best;
+      }, meta: { x: res.meta.x, plot: res.meta.plot, pts: keyPts }, multi: true,
+      keyPts: function () { return keyPts; },
+      onCross: function (t, g) {
+        var x = res.meta.plot.left + (t - res.meta.x.x0) / (res.meta.x.x1 - res.meta.x.x0) * (res.meta.plot.right - res.meta.plot.left);
+        var guide = g.querySelector('.fi-guide');
+        guide.setAttribute('x1', x); guide.setAttribute('x2', x);
+        g.setAttribute('visibility', 'visible');
+        var parts = [], open = false;
+        res.meta.lines.forEach(function (l) {
+          var best = null, bd = Infinity;
+          l.pts.forEach(function (p) { var d = Math.abs(p.t - t); if (d < bd) { bd = d; best = p; } });
+          if (best && bd <= (C.periodLen(m.doc.cadence) || 366 * FI.DAY)) { parts.push(l.id + ' ' + C.fmtValue(best.v, fmt)); if (best.partial && best.t === t) { open = true; } }
+        });
+        m.foot.textContent = C.periodLabel(t, m.doc.cadence) + (open ? ' (incomplete)' : '') + ': ' + parts.join(' · ');
+        FI.announce(m.foot.textContent);
+      },
+      onRead: function (p) { if (!p) { m.foot.textContent = defaultFoot; } }
+    });
+  }
+
+  function head(doc, item, opts) {
+    var title = String(doc.title || doc.id || 'International');
+    var hd = h(opts.heading || 'h3', { class: 'card-h' }, [opts.link ? h('a', { class: 'card-title', href: opts.link, text: title }) : document.createTextNode(title)]);
+    return [hd];
+  }
+
+  /* A comparison is drawn as lines only when the file has at least LINE_MIN periods and the lead line (the US, else
+     the first default) has at least LINE_MIN points in its latest segment; otherwise as a ranked strip of every
+     country at one period: the US's latest period (else the period with the most countries). */
+  var LINE_MIN = 4;
+  function lineMode(doc) {
+    var ts = {};
+    countriesOf(doc).forEach(function (c) { c.points.forEach(function (p) { if (p && C.toNum(p.v) != null) { ts[p.t] = 1; } }); });
+    if (Object.keys(ts).length < LINE_MIN) { return false; }
+    var lead = pick(doc, null)[0];
+    if (!lead) { return false; }
+    var pts = C.cleanPoints({ points: lead.points, breaks: doc.breaks }).filter(function (p) { return p.v != null; });
+    if (!pts.length) { return false; }
+    var seg = pts[pts.length - 1].seg;
+    return pts.filter(function (p) { return p.seg === seg; }).length >= LINE_MIN;
+  }
+  function periodValues(doc) {
+    var byT = {}, names = {}, e = emph(doc), ref = null;
+    countriesOf(doc).forEach(function (c) {
+      var code = codeOf(doc, c);
+      names[code] = String(c.name || code);
+      c.points.forEach(function (p) { var v = p && C.toNum(p.v); if (v == null || typeof p.t !== 'string') { return; } (byT[p.t] = byT[p.t] || {})[code] = v; });
+    });
+    var ts = Object.keys(byT).sort();
+    if (e) { ts.forEach(function (t) { if (byT[t][e] != null) { ref = t; } }); }
+    if (!ref) { var best = -1; ts.forEach(function (t) { var n = Object.keys(byT[t]).length; if (n >= best) { best = n; ref = t; } }); }
+    return { t: ref, values: ref ? byT[ref] : {}, names: names };
+  }
+
+  /* multi-line comparison card (a ranked strip when lines would be too short) */
+  function card(doc, opts) {
+    opts = opts || {};
+    var art = h('article', { class: 'card intl-card' + (opts.large ? ' intl-large' : ''), 'data-id': doc.id || '' });
+    head(doc, opts.item, { heading: opts.heading, link: opts.link }).forEach(function (n) { art.appendChild(n); });
+    if (!lineMode(doc)) {
+      var pv = periodValues(doc);
+      var sd = { id: doc.id, title: doc.title, key: doc.key, format: doc.format, default_countries: doc.default_countries, names: pv.names };
+      art.classList.add('intl-cross');
+      art.appendChild(strip(sd, pv.values, pv.t ? C.periodLabel(C.parseDate(pv.t), doc.cadence) : '', { fmt: fmtOf(doc), compact: opts.compact }));
+      art._fiStrip = true;
+      return art;
+    }
+    var box = h('div', { class: 'chart' + (opts.large ? ' chart-large' : '') });
+    art.appendChild(box);
+    var foot = h('p', { class: 'card-foot intl-foot' });
+    art.appendChild(foot);
+    var m = { doc: doc, box: box, foot: foot, chosen: opts.countries || null, n: uid++, compact: !!opts.compact };
+    mounted.push(m);
+    if (opts.large) { box.style.height = Math.round(Math.max(220, Math.min(window.innerHeight * 0.45, 420))) + 'px'; }
+    requestAnimationFrame(function () { draw(m); FI.onWidth(box, function () { draw(m); }); });
+    art._fiIntl = m;
+    return art;
+  }
+
+  /* country picker: search + checkboxes, at most MAX lines */
+  function picker(doc, art) {
+    var m = art._fiIntl;
+    var noun = keyOf(doc) === 'lang' ? 'languages' : 'countries';
+    var det = h('details', { class: 'picker' });
+    var sum = h('summary', { text: '' });
+    det.appendChild(sum);
+    var q = h('input', { type: 'search', class: 'field', placeholder: 'Search', autocomplete: 'off', spellcheck: 'false', 'aria-label': 'Search ' + noun });
+    det.appendChild(q);
+    var list = h('div', { class: 'picker-list' });
+    det.appendChild(list);
+    function current() { return pick(doc, m.chosen).map(function (c) { return codeOf(doc, c); }); }
+    function syncSum() { sum.textContent = noun.charAt(0).toUpperCase() + noun.slice(1); }
+    function build() {
+      list.textContent = '';
+      var cur = current();
+      var term = q.value.trim().toLowerCase();
+      countriesOf(doc).slice().sort(function (a, b) { return String(a.name).localeCompare(String(b.name)); }).forEach(function (c) {
+        var code = codeOf(doc, c);
+        if (term && (String(c.name) + ' ' + code).toLowerCase().indexOf(term) < 0 && cur.indexOf(code) < 0) { return; }
+        var cb = h('input', { type: 'checkbox', value: code });
+        cb.checked = cur.indexOf(code) >= 0;
+        cb.disabled = !cb.checked && cur.length >= MAX;
+        cb.addEventListener('change', function () {
+          var sel = current().filter(function (x) { return x !== code; });
+          if (cb.checked) { sel.push(code); }
+          m.chosen = sel.length ? sel : null;
+          if (!sel.length) { m.chosen = []; }
+          draw(m); build(); syncSum();
+        });
+        list.appendChild(h('label', { class: 'check' + (code === emph(doc) ? ' emph' : '') }, [cb, ' ' + (c.name || code) + ' (' + code + ')']));
+      });
+    }
+    q.addEventListener('input', build);
+    build(); syncSum();
+    return det;
+  }
+
+  /* ---------- cross-section: ranked strip ---------- */
+  function namesOf(doc) { return FI.isObj(doc.names) ? doc.names : {}; }
+  function ranked(values) {
+    var arr = [];
+    Object.keys(values || {}).forEach(function (k) { var v = C.toNum(values[k]); if (v != null) { arr.push({ code: k, v: v }); } });
+    arr.sort(function (a, b) { return b.v - a.v || (a.code < b.code ? -1 : 1); });
+    /* competition ranking: ties share the higher rank */
+    arr.forEach(function (x, i) { x.rank = i && arr[i - 1].v === x.v ? arr[i - 1].rank : i + 1; });
+    return arr;
+  }
+  function rankText(doc, arr, code, fmt) {
+    var x = arr.filter(function (r) { return r.code === code; })[0];
+    if (!x) { return code + ': no value'; }
+    return code + ' ' + C.fmtValue(x.v, fmt) + ' · ' + FI.ordinal(x.rank) + ' of ' + arr.length;
+  }
+
+  function stripSvg(arr, opts) {
+    var W = Math.max(200, opts.width), H = opts.height || 64, fs = 12.5;
+    var pl = 8, pr = W - 8, base = H - fs - 10;
+    var vals = arr.map(function (r) { return r.v; });
+    var lo = Math.min.apply(null, vals.concat([opts.zero ? 0 : Infinity])), hi = Math.max.apply(null, vals);
+    if (!(hi > lo)) { hi = lo + 1; }
+    function X(v) { return pl + (v - lo) / (hi - lo) * (pr - pl); }
+    var o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" class="fi-chart fi-strip" font-size="' + fs + '" role="img" aria-label="' + C.esc(opts.aria) + '">'];
+    o.push('<line x1="' + pl + '" x2="' + pr + '" y1="' + base + '" y2="' + base + '" stroke="#000" stroke-width="0.6"/>');
+    o.push('<text x="' + pl + '" y="' + (H - 3) + '" fill="#4a4a4a">' + C.esc(C.fmtValue(lo, opts.fmt)) + '</text>');
+    o.push('<text x="' + pr + '" y="' + (H - 3) + '" text-anchor="end" fill="#4a4a4a">' + C.esc(C.fmtValue(hi, opts.fmt)) + '</text>');
+    /* named ticks: the emphasised country by its code, then the highest and the lowest by name (by code when the
+       name does not fit), each only when its label stays inside the strip and clear of the labels already placed */
+    var named = [], text = {}, tw = function (t) { return String(t).length * fs * 0.6; };
+    function span(r, t) {
+      var x = X(r.v), w = tw(t);
+      var anchor = x > W - w / 2 - 2 ? 'end' : x < w / 2 + 2 ? 'start' : 'middle';
+      var l = anchor === 'end' ? x - w : anchor === 'start' ? x : x - w / 2;
+      return { anchor: anchor, l: l, r: l + w };
+    }
+    function fits(r, t) {
+      var a = span(r, t);
+      if (a.l < 0 || a.r > W) { return false; }
+      return !named.some(function (n) { var b = span(n, text[n.code]); return a.l < b.r + 8 && b.l < a.r + 8; });
+    }
+    var eRow = arr.filter(function (r) { return r.code === opts.emph; })[0];
+    if (eRow) { named.push(eRow); text[eRow.code] = eRow.code; }
+    [arr[0], arr[arr.length - 1]].forEach(function (r) {
+      if (!r || named.indexOf(r) >= 0) { return; }
+      var nm = opts.names && opts.names[r.code] ? String(opts.names[r.code]) : '';
+      var t = nm && fits(r, nm) ? nm : fits(r, r.code) ? r.code : '';
+      if (!t) { return; }
+      text[r.code] = t; named.push(r);
+    });
+    arr.forEach(function (r) {
+      var x = X(r.v);
+      var isE = r.code === opts.emph, isN = named.indexOf(r) >= 0, isD = opts.marked.indexOf(r.code) >= 0;
+      var y0 = isE ? base - 34 : isN ? base - 22 : isD ? base - 16 : base - 11;
+      o.push('<line class="fi-tick' + (isE ? ' fi-tick-e' : isN || isD ? ' fi-tick-d' : '') + '" data-code="' + C.esc(r.code) + '" x1="' + x.toFixed(2) + '" x2="' + x.toFixed(2) + '" y1="' + y0 + '" y2="' + base +
+        '" stroke="' + (isE || isN ? '#000' : isD ? '#555' : '#9a9a9a') + '" stroke-width="' + (isE ? (opts.isUS ? 2.6 : 1.8) : isN ? 1.2 : 1) + '"/>');
+      if (isE || isN) {
+        o.push('<text class="fi-tick-label" x="' + x.toFixed(2) + '" y="' + (y0 - 3) + '" text-anchor="' + span(r, text[r.code]).anchor + '" fill="#000"' + (isE && opts.isUS ? ' font-weight="bold"' : '') + '>' + C.esc(text[r.code]) + '</text>');
+      }
+    });
+    o.push('<g class="fi-hover" visibility="hidden" aria-hidden="true"><line class="fi-guide" x1="0" x2="0" y1="' + (base - 40) + '" y2="' + base + '" stroke="#000" stroke-width="0.75"/></g>');
+    o.push('</svg>');
+    return { svg: o.join(''), X: X };
+  }
+
+  /* one strip with keyboard / pointer readout */
+  function strip(doc, values, label, opts) {
+    var fmt = opts.fmt || fmtOf(doc);
+    var arr = ranked(values);
+    var e = emph(doc) || 'US';
+    var hasE = arr.some(function (r) { return r.code === e; });
+    if (!hasE) { var dc = (Array.isArray(doc.default_countries) ? doc.default_countries : []).map(up).filter(function (k) { return arr.some(function (r) { return r.code === k; }); })[0]; e = dc || (arr[0] && arr[0].code); }
+    var marked = (Array.isArray(doc.default_countries) ? doc.default_countries : []).map(up);
+    var wrap = h('div', { class: 'strip' });
+    if (label) { wrap.appendChild(h('p', { class: 'strip-label', text: label })); }
+    if (!arr.length) { wrap.appendChild(h('p', { class: 'grey', text: 'No data' })); return wrap; }
+    var box = h('div', { class: 'strip-box' });
+    wrap.appendChild(box);
+    var read = h('p', { class: 'card-foot strip-read' });
+    var defaultText = rankText(doc, arr, e, fmt);
+    read.textContent = defaultText;
+    wrap.appendChild(read);
+    var names = namesOf(doc);
+    function render() {
+      var w = Math.round(box.clientWidth);
+      if (!w) { return; }
+      var r = stripSvg(arr, { width: w, height: opts.compact ? 56 : 74, emph: e, isUS: hasE && e === 'US', marked: marked, fmt: fmt, zero: true, names: names,
+        aria: (label || doc.title || '') + '. ' + arr.length + ' countries. ' + defaultText + '.' });
+      box.innerHTML = r.svg;
+      var svg = box.querySelector('svg');
+      svg.setAttribute('tabindex', '0');
+      var idx = -1;
+      function show(i) {
+        idx = Math.max(0, Math.min(arr.length - 1, i));
+        var x = arr[idx];
+        var g = svg.querySelector('.fi-hover');
+        var gx = r.X(x.v).toFixed(2);
+        var gl = g.querySelector('line');
+        gl.setAttribute('x1', gx); gl.setAttribute('x2', gx);
+        g.setAttribute('visibility', 'visible');
+        read.textContent = (names[x.code] ? names[x.code] + ' ' : '') + rankText(doc, arr, x.code, fmt);
+        FI.announce(read.textContent);
+      }
+      svg.addEventListener('keydown', function (ev) {
+        var k = ev.key;
+        if (k === 'ArrowRight' || k === 'ArrowUp') { show(idx < 0 ? arr.length - 1 : idx - 1); }
+        else if (k === 'ArrowLeft' || k === 'ArrowDown') { show(idx < 0 ? 0 : idx + 1); }
+        else if (k === 'Home') { show(0); } else if (k === 'End') { show(arr.length - 1); }
+        else if (k === 'Escape') { idx = -1; svg.querySelector('.fi-hover').setAttribute('visibility', 'hidden'); read.textContent = defaultText; return; }
+        else { return; }
+        ev.preventDefault();
+      });
+      svg.addEventListener('pointermove', function (ev) {
+        var b = svg.getBoundingClientRect();
+        var px = (ev.clientX - b.left) / b.width * w;
+        var best = 0, bd = Infinity;
+        arr.forEach(function (x, i) { var d = Math.abs(r.X(x.v) - px); if (d < bd) { bd = d; best = i; } });
+        show(best);
+      });
+      svg.addEventListener('pointerleave', function (ev) { if (ev.pointerType === 'mouse') { read.textContent = defaultText; svg.querySelector('.fi-hover').setAttribute('visibility', 'hidden'); } });
+    }
+    requestAnimationFrame(function () { render(); FI.onWidth(box, render); });
+    return wrap;
+  }
+
+  function crossSection(doc, opts) {
+    opts = opts || {};
+    var art = h('article', { class: 'card intl-card intl-cross', 'data-id': doc.id || '' });
+    head(doc, opts.item, { heading: opts.heading, link: opts.link }).forEach(function (n) { art.appendChild(n); });
+    var survey = FI.isObj(doc.values_mostly_harm);
+    art.appendChild(strip(doc, doc.values, '', opts));
+    /* the other response shares and the index components, one tap away */
+    var parts = [];
+    if (survey) { parts.push(function () { return strip(doc, doc.values_mostly_harm, responseLabel(doc, 'values_mostly_harm'), opts); }); }
+    if (!opts.compact && FI.isObj(doc.components)) {
+      Object.keys(doc.components).forEach(function (k) {
+        var cpt = doc.components[k];
+        if (!FI.isObj(cpt) || !FI.isObj(cpt.values)) { return; }
+        parts.push(function () { return strip(doc, cpt.values, String(cpt.label || k), { fmt: doc.format }); });
+      });
+    }
+    if (parts.length && !opts.compact) {
+      var det = h('details', { class: 'picker parts' }, [h('summary', { text: 'Show parts' })]);
+      var built = false;
+      det.addEventListener('toggle', function () { if (det.open && !built) { built = true; parts.forEach(function (f) { det.appendChild(f()); }); } });
+      art.appendChild(det);
+    }
+    return art;
+  }
+  /* the response a values field holds, from the field name (values = the share in the title) */
+  function responseLabel(doc, field) {
+    if (field === 'values') { return String(doc.title || '').replace(/\s*\(.*\)\s*$/, ''); }
+    var t = field.replace(/^values_/, '').replace(/_/g, ' ');
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  }
+
+  /* ---------- single-country series: the ordinary card ---------- */
+  function seriesCard(doc, item, opts) {
+    opts = opts || {};
+    FI.store.series[doc.id] = doc;
+    if (!FI.store.byId[doc.id]) {
+      FI.store.byId[doc.id] = { id: doc.id, file: item.file, stage: item.stage, tier: item.tier, chain: item.chain, population: item.population, measure_kind: item.measure_kind, kind: item.kind };
+    }
+    return FI.card(doc.id, { eager: true, keySuffix: opts.keySuffix || '', linkBase: opts.linkBase || '' });
+  }
+
+  /* compact card for the home page's international row: links to the world page */
+  function mini(doc, item) {
+    var link = 'world.html#' + encodeURIComponent(item.id);
+    if (item.kind === 'intl_cross_section') { return crossSection(doc, { item: item, compact: true, link: link, heading: 'h4' }); }
+    if (item.kind === 'intl_series') {
+      var c = seriesCard(doc, item, { keySuffix: '-mini' });
+      return c.el;
+    }
+    var art = card(doc, { item: item, link: link, heading: 'h4', compact: true });
+    return art;
+  }
+
+  window.FIIntl = {
+    card: card, picker: picker, pick: pick, crossSection: crossSection, strip: strip, ranked: ranked, rankText: rankText,
+    seriesCard: seriesCard, mini: mini, MAX: MAX, keyOf: keyOf, lineMode: lineMode, LINE_MIN: LINE_MIN,
+    redrawAll: function () { mounted = mounted.filter(function (m) { return m.box.isConnected; }); mounted.forEach(draw); }
+  };
+})();

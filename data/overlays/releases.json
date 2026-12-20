@@ -1,0 +1,388 @@
+{
+ "source": {
+  "name": "Epoch AI, 'Data on AI models' (frontier and notable model CSVs)",
+  "url": "https://epoch.ai/data/ai-models",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "Epoch AI, 'Data on AI models'. Published online at epoch.ai. Retrieved from 'https://epoch.ai/data/ai-models' [online resource]. Accessed 16 Dec 2026.",
+  "retrieved": "2026-12-17"
+ },
+ "counts": {
+  "frontier": 35,
+  "flagship": 22,
+  "total": 46
+ },
+ "flagship_rule": "pipelines/flagship_rule.json",
+ "releases": [
+  {
+   "date": "2022-03-15",
+   "name": "GPT-3.5 (davinci-002)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://platform.openai.com/docs/models/gpt-3-5"
+  },
+  {
+   "date": "2022-04-04",
+   "name": "PaLM (540B)",
+   "org": "Google Research",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://arxiv.org/abs/2204.02311"
+  },
+  {
+   "date": "2022-06-29",
+   "name": "Minerva (540B)",
+   "org": "Google",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://arxiv.org/abs/2206.14858"
+  },
+  {
+   "date": "2022-10-20",
+   "name": "Flan-PaLM 540B",
+   "org": "Google",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://arxiv.org/abs/2210.11416"
+  },
+  {
+   "date": "2022-10-20",
+   "name": "U-PaLM (540B)",
+   "org": "Google",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://arxiv.org/abs/2210.11399"
+  },
+  {
+   "date": "2022-11-30",
+   "name": "ChatGPT",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "anchor": true,
+   "src": "https://openai.com/index/chatgpt/"
+  },
+  {
+   "date": "2023-03-15",
+   "name": "GPT-4 (Mar 2023)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://arxiv.org/abs/2303.08774"
+  },
+  {
+   "date": "2023-04-10",
+   "name": "SenseChat",
+   "org": "SenseTime",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://www.sensetime.com/en/news-detail/51166397?categoryId=1072"
+  },
+  {
+   "date": "2023-05-10",
+   "name": "PaLM 2",
+   "org": "Google",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://arxiv.org/abs/2305.10403"
+  },
+  {
+   "date": "2023-06-13",
+   "name": "GPT-3.5 Turbo",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://platform.openai.com/docs/models/gpt-3.5-turbo"
+  },
+  {
+   "date": "2023-06-13",
+   "name": "GPT-4 (Jun 2023)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://arxiv.org/abs/2303.08774"
+  },
+  {
+   "date": "2023-07-11",
+   "name": "Claude 2",
+   "org": "Anthropic",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://www.anthropic.com/index/claude-2"
+  },
+  {
+   "date": "2023-09-06",
+   "name": "Falcon-180B",
+   "org": "Technology Innovation Institute",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://falconllm.tii.ae/falcon-180b.html"
+  },
+  {
+   "date": "2023-09-28",
+   "name": "Amazon Titan",
+   "org": "Amazon",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://aws.amazon.com/bedrock/titan/"
+  },
+  {
+   "date": "2023-09-28",
+   "name": "GPT-3.5 Turbo Instruct",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://platform.openai.com/docs/models/gpt-3.5-turbo"
+  },
+  {
+   "date": "2023-11-06",
+   "name": "GPT-4 Turbo (Nov 2023)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://openai.com/blog/new-models-and-developer-products-announced-at-devday"
+  },
+  {
+   "date": "2023-11-22",
+   "name": "Inflection-2",
+   "org": "Inflection AI",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://inflection.ai/inflection-2"
+  },
+  {
+   "date": "2023-12-06",
+   "name": "Gemini 1.0 Ultra",
+   "org": "Google DeepMind",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://storage.googleapis.com/deepmind-media/gemini/gemini_1_report.pdf"
+  },
+  {
+   "date": "2024-01-17",
+   "name": "GLM-4 (0116)",
+   "org": "Z.ai (Zhipu AI)",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://arxiv.org/abs/2406.12793"
+  },
+  {
+   "date": "2024-02-15",
+   "name": "Gemini 1.5 Pro",
+   "org": "Google DeepMind",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf"
+  },
+  {
+   "date": "2024-03-04",
+   "name": "Claude 3 Opus",
+   "org": "Anthropic",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://www-cdn.anthropic.com/de8ba9b01c9ab7cbabf5c33b80b7bbc618857627/Model_Card_Claude_3.pdf"
+  },
+  {
+   "date": "2024-04-09",
+   "name": "GPT-4 Turbo (Apr 2024)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://x.com/OpenAI/status/1778574613813006610"
+  },
+  {
+   "date": "2024-05-13",
+   "name": "GPT-4o",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://openai.com/index/hello-gpt-4o/"
+  },
+  {
+   "date": "2024-06-14",
+   "name": "Nemotron-4 340B",
+   "org": "Nvidia",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://blogs.nvidia.com/blog/nemotron-4-synthetic-data-generation-llm-training/"
+  },
+  {
+   "date": "2024-06-20",
+   "name": "Claude 3.5 Sonnet",
+   "org": "Anthropic",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf"
+  },
+  {
+   "date": "2024-07-23",
+   "name": "Llama 3.1-405B",
+   "org": "Meta AI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://ai.meta.com/research/publications/the-llama-3-herd-of-models/"
+  },
+  {
+   "date": "2024-08-06",
+   "name": "GPT-4o (Aug 2024)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://help.openai.com/en/articles/9624314-model-release-notes"
+  },
+  {
+   "date": "2024-08-13",
+   "name": "Grok-2",
+   "org": "xAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://x.ai/blog/grok-2"
+  },
+  {
+   "date": "2024-08-29",
+   "name": "GLM-4-Plus",
+   "org": "Z.ai (Zhipu AI)",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://bigmodel.cn/dev/howuse/glm-4"
+  },
+  {
+   "date": "2024-09-12",
+   "name": "o1-preview",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://openai.com/index/introducing-openai-o1-preview/"
+  },
+  {
+   "date": "2024-11-15",
+   "name": "Gemini-Exp-1114",
+   "org": "Google DeepMind",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://www.tomsguide.com/ai/google-gemini/google-drops-new-gemini-model-and-it-goes-straight-to-the-top-of-the-llm-leaderboard"
+  },
+  {
+   "date": "2024-11-20",
+   "name": "GPT-4o (Nov 2024)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://help.openai.com/en/articles/9624314-model-release-notes"
+  },
+  {
+   "date": "2024-12-05",
+   "name": "o1",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://openai.com/index/introducing-chatgpt-pro/"
+  },
+  {
+   "date": "2025-01-29",
+   "name": "GPT-4o (Jan 2025)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://help.openai.com/en/articles/9624314-model-release-notes"
+  },
+  {
+   "date": "2025-02-17",
+   "name": "Grok 3",
+   "org": "xAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://x.ai/blog/grok-3"
+  },
+  {
+   "date": "2025-02-27",
+   "name": "GPT-4.5",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://openai.com/index/introducing-gpt-4-5/"
+  },
+  {
+   "date": "2025-03-18",
+   "name": "Llama Nemotron Ultra 253B",
+   "org": "Nvidia",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://arxiv.org/abs/2505.00949"
+  },
+  {
+   "date": "2025-03-19",
+   "name": "o1-pro",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://openai.com/index/introducing-chatgpt-pro/"
+  },
+  {
+   "date": "2025-03-27",
+   "name": "GPT-4o (Mar 2025)",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+   "date": "2025-04-05",
+   "name": "Llama 4 Behemoth (preview)",
+   "org": "Meta AI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://ai.meta.com/blog/llama-4-multimodal-intelligence/"
+  },
+  {
+   "date": "2025-07-09",
+   "name": "Grok 4",
+   "org": "xAI",
+   "frontier": true,
+   "flagship": false,
+   "src": "https://x.ai/news/grok-4"
+  },
+  {
+   "date": "2025-08-07",
+   "name": "GPT-5",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://cdn.openai.com/gpt-5-system-card.pdf"
+  },
+  {
+   "date": "2025-10-07",
+   "name": "GPT-5 Pro",
+   "org": "OpenAI",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://cdn.openai.com/gpt-5-system-card.pdf"
+  },
+  {
+   "date": "2026-09-01",
+   "name": "Claude Fable 5.1",
+   "org": "Anthropic",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://www.anthropic.com/claude-fable-and-mythos-5-1"
+  },
+  {
+   "date": "2026-09-03",
+   "name": "GPT-6 Astra",
+   "org": "OpenAI",
+   "frontier": true,
+   "flagship": true,
+   "src": "https://epoch.ai/data/frontier_ai_models.csv"
+  },
+  {
+   "date": "2026-11-09",
+   "name": "Claude Fable 5.2",
+   "org": "Anthropic",
+   "frontier": false,
+   "flagship": true,
+   "src": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  }
+ ],
+ "pipeline": "pipelines/epoch.py",
+ "updated": "2026-12-17"
+}

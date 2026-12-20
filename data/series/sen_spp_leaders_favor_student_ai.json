@@ -1,0 +1,51 @@
+{
+ "id": "sen_spp_leaders_favor_student_ai",
+ "title": "School leaders favoring student AI use",
+ "subtitle": "% of US public school leaders answering \"Favorable\" (very or somewhat) to \"How favorable or unfavorable is your view of your students using AI for their education?\"; US Education Department school survey (NCES School Pulse Panel), weighted; every other answer is a second line",
+ "stage": "sentiment",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US public school leaders (one leader per sampled K-12 school, 50 states and DC); NCES School Pulse Panel",
+ "measure_kind": "survey_share",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 0,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_neither_unfavorable_nor_favorable",
+   "label": "Neither unfavorable nor favorable",
+   "kind": "component"
+  },
+  {
+   "key": "v_unfavorable",
+   "label": "Unfavorable",
+   "kind": "component"
+  }
+ ],
+ "points": [
+  {
+   "t": "2024-12-01",
+   "v": 42.0,
+   "segment": "AI9_v2: How favorable or unfavorable is your view of your students using AI for their education? (answer 'Favorable')",
+   "se": 1.1,
+   "v_neither_unfavorable_nor_favorable": 28.0,
+   "v_unfavorable": 31.0
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "National Center for Education Statistics, School Pulse Panel",
+  "url": "https://nces.ed.gov/surveys/spp/results.asp",
+  "license": "US federal government work (not subject to US copyright, 17 U.S.C. 105); cite NCES School Pulse Panel",
+  "attribution": "U.S. Department of Education, IES, NCES, School Pulse Panel",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "monthly SPP collections; AI items asked in some months only; tables appear 1-3 months later",
+ "pipeline": "pipelines/spp_ai.py",
+ "updated": "2026-12-18"
+}

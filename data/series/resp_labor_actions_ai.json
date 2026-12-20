@@ -1,0 +1,109 @@
+{
+ "id": "resp_labor_actions_ai",
+ "title": "Strikes and labor protests naming AI",
+ "subtitle": "US strikes and labor protests per quarter, by start date, with a stated worker demand that names AI (\"artificial intelligence\" or \"AI\"), from the first quarter the tracker recorded one; second line: strikes only",
+ "stage": "response",
+ "tier": "B",
+ "chain": true,
+ "names_ai": true,
+ "population": "US strikes and labor protests listed by the Labor Action Tracker",
+ "measure_kind": "count",
+ "denominator": "all strikes and labor protests starting that quarter",
+ "geo": "US",
+ "cadence": "quarterly",
+ "chart": "bars",
+ "format": {
+  "kind": "number",
+  "decimals": 0
+ },
+ "lines": [
+  {
+   "key": "v_strike",
+   "label": "strikes only",
+   "kind": "component"
+  }
+ ],
+ "line_label": "strikes and protests",
+ "points": [
+  {
+   "t": "2024-04-01",
+   "v": 1,
+   "n": 223,
+   "v_strike": 0
+  },
+  {
+   "t": "2024-07-01",
+   "v": 1,
+   "n": 188,
+   "v_strike": 1
+  },
+  {
+   "t": "2024-10-01",
+   "v": 1,
+   "n": 171,
+   "v_strike": 0
+  },
+  {
+   "t": "2025-01-01",
+   "v": 2,
+   "n": 234,
+   "v_strike": 0
+  },
+  {
+   "t": "2025-04-01",
+   "v": 5,
+   "n": 251,
+   "v_strike": 0
+  },
+  {
+   "t": "2025-07-01",
+   "v": 4,
+   "n": 278,
+   "v_strike": 0
+  },
+  {
+   "t": "2025-10-01",
+   "v": 1,
+   "n": 137,
+   "v_strike": 0
+  },
+  {
+   "t": "2026-01-01",
+   "v": 3,
+   "n": 166,
+   "v_strike": 1
+  },
+  {
+   "t": "2026-04-01",
+   "v": 14,
+   "n": 241,
+   "v_strike": 5
+  },
+  {
+   "t": "2026-07-01",
+   "v": 10,
+   "partial": true,
+   "n": 226,
+   "v_strike": 1
+  },
+  {
+   "t": "2026-10-01",
+   "v": 14,
+   "partial": true,
+   "n": 178,
+   "v_strike": 0
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-12-18",
+ "source": {
+  "name": "Labor Action Tracker (Cornell University ILR School and University of Illinois LER School)",
+  "url": "https://striketracker.ilr.cornell.edu/",
+  "license": "No licence stated; the tracker asks to be cited as: Kallas, J., Iyer, D. K., & Friedman, E. (2024). \"Labor Action Tracker.\" Cornell University ILR School & University of Illinois LER School",
+  "attribution": "Kallas, J., Iyer, D. K., & Friedman, E. (2024). Labor Action Tracker. Cornell University ILR School & University of Illinois LER School",
+  "retrieved": "2026-12-18"
+ },
+ "refresh": "weekly; a quarter is partial until 90 days after it ends",
+ "pipeline": "pipelines/labor_actions_ai.py",
+ "updated": "2026-12-18"
+}
