@@ -1,0 +1,92 @@
+{
+ "id": "pol_naiom_angry_by_party",
+ "title": "Angry about AI, by party",
+ "subtitle": "% of US adults rating \"Angry\" 7 or higher on a scale from 1 to 10, among those who answered, when asked \"How well do each of the following terms describe your feelings or emotions about AI (artificial intelligence)? Please answer on a scale from 1 to 10, where 1 is 'Does not describe my feelings at all' and 10 is 'Describes my feelings very well'.\"; lines: Democrats, Republicans and independents; each wave is a new national online sample of about 5,000 adults, filled to quotas (not a random sample) and weighted; point date = last day of the survey",
+ "stage": "sentiment",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US adults (national online sample filled to quotas, with oversamples; not a random sample; weighted)",
+ "measure_kind": "survey_share",
+ "denominator": "people surveyed nationally in the wave (not weighted)",
+ "geo": "US",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_d",
+   "label": "Democrats",
+   "kind": "component",
+   "party": "d"
+  },
+  {
+   "key": "v_r",
+   "label": "Republicans",
+   "kind": "component",
+   "party": "r"
+  },
+  {
+   "key": "v_i",
+   "label": "Independents",
+   "kind": "component",
+   "party": "i"
+  }
+ ],
+ "line_label": "All adults",
+ "points": [
+  {
+   "t": "2024-11-08",
+   "v": 19.36,
+   "n": 4767,
+   "v_d": 21.28,
+   "v_r": 20.24,
+   "v_i": 16.83,
+   "n_d": 2049,
+   "n_r": 1294,
+   "n_i": 1216
+  },
+  {
+   "t": "2025-08-18",
+   "v": 24.68,
+   "n": 5139,
+   "v_d": 25.54,
+   "v_r": 25.86,
+   "v_i": 22.99,
+   "n_d": 1841,
+   "n_r": 1722,
+   "n_i": 1365
+  },
+  {
+   "t": "2026-08-01",
+   "v": 29.81,
+   "n": 5154,
+   "v_d": 30.37,
+   "v_r": 32.1,
+   "v_i": 26.74,
+   "n_d": 1901,
+   "n_r": 1629,
+   "n_i": 1435
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2026-08-01"
+  }
+ ],
+ "data_through": "2026-08-01",
+ "source": {
+  "name": "National AI Opinion Monitor (Rutgers University)",
+  "url": "https://naiom.net/",
+  "license": "No licence stated; the project says: \"You may reproduce our figures and findings with credit to the National AI Opinion Monitor, Rutgers University.\"",
+  "attribution": "National AI Opinion Monitor, Rutgers University. https://naiom.net",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "monthly; new waves are discovered from the project's own list of waves",
+ "pipeline": "pipelines/pol_naiom_by_party.py",
+ "updated": "2026-12-19"
+}

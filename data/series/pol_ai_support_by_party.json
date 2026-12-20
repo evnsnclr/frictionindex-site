@@ -1,0 +1,227 @@
+{
+ "id": "pol_ai_support_by_party",
+ "title": "Support for AI, by party",
+ "subtitle": "% of answers that agree (somewhat agree, agree or strongly agree, on a seven-point scale from strongly disagree to strongly agree) with the statement \"I support further development of artificial intelligence.\", pooled by calendar quarter; lines: answers from people who call themselves Democrats, Republicans or independents (leaners are with the independents); US adults in an online opt-in sample, about 11 new people a day, not weighted; a group with fewer than 100 answers in a quarter is not shown",
+ "stage": "sentiment",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US adults recruited online through Prolific (opt-in sample, not weighted)",
+ "measure_kind": "survey_share",
+ "denominator": "answers received in the quarter (not weighted)",
+ "geo": "US",
+ "cadence": "quarterly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "lines": [
+  {
+   "key": "v_d",
+   "label": "Democrats",
+   "kind": "component",
+   "party": "d"
+  },
+  {
+   "key": "v_r",
+   "label": "Republicans",
+   "kind": "component",
+   "party": "r"
+  },
+  {
+   "key": "v_i",
+   "label": "Independents",
+   "kind": "component",
+   "party": "i"
+  }
+ ],
+ "line_label": "All answers",
+ "points": [
+  {
+   "t": "2024-01-01",
+   "v": 66.8,
+   "n": 485,
+   "v_d": 71.2,
+   "v_i": 62.2,
+   "n_d": 236,
+   "k_d": 168,
+   "n_r": 76,
+   "k_r": 48,
+   "n_i": 148,
+   "k_i": 92
+  },
+  {
+   "t": "2024-04-01",
+   "v": 69.9,
+   "n": 984,
+   "v_d": 74.5,
+   "v_r": 68.5,
+   "v_i": 65.7,
+   "n_d": 462,
+   "k_d": 344,
+   "n_r": 203,
+   "k_r": 139,
+   "n_i": 283,
+   "k_i": 186
+  },
+  {
+   "t": "2024-07-01",
+   "v": 74.4,
+   "n": 1021,
+   "v_d": 75.8,
+   "v_r": 76.9,
+   "v_i": 73.2,
+   "n_d": 372,
+   "k_d": 282,
+   "n_r": 273,
+   "k_r": 210,
+   "n_i": 339,
+   "k_i": 248
+  },
+  {
+   "t": "2024-10-01",
+   "v": 73.7,
+   "n": 1015,
+   "v_d": 74.0,
+   "v_r": 75.4,
+   "v_i": 73.8,
+   "n_d": 385,
+   "k_d": 285,
+   "n_r": 313,
+   "k_r": 236,
+   "n_i": 290,
+   "k_i": 214
+  },
+  {
+   "t": "2025-01-01",
+   "v": 75.6,
+   "n": 1003,
+   "v_d": 74.6,
+   "v_r": 82.1,
+   "v_i": 69.4,
+   "n_d": 338,
+   "k_d": 252,
+   "n_r": 369,
+   "k_r": 303,
+   "n_i": 268,
+   "k_i": 186
+  },
+  {
+   "t": "2025-04-01",
+   "v": 79.9,
+   "n": 1002,
+   "v_d": 78.3,
+   "v_r": 86.3,
+   "v_i": 73.3,
+   "n_d": 351,
+   "k_d": 275,
+   "n_r": 408,
+   "k_r": 352,
+   "n_i": 225,
+   "k_i": 165
+  },
+  {
+   "t": "2025-07-01",
+   "v": 72.3,
+   "n": 1016,
+   "v_d": 70.1,
+   "v_r": 79.6,
+   "v_i": 68.2,
+   "n_d": 395,
+   "k_d": 277,
+   "n_r": 323,
+   "k_r": 257,
+   "n_i": 277,
+   "k_i": 189
+  },
+  {
+   "t": "2025-10-01",
+   "v": 63.2,
+   "n": 1003,
+   "v_d": 57.2,
+   "v_r": 70.4,
+   "v_i": 66.0,
+   "n_d": 416,
+   "k_d": 238,
+   "n_r": 274,
+   "k_r": 193,
+   "n_i": 285,
+   "k_i": 188
+  },
+  {
+   "t": "2026-01-01",
+   "v": 61.6,
+   "n": 978,
+   "v_d": 58.2,
+   "v_r": 75.4,
+   "v_i": 59.1,
+   "n_d": 407,
+   "k_d": 237,
+   "n_r": 203,
+   "k_r": 153,
+   "n_i": 320,
+   "k_i": 189
+  },
+  {
+   "t": "2026-04-01",
+   "v": 59.2,
+   "n": 1013,
+   "v_d": 53.1,
+   "v_r": 76.1,
+   "v_i": 57.4,
+   "n_d": 448,
+   "k_d": 238,
+   "n_r": 205,
+   "k_r": 156,
+   "n_i": 319,
+   "k_i": 183
+  },
+  {
+   "t": "2026-07-01",
+   "v": 61.2,
+   "n": 1002,
+   "v_d": 57.4,
+   "v_r": 74.8,
+   "v_i": 60.5,
+   "n_d": 444,
+   "k_d": 255,
+   "n_r": 214,
+   "k_r": 160,
+   "n_i": 304,
+   "k_i": 184
+  },
+  {
+   "t": "2026-10-01",
+   "v": 64.6,
+   "partial": true,
+   "n": 802,
+   "v_d": 62.9,
+   "v_r": 77.0,
+   "v_i": 60.0,
+   "n_d": 361,
+   "k_d": 227,
+   "n_r": 178,
+   "k_r": 137,
+   "n_i": 230,
+   "k_i": 138
+  }
+ ],
+ "breaks": [
+  {
+   "t": "2024-04-01"
+  }
+ ],
+ "data_through": "2026-12-18",
+ "source": {
+  "name": "AI Daily (Jason Jeffrey Jones Productions)",
+  "url": "https://jasonjones.ninja/social-science-dashboard-inator/jjjp-ai-daily-dashboard/",
+  "license": "CC BY, version not stated (the publisher: \"free for anyone to use under a Creative Commons Attribution license\")",
+  "attribution": "Jason Jeffrey Jones, AI Daily by Jason Jeffrey Jones Productions",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "weekly; the publisher adds answers every day; a quarter is partial until an answer dated after it arrives",
+ "pipeline": "pipelines/pol_ai_support_by_party.py",
+ "updated": "2026-12-19"
+}

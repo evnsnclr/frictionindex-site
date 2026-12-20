@@ -1,0 +1,730 @@
+{
+ "id": "ai2027",
+ "kind": "forecast",
+ "title": "AI 2027 forecast paths",
+ "subtitle": "Dated numeric paths of the AI 2027 scenario that have a measured counterpart: world AI chip stock, leading-lab annualized revenue and valuation, AI data-center power; values as first captured from the publisher's site",
+ "stage": "timeline",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "dated values in the AI 2027 scenario's side panel and compute forecast tables",
+ "measure_kind": "amount",
+ "publisher": "AI Futures Project",
+ "published": "2025-04",
+ "frozen": true,
+ "baseline_captured": "2026-12-19",
+ "content_hash": "sha256:ae2b65a0afa3fd4c02e53d4a97e579b22126e055d96283e4ba8983fe33cb8fe8",
+ "upstream_hash": "sha256:ae2b65a0afa3fd4c02e53d4a97e579b22126e055d96283e4ba8983fe33cb8fe8",
+ "branches": [
+  {
+   "key": "race",
+   "label": "race"
+  },
+  {
+   "key": "slowdown",
+   "label": "slowdown"
+  }
+ ],
+ "paths": [
+  {
+   "id": "chip_stock_h100e",
+   "title": "World AI chip stock",
+   "unit": "H100e",
+   "format": {
+    "kind": "compact",
+    "decimals": 1,
+    "suffix": " H100e"
+   },
+   "location": {
+    "url": "https://ai-2027.com/research/compute-forecast",
+    "kind": "html_table",
+    "row": "Cumulative H100e available"
+   },
+   "points": [
+    {
+     "t": "2023-12-31",
+     "v": 4000000,
+     "cell": "4M",
+     "at": "column 2023",
+     "before_publication": true
+    },
+    {
+     "t": "2024-12-31",
+     "v": 8500000,
+     "cell": "8.5M",
+     "at": "column 2024",
+     "before_publication": true
+    },
+    {
+     "t": "2025-12-31",
+     "v": 18000000,
+     "cell": "18M",
+     "at": "column 2025"
+    },
+    {
+     "t": "2026-12-31",
+     "v": 40000000,
+     "cell": "40M",
+     "at": "column 2026"
+    },
+    {
+     "t": "2027-12-31",
+     "v": 100000000,
+     "cell": "100M",
+     "at": "column 2027"
+    }
+   ],
+   "compare": {
+    "actual": "tl_ai_chip_stock_h100e",
+    "same_unit": true,
+    "same_definition": false,
+    "actual_scope": "different_method",
+    "flags": [
+     "actual_counts_chips_sold_since_2022_none_retired",
+     "actual_is_median_estimate",
+     "forecast_is_rounded_table_cell"
+    ]
+   }
+  },
+  {
+   "id": "lab_revenue",
+   "title": "Leading lab annualized revenue",
+   "unit": "USD per year",
+   "format": {
+    "kind": "currency",
+    "decimals": 0,
+    "suffix": ""
+   },
+   "location": {
+    "url": "https://ai-2027.com/_next/static/chunks/1295-fefa9d76b31ffb2d.js",
+    "kind": "js_literal",
+    "found_by": "content",
+    "key": "revenue"
+   },
+   "points": [
+    {
+     "t": "2025-04-30",
+     "v": 8264170784,
+     "at": "row 2025-04-30"
+    },
+    {
+     "t": "2025-08-31",
+     "v": 12195806919,
+     "at": "row 2025-08-31"
+    },
+    {
+     "t": "2025-12-31",
+     "v": 18000000000,
+     "at": "row 2025-12-31"
+    },
+    {
+     "t": "2026-04-30",
+     "v": 26118790599,
+     "at": "row 2026-04-30"
+    },
+    {
+     "t": "2026-08-31",
+     "v": 37899512354,
+     "at": "row 2026-08-31"
+    },
+    {
+     "t": "2026-12-31",
+     "v": 55000000000,
+     "at": "row 2026-12-31"
+    },
+    {
+     "t": "2027-01-31",
+     "v": 60762491675,
+     "at": "row 2027-01-31"
+    },
+    {
+     "t": "2027-02-28",
+     "v": 67128734446,
+     "at": "row 2027-02-28"
+    },
+    {
+     "t": "2027-03-31",
+     "v": 74161984871,
+     "at": "row 2027-03-31"
+    },
+    {
+     "t": "2027-04-30",
+     "v": 81932127060,
+     "at": "row 2027-04-30"
+    },
+    {
+     "t": "2027-05-31",
+     "v": 90516367061,
+     "at": "row 2027-05-31"
+    },
+    {
+     "t": "2027-06-30",
+     "v": 100000000000,
+     "at": "row 2027-06-30"
+    },
+    {
+     "t": "2027-07-31",
+     "v": 120093695518,
+     "at": "row 2027-07-31"
+    },
+    {
+     "t": "2027-08-31",
+     "v": 144224957031,
+     "at": "row 2027-08-31"
+    },
+    {
+     "t": "2027-09-30",
+     "v": 173205080757,
+     "at": "row 2027-09-30"
+    },
+    {
+     "t": "2027-10-15",
+     "v": 190606731531,
+     "at": "row 2027-10-15"
+    },
+    {
+     "t": "2027-10-31",
+     "v": 208008382305,
+     "branch": "race",
+     "at": "row 2027-10-31, race"
+    },
+    {
+     "t": "2027-11-30",
+     "v": 249804953297,
+     "branch": "race",
+     "at": "row 2027-11-30, race"
+    },
+    {
+     "t": "2027-12-31",
+     "v": 300000000000,
+     "branch": "race",
+     "at": "row 2027-12-31, race"
+    },
+    {
+     "t": "2028-06-30",
+     "v": 950000000000,
+     "branch": "race",
+     "at": "row 2028-06-30, race"
+    },
+    {
+     "t": "2028-12-31",
+     "v": 3000000000000,
+     "branch": "race",
+     "at": "row 2028-12-31, race"
+    },
+    {
+     "t": "2029-12-31",
+     "v": 8000000000000,
+     "branch": "race",
+     "at": "row 2029-12-31, race"
+    },
+    {
+     "t": "2030-12-31",
+     "v": 24000000000000,
+     "branch": "race",
+     "at": "row 2030-12-31, race"
+    },
+    {
+     "t": "2035-12-31",
+     "v": 480000000000000,
+     "branch": "race",
+     "at": "row 2035-12-31, race"
+    },
+    {
+     "t": "2027-10-31",
+     "v": 200000000000,
+     "branch": "slowdown",
+     "at": "row 2027-10-31, slowdown"
+    },
+    {
+     "t": "2027-11-30",
+     "v": 221336383940,
+     "branch": "slowdown",
+     "at": "row 2027-11-30, slowdown"
+    },
+    {
+     "t": "2027-12-31",
+     "v": 244948974278,
+     "branch": "slowdown",
+     "at": "row 2027-12-31, slowdown"
+    },
+    {
+     "t": "2028-01-31",
+     "v": 271080601083,
+     "branch": "slowdown",
+     "at": "row 2028-01-31, slowdown"
+    },
+    {
+     "t": "2028-02-29",
+     "v": 300000000000,
+     "branch": "slowdown",
+     "at": "row 2028-02-29, slowdown"
+    },
+    {
+     "t": "2028-03-31",
+     "v": 336652225486,
+     "branch": "slowdown",
+     "at": "row 2028-03-31, slowdown"
+    },
+    {
+     "t": "2028-04-30",
+     "v": 377782403081,
+     "branch": "slowdown",
+     "at": "row 2028-04-30, slowdown"
+    },
+    {
+     "t": "2028-05-31",
+     "v": 423937622489,
+     "branch": "slowdown",
+     "at": "row 2028-05-31, slowdown"
+    },
+    {
+     "t": "2028-06-30",
+     "v": 475731813593,
+     "branch": "slowdown",
+     "at": "row 2028-06-30, slowdown"
+    },
+    {
+     "t": "2028-07-31",
+     "v": 533853912602,
+     "branch": "slowdown",
+     "at": "row 2028-07-31, slowdown"
+    },
+    {
+     "t": "2028-08-31",
+     "v": 599077025872,
+     "branch": "slowdown",
+     "at": "row 2028-08-31, slowdown"
+    },
+    {
+     "t": "2028-09-30",
+     "v": 672268713323,
+     "branch": "slowdown",
+     "at": "row 2028-09-30, slowdown"
+    },
+    {
+     "t": "2028-10-31",
+     "v": 754402528216,
+     "branch": "slowdown",
+     "at": "row 2028-10-31, slowdown"
+    },
+    {
+     "t": "2028-11-30",
+     "v": 846570966786,
+     "branch": "slowdown",
+     "at": "row 2028-11-30, slowdown"
+    },
+    {
+     "t": "2028-12-31",
+     "v": 950000000000,
+     "branch": "slowdown",
+     "at": "row 2028-12-31, slowdown"
+    },
+    {
+     "t": "2029-06-30",
+     "v": 3000000000000,
+     "branch": "slowdown",
+     "at": "row 2029-06-30, slowdown"
+    },
+    {
+     "t": "2029-12-31",
+     "v": 5000000000000,
+     "branch": "slowdown",
+     "at": "row 2029-12-31, slowdown"
+    },
+    {
+     "t": "2030-12-31",
+     "v": 20000000000000,
+     "branch": "slowdown",
+     "at": "row 2030-12-31, slowdown"
+    },
+    {
+     "t": "2035-12-31",
+     "v": 400000000000000,
+     "branch": "slowdown",
+     "at": "row 2035-12-31, slowdown"
+    }
+   ],
+   "compare": {
+    "actual": "tl_top_lab_revenue",
+    "same_unit": true,
+    "same_definition": false,
+    "actual_scope": "different_entity",
+    "forecast_entity": "fictional leading US AI company in the scenario",
+    "actual_entity": "highest annualized revenue among AI companies in Epoch AI's company data",
+    "flags": [
+     "fictional_entity",
+     "actual_is_max_over_companies",
+     "actual_mixes_run_rate_and_recurring_revenue"
+    ]
+   }
+  },
+  {
+   "id": "lab_valuation",
+   "title": "Leading lab valuation",
+   "unit": "USD",
+   "format": {
+    "kind": "currency",
+    "decimals": 0,
+    "suffix": ""
+   },
+   "location": {
+    "url": "https://ai-2027.com/_next/static/chunks/1295-fefa9d76b31ffb2d.js",
+    "kind": "js_literal",
+    "found_by": "content",
+    "key": "valuation"
+   },
+   "points": [
+    {
+     "t": "2025-04-30",
+     "v": 413208539198,
+     "at": "row 2025-04-30"
+    },
+    {
+     "t": "2025-08-31",
+     "v": 609790345951,
+     "at": "row 2025-08-31"
+    },
+    {
+     "t": "2025-12-31",
+     "v": 900000000000,
+     "at": "row 2025-12-31"
+    },
+    {
+     "t": "2026-04-30",
+     "v": 1265105913985,
+     "at": "row 2026-04-30"
+    },
+    {
+     "t": "2026-08-31",
+     "v": 1778325526221,
+     "at": "row 2026-08-31"
+    },
+    {
+     "t": "2026-12-31",
+     "v": 2500000000000,
+     "at": "row 2026-12-31"
+    },
+    {
+     "t": "2027-01-31",
+     "v": 2901300030569,
+     "at": "row 2027-01-31"
+    },
+    {
+     "t": "2027-02-28",
+     "v": 3051300030569,
+     "at": "row 2027-02-28"
+    },
+    {
+     "t": "2027-03-31",
+     "v": 3370999312316,
+     "at": "row 2027-03-31"
+    },
+    {
+     "t": "2027-04-30",
+     "v": 3724183882879,
+     "at": "row 2027-04-30"
+    },
+    {
+     "t": "2027-05-31",
+     "v": 4114372121888,
+     "at": "row 2027-05-31"
+    },
+    {
+     "t": "2027-06-30",
+     "v": 4545454545455,
+     "at": "row 2027-06-30"
+    },
+    {
+     "t": "2027-07-31",
+     "v": 5487999419243,
+     "at": "row 2027-07-31"
+    },
+    {
+     "t": "2027-08-31",
+     "v": 6625990277634,
+     "at": "row 2027-08-31"
+    },
+    {
+     "t": "2027-09-30",
+     "v": 8000000000000,
+     "at": "row 2027-09-30"
+    },
+    {
+     "t": "2027-10-15",
+     "v": 8308866175077,
+     "at": "row 2027-10-15"
+    },
+    {
+     "t": "2027-10-31",
+     "v": 8617732350154,
+     "branch": "race",
+     "at": "row 2027-10-31, race"
+    },
+    {
+     "t": "2027-11-30",
+     "v": 9283163857361,
+     "branch": "race",
+     "at": "row 2027-11-30, race"
+    },
+    {
+     "t": "2027-12-31",
+     "v": 10000000000000,
+     "branch": "race",
+     "at": "row 2027-12-31, race"
+    },
+    {
+     "t": "2028-06-30",
+     "v": 20000000000000,
+     "branch": "race",
+     "at": "row 2028-06-30, race"
+    },
+    {
+     "t": "2028-12-31",
+     "v": 50000000000000,
+     "branch": "race",
+     "at": "row 2028-12-31, race"
+    },
+    {
+     "t": "2029-12-31",
+     "v": 160000000000000,
+     "branch": "race",
+     "at": "row 2029-12-31, race"
+    },
+    {
+     "t": "2030-12-31",
+     "v": 500000000000000,
+     "branch": "race",
+     "at": "row 2030-12-31, race"
+    },
+    {
+     "t": "2035-12-31",
+     "v": 10000000000000000,
+     "branch": "race",
+     "at": "row 2035-12-31, race"
+    },
+    {
+     "t": "2027-10-31",
+     "v": 8400000000000,
+     "branch": "slowdown",
+     "at": "row 2027-10-31, slowdown"
+    },
+    {
+     "t": "2027-11-30",
+     "v": 8830547910624,
+     "branch": "slowdown",
+     "at": "row 2027-11-30, slowdown"
+    },
+    {
+     "t": "2027-12-31",
+     "v": 9283163857361,
+     "branch": "slowdown",
+     "at": "row 2027-12-31, slowdown"
+    },
+    {
+     "t": "2028-01-31",
+     "v": 9634917673421,
+     "branch": "slowdown",
+     "at": "row 2028-01-31, slowdown"
+    },
+    {
+     "t": "2028-02-29",
+     "v": 10000000000000,
+     "branch": "slowdown",
+     "at": "row 2028-02-29, slowdown"
+    },
+    {
+     "t": "2028-03-31",
+     "v": 10717734625363,
+     "branch": "slowdown",
+     "at": "row 2028-03-31, slowdown"
+    },
+    {
+     "t": "2028-04-30",
+     "v": 11486983549970,
+     "branch": "slowdown",
+     "at": "row 2028-04-30, slowdown"
+    },
+    {
+     "t": "2028-05-31",
+     "v": 12311444133449,
+     "branch": "slowdown",
+     "at": "row 2028-05-31, slowdown"
+    },
+    {
+     "t": "2028-06-30",
+     "v": 13195079107729,
+     "branch": "slowdown",
+     "at": "row 2028-06-30, slowdown"
+    },
+    {
+     "t": "2028-07-31",
+     "v": 14142135623731,
+     "branch": "slowdown",
+     "at": "row 2028-07-31, slowdown"
+    },
+    {
+     "t": "2028-08-31",
+     "v": 15157165665104,
+     "branch": "slowdown",
+     "at": "row 2028-08-31, slowdown"
+    },
+    {
+     "t": "2028-09-30",
+     "v": 16245047927125,
+     "branch": "slowdown",
+     "at": "row 2028-09-30, slowdown"
+    },
+    {
+     "t": "2028-10-31",
+     "v": 17411011265923,
+     "branch": "slowdown",
+     "at": "row 2028-10-31, slowdown"
+    },
+    {
+     "t": "2028-11-30",
+     "v": 18660659830736,
+     "branch": "slowdown",
+     "at": "row 2028-11-30, slowdown"
+    },
+    {
+     "t": "2028-12-31",
+     "v": 20000000000000,
+     "branch": "slowdown",
+     "at": "row 2028-12-31, slowdown"
+    },
+    {
+     "t": "2029-06-30",
+     "v": 50000000000000,
+     "branch": "slowdown",
+     "at": "row 2029-06-30, slowdown"
+    },
+    {
+     "t": "2029-12-31",
+     "v": 100000000000000,
+     "branch": "slowdown",
+     "at": "row 2029-12-31, slowdown"
+    },
+    {
+     "t": "2030-12-31",
+     "v": 400000000000000,
+     "branch": "slowdown",
+     "at": "row 2030-12-31, slowdown"
+    },
+    {
+     "t": "2035-12-31",
+     "v": 8000000000000000,
+     "branch": "slowdown",
+     "at": "row 2035-12-31, slowdown"
+    }
+   ],
+   "compare": {
+    "actual": "tl_top_lab_valuation",
+    "same_unit": true,
+    "same_definition": false,
+    "actual_scope": "different_entity",
+    "forecast_entity": "fictional leading US AI company in the scenario",
+    "actual_entity": "highest post-money valuation in a closed round among AI companies in Epoch AI's company data",
+    "flags": [
+     "fictional_entity",
+     "actual_is_max_over_companies",
+     "actual_moves_only_at_funding_rounds"
+    ]
+   }
+  },
+  {
+   "id": "dc_power_gw",
+   "title": "AI data-center power",
+   "unit": "GW",
+   "format": {
+    "kind": "number",
+    "decimals": 1,
+    "suffix": " GW"
+   },
+   "location": {
+    "url": "https://ai-2027.com/research/compute-forecast",
+    "kind": "html_table",
+    "row": "Total AI datacenter power requirement"
+   },
+   "points": [
+    {
+     "t": "2023-12-31",
+     "v": 5,
+     "cell": "5GW",
+     "at": "column 2023",
+     "before_publication": true
+    },
+    {
+     "t": "2024-12-31",
+     "v": 9,
+     "cell": "9GW",
+     "at": "column 2024",
+     "before_publication": true
+    },
+    {
+     "t": "2025-12-31",
+     "v": 15,
+     "cell": "15GW",
+     "at": "column 2025"
+    },
+    {
+     "t": "2026-12-31",
+     "v": 29,
+     "cell": "29GW",
+     "at": "column 2026"
+    },
+    {
+     "t": "2027-12-31",
+     "v": 62,
+     "cell": "62GW",
+     "at": "column 2027"
+    }
+   ],
+   "compare": {
+    "actual": "tl_ai_chip_power_gw",
+    "same_unit": true,
+    "same_definition": false,
+    "actual_scope": "part",
+    "flags": [
+     "actual_is_chip_rated_power_only",
+     "actual_excludes_cooling_and_other_load",
+     "actual_counts_chips_sold_since_2022_none_retired",
+     "forecast_is_rounded_table_cell"
+    ]
+   }
+  }
+ ],
+ "flags": [
+  {
+   "code": "upstream_inconsistency",
+   "path": "lab_revenue",
+   "t": "2026-12-31",
+   "quantity": "calendar_year_revenue_usd",
+   "table_value": 45000000000,
+   "table_cell": "$45B",
+   "table_location": "https://ai-2027.com/research/compute-forecast",
+   "changelog_from": 45000000000,
+   "changelog_to": 35000000000,
+   "changelog_location": "https://ai-2027.com/about",
+   "taken": "table_value",
+   "path_holds": "annualized_revenue_from_side_panel"
+  }
+ ],
+ "revisions": [],
+ "access": [
+  {
+   "url": "https://ai-2027.com/robots.txt",
+   "status": 404,
+   "verdict": "no_robots_file"
+  }
+ ],
+ "source": {
+  "name": "AI Futures Project, AI 2027",
+  "url": "https://ai-2027.com/",
+  "license": "No licence stated (https://ai-2027.com/: no licence, terms or copyright notice on the pages read)",
+  "attribution": "AI Futures Project, AI 2027 (ai-2027.com)",
+  "retrieved": "2026-12-19"
+ },
+ "pipeline": "pipelines/ai2027_forecast.py",
+ "updated": "2026-12-19"
+}

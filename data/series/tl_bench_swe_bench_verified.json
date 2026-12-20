@@ -1,0 +1,165 @@
+{
+ "id": "tl_bench_swe_bench_verified",
+ "title": "Best SWE-bench Verified score",
+ "subtitle": "Highest share of SWE-bench Verified software-engineering tasks resolved by any AI model released by month end, in percent, among models in Epoch AI's benchmarking hub",
+ "stage": "timeline",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "AI models with a SWE-Bench verified score in Epoch AI's benchmarking hub",
+ "measure_kind": "share",
+ "denominator": "models scored by month end",
+ "geo": "multi",
+ "cadence": "monthly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2024-11-01",
+   "v": 30.99,
+   "n": 1
+  },
+  {
+   "t": "2024-12-01",
+   "v": 30.99,
+   "n": 1
+  },
+  {
+   "t": "2025-01-01",
+   "v": 30.99,
+   "n": 1
+  },
+  {
+   "t": "2025-02-01",
+   "v": 60.95,
+   "n": 2
+  },
+  {
+   "t": "2025-03-01",
+   "v": 60.95,
+   "n": 2
+  },
+  {
+   "t": "2025-04-01",
+   "v": 62.32,
+   "n": 4
+  },
+  {
+   "t": "2025-05-01",
+   "v": 70.66,
+   "n": 5
+  },
+  {
+   "t": "2025-06-01",
+   "v": 70.66,
+   "n": 6
+  },
+  {
+   "t": "2025-07-01",
+   "v": 70.66,
+   "n": 6
+  },
+  {
+   "t": "2025-08-01",
+   "v": 73.55,
+   "n": 10
+  },
+  {
+   "t": "2025-09-01",
+   "v": 73.55,
+   "n": 11
+  },
+  {
+   "t": "2025-10-01",
+   "v": 73.55,
+   "n": 11
+  },
+  {
+   "t": "2025-11-01",
+   "v": 76.65,
+   "n": 15
+  },
+  {
+   "t": "2025-12-01",
+   "v": 76.65,
+   "n": 17
+  },
+  {
+   "t": "2026-01-01",
+   "v": 76.65,
+   "n": 18
+  },
+  {
+   "t": "2026-02-01",
+   "v": 78.72,
+   "n": 24
+  },
+  {
+   "t": "2026-03-01",
+   "v": 78.72,
+   "n": 26
+  },
+  {
+   "t": "2026-04-01",
+   "v": 83.47,
+   "n": 32
+  },
+  {
+   "t": "2026-05-01",
+   "v": 83.47,
+   "n": 34
+  },
+  {
+   "t": "2026-06-01",
+   "v": 83.47,
+   "n": 35
+  },
+  {
+   "t": "2026-07-01",
+   "v": 83.47,
+   "n": 35
+  },
+  {
+   "t": "2026-08-01",
+   "v": 83.47,
+   "n": 35
+  },
+  {
+   "t": "2026-09-01",
+   "v": 83.47,
+   "n": 35
+  },
+  {
+   "t": "2026-10-01",
+   "v": 83.47,
+   "n": 35
+  },
+  {
+   "t": "2026-11-01",
+   "v": 83.47,
+   "n": 35
+  },
+  {
+   "t": "2026-12-01",
+   "v": 83.47,
+   "partial": true,
+   "n": 35
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-06-16",
+ "source": {
+  "name": "Epoch AI, Capabilities & benchmarking",
+  "url": "https://epoch.ai/benchmarks",
+  "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+  "attribution": "Epoch AI, 'Capabilities & benchmarking'",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "Epoch adds models as it evaluates them or as publishers report scores",
+ "pipeline": "pipelines/epoch_benchmarks.py",
+ "updated": "2026-12-19"
+}

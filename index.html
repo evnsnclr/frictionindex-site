@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Friction Index</title>
+<meta name="description" content="Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/tilemap.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/party.css">
+<link rel="alternate" type="application/atom+xml" title="Friction Index: what changed" href="feed.xml">
+<script src="assets/view.js"></script>
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./" aria-current="page">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+    <a href="politics.html">Politics</a>
+    <a href="forecast.html">Forecasts</a>
+  </nav>
+  <div class="mast-rule" aria-hidden="true"></div>
+</header>
+<nav class="jump home-only" id="jump" aria-label="Sections" hidden></nav>
+<main id="main" class="page">
+  <div class="page-head home-sr">
+    <h1 class="page-title" id="stage-h"><span class="home-only">Friction Index</span></h1>
+    <p class="page-aside back-line stage-only"><a href="./">← all stages</a></p>
+  </div>
+  <div class="sub-line home-only">
+    <p class="sub-desc" id="home-desc">Open data on AI and US society: AI timeline, exposure, impact, sentiment, attention and response.</p>
+    <p class="sub-updated"><a id="mast-updated" href="status.html">Updated</a></p>
+  </div>
+  <p id="print-ctx" class="print-only"></p>
+  <noscript><p class="notice">Charts need JavaScript. Data: <a href="data.html">data.html</a>.</p></noscript>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+
+  <div id="home" class="home-only">
+    <div class="hm-hero">
+      <section class="hm-mapcol" id="hm-mapcol" aria-labelledby="hm-map-h">
+        <p class="hm-kicker"><a href="state.html">By state</a></p>
+        <h2 class="hm-headline" id="hm-map-h">&nbsp;</h2>
+        <div class="hm-maptools">
+          <p class="hm-dek" id="hm-map-dek"></p>
+          <div class="hm-layers" id="hm-layers" role="group" aria-label="Other map measures"><span class="hm-also" aria-hidden="true">Also</span></div>
+        </div>
+        <div class="hm-map" id="hm-map"></div>
+        <p class="hm-readout" id="hm-readout" aria-live="polite"></p>
+      </section>
+      <section class="hm-tallycol" id="hm-tallycol" aria-labelledby="hm-tally-h">
+        <h2 class="hm-kicker" id="hm-tally-h">United States</h2>
+        <nav class="hm-tally" id="hm-tally" aria-label="Stages"></nav>
+      </section>
+    </div>
+
+    <nav class="hm-entries" id="hm-entries" aria-label="More pages" hidden>
+      <a class="hm-entry" id="hm-entry-politics" href="politics.html" hidden></a>
+      <a class="hm-entry" id="hm-entry-forecast" href="forecast.html" hidden></a>
+    </nav>
+
+    <div class="hm-band" id="hm-band">
+      <section class="hm-panel" id="hm-movers" aria-labelledby="hm-movers-h" hidden>
+        <div class="hm-panel-head"><h2 class="hm-h" id="hm-movers-h">What moved</h2><span class="hm-sub">against a year earlier</span></div>
+        <ol class="hm-movers" id="hm-movers-list" role="list"></ol>
+      </section>
+      <div class="hm-panel hm-pubs" id="hm-pubs" hidden></div>
+    </div>
+
+    <section class="hm-world" id="hm-world" aria-labelledby="hm-world-h" hidden></section>
+
+    <div id="hm-stages"></div>
+  </div>
+
+  <div id="stage-view" hidden>
+    <p id="site-desc" class="site-desc"></p>
+    <p class="links-line" id="stage-links" hidden></p>
+    <div class="list-host" id="stage-list" hidden></div>
+    <div id="sections" class="sections"></div>
+  </div>
+</main>
+
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+<script src="assets/chart.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/lists.js"></script>
+<script src="assets/stage.js"></script>
+</body>
+</html>

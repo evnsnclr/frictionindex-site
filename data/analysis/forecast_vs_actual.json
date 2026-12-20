@@ -1,0 +1,521 @@
+{
+ "id": "forecast_vs_actual",
+ "kind": "forecast_compare",
+ "title": "AI 2027 forecast versus actual",
+ "subtitle": "Each AI 2027 forecast value whose date has passed, beside the measured series named for it: actual at the nearest date, ratio, a computed label and the lead or lag in months",
+ "stage": "timeline",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "forecast points of data/forecasts/ai2027.json dated on or before the run date",
+ "measure_kind": "amount",
+ "forecast": "ai2027",
+ "as_of": "2026-12-19",
+ "inputs": [
+  "ai2027",
+  "tl_ai_chip_stock_h100e",
+  "tl_top_lab_revenue",
+  "tl_top_lab_valuation",
+  "tl_ai_chip_power_gw",
+  "ai2027_grading"
+ ],
+ "rule": {
+  "actual": "complete point of the actual series with the period end nearest the forecast date; earlier on a tie",
+  "max_gap_days": 16,
+  "ratio": "actual / forecast",
+  "diff_pct": "(ratio - 1) * 100; one decimal below 10, none from 10",
+  "tolerance_pct": 5,
+  "labels": {
+   "ahead": "ahead of forecast",
+   "behind": "behind forecast",
+   "on": "on forecast"
+  },
+  "label": "on when the absolute value of (ratio - 1) * 100 is at most tolerance_pct; ahead when the actual is above the forecast; behind when below",
+  "label_withheld": {
+   "before_publication": "the forecast point is dated before `published`",
+   "actual_is_lower_bound": "compare.actual_scope is 'part' and the label would not be ahead"
+  },
+  "lead_months": "(date at which the shared forecast path, linear in time against ln(value) between its points, equals the actual value) minus (actual period end), in months; positive = the actual is ahead of the path",
+  "days_per_month": 30.4375,
+  "lead_withheld": [
+   "actual_outside_path_range",
+   "path_not_strictly_rising",
+   "before_publication",
+   "actual_is_lower_bound"
+  ],
+  "forecast_values": "first capture (v); points the publisher revised carry revised: true",
+  "branches": "shared path only; branch points are not compared"
+ },
+ "paths": [
+  {
+   "path": "chip_stock_h100e",
+   "title": "World AI chip stock",
+   "unit": "H100e",
+   "format": {
+    "kind": "compact",
+    "decimals": 1,
+    "suffix": " H100e"
+   },
+   "actual": "tl_ai_chip_stock_h100e",
+   "actual_title": "AI chips sold to date",
+   "compare": {
+    "actual": "tl_ai_chip_stock_h100e",
+    "same_unit": true,
+    "same_definition": false,
+    "actual_scope": "different_method",
+    "flags": [
+     "actual_counts_chips_sold_since_2022_none_retired",
+     "actual_is_median_estimate",
+     "forecast_is_rounded_table_cell"
+    ]
+   },
+   "path_range": {
+    "from": "2023-12-31",
+    "to": "2027-12-31",
+    "min": 4000000.0,
+    "max": 100000000.0
+   },
+   "rows": [
+    {
+     "t": "2023-12-31",
+     "forecast": 4000000,
+     "before_publication": true,
+     "actual": 1594664,
+     "actual_t": "2023-10-01",
+     "actual_as_of": "2023-12-31",
+     "gap_days": 0,
+     "actual_segment": "fewer_designers",
+     "ratio": 0.3987,
+     "diff_pct": -60.0,
+     "label": null,
+     "label_withheld": "before_publication",
+     "lead_months": null,
+     "lead_withheld": "before_publication"
+    },
+    {
+     "t": "2024-12-31",
+     "forecast": 8500000,
+     "before_publication": true,
+     "actual": 6692466,
+     "actual_t": "2024-10-01",
+     "actual_as_of": "2024-12-31",
+     "gap_days": 0,
+     "ratio": 0.7873,
+     "diff_pct": -21.0,
+     "label": null,
+     "label_withheld": "before_publication",
+     "lead_months": null,
+     "lead_withheld": "before_publication"
+    },
+    {
+     "t": "2025-12-31",
+     "forecast": 18000000,
+     "actual": 20297827,
+     "actual_t": "2025-10-01",
+     "actual_as_of": "2025-12-31",
+     "gap_days": 0,
+     "ratio": 1.1277,
+     "diff_pct": 13.0,
+     "label": "ahead of forecast",
+     "lead_months": 1.8
+    }
+   ],
+   "latest": {
+    "actual": 31607974,
+    "actual_t": "2026-04-01",
+    "actual_as_of": "2026-06-30",
+    "forecast": 26744900.0,
+    "forecast_basis": "path_interpolated_at_actual_as_of",
+    "ratio": 1.1818,
+    "diff_pct": 18.0,
+    "label": "ahead of forecast",
+    "lead_months": 2.5
+   }
+  },
+  {
+   "path": "lab_revenue",
+   "title": "Leading lab annualized revenue",
+   "unit": "USD per year",
+   "format": {
+    "kind": "currency",
+    "decimals": 0,
+    "suffix": ""
+   },
+   "actual": "tl_top_lab_revenue",
+   "actual_title": "Top AI lab revenue",
+   "compare": {
+    "actual": "tl_top_lab_revenue",
+    "same_unit": true,
+    "same_definition": false,
+    "actual_scope": "different_entity",
+    "forecast_entity": "fictional leading US AI company in the scenario",
+    "actual_entity": "highest annualized revenue among AI companies in Epoch AI's company data",
+    "flags": [
+     "fictional_entity",
+     "actual_is_max_over_companies",
+     "actual_mixes_run_rate_and_recurring_revenue"
+    ]
+   },
+   "path_range": {
+    "from": "2025-04-30",
+    "to": "2027-10-15",
+    "min": 8264170784.0,
+    "max": 190606731531.0
+   },
+   "rows": [
+    {
+     "t": "2025-04-30",
+     "forecast": 8264170784,
+     "actual": 5500000000,
+     "actual_t": "2025-04-01",
+     "actual_as_of": "2025-04-30",
+     "gap_days": 0,
+     "ratio": 0.6655,
+     "diff_pct": -33.0,
+     "label": "behind forecast",
+     "lead_months": null,
+     "lead_withheld": "actual_outside_path_range"
+    },
+    {
+     "t": "2025-08-31",
+     "forecast": 12195806919,
+     "actual": 13000000000,
+     "actual_t": "2025-08-01",
+     "actual_as_of": "2025-08-31",
+     "gap_days": 0,
+     "ratio": 1.0659,
+     "diff_pct": 6.6,
+     "label": "ahead of forecast",
+     "lead_months": 0.7
+    },
+    {
+     "t": "2025-12-31",
+     "forecast": 18000000000,
+     "actual": 21400000000,
+     "actual_t": "2025-12-01",
+     "actual_as_of": "2025-12-31",
+     "gap_days": 0,
+     "ratio": 1.1889,
+     "diff_pct": 19.0,
+     "label": "ahead of forecast",
+     "lead_months": 1.8
+    },
+    {
+     "t": "2026-04-30",
+     "forecast": 26118790599,
+     "actual": 30000000000,
+     "actual_t": "2026-04-01",
+     "actual_as_of": "2026-04-30",
+     "gap_days": 0,
+     "ratio": 1.1486,
+     "diff_pct": 15.0,
+     "label": "ahead of forecast",
+     "lead_months": 1.5
+    },
+    {
+     "t": "2026-08-31",
+     "forecast": 37899512354,
+     "actual": 65000000000,
+     "actual_t": "2026-08-01",
+     "actual_as_of": "2026-08-31",
+     "gap_days": 0,
+     "ratio": 1.7151,
+     "diff_pct": 72.0,
+     "label": "ahead of forecast",
+     "lead_months": 5.6
+    }
+   ],
+   "latest": {
+    "actual": 81000000000,
+    "actual_t": "2026-11-01",
+    "actual_as_of": "2026-11-30",
+    "forecast": 50034300000.0,
+    "forecast_basis": "path_interpolated_at_actual_as_of",
+    "ratio": 1.6189,
+    "diff_pct": 62.0,
+    "label": "ahead of forecast",
+    "lead_months": 4.8
+   }
+  },
+  {
+   "path": "lab_valuation",
+   "title": "Leading lab valuation",
+   "unit": "USD",
+   "format": {
+    "kind": "currency",
+    "decimals": 0,
+    "suffix": ""
+   },
+   "actual": "tl_top_lab_valuation",
+   "actual_title": "Top AI lab valuation",
+   "compare": {
+    "actual": "tl_top_lab_valuation",
+    "same_unit": true,
+    "same_definition": false,
+    "actual_scope": "different_entity",
+    "forecast_entity": "fictional leading US AI company in the scenario",
+    "actual_entity": "highest post-money valuation in a closed round among AI companies in Epoch AI's company data",
+    "flags": [
+     "fictional_entity",
+     "actual_is_max_over_companies",
+     "actual_moves_only_at_funding_rounds"
+    ]
+   },
+   "path_range": {
+    "from": "2025-04-30",
+    "to": "2027-10-15",
+    "min": 413208539198.0,
+    "max": 8308866175077.0
+   },
+   "rows": [
+    {
+     "t": "2025-04-30",
+     "forecast": 413208539198,
+     "actual": 300000000000,
+     "actual_t": "2025-04-01",
+     "actual_as_of": "2025-04-30",
+     "gap_days": 0,
+     "ratio": 0.726,
+     "diff_pct": -27.0,
+     "label": "behind forecast",
+     "lead_months": null,
+     "lead_withheld": "actual_outside_path_range"
+    },
+    {
+     "t": "2025-08-31",
+     "forecast": 609790345951,
+     "actual": 300000000000,
+     "actual_t": "2025-08-01",
+     "actual_as_of": "2025-08-31",
+     "gap_days": 0,
+     "ratio": 0.492,
+     "diff_pct": -51.0,
+     "label": "behind forecast",
+     "lead_months": null,
+     "lead_withheld": "actual_outside_path_range"
+    },
+    {
+     "t": "2025-12-31",
+     "forecast": 900000000000,
+     "actual": 500000000000,
+     "actual_t": "2025-12-01",
+     "actual_as_of": "2025-12-31",
+     "gap_days": 0,
+     "ratio": 0.5556,
+     "diff_pct": -44.0,
+     "label": "behind forecast",
+     "lead_months": -6.1
+    },
+    {
+     "t": "2026-04-30",
+     "forecast": 1265105913985,
+     "actual": 852000000000,
+     "actual_t": "2026-04-01",
+     "actual_as_of": "2026-04-30",
+     "gap_days": 0,
+     "ratio": 0.6735,
+     "diff_pct": -33.0,
+     "label": "behind forecast",
+     "lead_months": -4.5
+    },
+    {
+     "t": "2026-08-31",
+     "forecast": 1778325526221,
+     "actual": 965000000000,
+     "actual_t": "2026-08-01",
+     "actual_as_of": "2026-08-31",
+     "gap_days": 0,
+     "ratio": 0.5426,
+     "diff_pct": -46.0,
+     "label": "behind forecast",
+     "lead_months": -7.2
+    }
+   ],
+   "latest": {
+    "actual": 1500000000000,
+    "actual_t": "2026-11-01",
+    "actual_as_of": "2026-11-30",
+    "forecast": 2292720000000.0,
+    "forecast_basis": "path_interpolated_at_actual_as_of",
+    "ratio": 0.6542,
+    "diff_pct": -35.0,
+    "label": "behind forecast",
+    "lead_months": -5.0
+   }
+  },
+  {
+   "path": "dc_power_gw",
+   "title": "AI data-center power",
+   "unit": "GW",
+   "format": {
+    "kind": "number",
+    "decimals": 1,
+    "suffix": " GW"
+   },
+   "actual": "tl_ai_chip_power_gw",
+   "actual_title": "Power of AI chips sold",
+   "compare": {
+    "actual": "tl_ai_chip_power_gw",
+    "same_unit": true,
+    "same_definition": false,
+    "actual_scope": "part",
+    "flags": [
+     "actual_is_chip_rated_power_only",
+     "actual_excludes_cooling_and_other_load",
+     "actual_counts_chips_sold_since_2022_none_retired",
+     "forecast_is_rounded_table_cell"
+    ]
+   },
+   "path_range": {
+    "from": "2023-12-31",
+    "to": "2027-12-31",
+    "min": 5.0,
+    "max": 62.0
+   },
+   "rows": [
+    {
+     "t": "2023-12-31",
+     "forecast": 5,
+     "before_publication": true,
+     "actual": 1.451,
+     "actual_t": "2023-10-01",
+     "actual_as_of": "2023-12-31",
+     "gap_days": 0,
+     "actual_segment": "fewer_designers",
+     "ratio": 0.2902,
+     "diff_pct": -71.0,
+     "label": null,
+     "label_withheld": "before_publication",
+     "lead_months": null,
+     "lead_withheld": "before_publication"
+    },
+    {
+     "t": "2024-12-31",
+     "forecast": 9,
+     "before_publication": true,
+     "actual": 5.479,
+     "actual_t": "2024-10-01",
+     "actual_as_of": "2024-12-31",
+     "gap_days": 0,
+     "ratio": 0.6088,
+     "diff_pct": -39.0,
+     "label": null,
+     "label_withheld": "before_publication",
+     "lead_months": null,
+     "lead_withheld": "before_publication"
+    },
+    {
+     "t": "2025-12-31",
+     "forecast": 15,
+     "actual": 13.004,
+     "actual_t": "2025-10-01",
+     "actual_as_of": "2025-12-31",
+     "gap_days": 0,
+     "ratio": 0.8669,
+     "diff_pct": -13.0,
+     "label": null,
+     "label_withheld": "actual_is_lower_bound",
+     "lead_months": null,
+     "lead_withheld": "actual_is_lower_bound"
+    }
+   ],
+   "latest": {
+    "actual": 18.897,
+    "actual_t": "2026-04-01",
+    "actual_as_of": "2026-06-30",
+    "forecast": 20.8002,
+    "forecast_basis": "path_interpolated_at_actual_as_of",
+    "ratio": 0.9085,
+    "diff_pct": -9.2,
+    "label": null,
+    "label_withheld": "actual_is_lower_bound",
+    "lead_months": null,
+    "lead_withheld": "actual_is_lower_bound"
+   }
+  }
+ ],
+ "grading_check": [
+  {
+   "path": "lab_revenue",
+   "t": "2025-12-31",
+   "forecast": 18000000000,
+   "sheet_predicted": 18000000000,
+   "equal": true,
+   "sheet_actual": 20000000000,
+   "actual": 21400000000,
+   "sheet_pace": 1.16
+  },
+  {
+   "path": "lab_valuation",
+   "t": "2025-12-31",
+   "forecast": 900000000000,
+   "sheet_predicted": 900000000000,
+   "equal": true,
+   "sheet_actual": 500000000000,
+   "actual": 500000000000,
+   "sheet_pace": 0.44
+  },
+  {
+   "path": "chip_stock_h100e",
+   "t": "2025-12-31",
+   "forecast": 18000000,
+   "sheet_predicted": 18000000,
+   "equal": true,
+   "sheet_actual": 21700000,
+   "actual": 20297827,
+   "sheet_pace": 1.31
+  }
+ ],
+ "sources": [
+  {
+   "id": "ai2027",
+   "name": "AI Futures Project, AI 2027",
+   "url": "https://ai-2027.com/",
+   "license": "No licence stated (https://ai-2027.com/: no licence, terms or copyright notice on the pages read)",
+   "attribution": "AI Futures Project, AI 2027 (ai-2027.com)",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "tl_ai_chip_stock_h100e",
+   "name": "Epoch AI, AI chip sales",
+   "url": "https://epoch.ai/data/ai-chip-sales",
+   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+   "attribution": "Epoch AI, 'AI chip sales'",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "tl_top_lab_revenue",
+   "name": "Epoch AI, Data on AI companies",
+   "url": "https://epoch.ai/data/ai-companies",
+   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+   "attribution": "Epoch AI, 'Data on AI companies'",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "tl_top_lab_valuation",
+   "name": "Epoch AI, Data on AI companies",
+   "url": "https://epoch.ai/data/ai-companies",
+   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+   "attribution": "Epoch AI, 'Data on AI companies'",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "tl_ai_chip_power_gw",
+   "name": "Epoch AI, AI chip sales",
+   "url": "https://epoch.ai/data/ai-chip-sales",
+   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
+   "attribution": "Epoch AI, 'AI chip sales'",
+   "retrieved": "2026-12-19"
+  },
+  {
+   "id": "ai2027_grading",
+   "name": "AI Futures Project, spreadsheet linked from 'Grading AI 2027's 2025 Predictions'",
+   "url": "https://docs.google.com/spreadsheets/d/1Ncol1SYIeLhGKdOUHKSYPxCTjkUwQVxkIbp393hveyA/edit?gid=145629229",
+   "license": "No licence stated (https://docs.google.com/spreadsheets/d/1Ncol1SYIeLhGKdOUHKSYPxCTjkUwQVxkIbp393hveyA/ and https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions: no licence or reuse terms on the sheet or the post that links it)",
+   "attribution": "AI Futures Project",
+   "retrieved": "2026-12-19"
+  }
+ ],
+ "pipeline": "pipelines/m_forecast_vs_actual.py",
+ "updated": "2026-12-19"
+}

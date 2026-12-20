@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Forecasts · Friction Index</title>
+<meta name="description" content="Published AI forecasts beside what has been measured since: the forecast path, the measured line, and how far ahead or behind.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/brief.css">
+<link rel="stylesheet" href="assets/forecast.css">
+</head>
+<body data-page="forecast">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+    <a href="politics.html">Politics</a>
+    <a href="forecast.html" aria-current="page">Forecasts</a>
+  </nav>
+  <div class="mast-rule" aria-hidden="true"></div>
+</header>
+<nav class="jump" id="jump" aria-label="Sections" hidden></nav>
+<main id="main" class="page">
+  <div class="page-head">
+    <h1 class="page-title">Forecasts</h1>
+    <ul class="page-aside bx-key" id="fc-key" aria-label="Lines"></ul>
+  </div>
+  <noscript><p class="notice">This page needs JavaScript. Data: <a href="data.html">data.html</a>.</p></noscript>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+
+  <section class="sec sec-lead" id="paths" aria-labelledby="paths-h" tabindex="-1">
+    <div class="sec-head"><h2 class="sec-name" id="paths-h">&nbsp;</h2><span class="sec-sub" id="paths-sub"></span></div>
+    <div class="fc-score" id="fc-score" aria-label="Measured as a share of the forecast"></div>
+    <div class="bx-grid bx-grid-2" id="fc-paths"></div>
+    <div id="paths-src"></div>
+  </section>
+
+  <section class="sec" id="graded" aria-labelledby="graded-h" tabindex="-1">
+    <div class="sec-head"><h2 class="sec-name" id="graded-h">Graded by the forecast's authors</h2><span class="sec-sub" id="graded-sub"></span></div>
+    <div class="fc-graded">
+      <table class="fc-table" id="fc-table">
+        <thead id="fc-thead"></thead>
+        <tbody id="fc-rows"></tbody>
+      </table>
+      <table class="fc-table fc-agg" id="fc-agg" aria-label="Averages, as in the authors' sheet" hidden>
+        <thead><tr><th scope="col">Group</th><th scope="col" class="num">Mean</th><th scope="col" class="num">Median</th><th scope="col" class="num">Rows</th></tr></thead>
+        <tbody id="fc-agg-rows"></tbody>
+      </table>
+    </div>
+    <div id="graded-src"></div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+<script src="assets/chart.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/brief.js"></script>
+<script src="assets/forecast.js"></script>
+</body>
+</html>

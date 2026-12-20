@@ -1,0 +1,24 @@
+/* Friction Index: party colours. The only colours on the site besides the home page's --signal, and only for party
+   marks: a line, a bar, a dot, the small mark beside a name. Never a background, a panel or a large fill.
+   Which colour a mark takes is decided by the `party` field of the data (d, r, i, other), never by a name:
+   brief.js and core.js class the mark pt-<party>, and the rules below colour that class.
+   Contrast on white (WCAG 2): Democrats 6.87:1, Republicans 6.04:1, independents and others 5.33:1, so each passes
+   AA for text and for graphics. A second cue always goes with the colour: Democrats solid line and round mark,
+   Republicans dashed line and square mark, independents dotted line and diamond mark; every line is named at its end. */
+/* tokens, like those of style.css, but defined here: a page that does not load this file has no party colour to use */
+:root { --party-d: #1558B0; --party-r: #C4161C; --party-i: #6B6B6B; }
+.pt-d { --pc: var(--party-d); }
+.pt-r { --pc: var(--party-r); }
+.pt-i, .pt-other { --pc: var(--party-i); }
+
+/* a party-split series page: the lines chart.js drew for a line whose file names its party */
+path.fi-line2.pt-d, path.fi-dotted2.pt-d, .fi-pt2.pt-d, .lines-key line.pt-d, .lines-key .fi-pt2.pt-d { stroke: var(--party-d); }
+path.fi-line2.pt-r, path.fi-dotted2.pt-r, .fi-pt2.pt-r, .lines-key line.pt-r, .lines-key .fi-pt2.pt-r { stroke: var(--party-r); }
+path.fi-line2.pt-i, path.fi-dotted2.pt-i, .fi-pt2.pt-i, .lines-key line.pt-i, .lines-key .fi-pt2.pt-i,
+path.fi-line2.pt-other, .fi-pt2.pt-other, .lines-key line.pt-other { stroke: var(--party-i); }
+path.fi-line2.pt-d, path.fi-line2.pt-r, path.fi-line2.pt-i { stroke-width: 1.6; }
+path.fi-line2.pt-r, .lines-key line.pt-r { stroke-dasharray: 6 3; }
+path.fi-line2.pt-i, path.fi-line2.pt-other, .lines-key line.pt-i, .lines-key line.pt-other { stroke-dasharray: 2 3; }
+rect.pt-d { fill: var(--party-d); } rect.pt-r { fill: var(--party-r); } rect.pt-i, rect.pt-other { fill: var(--party-i); }
+.pm { display: inline-block; vertical-align: -0.08em; flex: none; }
+.pm .bx-mark { stroke-width: 1; stroke: var(--pc, #000); fill: var(--pc, #000); }

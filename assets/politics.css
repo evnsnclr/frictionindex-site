@@ -1,0 +1,94 @@
+/* Friction Index: politics.html, after brief.css and party.css. */
+
+/* Congress: a wide lead chart and a second beside it; then three cells */
+.pol-row { margin-top: 30px; }
+.pol-ghost { stroke: none; }
+.pol-chamber-line { stroke: #555; }
+.pol-rest .bx-bar-name, .pol-rest .bx-bar-val { color: #555; }
+
+/* members: the map, and beside it the table it filters */
+.pol-members { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px clamp(22px, 3vw, 44px); }
+.pol-mapcol { min-width: 0; border-top: var(--mid) solid #000; padding-top: 8px; }
+.pol-tablecol { min-width: 0; border-top: var(--mid) solid #000; padding-top: 8px; }
+.pol-readout { display: flex; align-items: flex-end; gap: 12px; margin: 6px 0 10px; min-height: 64px; }
+.pol-ro-val { font-size: clamp(48px, 6vw, 64px); }
+.pol-readout .bx-fig-side { flex: 1 1 0; }
+.pol-map { position: relative; width: 100%; max-width: 560px; min-height: 240px; }
+.pol-map .tm-card { max-width: none; }
+.pol-map .tm-chart { aspect-ratio: auto; }
+.pol-map .tm-chart svg { cursor: pointer; height: auto; max-width: 100%; }
+.pol-map .tm-ring { stroke: #000; stroke-width: 3; }
+.pol-map .tm-tile.tm-selected .tm-ring { stroke-width: 5; }
+.pol-map .tm-legend { font-size: 15px; margin-top: 8px; }
+.pol-map .tm-foot { display: none; }
+.pol-statecard { margin-top: 24px; }
+
+.pol-controls { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: flex-end; }
+.pol-ctl { display: flex; flex-direction: column; font-size: 13px; font-variant: small-caps; letter-spacing: 0.08em; color: #333; min-width: 0; }
+.pol-ctl select, .pol-ctl input {
+  font: 16px/1.2 var(--serif); font-variant: normal; letter-spacing: 0; color: #000; background: #fff;
+  border: 1px solid #000; border-radius: 0; padding: 5px 6px; min-height: 34px; max-width: 100%;
+}
+.pol-ctl input { width: 9.5em; -webkit-appearance: none; appearance: none; }
+.pol-count { margin: 10px 0 4px; font-size: 15px; color: #333; min-height: 24px; font-variant-numeric: tabular-nums; }
+
+.pol-table { width: 100%; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums; }
+.pol-table thead th { text-align: left; font-weight: normal; font-style: normal; font-size: 13px; font-variant: small-caps; letter-spacing: 0.08em; color: #333; border-bottom: 1px solid #000; padding: 4px 8px 4px 0; vertical-align: bottom; }
+.pol-table thead th[aria-sort] { color: #000; font-weight: bold; }
+.pol-table th.num, .pol-table td.num { text-align: right; }
+.pol-table tbody th, .pol-table tbody td { border-top: 1px solid #000; padding: 6px 8px 6px 0; vertical-align: baseline; text-align: left; font-weight: normal; font-style: normal; }
+.pol-table tbody tr:first-child th, .pol-table tbody tr:first-child td { border-top: 0; }
+.pol-table td.num { font-family: var(--num); font-stretch: condensed; font-weight: 700; font-size: 20px; padding-right: 14px; }
+.pol-name a { line-height: 1.25; min-height: 0; display: inline; text-decoration: none; }
+.pol-name a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+.pol-letter { font-size: 13px; color: #555; }
+.pol-sub { display: block; font-size: 14px; color: #555; line-height: 1.3; }
+.pol-table td.pol-act { width: 1%; white-space: nowrap; padding-right: 0; text-align: right; }
+.pol-open { font: inherit; font-size: 15px; background: none; border: 0; padding: 4px 0 4px 8px; cursor: pointer; min-height: 28px; min-width: 44px; }
+.pol-open::after { content: " +"; font-family: var(--num); font-weight: 700; }
+.pol-open[aria-expanded="true"]::after { content: " \2212"; }
+.pol-table tr.pol-detail td { border-top: 0; padding: 0 0 10px 18px; }
+.pol-bills { list-style: none; margin: 0; padding: 0; font-size: 15px; line-height: 1.35; }
+.pol-bills li { padding: 3px 0; border-top: 1px solid #ccc; }
+.pol-bills li:first-child { border-top: 0; }
+.pol-bills a { white-space: nowrap; font-weight: bold; }
+.pol-bill-meta { color: #555; white-space: nowrap; }
+.pol-more { margin: 8px 0 0; min-height: 34px; }
+.pol-more .btn { font: inherit; font-size: 16px; background: none; border: 0; padding: 6px 0; cursor: pointer; min-height: 34px; }
+.pol-narrow { display: none; }
+
+/* the public */
+.pol-trio { display: flex; flex-wrap: wrap; gap: 6px clamp(16px, 3vw, 40px); margin: 6px 0 4px; min-height: 58px; align-items: flex-end; }
+.pol-trio-i { display: flex; flex-direction: column; gap: 2px; font-size: 15px; }
+.pol-trio-i .bx-num { font-size: clamp(40px, 5vw, 56px); }
+.pol-dotcol { display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px; min-width: 0; align-content: start; }
+.pol-dots { width: 100%; min-height: calc(var(--rows, 3) * 46px + 28px); }
+.pol-dots svg { display: block; max-width: 100%; height: auto; cursor: default; }
+
+/* the White House */
+.pol-c-orders .bx-chart { aspect-ratio: auto; height: clamp(220px, 30vw, 330px); }
+.pol-admin { font-size: 13px; }
+
+@media (min-width: 1000px) {
+  .pol-members { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; }
+  /* the map stays beside the table as the table is read */
+  .pol-mapcol { position: sticky; top: calc(var(--jump) + 10px); }
+}
+@media (max-width: 699px) {
+  .pol-wide { display: none; }
+  .pol-narrow { display: block; }
+  .pol-ctl { flex: 1 1 42%; }
+  .pol-ctl input { width: 100%; }
+  .pol-table tr.pol-detail td { padding-left: 0; }
+}
+@media (pointer: coarse) {
+  .pol-ctl select, .pol-ctl input { min-height: 44px; }
+  .pol-open { min-height: 44px; }
+  .pol-more .btn { min-height: 44px; }
+  .pol-name a { padding: 6px 0; display: inline-block; min-height: 0; }
+  .pol-bills a { min-height: 0; line-height: 1.35; padding: 8px 0; }
+}
+@media print {
+  .pol-controls, .pol-more, .pol-act { display: none !important; }
+  .pol-mapcol { position: static; }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "exp_btos_genai_staff",
+ "title": "Firms whose staff use generative AI",
+ "subtitle": "% of US employer businesses answering Yes: employees used generative AI for work tasks in the prior two weeks",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "US employer businesses (Census BTOS respondents, weighted)",
+ "measure_kind": "survey_share",
+ "cadence": "biweekly",
+ "chart": "line",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2026-10-05",
+   "v": 26.8,
+   "segment": "Wording C: 'Super Intelligence or SI (formerly ... AI)' (Oct 2026 -)",
+   "se": 0.56
+  },
+  {
+   "t": "2026-10-19",
+   "v": 27.6,
+   "segment": "Wording C: 'Super Intelligence or SI (formerly ... AI)' (Oct 2026 -)",
+   "se": 0.57
+  },
+  {
+   "t": "2026-11-02",
+   "v": 27.9,
+   "segment": "Wording C: 'Super Intelligence or SI (formerly ... AI)' (Oct 2026 -)",
+   "se": 0.35
+  },
+  {
+   "t": "2026-11-16",
+   "v": 27.8,
+   "segment": "Wording C: 'Super Intelligence or SI (formerly ... AI)' (Oct 2026 -)",
+   "se": 0.3
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS), national estimates",
+  "url": "https://www.census.gov/hfp/btos/data_downloads",
+  "license": "US federal government work (not subject to US copyright, 17 U.S.C. 105); Census asks users to cite 'U.S. Census Bureau' as the source (https://www.census.gov/about/policies/citation.html)",
+  "attribution": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS)",
+  "retrieved": "2026-12-18"
+ },
+ "pipeline": "pipelines/btos_ai.py",
+ "updated": "2026-12-18"
+}

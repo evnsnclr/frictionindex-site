@@ -1,0 +1,363 @@
+{
+ "id": "intl_us_rank",
+ "title": "US rank among countries with a value for the same period",
+ "order": "rank 1 = highest value; ties share a rank",
+ "files": [
+  {
+   "id": "intl_imf_aiax_postings",
+   "file": "data/intl/intl_imf_aiax_postings.json",
+   "kind": "intl_compare",
+   "title": "Emerging-AI skills in job postings (IMF)",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "monthly",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "latest_any": "2026-04-01",
+   "n_at_latest_any": 110,
+   "rank": 60,
+   "of": 110,
+   "t": "2026-04-01",
+   "value": 0.962,
+   "reason": null,
+   "text": "United States: 0.96% (Apr 2026), rank 60 of 110 with a value for Apr 2026"
+  },
+  {
+   "id": "intl_ms_ai_diffusion",
+   "file": "data/intl/intl_ms_ai_diffusion.json",
+   "kind": "intl_compare",
+   "title": "People using generative AI (Microsoft est.)",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "quarterly",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-04-01",
+   "n_at_latest_any": 147,
+   "rank": 21,
+   "of": 147,
+   "t": "2026-04-01",
+   "value": 33.0,
+   "reason": null,
+   "segment": "Quarterly estimates",
+   "text": "United States: 33.0% (Q2 2026), rank 21 of 147 with a value for Q2 2026"
+  },
+  {
+   "id": "intl_anthropic_aui",
+   "file": "data/intl/intl_anthropic_aui.json",
+   "kind": "intl_compare",
+   "title": "Claude use per capita (Anthropic AUI)",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "monthly",
+   "format": {
+    "kind": "number",
+    "decimals": 2,
+    "suffix": "x"
+   },
+   "latest_any": "2026-10-01",
+   "n_at_latest_any": 118,
+   "rank": 18,
+   "of": 118,
+   "t": "2026-10-01",
+   "value": 3.25,
+   "reason": null,
+   "segment": "From 2026-10: Claude.ai samples chat and Cowork together",
+   "text": "United States: 3.25x (Oct 2026), rank 18 of 118 with a value for Oct 2026"
+  },
+  {
+   "id": "intl_eurostat_ent_ai",
+   "file": "data/intl/intl_eurostat_ent_ai.json",
+   "kind": "intl_compare",
+   "title": "Enterprises using AI, Europe (Eurostat)",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-01-01",
+   "n_at_latest_any": 34,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_oecd_business_ai",
+   "file": "data/intl/intl_oecd_business_ai.json",
+   "kind": "intl_compare",
+   "title": "Businesses using AI (OECD)",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2025-01-01",
+   "n_at_latest_any": 29,
+   "rank": 20,
+   "of": 34,
+   "t": "2021-01-01",
+   "value": 5.7,
+   "reason": null,
+   "definition_differs": true,
+   "break": true,
+   "text": "United States: 5.7% (2021), rank 20 of 34 with a value for 2021; US definition differs"
+  },
+  {
+   "id": "intl_oecd_individuals_genai",
+   "file": "data/intl/intl_oecd_individuals_genai.json",
+   "kind": "intl_compare",
+   "title": "Adults using generative AI tools (OECD)",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2025-01-01",
+   "n_at_latest_any": 32,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_ca_business_ai_use",
+   "file": "data/intl/intl_ca_business_ai_use.json",
+   "kind": "intl_series",
+   "title": "Canadian businesses using AI (StatCan)",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (CA)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_wrp_ai_help_harm_2021",
+   "file": "data/intl/intl_wrp_ai_help_harm_2021.json",
+   "kind": "intl_cross_section",
+   "title": "AI will mostly help (World Risk Poll)",
+   "stage": "sentiment",
+   "chain": true,
+   "cadence": "irregular",
+   "format": {
+    "kind": "percent",
+    "decimals": 0,
+    "suffix": "%"
+   },
+   "rank": 58,
+   "of": 121,
+   "t": "2021-01-01",
+   "value": 32.4,
+   "reason": null,
+   "latest_any": "2021-01-01",
+   "n_at_latest_any": 121,
+   "text": "United States: 32% (2021), rank 58 of 121 with a value for 2021"
+  },
+  {
+   "id": "intl_wiki_ai_views_by_language",
+   "file": "data/intl/intl_wiki_ai_views_by_language.json",
+   "kind": "intl_compare",
+   "title": "Wikipedia AI article views by language",
+   "stage": "attention",
+   "chain": true,
+   "cadence": "monthly",
+   "format": {
+    "kind": "number",
+    "decimals": 0,
+    "suffix": " per million"
+   },
+   "latest_any": "2026-11-01",
+   "n_at_latest_any": 12,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_uk_written_questions_ai",
+   "file": "data/intl/intl_uk_written_questions_ai.json",
+   "kind": "intl_series",
+   "title": "UK written questions naming AI",
+   "stage": "response",
+   "chain": true,
+   "cadence": "monthly",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (GB)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_imf_aipi",
+   "file": "data/intl/intl_imf_aipi.json",
+   "kind": "intl_cross_section",
+   "title": "AI Preparedness Index (IMF)",
+   "stage": "context",
+   "chain": false,
+   "cadence": "irregular",
+   "format": {
+    "kind": "number",
+    "decimals": 2,
+    "suffix": ""
+   },
+   "rank": 3,
+   "of": 166,
+   "t": "2023-01-01",
+   "value": 0.7713,
+   "reason": null,
+   "latest_any": "2023-01-01",
+   "n_at_latest_any": 166,
+   "text": "United States: 0.77 (2023), rank 3 of 166 with a value for 2023"
+  },
+  {
+   "id": "intl_epoch_ai_dc_power_non_us",
+   "file": "data/intl/intl_epoch_ai_dc_power_non_us.json",
+   "kind": "intl_compare",
+   "title": "AI data center power outside the US",
+   "stage": "timeline",
+   "chain": true,
+   "cadence": "monthly",
+   "format": {
+    "kind": "number",
+    "decimals": 0,
+    "suffix": " MW"
+   },
+   "latest_any": "2026-11-01",
+   "n_at_latest_any": 12,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_eu_datacentre_electricity_share",
+   "file": "data/intl/intl_eu_datacentre_electricity_share.json",
+   "kind": "intl_compare",
+   "title": "Data center electricity share, Europe",
+   "stage": "context",
+   "chain": false,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2024-01-01",
+   "n_at_latest_any": 25,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  },
+  {
+   "id": "intl_ie_datacentre_electricity_share",
+   "file": "data/intl/intl_ie_datacentre_electricity_share.json",
+   "kind": "intl_series",
+   "title": "Data center electricity share, Ireland",
+   "stage": "context",
+   "chain": false,
+   "cadence": "quarterly",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (IE)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_uk_spoken_contributions_ai",
+   "file": "data/intl/intl_uk_spoken_contributions_ai.json",
+   "kind": "intl_series",
+   "title": "UK spoken contributions naming AI",
+   "stage": "response",
+   "chain": true,
+   "cadence": "monthly",
+   "format": {
+    "kind": "percent",
+    "decimals": 2,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (GB)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_gov_releases_naming_ai",
+   "file": "data/intl/intl_gov_releases_naming_ai.json",
+   "kind": "intl_compare",
+   "title": "Government news and speeches naming AI",
+   "stage": "response",
+   "chain": true,
+   "cadence": "quarterly",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "latest_any": "2026-07-01",
+   "n_at_latest_any": 3,
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "no US value"
+  }
+ ],
+ "inputs": [
+  "intl_imf_aiax_postings",
+  "intl_ms_ai_diffusion",
+  "intl_anthropic_aui",
+  "intl_oecd_business_ai",
+  "intl_wrp_ai_help_harm_2021",
+  "intl_imf_aipi"
+ ],
+ "pipeline": "pipelines/m_intl_rank.py",
+ "updated": "2026-12-19"
+}

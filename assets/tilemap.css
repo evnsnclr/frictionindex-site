@@ -1,0 +1,29 @@
+/* Friction Index: tile-map rules only. Shared card rules (.card, .chart, .card-foot) live in style.css. */
+.tm-chart { aspect-ratio: auto; }
+.tm-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.tm-chart text { font-family: var(--serif); pointer-events: none; }
+
+.tm-tile { cursor: pointer; }
+.tm-tile:focus, .tm-tile:focus-visible { outline: none; }
+.tm-ring { visibility: hidden; pointer-events: none; }
+.tm-tile:hover .tm-ring, .tm-tile:focus-visible .tm-ring, .tm-tile.tm-selected .tm-ring { visibility: visible; }
+.tm-tile:focus-visible .tm-ring { stroke-dasharray: 3 2; }
+.tm-tile.tm-selected:focus-visible .tm-ring { stroke-dasharray: none; }
+.tm-tile.tm-selected .tm-ring { stroke-width: 5; }
+.tm-tile.tm-selected text { font-weight: bold; }
+
+.tm-legend { display: flex; align-items: center; gap: 4px; margin: 4px 0 0; font-size: 14px; color: #333; }
+.tm-legend { flex-wrap: wrap; }
+.tm-legend span { margin: 0 2px; }
+.tm-legend .tm-lg-item { display: inline-flex; align-items: center; gap: 4px; margin-left: 12px; }
+.tm-sw { display: block; flex: none; }
+.tm-foot { grid-template-columns: minmax(0, 1fr); }
+.tm-foot .fv { font-weight: normal; }
+
+.tm-card { position: relative; }
+.tm-sr {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+
+@media print { .tm-ring { display: none; } }

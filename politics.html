@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Politics · Friction Index</title>
+<meta name="description" content="AI in US politics by party: bills in Congress and who put their names to them, public opinion, executive orders.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/tilemap.css">
+<link rel="stylesheet" href="assets/brief.css">
+<link rel="stylesheet" href="assets/party.css">
+<link rel="stylesheet" href="assets/politics.css">
+</head>
+<body data-page="politics">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+    <a href="politics.html" aria-current="page">Politics</a>
+    <a href="forecast.html">Forecasts</a>
+  </nav>
+  <div class="mast-rule" aria-hidden="true"></div>
+</header>
+<nav class="jump" id="jump" aria-label="Sections" hidden></nav>
+<main id="main" class="page">
+  <div class="page-head">
+    <h1 class="page-title">Politics</h1>
+    <ul class="page-aside bx-key" id="pol-key" aria-label="Party marks"></ul>
+  </div>
+  <noscript><p class="notice">This page needs JavaScript. Data: <a href="data.html">data.html</a>.</p></noscript>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+
+  <section class="sec sec-lead" id="congress" aria-labelledby="congress-h" tabindex="-1">
+    <div class="sec-head"><h2 class="sec-name" id="congress-h">Congress</h2><span class="sec-sub" id="congress-sub"></span></div>
+    <div class="bx-grid bx-grid-lead" id="pol-lead"></div>
+    <div class="bx-grid bx-grid-3 pol-row" id="pol-row"></div>
+    <div id="congress-src"></div>
+  </section>
+
+  <section class="sec" id="members" aria-labelledby="members-h" tabindex="-1">
+    <div class="sec-head"><h2 class="sec-name" id="members-h">Members</h2><span class="sec-sub" id="members-sub"></span></div>
+    <div class="pol-members">
+      <div class="pol-mapcol" id="pol-mapcol">
+        <h3 class="bx-cell-h" id="pol-map-h">By state</h3>
+        <p class="pol-readout" id="pol-readout" aria-live="polite"></p>
+        <div class="pol-map" id="pol-map"></div>
+        <div id="pol-statecards"></div>
+      </div>
+      <div class="pol-tablecol">
+        <div class="pol-controls" id="pol-controls" role="group" aria-label="Filter and order the table"></div>
+        <p class="pol-count" id="pol-count" aria-live="polite"></p>
+        <table class="pol-table" id="pol-table">
+          <thead>
+            <tr>
+              <th scope="col" id="pol-th-name">Member</th>
+              <th scope="col" id="pol-th-state" class="pol-wide">State</th>
+              <th scope="col" class="pol-wide">Seat</th>
+              <th scope="col" id="pol-th-sponsored" class="num pol-wide">Sponsored</th>
+              <th scope="col" id="pol-th-cosponsored" class="num pol-wide">Cosponsored</th>
+              <th scope="col"><span class="sr-only">Bills</span></th>
+            </tr>
+          </thead>
+          <tbody id="pol-rows"></tbody>
+        </table>
+        <p class="pol-more"><button type="button" class="btn" id="pol-more" hidden></button></p>
+      </div>
+    </div>
+    <div id="members-src"></div>
+  </section>
+
+  <section class="sec" id="public" aria-labelledby="public-h" tabindex="-1">
+    <div class="sec-head"><h2 class="sec-name" id="public-h">The public</h2><span class="sec-sub" id="public-sub"></span></div>
+    <div class="bx-grid bx-grid-lead" id="pol-public"></div>
+    <div id="public-src"></div>
+  </section>
+
+  <section class="sec" id="whitehouse" aria-labelledby="whitehouse-h" tabindex="-1">
+    <div class="sec-head"><h2 class="sec-name" id="whitehouse-h">White House</h2><span class="sec-sub" id="whitehouse-sub"></span></div>
+    <div class="bx-grid" id="pol-wh"></div>
+    <div id="whitehouse-src"></div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+<script src="assets/chart.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/tilemap.js"></script>
+<script src="assets/brief.js"></script>
+<script src="assets/politics.js"></script>
+</body>
+</html>

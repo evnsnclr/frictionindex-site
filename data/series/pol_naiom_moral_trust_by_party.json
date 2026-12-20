@@ -1,0 +1,88 @@
+{
+ "id": "pol_naiom_moral_trust_by_party",
+ "title": "Trust in AI's morals, by party",
+ "subtitle": "Average answer of US adults on a scale from 1 (not at all) to 5 (very much) over the words has integrity, moral, sincere, genuine, has goodwill, considerate, when asked \"For each of the following terms, please tell us how well they describe AI (artificial intelligence). If a particular word does not apply to AI at all, you can select 'Does not apply'. Is artificial intelligence…\"; \"does not apply\" answers left out; lines: Democrats, Republicans and independents; each wave is a new national online sample of about 5,000 adults, filled to quotas (not a random sample) and weighted; point date = last day of the survey",
+ "stage": "sentiment",
+ "tier": "C",
+ "chain": true,
+ "names_ai": true,
+ "population": "US adults (national online sample filled to quotas, with oversamples; not a random sample; weighted)",
+ "measure_kind": "index",
+ "denominator": "people surveyed nationally in the wave (not weighted)",
+ "geo": "US",
+ "cadence": "irregular",
+ "chart": "points",
+ "format": {
+  "kind": "number",
+  "decimals": 2,
+  "suffix": ""
+ },
+ "lines": [
+  {
+   "key": "v_d",
+   "label": "Democrats",
+   "kind": "component",
+   "party": "d"
+  },
+  {
+   "key": "v_r",
+   "label": "Republicans",
+   "kind": "component",
+   "party": "r"
+  },
+  {
+   "key": "v_i",
+   "label": "Independents",
+   "kind": "component",
+   "party": "i"
+  }
+ ],
+ "line_label": "All adults",
+ "points": [
+  {
+   "t": "2024-11-08",
+   "v": 2.96,
+   "n": 4767,
+   "v_d": 3.12,
+   "v_r": 2.92,
+   "v_i": 2.79,
+   "n_d": 1941,
+   "n_r": 1237,
+   "n_i": 1111
+  },
+  {
+   "t": "2025-08-18",
+   "v": 3.06,
+   "n": 5139,
+   "v_d": 3.06,
+   "v_r": 3.25,
+   "v_i": 2.9,
+   "n_d": 1754,
+   "n_r": 1634,
+   "n_i": 1268
+  },
+  {
+   "t": "2026-08-01",
+   "v": 3.02,
+   "n": 5154,
+   "v_d": 2.99,
+   "v_r": 3.21,
+   "v_i": 2.86,
+   "n_d": 1798,
+   "n_r": 1572,
+   "n_i": 1335
+  }
+ ],
+ "breaks": [],
+ "data_through": "2026-08-01",
+ "source": {
+  "name": "National AI Opinion Monitor (Rutgers University)",
+  "url": "https://naiom.net/",
+  "license": "No licence stated; the project says: \"You may reproduce our figures and findings with credit to the National AI Opinion Monitor, Rutgers University.\"",
+  "attribution": "National AI Opinion Monitor, Rutgers University. https://naiom.net",
+  "retrieved": "2026-12-19"
+ },
+ "refresh": "monthly; new waves are discovered from the project's own list of waves",
+ "pipeline": "pipelines/pol_naiom_by_party.py",
+ "updated": "2026-12-19"
+}
