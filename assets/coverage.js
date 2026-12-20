@@ -4,6 +4,15 @@
   'use strict';
   const { $, h, store } = FI;
   const imf = 'intl_imf_aiax_postings';
+  // Multiple questions can come from the same survey of reported use.
+  const surveys = new Map([
+    ['intl_eurostat_genai_any', 'individuals'], ['intl_eurostat_genai_private', 'individuals'],
+    ['intl_eurostat_genai_work', 'individuals'], ['intl_eurostat_genai_education', 'individuals'],
+    ['intl_oecd_individuals_genai', 'individuals'], ['intl_eurostat_ent_ai', 'businesses'],
+    ['intl_oecd_business_ai', 'businesses']
+  ]);
+  const groups = new Map([['use-surveys', 'Surveys of AI use'], ['individuals', 'AI use by individuals'],
+    ['businesses', 'AI use by businesses']]);
   const areas = window.FIGeography.areas;
   const option = (value, text) => h('option', { value, text });
 
@@ -17,6 +26,7 @@
     return source && FI.sameEdition(source.file, frame) && keys.length === 197 && new Set(keys).size === keys.length &&
       frame.breakdown.every(r => /^[A-Z]{2}$/.test(r.iso2) && Object.hasOwn(areas, r.region)) &&
       docs.size === sets.length && docs.size === required.length && docs.size > 0 &&
+      Array.from(surveys.keys()).every(id => docs.get(id)?.measure_kind === 'survey_share') &&
       required.every(f => docs.has(f.id) && FI.sameEdition(f.path, docs.get(f.id)));
   }
 
@@ -45,14 +55,14 @@
     const table = [['region', 'govtech_code', 'place_code', 'place', 'dataset_id', 'last_complete_here',
       'last_complete_anywhere', 'year_start', 'one_year_available', 'why_unavailable', 'at_latest_period',
       'sample_year', 'lightcast_group', 'postings_english_pct', 'postings_any_skills_pct',
-      'file_sha256', 'frame_sha256', 'edition_manifest_sha256', 'edition']];
+      'file_sha256', 'frame_sha256', 'edition_manifest_sha256', 'edition', 'ai_use_survey']];
     for (const row of rows) {
       for (const e of row.entries) {
         const profile = e.sample || {};
         table.push([row.region, row.code, row.iso2, row.name, e.doc.id, e.date, e.latest, e.from,
           e.from ? 1 : 0, e.reason, e.date && e.date === e.latest ? 1 : 0,
           profile.year, profile.group, profile.english_pct, profile.skills_pct, store.files[FI.metaOf(e.doc.id).file].sha256,
-          frameFile.sha256, meta ? meta.content : '', tag]);
+          frameFile.sha256, meta ? meta.content : '', tag, surveys.get(e.doc.id) || '']);
       }
     }
     FI.download('friction-country-coverage.csv', table.map(r => r.map(FI.csvCell).join(',')).join('\r\n') + '\r\n', 'text/csv');
@@ -85,11 +95,16 @@
     const measure = $('#coverage-measure'), time = $('#coverage-date'), place = $('#coverage-place');
     const details = $('#coverage-detail'), method = $('#coverage-method');
     const params = new URLSearchParams(location.search);
-    const inScope = e => measure.value === 'all' || measure.value === 'limited-imf' ||
-      (measure.value === 'without-imf' ? e.doc.id !== imf : e.doc.id === measure.value);
+    const inScope = e => {
+      if (measure.value === 'use-surveys') { return surveys.has(e.doc.id); }
+      if (groups.has(measure.value)) { return surveys.get(e.doc.id) === measure.value; }
+      return measure.value === 'all' || measure.value === 'limited-imf' ||
+        (measure.value === 'without-imf' ? e.doc.id !== imf : e.doc.id === measure.value);
+    };
     const excluded = e => measure.value === 'limited-imf' && e.doc.id === imf && (!e.sample || e.sample.group > 2);
     const current = e => time.value === 'local' || e.date === e.latest;
     measure.add(option('all', 'All ' + sorted.length + ' measures'));
+    for (const [key, label] of groups) { measure.add(option(key, label)); }
     if (sorted.some(s => s.doc.id === imf)) {
       measure.add(option('without-imf', 'Exclude IMF job postings'));
       measure.add(option('limited-imf', 'Limit IMF to Lightcast groups 1–2'));
@@ -119,7 +134,7 @@
       const area = areas[row.region] || 'Outside the 2025 GovTech study';
       const caption = $('#coverage-place-caption');
       caption.replaceChildren(row.name + ' · ' + area);
-      if (row.entries.some(e => e.date)) {
+      if (row.entries.some(e => inScope(e) && e.date)) {
         caption.append(' · ', h('a', { href: 'world.html?country=' + row.iso2 + '&peer=', text: 'See values' }));
       }
       const posting = row.entries.find(e => e.sample && inScope(e));
@@ -151,6 +166,39 @@
       host.replaceChildren(h('p', { class: 'geo-stat' }, [
         h('strong', { text: annual + ' of ' + n }), 'economies have enough data for a one-year comparison.'
       ]), h('p', { text: value + ' have a complete value. ' + (n - value) + ' have none for this selection.' }));
+      const filtered = (key, text) => {
+        const url = new URL(location.href);
+        url.searchParams.set('coverage', key);
+        url.hash = 'coverage';
+        const a = h('a', { href: 'world.html' + url.search + url.hash, text });
+        a.addEventListener('click', event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) { return; }
+          event.preventDefault();
+          measure.value = key;
+          render();
+          persist();
+          measure.focus();
+        });
+        return a;
+      };
+      if (measure.value === 'all') {
+        const use = count(included, e => current(e) && surveys.has(e.doc.id));
+        host.append(h('p', {}, [use.annual + ' economies have a year comparison from ',
+          filtered('use-surveys', 'surveys of AI use'), '.']));
+      }
+      if (measure.value === 'use-surveys') {
+        const people = count(included, e => current(e) && surveys.get(e.doc.id) === 'individuals').annual;
+        const firms = count(included, e => current(e) && surveys.get(e.doc.id) === 'businesses').annual;
+        host.append(h('p', {}, ['Year comparisons cover ', filtered('individuals', people + ' economies for individuals'),
+          ' and ', filtered('businesses', firms + ' for businesses'), '. ' + (people + firms - annual) + ' have both.']));
+      }
+      if (groups.has(measure.value)) {
+        const scope = { 'use-surveys': 'These Eurostat and OECD surveys ask people or businesses about their own use.',
+          individuals: 'People aged 16–74 reporting generative AI use in the prior three months.',
+          businesses: 'Businesses with at least 10 people reporting AI use. The technologies and industries covered can vary.' };
+        host.append(h('p', { class: 'geo-caption', text: scope[measure.value] +
+          ' The surveys can overlap. Counts show where a comparison is possible, regardless of the direction of change.' }));
+      }
       if (measure.value === 'all' && only) {
         host.append(h('p', {}, ['For ' + only + ', the only year-to-year comparison uses ',
           h('a', { href: '#' + imf, text: 'IMF job postings' }), '.']));

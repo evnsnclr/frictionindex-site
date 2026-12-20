@@ -14,8 +14,8 @@
 <link rel="stylesheet" href="assets/evidence.css?v=3c880eb0dabfc053">
 <meta name="fi-manifest" content="8a3fcbe3bf663812676181c265288f02fcf0370a678a0d9bb94ef437349897eb">
 <meta name="fi-day" content="2026-12-20">
-<meta name="fi-edition" content="edition-88f35a4bdc6f55e8f897cf5617170c91286c6ab4">
-<meta name="fi-editions" content="d1190ee0cb9831fdf649f6dfd97ca74a75bca6cb1a8a43f9f1b3528a79267446">
+<meta name="fi-edition" content="edition-64bdcc8227b4c87c4cfa83f4820dd4e1f075a946">
+<meta name="fi-editions" content="306eb1c989b4338ca427214052d8dc4a51eca997cb4f62aa575b8d6dee5f13fd">
 </head>
 <body data-page="editions">
 <a class="skip" href="#main">Skip to content</a>
@@ -98,7 +98,8 @@
       <p>In an unzipped edition, read <a href="reproduce.py">reproduce.py</a> and run <code>python3 -B reproduce.py</code> with Python 3.10 or later. It checks the listed files and recalculates the geographic results from the published rows. It needs no extra packages, network calls or account.</p>
       <p>To check a download against these rows, add the matching option after the command. Keep the archives compressed. Replace the filenames below with yours.</p>
       <h3>Country coverage</h3>
-      <p>On the <a href="world.html#coverage">World page</a>, choose <strong>All places CSV</strong>. Add <code>--coverage friction-country-coverage.csv</code> to verify every place and measure, including missing values. Use the CSV and code from the same edition.</p>
+      <p>On the <a href="world.html#coverage">World page</a>, choose <strong>All places CSV</strong>. Add <code>--coverage friction-country-coverage.csv</code> to verify every place and measure, including the <a href="world.html?coverage=use-surveys#coverage">AI use survey groups</a> and missing values. Use the CSV and code from the same edition.</p>
+      <p>With <code>--archive earlier.zip</code> the program also applies this edition’s coverage rules to the older data. The resulting counts describe changes to the site’s evidence. They cannot tell you whether AI use rose or fell.</p>
       <h3>Online job postings</h3>
       <p>Use <code>--postings monthly.xml sample.xml</code> with the IMF’s <a href="https://api.imf.org/external/sdmx/2.1/data/IMF.STA,WPAIAX/._T.SHARE_EMERG_AI_PCT.M">monthly percentages</a> and <a href="https://api.imf.org/external/sdmx/2.1/data/IMF.STA,WPAIAX/._T.LIGHTCAST_TIER+POSTINGS_ENGLISH+POSTINGS_SKILLS.A">annual sample indicators</a>. Save the original XML responses. The check compares percentages at three decimals and matches the 2025 coverage fields. It reports how many later observations it skipped.</p>
       <h3>Brazilian households</h3>

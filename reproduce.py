@@ -30,6 +30,22 @@ BR = "8135c15959cfbf7d99e71725e6e754ff1f0d339305e516877a5e55c240050525"
 WB = "751fc8e567bcfcbe5002e47c8a84b8605c53b71ad188c7c1323b13ba886c1e25"
 EARLIER = "a55a5801ab40fd3d963e22fecf384b0454122e77d705fe93e851e01f30f5839e"
 LATER = "e65803934382aaf4ad3ec5631807d82fd91f8b1a7b60d4ea6b8aa18f98598fcf"
+INDIVIDUAL_USE = {"intl_eurostat_genai_" + key for key in ("any", "private", "work", "education")}
+INDIVIDUAL_USE.add("intl_oecd_individuals_genai")
+BUSINESS_USE = {"intl_oecd_business_ai", "intl_eurostat_ent_ai"}
+
+
+def use_survey(sid):
+    if sid in INDIVIDUAL_USE:
+        return "individuals"
+    if sid in BUSINESS_USE:
+        return "businesses"
+    return ""
+
+
+def survey_counts(trends):
+    people, firms = bool(INDIVIDUAL_USE & trends), bool(BUSINESS_USE & trends)
+    return dict(individuals=int(people), businesses=int(firms), use=int(people or firms), both=int(people and firms))
 
 
 def check(ok, reason):
@@ -66,9 +82,9 @@ def edition(site):
     print("SHA256SUMS digest", digest(sums))
 
 
-def compare_archive(path, records, current):
+def compare_archive(path, records, current, frame=None):
     """Match the sorted file list, never the ZIP container or the download name."""
-    files = {}
+    files, international = {}, {}
     payload = checksum_bytes = None
     root = None
     with zipfile.ZipFile(path) as z:
@@ -88,6 +104,8 @@ def compare_archive(path, records, current):
             check(name and name not in files and item.file_size <= 25 * 1024 ** 2, "Duplicate or oversized ZIP entry")
             data = z.read(item)
             files[name] = digest(data)
+            if frame and name.startswith("data/intl/"):
+                international[name] = data
             if name == "data/manifest.json":
                 payload = data
             if name == "SHA256SUMS":
@@ -109,6 +127,12 @@ def compare_archive(path, records, current):
     print(f"Archive {record['ref']} | matched {len(files) + int(bool(supplied))} files. "
           f"Data files since then | {len(current.keys() - before.keys())} added, "
           f"{len(before.keys() - current.keys())} removed, {edits} different.")
+    if frame:
+        past = archive_coverage(json.loads(payload)["files"], international, frame)
+        print(f"  Same rule over {len(frame)} economies | {past['value']} with a complete value, "
+              f"{past['year']} with a year comparison, {past['without_imf']} without IMF postings, "
+              f"{past['use']} for AI use surveys ({past['individuals']} individuals, "
+              f"{past['businesses']} businesses, {past['both']} both).")
     return record["ref"]
 
 
@@ -372,15 +396,59 @@ def country_points(doc):
             yield row["iso2"], row["name"], row["points"]
 
 
-def coverage(site, policy, downloaded):
-    """Count countries independently of the browser. A dated value may be old."""
-    descriptor = json.loads((site / "editions.json").read_bytes())["current"]
-    files = json.loads((site / "data/manifest.json").read_bytes())["files"]
+def study_frame(policy):
     frame = {r["iso2"]: r for r in policy["breakdown"]}
     # GeoNames countryInfo, with the workbook's KSV and WBG mapped by name to XK and PS.
     bridge = "".join(sorted(row["code"] + " " + code + "\n" for code, row in frame.items()))
     check(len(frame) == 197 and digest(bridge.encode()) ==
           "d9ae7f3c0e8b795baf1d47bcbcc6c11f16931f013f35ec436e807afca22641f7", "GovTech keys changed")
+    return frame
+
+
+def comparison_rows(doc, names):
+    rows = {}
+    for code, name, values in country_points(doc):
+        if code == "EU":
+            continue
+        check(re.fullmatch("[A-Z]{2}", code) and code not in rows, "Invalid or repeated country")
+        points = {p["t"]: p for p in values if not p.get("partial") and
+                  type(p.get("v")) in (int, float) and math.isfinite(p["v"])}
+        if points:
+            names.setdefault(code, name)
+            last = max(points)
+            rows[code] = (last, *year_window(doc, points, last))
+    return rows
+
+
+def archive_coverage(entries, data, frame):
+    """Apply today's eligibility rule to historical inputs, without running any archived code."""
+    values = set()
+    trends = {key: set() for key in frame}
+    for f in entries:
+        if f["kind"] not in ("intl_compare", "intl_cross_section"):
+            continue
+        doc = json.loads(data[f["path"]])
+        if doc.get("key") == "lang":
+            continue
+        check(doc["id"] == f["id"], "Archived measure differs from its manifest")
+        for key, (_, start, _) in comparison_rows(doc, {}).items():
+            if key in trends:
+                values.add(key)
+                if start:
+                    trends[key].add(f["id"])
+    totals = Counter(value=len(values))
+    for measures in trends.values():
+        totals.update(survey_counts(measures))
+        totals["year"] += int(bool(measures))
+        totals["without_imf"] += int(bool(measures - {"intl_imf_aiax_postings"}))
+    return totals
+
+
+def coverage(site, policy, downloaded):
+    """Count countries independently of the browser. A dated value may be old."""
+    descriptor = json.loads((site / "editions.json").read_bytes())["current"]
+    files = json.loads((site / "data/manifest.json").read_bytes())["files"]
+    frame = study_frame(policy)
     names = {key: r["name"] for key, r in frame.items()}
     measures, reference, profiles = {}, None, {}
     for f in files:
@@ -393,21 +461,11 @@ def coverage(site, policy, downloaded):
             continue
         if doc["id"] == "intl_imf_aiax_postings":
             profiles = {c["iso2"]: c["postings"] for c in doc["countries"]}
-        rows = {}
-        for code, name, values in country_points(doc):
-            if code == "EU":
-                continue
-            check(re.fullmatch("[A-Z]{2}", code) and code not in rows, "Invalid or repeated country")
-            points = {p["t"]: p for p in values if not p.get("partial") and
-                      type(p.get("v")) in (int, float) and math.isfinite(p["v"])}
-            if points:
-                names.setdefault(code, name)
-                last = max(points)
-                rows[code] = (last, *year_window(doc, points, last))
+        rows = comparison_rows(doc, names)
         check(rows and doc["id"] == f["id"] and f["id"] not in measures, "Empty or duplicate comparison")
         measures[f["id"]] = rows, max(r[0] for r in rows.values()), f["sha256"]
 
-    check(reference and measures, "Missing comparison files or study")
+    check(reference and (INDIVIDUAL_USE | BUSINESS_USE) <= measures.keys(), "Missing comparison files or surveys")
     cells = {}
     summary = Counter()
     areas = {}
@@ -426,30 +484,34 @@ def coverage(site, policy, downloaded):
             sample = [f"{profile[k]:g}" for k in ("year", "group", "english_pct", "skills_pct")] if profile else [""] * 4
             cells[key, sid] = [r.get("region", ""), r.get("code", ""), key, name, sid, date, latest, start,
                                str(int(bool(start))), reason, str(int(date == latest)), *sample, file_hash, reference,
-                               descriptor["manifest"], descriptor["ref"] or ""]
+                               descriptor["manifest"], descriptor["ref"] or "", use_survey(sid)]
         if r:
             other = bool(trends - {"intl_imf_aiax_postings"})
             narrow = other or ("intl_imf_aiax_postings" in trends and profiles[key]["group"] <= 2)
             counts = dict(n=1, value=int(bool(values)), year=int(bool(trends)), recent=int(bool(recent)),
-                          without_imf=int(other), limited=int(narrow))
+                          without_imf=int(other), limited=int(narrow), **survey_counts(trends),
+                          use_latest=survey_counts(recent)["use"])
             summary.update(counts)
             areas.setdefault(r["region"], Counter()).update(counts)
     print(f"Coverage | {len(measures)} measures, {summary['n']} GovTech economies, {summary['value']} with a value, "
           f"{summary['year']} with a local year comparison, {summary['recent']} at the latest period per measure, "
           f"{summary['without_imf']} using local periods without IMF postings, "
           f"{summary['limited']} restricting IMF to Lightcast groups 1 and 2.")
+    print(f"AI use surveys | {summary['use']} with a local year comparison for either population, "
+          f"{summary['individuals']} for individuals, {summary['businesses']} for businesses, "
+          f"{summary['both']} for both, {summary['use_latest']} at the latest period for each measure.")
     for region, totals in sorted(areas.items()):
         print(f"  {region} | {totals['value']} with a value, {totals['year']} with a year comparison, "
-              f"{totals['n']} economies.")
+              f"{totals['n']} economies. AI use survey comparisons in {totals['use']}.")
     if downloaded:
         with downloaded.open(encoding="utf-8-sig", newline="") as stream:
             records = csv.reader(stream)
             check(next(records) == ("region govtech_code place_code place dataset_id last_complete_here "
                   "last_complete_anywhere year_start one_year_available why_unavailable at_latest_period "
                   "sample_year lightcast_group postings_english_pct postings_any_skills_pct "
-                  "file_sha256 frame_sha256 edition_manifest_sha256 edition").split(), "Unexpected coverage header")
+                  "file_sha256 frame_sha256 edition_manifest_sha256 edition ai_use_survey").split(), "Unexpected coverage header")
             for row in records:
-                check(len(row) == 19 and cells.pop((row[2], row[4]), None) == row, "Unexpected or changed coverage row")
+                check(len(row) == 20 and cells.pop((row[2], row[4]), None) == row, "Unexpected or changed coverage row")
         check(not cells, "Missing coverage rows")
         print(f"Matched all {len(names) * len(measures)} coverage rows, including places outside the study.")
 
@@ -469,14 +531,16 @@ def main():
         return json.loads((site / "data/intl" / f"intl_{suffix}.json").read_bytes())
     try:
         edition(site)
+        policy = read("govtech_ai_guidelines")
         if args.archive:
             index = json.loads((site / "editions.json").read_bytes())
             here = dict(index["current"], checksums=digest((site / "SHA256SUMS").read_bytes()))
             current = json.loads((site / "data/manifest.json").read_bytes())
+            hashes = {x["path"]: x["sha256"] for x in current["files"]}
+            frame = study_frame(policy)
             for path in args.archive:
-                compare_archive(path, [here, *index["previous"]], {x["path"]: x["sha256"] for x in current["files"]})
+                compare_archive(path, [here, *index["previous"]], hashes, frame)
         brazil(read("br_genai_use"), args.brazil)
-        policy = read("govtech_ai_guidelines")
         government(policy, args.govtech)
         postings(read("imf_aiax_postings"), policy, args.postings)
         coverage(site, policy, args.coverage)
