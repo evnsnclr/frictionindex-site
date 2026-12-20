@@ -12,18 +12,16 @@
 
   var DAY = 864e5;
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  var INK = '#000';
-  var GRID = '#ddd';
-  var DOT = '#959595';
-  var REL = '#555';
-  var REL_DARK = '#222';
-  var TICK = '#4a4a4a';
-  var FS = 12.5;
-  /* distinct monochrome line styles for multi-line charts: [dasharray, stroke, width] */
-  /* dashing means only "incomplete": other lines differ by grey and weight, and carry end labels */
-  var STYLES = [['', '#000', 1.8], ['', '#777', 1.6], ['', '#aaa', 1.6], ['', '#444', 0.9], ['', '#bbb', 1.0], ['', '#666', 0.9], ['', '#999', 0.9]];
+  /* Literal colours and type travel with downloaded SVGs. INK matches --signal in style.css. */
+  var INK = '#245a88';
+  var TYPE = 'Arial, Helvetica, sans-serif';
+  var GRID = '#c7cdd1';
+  var TICK = '#444c54';
+  var FS = 12;
+  /* Secondary series also have end labels. Reserve the accent for the focal series. */
+  var STYLES = [['', INK, 2.4], ['', '#444', 1.8], ['', '#888', 1.6], ['', '#666', 1.3], ['', '#555', 1.3], ['', '#333', 1.3], ['', '#777', 1.3]];
   /* second lines on a single-series chart: [0] alt (reworded-only), then components */
-  var LINE_STYLES = [['', '#888', 1.2], ['', '#aaa', 1.2], ['', '#666', 0.9], ['', '#bbb', 1.2], ['', '#999', 0.9]];
+  var LINE_STYLES = [['', '#777', 1.4], ['', '#444', 1.4], ['', '#888', 1.3], ['', '#555', 1.3], ['', '#666', 1.3]];
 
   /* ---------- utilities ---------- */
 
@@ -702,13 +700,21 @@
     return out;
   }
 
-  function textWidth(s, fs) { return String(s).length * fs * 0.56; }
+  /* Allow for wide digits, percentage signs and uppercase codes in the chart face. */
+  function textWidth(s, fs) {
+    return String(s).split('').reduce(function (w, c) {
+      return w + fs * (/[MW@%]/.test(c) ? 0.95 : /[A-Z]/.test(c) ? 0.74 : /[., :]/.test(c) ? 0.32 : 0.58);
+    }, 0);
+  }
 
   /* Shared frame: gridlines, y labels, x axis. Returns {o, X, Y, plot}. */
   function frame(W, H, x0, x1, ys, labels, fs, opts) {
     var maxLen = labels.reduce(function (m, s) { return Math.max(m, textWidth(s, fs)); }, fs);
-    var ml = Math.ceil(8 + maxLen);
-    var mr = opts.mr != null ? opts.mr : 8;
+    /* A single line reads against the right scale. Direct line labels take that
+       margin on comparisons, so their scale stays on the left. */
+    var axis = Math.ceil(12 + maxLen);
+    var ml = opts.right ? 6 : axis;
+    var mr = opts.right ? axis : (opts.mr != null ? opts.mr : 8);
     var mt = opts.mt != null ? opts.mt : Math.ceil(fs * 0.7) + 2;
     var mb = Math.ceil(fs * 1.75 + 6);
     var pl = ml, pr = W - mr, pt = mt, pb = H - mb;
@@ -719,12 +725,11 @@
     var o = ['<g class="fi-grid">'];
     ys.ticks.forEach(function (tv, i) {
       var yy = Y(tv);
-      /* solid hairlines; none along the top of the plot */
-      if (i < ys.ticks.length - 1 || ys.ticks.length === 1) {
-        o.push('<line x1="' + r2(pl) + '" x2="' + r2(pr) + '" y1="' + r2(yy) + '" y2="' + r2(yy) +
-          '" stroke="' + GRID + '" stroke-width="0.5"/>');
-      }
-      o.push('<text x="' + r2(pl - 5) + '" y="' + r2(yy) + '" dy="0.32em" text-anchor="end" fill="' + TICK + '">' + esc(labels[i]) + '</text>');
+      var base = tv === 0;
+      o.push('<line x1="' + r2(pl) + '" x2="' + r2(pr) + '" y1="' + r2(yy) + '" y2="' + r2(yy) +
+        '" stroke="' + (base ? '#828b91' : GRID) + '" stroke-width="' + (base ? 1 : 0.8) + '"/>');
+      o.push('<text x="' + r2(opts.right ? pr + 9 : pl - 7) + '" y="' + r2(yy) + '" dy="0.32em" text-anchor="' +
+        (opts.right ? 'start' : 'end') + '" fill="' + TICK + '">' + esc(labels[i]) + '</text>');
     });
     o.push('</g><g class="fi-xaxis">');
     var ticks = opts.ends ? endTicks(opts.endsAt ? opts.endsAt[0] : x0, opts.endsAt ? opts.endsAt[1] : x1, x0, x1) :
@@ -734,6 +739,17 @@
       var stride = Math.ceil((opts.quarters.length - 1) / (room - 1)) || 1;
       ticks = opts.quarters.filter(function (p, i) { return i % stride === 0 || i === opts.quarters.length - 1; })
         .map(function (p) { return [p.t, periodLabel(p.t, 'quarterly')]; });
+    } else if (!opts.ends && opts.edgeCadence && pr - pl >= 400 && x1 - x0 >= 540 * DAY) {
+      // A January-only axis can hide a whole part-year at either end.
+      // Label actual observations, never an arbitrary cut-off or the end of a bar.
+      var first = periodLabel(x0, opts.edgeCadence), last = periodLabel(x1, opts.edgeCadence);
+      var start = pl + textWidth(first, fs) + fs, end = pr - textWidth(last, fs) - fs;
+      ticks = ticks.filter(function (tick) {
+        var centre = X(tick[0]), half = textWidth(tick[1], fs) / 2;
+        return centre - half >= start && centre + half <= end;
+      });
+      ticks.unshift([x0, first]);
+      ticks.push([x1, last]);
     }
     var lastRight = -Infinity;
     ticks.forEach(function (tk) {
@@ -741,7 +757,7 @@
       var w = textWidth(tk[1], fs);
       var left = xx - w / 2, anchor = 'middle';
       if (left < pl - 2) { anchor = 'start'; left = xx; }
-      if (left + w > W) { anchor = 'end'; left = xx - w; }
+      if (left + w > pr + 2) { anchor = 'end'; left = xx - w; }
       if (left < lastRight + fs * 0.6) { return; }
       lastRight = left + w;
       o.push('<line x1="' + r2(xx) + '" x2="' + r2(xx) + '" y1="' + r2(pb) + '" y2="' + r2(pb + 3) + '" stroke="' + TICK + '" stroke-width="0.6"/>');
@@ -758,8 +774,8 @@
 
   function r2(n) { return typeof n === 'number' && isFinite(n) ? String(Math.round(n * 100) / 100) : 'NaN'; }
 
-  /* Release overlay: ChatGPT as a full-height dashed rule; other releases as short ticks hanging from the top
-     (only when wide enough). Returns {svg, list}. */
+  /* A narrow register along the top keeps launch dates clear of the data.
+     The first public ChatGPT release has a deeper tick, never a divider through the plot. */
   function releaseLayer(rels, x0, x1, X, plot, opts) {
     var list = [], out = [];
     var showTicks = opts.allReleases || plot.width >= 400;
@@ -767,18 +783,26 @@
       var rt = toNum(r && r.t);
       if (rt == null || rt < x0 || rt > x1) { return; }
       list.push(r);
-      var rx = X(rt);
+      if (!showTicks && !r.dark) { return; }
+      var rx = r2(X(rt));
       var cls = 'fi-rel' + (r.dark ? ' fi-rel-dark' : '');
-      var attrs = ' data-t="' + rt + '" data-label="' + esc(r.label || '') + '"';
-      if (r.dark) {
-        out.push('<g class="' + cls + '"' + attrs + '><line x1="' + r2(rx) + '" x2="' + r2(rx) + '" y1="' + r2(plot.top - 4) + '" y2="' + r2(plot.bottom) +
-          '" stroke="' + REL_DARK + '" stroke-width="1" stroke-dasharray="4 3"/></g>');
-      } else if (showTicks) {
-        out.push('<g class="' + cls + '"' + attrs + '><line x1="' + r2(rx) + '" x2="' + r2(rx) + '" y1="' + r2(plot.top - 4) + '" y2="' + r2(plot.top + 7) +
-          '" stroke="' + REL + '" stroke-width="1.2"/></g>');
-      }
+      out.push('<g class="' + cls + '" data-t="' + rt + '" data-label="' + esc(r.label || '') +
+        '"><line x1="' + rx + '" x2="' + rx + '" y1="' + r2(plot.top - 8) + '" y2="' + r2(plot.top + (r.dark ? 5 : 0)) +
+        '" stroke="' + (r.dark ? '#222' : '#777') + '" stroke-width="' + (r.dark ? 2.5 : 1.3) + '"/></g>');
     });
     return { svg: '<g class="fi-releases" aria-hidden="true">' + out.join('') + '</g>', list: list };
+  }
+
+  /* Draw shapes as paths so bar and symbol widths can be treated independently.
+     An open diamond still reads as provisional in a monochrome print. */
+  function endMark(x, y, partial, ink, radius) {
+    var d = radius, c = partial ? 'fi-partial' : 'fi-complete';
+    var path = partial
+      ? 'M' + r2(x) + ',' + r2(y - d) + 'l' + d + ',' + d + 'l-' + d + ',' + d + 'l-' + d + ',-' + d + 'Z'
+      : 'M' + r2(x - d) + ',' + r2(y - d) + 'h' + (d * 2) + 'v' + (d * 2) + 'h-' + (d * 2) + 'Z';
+    return '<path class="' + c + '" d="' + path + '" fill="' + (partial ? '#fff' : ink) +
+      '" stroke="' + (partial ? '#903b2b' : '#fff') + '" stroke-width="' + (partial ? 1.6 : 1) + '" stroke-linejoin="round">' +
+      (partial ? '<title>Incomplete period</title>' : '') + '</path>';
   }
 
   function hoverLayer(plot, r) {
@@ -803,7 +827,7 @@
     var cadence = series && series.cadence;
     var title = (series && series.title) || (series && series.id) || 'Chart';
     var head = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + r2(W) + ' ' + r2(H) + '" width="' + r2(W) + '" height="' + r2(H) +
-      '" class="fi-chart' + (large ? ' fi-chart-large' : '') + '" font-size="' + fs + '" ';
+      '" class="fi-chart' + (large ? ' fi-chart-large' : '') + '" font-family="' + TYPE + '" font-size="' + fs + '" ';
 
     var pts = cleanPoints(series);
     var dom = xDomain(pts, series, opts);
@@ -821,7 +845,8 @@
     });
     meta.visible = vis.length;
     var sm = opts.smooth === false ? { on: false } : smoothInfo(series, pts);
-    var mtProbe = Math.ceil(fs * 0.7) + 2 + (large ? 4 : 0) + (sm.on ? Math.ceil(fs * 1.1) : 0);
+    var named = opts.axisTitle && W >= textWidth(opts.axisTitle, 13) * 1.12 + 16 && H >= 155;
+    var mtProbe = (named ? 26 : 0) + Math.ceil(fs * 0.7) + 2 + (large ? 4 : 0) + (sm.on ? Math.ceil(fs * 1.1) : 0);
     var plotHGuess = H - mtProbe - (fs * 1.75 + 6);
     var extra = [];
     vis.forEach(function (p) {
@@ -829,17 +854,18 @@
     });
     (opts.lines || []).forEach(function (ln) { (ln.pts || []).forEach(function (q) { if (q.v != null && isFinite(q.v) && q.t >= x0 && q.t <= x1) { extra.push(q.v); } }); });
     var zeroBased = isZeroBased(series, vis);
-    var ys = yScaleCap(vis.map(function (p) { return p.v; }).concat(extra), zeroBased, Math.min(large ? 4 : 3, Math.max(2, Math.floor(plotHGuess / (fs * 2.2)))));
+    var ys = yScaleCap(vis.map(function (p) { return p.v; }).concat(extra), zeroBased, Math.min(named ? 5 : large ? 4 : 3, Math.max(2, Math.floor(plotHGuess / (fs * 2.2)))));
     var labels = tickLabels(ys, fmt);
     /* second-line end labels on the large chart */
     var endLab = large && opts.lines && opts.lines.length && !opts.lineKey ? opts.lines.map(function (ln) { return shortLine(ln.label); }) : [];
     /* the main line gets an end label too when the file names it (series.line_label) */
     var mainEnd = endLab.length && series && typeof series.line_label === 'string' ? shortLine(series.line_label) : '';
     var mrLab = endLab.length ? Math.min(Math.round(W * 0.3), Math.ceil(18 + endLab.concat([mainEnd]).reduce(function (m, t) { return Math.max(m, textWidth(t, fs)); }, 0))) : 0;
-    var fr = frame(W, H, x0, x1, ys, labels, fs, { mt: mtProbe, mr: mrLab || (large ? 12 : 8),
+    var fr = frame(W, H, x0, x1, ys, labels, fs, { mt: mtProbe, right: !mrLab, mr: mrLab,
+      edgeCadence: chart !== 'bars' && !opts.domain && vis.length && vis[0].t === x0 && vis[vis.length - 1].t === x1 && cadence,
       includeLastYear: cadence === 'annual' && chart === 'points',
       quarters: large && cadence === 'quarterly' && vis.length <= 8 ? vis : null,
-      ends: !large, endsAt: vis.length ? [vis[0].t, vis[vis.length - 1].t] : null });
+      ends: !large && W < 500, endsAt: vis.length ? [vis[0].t, vis[vis.length - 1].t] : null });
     var X = fr.X, Y = fr.Y, plot = fr.plot;
     var pl = plot.left, pr = plot.right, pt = plot.top, pb = plot.bottom;
     meta.plot = plot;
@@ -847,10 +873,11 @@
     meta.y = ys;
 
     var o = [];
-    o.push('<defs><pattern id="fi-dots-' + uid + '" width="4" height="4" patternUnits="userSpaceOnUse">' +
-      '<rect x="1" y="1" width="1" height="1" fill="' + DOT + '"/></pattern>' +
-      '<clipPath id="fi-clip-' + uid + '"><rect x="' + r2(pl - 5) + '" y="' + r2(pt - 6) + '" width="' + r2(pr - pl + 10) +
-      '" height="' + r2(pb - pt + 8) + '"/></clipPath></defs>');
+    o.push('<defs><clipPath id="fi-clip-' + uid + '"><rect x="' + r2(pl - 6) + '" y="' + r2(pt - 6) + '" width="' + r2(pr - pl + 12) +
+      '" height="' + r2(pb - pt + 12) + '"/></clipPath></defs>');
+    if (named) {
+      o.push('<text x="' + r2(pl) + '" y="14" font-size="13" font-weight="bold" fill="#384551">' + esc(opts.axisTitle) + '</text>');
+    }
     o = o.concat(fr.o);
 
     var rl = releaseLayer(opts.releases, x0, x1, X, plot, { allReleases: large });
@@ -860,12 +887,14 @@
     var data = [], markers = [];
     var nonNullVis = vis.filter(function (p) { return p.v != null; });
     var lastVis = nonNullVis.length ? nonNullVis[nonNullVis.length - 1] : null;
-    var r0 = large ? 3 : 2.4;
+    var lastComplete = nonNullVis.filter(function (p) { return !p.partial; }).pop();
+    var r0 = large ? 4.5 : 3.5;
     var zeroY = Y(Math.max(ys.y0, Math.min(ys.y1, 0)));
-    function hollow(cx, cy, r) { return '<circle class="fi-partial" cx="' + r2(cx) + '" cy="' + r2(cy) + '" r="' + r2(r) + '" fill="#fff" stroke="' + INK + '" stroke-width="1"><title>incomplete</title></circle>'; }
+    function hollow(cx, cy, r) { return endMark(cx, cy, true, INK, Math.max(3.5, r)); }
     function solid(cx, cy, r) { return '<circle cx="' + r2(cx) + '" cy="' + r2(cy) + '" r="' + r2(r) + '" fill="' + INK + '"/>'; }
 
-    /* a definition change is a gap in the line (no tick, no label); listed in the series Details */
+    /* Keep the line open across a definition change. Put a break sign on the
+       time axis, away from the data. A missing value alone never earns one. */
     var breakTicks = [];
     var blist = breakList(series);
     function breakLabelFor(ta, tb) {
@@ -874,7 +903,15 @@
     }
     for (var bi = 1; bi < nonNullVis.length; bi++) {
       var a = nonNullVis[bi - 1], b = nonNullVis[bi];
-      if (a.seg !== b.seg) { meta.breaks.push({ t: b.t, x: (X(a.t) + X(b.t)) / 2, segment: b.segment, label: breakLabelFor(a.t, b.t) }); }
+      if (a.seg === b.seg) { continue; }
+      var bx = chart === 'bars' ? X(b.t) : (X(a.t) + X(b.t)) / 2;
+      var why = breakLabelFor(a.t, b.t);
+      meta.breaks.push({ t: b.t, x: bx, segment: b.segment, label: why });
+      if (W >= 300 && H >= 130) {
+        breakTicks.push('<path class="fi-break" d="M' + r2(bx - 4) + ',' + r2(pb + 7) +
+          'l4,-6m0,6l4,-6" fill="none" stroke="#444" stroke-width="1.5"><title>Series break before ' +
+          esc(periodLabel(b.t, cadence) + (why ? ' · ' + why : '')) + '</title></path>');
+      }
     }
     /* bars narrower than 3 px: faint stems under a trailing-mean line */
     var thin = false;
@@ -889,15 +926,13 @@
     }
     meta.thin = thin;
     meta.smooth = sm.on ? { window: sm.window, label: smoothLabel(sm.window, cadence) } : null;
-    var oneSeg = nonNullVis.every(function (p) { return p.seg === (nonNullVis[0] || {}).seg; });
-    var dotsOk = chart === 'line' && zeroBased && oneSeg && !(opts.lines && opts.lines.length);
 
     if (thin) {
       /* bars narrower than 3 px: stems; a labelled rolling mean only when the smoothing rule is on */
       data.push('<line x1="' + r2(pl) + '" x2="' + r2(pr) + '" y1="' + r2(zeroY) + '" y2="' + r2(zeroY) + '" stroke="' + INK + '" stroke-width="0.5"/>');
       nonNullVis.forEach(function (p) {
         var cx = X(p.t), yTop = Y(Math.max(0, p.v)), yBot = Y(Math.min(0, p.v));
-        if (!p.partial) { data.push('<line class="fi-stem" x1="' + r2(cx) + '" x2="' + r2(cx) + '" y1="' + r2(yTop) + '" y2="' + r2(yBot) + '" stroke="' + (meta.smooth ? '#c4c4c4' : '#444') + '" stroke-width="1"/>'); }
+        if (!p.partial) { data.push('<line class="fi-stem" x1="' + r2(cx) + '" x2="' + r2(cx) + '" y1="' + r2(yTop) + '" y2="' + r2(yBot) + '" stroke="' + (meta.smooth ? '#c4c4c4' : INK) + '" stroke-width="1"/>'); }
         else { markers.push(hollow(cx, p.v >= 0 ? yTop : yBot, r0 - 0.4)); }
         meta.pts.push({ x: cx, y: p.v >= 0 ? yTop : yBot, t: p.t, v: p.v, partial: p.partial, brk: p.brk, seg: p.seg });
       });
@@ -907,11 +942,11 @@
           if (q.t < x0 || q.t > x1) { prevM = null; return; }
           dm += (prevM && prevM.seg === q.seg ? 'L' : 'M') + r2(X(q.t)) + ',' + r2(Y(q.v)); prevM = q;
         });
-        if (dm) { data.push('<path class="fi-line fi-mean fi-smooth" d="' + dm + '" fill="none" stroke="' + INK + '" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>'); }
+        if (dm) { data.push('<path class="fi-line fi-mean fi-smooth" d="' + dm + '" fill="none" stroke="' + INK + '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'); }
       }
     } else if (chart === 'bars') {
       data.push('<line x1="' + r2(pl) + '" x2="' + r2(pr) + '" y1="' + r2(zeroY) + '" y2="' + r2(zeroY) + '" stroke="' + INK + '" stroke-width="0.5"/>');
-      var maxBar = large ? 30 : 14;
+      var maxBar = large ? 42 : 24;
       var barInk = meta.smooth ? '#c4c4c4' : INK;
       nonNullVis.forEach(function (p) {
         var pe = periodEnd(p.t, cadence), cx, bw;
@@ -925,7 +960,7 @@
         if (p.partial) {
           if (h > 0) {
             data.push('<rect class="fi-partial-bar" x="' + r2(cx - bw / 2) + '" y="' + r2(yTop) + '" width="' + r2(bw) + '" height="' + r2(h) +
-              '" fill="#fff" stroke="' + INK + '" stroke-width="0.75" stroke-dasharray="1.5 1"/>');
+              '" fill="#fff" stroke="' + INK + '" stroke-width="1.1" stroke-dasharray="3 2"/>');
           }
           markers.push(hollow(cx, p.v >= 0 ? yTop : yBot, r0 - 0.4));
         } else if (h > 0) {
@@ -940,10 +975,10 @@
           if (q.t < x0 || q.t > x1) { prevS = null; return; }
           dsm += (prevS && prevS.seg === q.seg ? 'L' : 'M') + r2(mid(q.t)) + ',' + r2(Y(q.v)); prevS = q;
         });
-        if (dsm) { data.push('<path class="fi-line fi-mean fi-smooth" d="' + dsm + '" fill="none" stroke="' + INK + '" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>'); }
+        if (dsm) { data.push('<path class="fi-line fi-mean fi-smooth" d="' + dsm + '" fill="none" stroke="' + INK + '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>'); }
       }
     } else {
-      var runs = [], cur = [], dotted = [], prev = null;
+      var runs = [], cur = [], dotted = [], prev = null, singles = new Set();
       vis.forEach(function (p) {
         /* a period withheld from drawing (too few to show, or incomplete and not drawn) is passed over like a period
            missing from the file: the line runs on to the next drawn period; no value is drawn or read for it */
@@ -960,21 +995,17 @@
         prev = p;
       });
       if (cur.length) { runs.push(cur); }
-      var lw = chart === 'points' ? 0.75 : 1.25;
+      var lw = chart === 'points' ? 1 : (large ? 2.5 : (W < 275 ? 1.7 : 2));
       runs.forEach(function (run) {
-        if (run.length < 2) { return; }
+        if (run.length === 1) { singles.add(run[0]); return; }
         var d = run.map(function (p, k) { return (k ? 'L' : 'M') + r2(X(p.t)) + ',' + r2(Y(p.v)); }).join('');
-        if (dotsOk) {
-          data.push('<path class="fi-area" d="' + d + 'L' + r2(X(run[run.length - 1].t)) + ',' + r2(zeroY) + 'L' + r2(X(run[0].t)) + ',' + r2(zeroY) +
-            'Z" fill="url(#fi-dots-' + uid + ')" stroke="none"/>');
-        }
         data.push('<path class="fi-line" d="' + d + '" fill="none" stroke="' + INK + '" stroke-width="' + lw + '" stroke-linejoin="round" stroke-linecap="round"/>');
       });
       dotted.forEach(function (sg) {
         data.push('<path class="fi-dotted" d="M' + r2(X(sg[0].t)) + ',' + r2(Y(sg[0].v)) + 'L' + r2(X(sg[1].t)) + ',' + r2(Y(sg[1].v)) +
-          '" fill="none" stroke="' + INK + '" stroke-width="1" stroke-dasharray="1 2" stroke-linecap="round"/>');
+          '" fill="none" stroke="' + INK + '" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="butt"/>');
       });
-      nonNullVis.forEach(function (p, idx) {
+      nonNullVis.forEach(function (p) {
         var cx = X(p.t), cy = Y(p.v);
         if (p.low != null && p.high != null) {
           var cap = large ? 5 : 3, top = r2(Y(p.high)), bottom = r2(Y(p.low));
@@ -983,12 +1014,11 @@
             'h' + (2 * cap) + '" fill="none" stroke="#575757" stroke-width="1.2"/>');
         }
         var isLast = p === lastVis;
-        var nxt = nonNullVis[idx + 1], prv = nonNullVis[idx - 1];
-        var isolated = (!prv || prv.seg !== p.seg) && (!nxt || nxt.seg !== p.seg);
-        if (chart === 'points') { markers.push(p.partial ? hollow(cx, cy, isLast ? r0 : r0 - 0.5) : solid(cx, cy, isLast ? r0 : r0 - 0.5)); }
-        else if (isLast) { markers.push(p.partial ? hollow(cx, cy, r0) : solid(cx, cy, r0)); }
-        else if (p.partial) { markers.push(hollow(cx, cy, r0 - 0.5)); }
-        else if (isolated) { markers.push(solid(cx, cy, r0 - 0.5)); }
+        if (p.partial) { markers.push(hollow(cx, cy, isLast ? r0 : r0 - 0.5)); }
+        else if (p === lastComplete) { markers.push(endMark(cx, cy, false, INK, r0)); }
+        else if (chart === 'points' || singles.has(p)) {
+          markers.push(solid(cx, cy, large ? 3 : 2.4));
+        }
         meta.pts.push({ x: cx, y: cy, t: p.t, v: p.v, partial: p.partial, brk: p.brk, seg: p.seg });
       });
     }
@@ -1030,7 +1060,7 @@
       data.push('<path class="fi-line2" data-key="' + esc(ln.key) + '" data-kind="' + esc(ln.kind || '') + '" d="' + d2 + '" fill="none" stroke="' + stl[1] +
         '" stroke-width="' + stl[2] + '" stroke-dasharray="' + stl[0] + '" stroke-linejoin="round" stroke-linecap="butt"/>');
       if (dot2) {
-        data.push('<path class="fi-dotted2" data-key="' + esc(ln.key) + '" d="' + dot2 + '" fill="none" stroke="' + stl[1] + '" stroke-width="1" stroke-dasharray="1 2" stroke-linecap="round"/>');
+        data.push('<path class="fi-dotted2" data-key="' + esc(ln.key) + '" d="' + dot2 + '" fill="none" stroke="' + stl[1] + '" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="butt"/>');
       }
       /* dot charts mark every point of a second line; otherwise mark points left without a segment to join */
       var segs = d2.split('M').filter(Boolean);
@@ -1056,7 +1086,7 @@
     }
     if (meta.smooth) {
       o.push('<g class="fi-smooth-key" aria-hidden="true"><line x1="' + r2(pl) + '" x2="' + r2(pl + 16) + '" y1="' + r2(fs * 0.62) + '" y2="' + r2(fs * 0.62) +
-        '" stroke="' + INK + '" stroke-width="1.6"/><text x="' + r2(pl + 21) + '" y="' + r2(fs * 0.62) + '" dy="0.32em" fill="' + TICK + '">' + esc(meta.smooth.label) + '</text></g>');
+        '" stroke="' + INK + '" stroke-width="2"/><text x="' + r2(pl + 21) + '" y="' + r2(fs * 0.62) + '" dy="0.32em" fill="' + TICK + '">' + esc(meta.smooth.label) + '</text></g>');
     }
     o.push(hoverLayer(plot, Math.max(3.5, r0 + 1)));
     meta.nonFinite = (o.join('').match(/NaN/g) || []).length;
@@ -1076,10 +1106,11 @@
     if (!done.length) { done = nn; }
     var hi = done.reduce(function (m, p) { return p.v > m.v ? p : m; }, done[0]);
     var s = title + '. ' + kind + ', ' + periodLabel(first.t, cadence) + ' to ' + periodLabel(nn[nn.length - 1].t, cadence) + '. ' +
-      'Latest complete value ' + seriesValue(latest.v, series) + ' (' + periodLabel(latest.t, cadence) + '). Highest ' +
+      (latest.partial ? 'Latest incomplete value ' : 'Latest complete value ') + seriesValue(latest.v, series) + ' (' + periodLabel(latest.t, cadence) + '). Highest ' +
       seriesValue(hi.v, series) + ' (' + periodLabel(hi.t, cadence) + ').';
+    if (nn.some(function (p) { return p.partial; })) { s += ' Open diamonds show incomplete periods.'; }
     if (meta.breaks.length) { s += ' Series breaks: ' + meta.breaks.length + '.'; }
-    if (meta.releases.length) { s += ' Model-release markers in range: ' + meta.releases.length + '.'; }
+    if (meta.releases.length) { s += ' Model releases in range: ' + meta.releases.length + '.'; }
     if (meta.smooth) { s += ' Faint bars with a ' + meta.smooth.label + ' line.'; }
     return s + ' Use arrow keys to read values.';
   }
@@ -1108,7 +1139,7 @@
     var all = [];
     lines.forEach(function (l) { (l.pts || []).forEach(function (p) { if (p.v != null && isFinite(p.v)) { all.push(p); } }); });
     var head = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + r2(W) + ' ' + r2(H) + '" width="' + r2(W) + '" height="' + r2(H) +
-      '" class="fi-chart fi-chart-multi" font-size="' + fs + '" ';
+      '" class="fi-chart fi-chart-multi" font-family="' + TYPE + '" font-size="' + fs + '" ';
     if (!all.length) {
       return { svg: head + 'role="img" aria-label="no data"><text x="' + r2(W / 2) + '" y="' + r2(H / 2) + '" text-anchor="middle" fill="' + TICK + '">no data</text></svg>', meta: meta };
     }
@@ -1122,10 +1153,8 @@
     var lab = lines.map(function (l) { return opts.labelIds && opts.labelIds.indexOf(l.id) < 0 ? '' : String(l.short || l.label || ''); });
     /* labels sit in the right margin, joined to their line's last point by a leader */
     var LEAD = 14;
-    /* capitals are wider than the average glyph (a two-letter code such as MY or WW) */
-    var labW = function (s) { return String(s).split('').reduce(function (w, ch) { return w + fs * (/[A-Z]/.test(ch) ? 0.74 : 0.56); }, 0); };
-    var mr = Math.min(Math.round(W * 0.34), Math.ceil(LEAD + 4 + lab.reduce(function (m, s) { return Math.max(m, labW(s)); }, 0)));
-    var fr = frame(W, H, dom[0], dom[1], ys, labels, fs, { mr: mr, ends: !!opts.ends });
+    var mr = Math.min(Math.round(W * 0.34), Math.ceil(LEAD + 4 + lab.reduce(function (m, s) { return Math.max(m, textWidth(s, fs)); }, 0)));
+    var fr = frame(W, H, dom[0], dom[1], ys, labels, fs, { mr: mr, ends: !!opts.ends, edgeCadence: opts.edgeCadence });
     var X = fr.X, Y = fr.Y, plot = fr.plot;
     meta.plot = plot; meta.x = { x0: dom[0], x1: dom[1] };
     var o = fr.o.slice();
@@ -1164,10 +1193,9 @@
       }).join('');
       o.push('<path class="fi-mline" data-id="' + esc(l.id) + '" d="' + d + '" fill="none" stroke="' + stl[1] + '" stroke-width="' + stl[2] +
         '"' + (stl[0] ? ' stroke-dasharray="' + stl[0] + '"' : '') + ' stroke-linejoin="round" stroke-linecap="butt"/>');
-      if (dotM) { o.push('<path class="fi-dotted" data-id="' + esc(l.id) + '" d="' + dotM + '" fill="none" stroke="' + stl[1] + '" stroke-width="1" stroke-dasharray="1 2" stroke-linecap="round"/>'); }
+      if (dotM) { o.push('<path class="fi-dotted" data-id="' + esc(l.id) + '" d="' + dotM + '" fill="none" stroke="' + stl[1] + '" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="butt"/>'); }
       var lp = mp[mp.length - 1];
-      o.push(lp.partial ? '<circle class="fi-partial" cx="' + r2(lp.x) + '" cy="' + r2(lp.y) + '" r="2.2" fill="#fff" stroke="' + stl[1] + '" stroke-width="1"><title>incomplete</title></circle>'
-        : '<circle cx="' + r2(lp.x) + '" cy="' + r2(lp.y) + '" r="2.2" fill="' + stl[1] + '"/>');
+      o.push(endMark(lp.x, lp.y, lp.partial, stl[1], lp.partial ? 3.5 : 3));
       if (lab[i]) { ends.push({ y: lp.y, y0: lp.y, x: lp.x, text: lab[i], ink: stl[1], w: stl[2] }); }
     });
     o.push('</g>');
@@ -1178,7 +1206,8 @@
     meta.labels.forEach(function (e) {
       var lx = plot.right + LEAD;
       o.push('<line class="fi-leader" x1="' + r2(e.x + 3) + '" y1="' + r2(e.y0) + '" x2="' + r2(lx - 3) + '" y2="' + r2(e.y) + '" stroke="#777" stroke-width="0.6"/>');
-      o.push('<text x="' + r2(lx) + '" y="' + r2(e.y) + '" dy="0.32em" fill="#000">' + esc(e.text) + '</text>');
+      o.push('<text x="' + r2(lx) + '" y="' + r2(e.y) + '" dy="0.32em" fill="' + (e.ink === INK ? INK : '#333') + '"' +
+        (e.ink === INK ? ' font-weight="bold"' : '') + '>' + esc(e.text) + '</text>');
     });
     o.push('</g>');
     o.push('<g class="fi-hover" visibility="hidden" aria-hidden="true"><line class="fi-guide" x1="0" x2="0" y1="' + r2(plot.top) + '" y2="' + r2(plot.bottom) +
@@ -1201,7 +1230,7 @@
      title) is v. Stack exclusive answers only. Independent ratings, groups and multiple-response questions
      can sum to less than 100 as well as more. Give them separate bars with a previous-wave tick. */
   var SURVEY_WAVES = 6;
-  var SURVEY_FILLS = ['#000', '#555', '#8c8c8c', '#bdbdbd', 'hatch', '#e6e6e6'];
+  var SURVEY_FILLS = [INK, '#555', '#8c8c8c', '#bdbdbd', 'hatch', '#e6e6e6'];
   /* the answer the main value counts, when the file gives one: series.line_label, else the latest segment's
      "(answer 'X')", else the first quoted phrase of the subtitle; else the title */
   function answerLabel(s) {
@@ -1309,7 +1338,7 @@
         /* a card leaves the answer's wording to its title and the series page (the bar's tooltip still carries it) */
         if (!m.card) { o.push(txt(0, y + fs * 0.55, lab, null, '#000')); y += fs * 1.25; }
         var wd = (bx1 - bx0) * Math.min(100, v) / 100;
-        o.push('<rect class="fi-sv-bar" data-key="' + esc(a.key) + '" x="' + r2(bx0) + '" y="' + r2(y) + '" width="' + r2(Math.max(0.5, wd)) + '" height="' + r2(bh) + '" fill="' + (ai ? '#555' : '#000') + '"><title>' + esc(a.label + ': ' + fmtValue(v, fmt)) + '</title></rect>');
+        o.push('<rect class="fi-sv-bar" data-key="' + esc(a.key) + '" x="' + r2(bx0) + '" y="' + r2(y) + '" width="' + r2(Math.max(0.5, wd)) + '" height="' + r2(bh) + '" fill="' + (ai ? '#555' : INK) + '"><title>' + esc(a.label + ': ' + fmtValue(v, fmt)) + '</title></rect>');
         var endX = bx0 + wd;
         if (prev && prev.vals[ai] != null) {
           var px = bx0 + (bx1 - bx0) * Math.min(100, prev.vals[ai]) / 100;
@@ -1321,7 +1350,7 @@
       });
       H = y;
       var ll = cmpLabel(last.t, m.cadence === 'irregular' ? 'monthly' : m.cadence);
-      key = [{ label: ll, fill: '#000' }];
+      key = [{ label: ll, fill: INK }];
       if (prev) { key.push({ label: cmpLabel(prev.t, m.cadence === 'irregular' ? 'monthly' : m.cadence), tick: true }); }
     }
     /* a card's key leaves out what the card already says: an answer its title names, and the date of a single
@@ -1338,7 +1367,7 @@
       return cmpLabel(w.t, 'monthly') + ': ' + m.answers.map(function (a, ai) { return w.vals[ai] == null ? '' : a.label + ' ' + fmtValue(w.vals[ai], fmt); }).filter(Boolean).join(', ') +
         (w.breakdown ? ' (including ' + w.breakdown + ')' : '');
     }).join('. ') + '.';
-    return { svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + r2(W) + ' ' + r2(H) + '" width="' + r2(W) + '" height="' + r2(H) + '" class="fi-chart fi-survey" font-size="' + fs +
+    return { svg: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + r2(W) + ' ' + r2(H) + '" width="' + r2(W) + '" height="' + r2(H) + '" class="fi-chart fi-survey" font-family="' + TYPE + '" font-size="' + fs +
       '" role="img" aria-label="' + esc(aria) + '">' + defs + o.join('') + '</svg>', key: key, height: H };
   }
 
@@ -1346,7 +1375,13 @@
   function spark(series, opts) {
     opts = opts || {};
     var W = opts.width || 120, H = opts.height || 30;
-    var pts = cleanPoints(series).filter(function (p) { return p.v != null; });
+    var gap = false;
+    var pts = cleanPoints(series).filter(function (p) {
+      if (p.v == null) { gap = gap || !withheld(p); return false; }
+      p.gap = gap;
+      gap = false;
+      return true;
+    });
     if (opts.from != null) { pts = pts.filter(function (p) { return p.t >= opts.from; }); }
     var head = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" class="fi-spark" aria-hidden="true" focusable="false">';
     if (pts.length < 1) { return head + '</svg>'; }
@@ -1355,16 +1390,19 @@
     if (hi === lo) { hi = lo + 1; }
     var t0 = pts[0].t, t1 = pts[pts.length - 1].t;
     if (t1 === t0) { t1 = t0 + 1; }
-    function X(t) { return 2 + (t - t0) / (t1 - t0) * (W - 6); }
-    function Y(v) { return H - 3 - (v - lo) / (hi - lo) * (H - 6); }
-    var d = pts.map(function (p, k) { return (k ? 'L' : 'M') + r2(X(p.t)) + ',' + r2(Y(p.v)); }).join('');
+    function X(t) { return 3 + (t - t0) / (t1 - t0) * (W - 7); }
+    function Y(v) { return H - 4 - (v - lo) / (hi - lo) * (H - 8); }
+    var d = pts.map(function (p, k) {
+      var prev = pts[k - 1];
+      return (prev && !p.gap && prev.seg === p.seg && !prev.partial && !p.partial ? 'L' : 'M') + r2(X(p.t)) + ',' + r2(Y(p.v));
+    }).join('');
     var last = pts[pts.length - 1];
-    return head + '<path d="' + d + '" fill="none" stroke="#000" stroke-width="1.1" stroke-linejoin="round"/>' +
-      '<circle cx="' + r2(X(last.t)) + '" cy="' + r2(Y(last.v)) + '" r="2" fill="' + (last.partial ? '#fff' : '#000') + '" stroke="#000" stroke-width="1"/></svg>';
+    return head + '<path d="' + d + '" fill="none" stroke="' + INK + '" stroke-width="1.6" stroke-linejoin="round"/>' +
+      endMark(X(last.t), Y(last.v), last.partial, INK, last.partial ? 3 : 2.5) + '</svg>';
   }
 
   return {
-    render: render, renderMulti: renderMulti, spark: spark, summary: summary,
+    INK: INK, TYPE: TYPE, render: render, renderMulti: renderMulti, spark: spark, summary: summary,
     cleanPoints: cleanPoints, latestPoint: latestPoint, deltaText: deltaText, diffText: diffText,
     yearAgoPoint: yearAgoPoint, prevPoint: prevPoint, isOpen: isOpen, openPoints: openPoints,
     staleDays: staleDays, fmtValue: fmtValue, fmtTick: fmtTick, periodLabel: periodLabel, periodEnd: periodEnd, periodLen: periodLen,

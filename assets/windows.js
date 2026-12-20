@@ -42,8 +42,8 @@
 
   var DAY = 864e5;
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  var INK = '#000';
-  var GRID = '#c8c8c8';
+  var INK = '#245a88';
+  var GRID = '#c7cdd1';
   var RULE = '#6e6e6e';
   var TICK = '#555';
   var W = 180, H = 106, FS = 11.5;
@@ -257,7 +257,7 @@
       var yy = Y(t);
       if (t !== view.ref) {
         o.push('<line x1="' + f(pl) + '" x2="' + f(pr) + '" y1="' + f(yy) + '" y2="' + f(yy) + '" stroke="' + GRID +
-          '" stroke-width="0.6" stroke-dasharray="2 2"/>');
+          '" stroke-width="0.8"/>');
       }
       o.push('<text x="' + f(pl - 4) + '" y="' + f(yy) + '" dy="0.32em" text-anchor="end" fill="' + TICK + '">' +
         esc(labels[i]) + '</text>');
@@ -295,7 +295,7 @@
         return;
       }
       data.push('<path d="' + run.map(function (p, k) { return (k ? 'L' : 'M') + f(X(p.d)) + ',' + f(Y(p.y)); }).join('') +
-        '" fill="none" stroke="' + INK + '" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>');
+        '" fill="none" stroke="' + INK + '" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>');
     });
     if (!runs.length) {
       data.push('<text x="' + f(X(win / 2)) + '" y="' + f(pt + (pb - pt) * 0.22) + '" dy="0.32em" text-anchor="middle" fill="' +
@@ -466,8 +466,8 @@
       var cells = rels.map(function (r, i) {
         var p = toNum(r.percentile), on = p != null && p > upper;
         if (on) { k++; }
-        return '<rect x="' + (i * (sq + gap) + 0.5) + '" y="0.5" width="' + (sq - 1) + '" height="' + (sq - 1) + '" fill="' + (on ? '#000' : '#fff') +
-          '" stroke="' + (on ? '#000' : '#999') + '" stroke-width="1"><title>' + esc(String(r.name || r.label || '') + (on ? ': higher than usual' : '')) + '</title></rect>';
+        return '<rect x="' + (i * (sq + gap) + 0.5) + '" y="0.5" width="' + (sq - 1) + '" height="' + (sq - 1) + '" fill="' + (on ? INK : '#fff') +
+          '" stroke="' + (on ? INK : '#999') + '" stroke-width="1"><title>' + esc(String(r.name || r.label || '') + (on ? ': higher than usual' : '')) + '</title></rect>';
       }).join('');
       var href = linkOf ? linkOf(o) : null;
       var text = k + ' of ' + rels.length;

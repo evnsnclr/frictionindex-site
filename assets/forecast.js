@@ -36,8 +36,9 @@
     var ul = $('#fc-key');
     [['Forecast', '6 4', true], ['Measured', '', false]].forEach(function (k) {
       var li = h('li', { class: 'fc-key-i' });
-      li.insertAdjacentHTML('beforeend', '<svg width="34" height="12" viewBox="0 0 34 12" aria-hidden="true" focusable="false"><line x1="1" x2="33" y1="6" y2="6" stroke="#000" stroke-width="' + (k[2] ? 1.4 : 2.2) + '"' +
-        (k[1] ? ' stroke-dasharray="' + k[1] + '"' : '') + '/><circle cx="17" cy="6" r="3" fill="' + (k[2] ? '#fff' : '#000') + '" stroke="#000" stroke-width="1.2"/></svg> ');
+      var ink = k[2] ? '#555' : C.INK;
+      li.insertAdjacentHTML('beforeend', '<svg width="34" height="12" viewBox="0 0 34 12" aria-hidden="true" focusable="false" stroke="' + ink + '"><line x1="1" x2="33" y1="6" y2="6" stroke-width="' + (k[2] ? 1.4 : 2.2) + '"' +
+        (k[1] ? ' stroke-dasharray="' + k[1] + '"' : '') + '/>' + (k[2] ? '<circle cx="17" cy="6" r="3" fill="#fff"/>' : '<rect x="14" y="3" width="6" height="6" fill="' + ink + '"/>') + '</svg> ');
       li.appendChild(document.createTextNode(k[0]));
       ul.appendChild(li);
     });
@@ -135,7 +136,7 @@
     c.setAttribute('data-scale', log ? 'log' : 'linear');
     var lines = [
       { id: 'forecast', label: 'Forecast', cls: 'fc-forecast-line', dash: '6 4', width: 1.4, shape: 'circle', marks: 'all', hollow: true, pts: shared },
-      { id: 'measured', label: 'Measured', cls: 'fc-measured-line', width: 2.2, shape: 'circle', marks: 'last', pts: meas }
+      { id: 'measured', label: 'Measured', cls: 'fc-measured-line', width: 2.2, shape: 'square', marks: 'last', pts: meas }
     ];
     B.mount(box, function (w, hg) {
       var r = B.chart(lines, { width: w, height: hg, fmt: fmt, log: log, zero: !log, domain: [x0, x1], today: FI.TODAY,

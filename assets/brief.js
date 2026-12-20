@@ -1,5 +1,5 @@
 /* Friction Index: what politics.html and forecast.html share (window.FIBrief). The two pages follow the home page:
-   heavy rules, large condensed figures, serif words, the same chart frame (chart.js draws the axes), a bar that
+   fine rules, tabular figures, serif headlines, the same chart frame (chart.js draws the axes), a bar that
    follows down the page, an entrance once per chart, none under prefers-reduced-motion.
 
    chart(lines, opts) -> {svg, meta}   a line chart on chart.js's frame: any number of lines, each with its own class
@@ -147,7 +147,7 @@
     var log = !!opts.log;
     var all = [];
     lines.forEach(function (l) { (l.pts || []).forEach(function (p) { if (p.v != null && isFinite(p.v) && (!log || p.v > 0)) { all.push(p); } }); });
-    var head = '<svg xmlns="' + NS + '" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" class="fi-chart bx-svg" font-size="' + fs + '" role="img" aria-label="' +
+    var head = '<svg xmlns="' + NS + '" viewBox="0 0 ' + W + ' ' + H + '" width="' + W + '" height="' + H + '" class="fi-chart bx-svg" font-family="' + C.TYPE + '" font-size="' + fs + '" role="img" aria-label="' +
       C.esc(opts.ariaLabel || 'Chart') + '"';
     var meta = { lines: [], plot: null, ts: [], x0: 0, x1: 1 };
     if (!all.length) { return { svg: head + '><text x="' + r2(W / 2) + '" y="' + r2(H / 2) + '" text-anchor="middle" fill="#4a4a4a">no data</text></svg>', meta: meta }; }

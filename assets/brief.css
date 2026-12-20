@@ -7,7 +7,7 @@
 html:not(.fi-ready) .sec, html:not(.fi-ready) .bx-key { visibility: hidden; }
 
 /* figures */
-.bx-num { font-family: var(--num); font-stretch: condensed; font-weight: 700; font-variant-numeric: lining-nums tabular-nums; letter-spacing: -0.015em; line-height: 0.9; white-space: nowrap; }
+.bx-num { font-family: var(--num); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; letter-spacing: -0.015em; line-height: 0.9; white-space: nowrap; }
 .bx-unit { font-size: 0.5em; letter-spacing: 0; margin-left: 0.08em; }
 .bx-unit-pre { margin: 0 0.04em 0 0; }
 
@@ -17,7 +17,7 @@ html:not(.fi-ready) .sec, html:not(.fi-ready) .bx-key { visibility: hidden; }
 
 /* cells: a 3 px rule, a small-caps name, a figure, a chart */
 .bx-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px clamp(22px, 3vw, 44px); }
-.bx-cell { min-width: 0; border-top: var(--mid) solid #000; padding-top: 8px; display: flex; flex-direction: column; }
+.bx-cell { min-width: 0; border-top: 1px solid var(--rule); padding-top: 8px; display: flex; flex-direction: column; }
 .bx-cell-h { margin: 0; font-size: var(--fs-label); font-weight: normal; font-variant: small-caps; letter-spacing: var(--ls-label); line-height: 1.3; color: #333; }
 .bx-cell-h a { text-decoration: none; min-height: 0; line-height: 1.3; }
 .bx-cell-h a:hover { text-decoration: underline; color: #000; }
@@ -37,7 +37,7 @@ html:not(.fi-ready) .sec, html:not(.fi-ready) .bx-key { visibility: hidden; }
 .bx-tag { display: inline-block; font-size: 13px; line-height: 1.2; color: #333; border: 1px solid #777; border-radius: 2px; padding: 2px 6px; margin: 0 6px 4px 0; }
 .bx-tags { margin: 6px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; }
 
-/* marks drawn by brief.js: black unless a class of party.css gives --pc */
+/* Political data use their own keyed palette. Other charts can specify --pc for the measured line. */
 .bx-line { stroke: var(--pc, #000); }
 .bx-mark { stroke: var(--pc, #000); fill: var(--pc, #000); }
 .bx-mark.bx-hollow { fill: #fff; }

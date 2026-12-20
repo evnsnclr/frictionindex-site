@@ -97,14 +97,14 @@
     };
     const svg = el('svg', { viewBox: '0 0 ' + w + ' ' + H, width: '100%', height: H, role: 'img',
       class: 'fi-chart geo-snapshot', 'aria-label': [title, ...desc].join(' '),
-      'font-family': 'Times New Roman, Times, serif', 'font-size': size });
+      'font-family': FI.C.TYPE, 'font-size': size });
     const text = (x, y, label, bold) => svg.append(el('text', { x, y, fill: '#111',
       'font-weight': bold ? 'bold' : 'normal' }, label));
     const rect = (x, y, width, height, fill) => svg.append(el('rect', { x, y, width, height, fill }));
     text(1, size, title, true);
     for (const [i, label] of ['Firm weight', 'Employment weight'].entries()) {
       const x = i * (small ? 110 : 148);
-      rect(x + 1, size * 2 - 6, 17, 8, i ? '#777' : '#111');
+      rect(x + 1, size * 2 - 6, 17, 8, i ? '#777' : FI.C.INK);
       text(x + 24, 2 * size + 3, label);
     }
     // Both series have a full 0–100% scale. Labels sit outside the tracks.
@@ -117,7 +117,7 @@
         const y = top + size + 5 + j * band;
         const v = row[key][weight];
         rect(1, y, length, band * .67, '#eee');
-        rect(1, y, length * v / 100, band * .67, j ? '#777' : '#111');
+        rect(1, y, length * v / 100, band * .67, j ? '#777' : FI.C.INK);
         text(length + 9, y + band * .34 + size * .31, v + '%', true);
       });
     });
@@ -432,7 +432,7 @@
     };
     const root = el('svg', { viewBox: '0 0 ' + w + ' ' + H, width: '100%', height: H, role: 'img',
       'aria-label': [doc.title, ...info, ...rows.map(r => r.name + ' ' + (total ? pct(r.v) : 'no data'))].join('. '),
-      class: 'fi-chart geo-snapshot', 'font-family': 'Times New Roman, Times, serif', 'font-size': size });
+      class: 'fi-chart geo-snapshot', 'font-family': FI.C.TYPE, 'font-size': size });
     const label = (x, y, value, align, bold) => root.append(el('text', { x, y, fill: '#111',
       'font-weight': bold ? 'bold' : 'normal', 'text-anchor': align || 'start' }, value));
     const line = (x1, y1, x2, y2, stroke, wt) => root.append(el('line', { x1, y1, x2, y2, stroke, 'stroke-width': wt }));
@@ -456,11 +456,11 @@
       label(pad, y + size * .32, row.name);
       if (br) {
         line(x(row.ci95_low), y, x(row.ci95_high), y, '#444', 3);
-        root.append(el('circle', { cx: x(row.v), cy: y, r: 4, fill: '#111' }));
+        root.append(el('circle', { cx: x(row.v), cy: y, r: 4, fill: FI.C.INK }));
         label(compact ? w - pad : w - 138, y + size * .32, pct(row.v), 'end', true);
         if (!compact) { label(w - pad, y + size * .32, row.ci95_low.toFixed(1) + '–' + pct(row.ci95_high), 'end'); }
       } else {
-        line(start, y, x(row.v), y, '#222', Math.min(16, step * .5));
+        line(start, y, x(row.v), y, FI.C.INK, Math.min(16, step * .5));
         label(w - pad, y + size * .32, row.k + ' (' + pct(row.v) + ')', 'end', true);
       }
     });

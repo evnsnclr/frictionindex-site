@@ -17,7 +17,6 @@
 .un-legend { display: flex; gap: 5px 18px; flex-wrap: wrap; min-height: 32px; align-items: center; }
 .un-hint { margin-left: auto; font: 16px var(--serif); color: #111; border: 1px solid #555; background: #fff; padding: 6px 10px; min-height: 36px; }
 #pol-key { padding: 0; margin: 0; }
-#diplomacy { --signal: #161616; }
 .un-key-strict::before, .un-key-only::before { content: ''; display: inline-block; width: 16px; height: 13px; vertical-align: -1px; margin-right: 6px; }
 .un-bar, .un-key-strict::before { background: var(--signal); }
 .un-only, .un-key-only::before { background: repeating-linear-gradient(135deg, #e7e7e7 0 3px, #555 3px 4px); }
@@ -137,13 +136,15 @@
 .geo-gaps { columns: 2 20em; padding-left: 1.1em; font-size: var(--fs-small); }
 .geo-gaps li { margin-bottom: var(--s1); break-inside: avoid; }
 
-.geographic { --signal: #161616; }
 @media (max-width: 359px) {
   .geo-intervals .geo-axis { min-width: 48px; }
   .geo-intervals .geo-scale span:nth-child(2) { display: none; }
 }
 .geographic.single-wave { margin-top: var(--s2); }
 .panel-scope, .panel-periods { max-width: 74ch; line-height: 1.3; margin: var(--s3) 0; }
+.panel-scope { color: var(--muted); line-height: 1.4; text-wrap: pretty; }
+.panel-periods .geo-table { font: 15px/1.35 var(--sans); }
+.panel-periods .geo-table thead th { font-weight: bold; font-style: normal; }
 .panel-periods .geo-table th, .panel-periods .geo-table td { text-align: right; }
 .panel-periods .geo-table th:first-child { text-align: left; overflow-wrap: anywhere; }
 .panel-periods .geo-table td { white-space: nowrap; }

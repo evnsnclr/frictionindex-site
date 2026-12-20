@@ -1,5 +1,5 @@
 /* Friction Index: chrome-less card for iframes. embed.html?id=<series or extras id>[&asof=YYYY-MM-DD]#range=..&rel=on&open=on
-   Title, chart, value line, then "Source: <publisher> · Friction Index".
+   Title, dated reading, chart, then "Source: <publisher> · Friction Index".
    The chart takes whatever height the frame leaves after the title and footer. */
 (function () {
   'use strict';
@@ -121,7 +121,7 @@
       else if (k === 'intl_compare') {
         var chosen = window.FIIntl.fromQuery(d);
         if (!chosen && param('country') && d.key !== 'lang') { FI.fail('No observations for this economy.'); ready(); return; }
-        host.appendChild(window.FIIntl.card(d, { item: meta, heading: 'h1', countries: chosen, fullPeriod: window.FIIntl.unranked(d) }));
+        host.appendChild(window.FIIntl.card(d, { item: meta, heading: 'h1', countries: chosen, allLabels: true, fullPeriod: window.FIIntl.unranked(d) }));
       }
       footer(id, d, meta, null);
       setTimeout(ready, 50);

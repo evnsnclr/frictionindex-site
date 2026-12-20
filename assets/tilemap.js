@@ -1,5 +1,4 @@
-/* Friction Index: US tile-grid map card. No dependencies. Monochrome: value classes are drawn as
-   increasing dot/hatch density ending in solid black.
+/* Friction Index: US tile-grid map card. No dependencies. A four-step grey scale orders positive values.
 
    ENTRY POINT
      Load (after assets/style.css; chart.js is not required):
@@ -14,7 +13,7 @@
        FITileMap.render(data, {width})  -> SVG string  (pure; works in node)
        FITileMap.legendHTML(data [, opts]) -> HTML string (pure)
        FITileMap.model(data [, opts]) -> computed classes, breaks, top, total/median, flags (pure)
-     opts: {width: 253, uid: 'x', field: 'values'|'rates', heading: 'h3', interactive: bool, decimals: n}
+     opts: {width: 253, field: 'values'|'rates', heading: 'h3', interactive: bool, decimals: n}
        field 'rates' reads data.rates.values with data.rates.unit (staged CCC files carry both).
      DOM needed: nothing beyond the element passed to mount(); card markup follows app.js chart cards
        (article.card > h3.card-h, div.chart, p.card-foot > span.fv + span.fd [+ span.flag]).
@@ -41,9 +40,8 @@
    ENCODING
      zero  = white tile, hairline border
      null  = white tile, dashed grey border, small grey dash ("no data")
-     > 0   = up to 5 quantile classes of the non-zero values (fewer when fewer distinct values);
-             levels: 1 sparse dots, 2 diagonal hatch, 3 cross-hatch, 4 black with white dots, 5 solid.
-             With k < 5 classes the levels are spread so the top class is always solid black. */
+     > 0   = up to four ordered greys based on quantiles of the non-zero values.
+             With fewer classes the top class still uses the darkest shade. */
 (function (root, factory) {
   'use strict';
   var api = factory();
@@ -81,7 +79,6 @@
   var NAME = {};
   STATES.forEach(function (s) { NAME[s[0]] = s[1]; });
 
-  var uidCounter = 0;
 
   /* ---------- utilities ---------- */
 
@@ -299,27 +296,11 @@
     return t.name + ': ' + (t.sup ? 'too few to show' : t.v == null ? 'no data' : fmtUnit(t.v, m) + (m.unit === 'per_million' ? ' per million' : ''));
   }
 
-  /* ---------- patterns ---------- */
-
-  function patternDefs(uid) {
-    var p = 'tm-p' + uid + '-';
-    return '<pattern id="' + p + '1" width="4" height="4" patternUnits="userSpaceOnUse">' +
-        '<rect x="1.5" y="1.5" width="1" height="1" fill="' + INK + '"/></pattern>' +
-      '<pattern id="' + p + '2" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">' +
-        '<rect x="0" y="0" width="0.75" height="3" fill="' + INK + '"/></pattern>' +
-      '<pattern id="' + p + '3" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">' +
-        '<rect x="0" y="0" width="0.85" height="3" fill="' + INK + '"/><rect x="0" y="0" width="3" height="0.85" fill="' + INK + '"/></pattern>' +
-      '<pattern id="' + p + '4" width="2.5" height="2.5" patternUnits="userSpaceOnUse">' +
-        '<rect x="0" y="0" width="2.5" height="2.5" fill="' + INK + '"/><rect x="0.75" y="0.75" width="1" height="1" fill="#fff"/></pattern>';
+  /* The four shades retain their ordering on paper. Switch label colour for
+     the two darker classes, including when only a subset of classes is used. */
+  function fillFor(level) {
+    return ['#fff', '#e4e4e4', '#b1b1b1', '#686868', '#242424'][level];
   }
-
-  function fillFor(level, uid) {
-    if (level >= 4) { return INK; }
-    if (level >= 1) { return 'url(#tm-p' + uid + '-' + level + ')'; }
-    return '#fff';
-  }
-
-  function cleanUid(u) { return String(u).replace(/[^A-Za-z0-9_-]/g, ''); }
 
   /* ---------- render (pure) ---------- */
 
@@ -329,7 +310,6 @@
     try { m = opts.model || model(data, opts); } catch (e) { m = model({}, {}); }
     var W = toNum(opts.width);
     if (!(W > 60)) { W = 253; }
-    var uid = cleanUid(opts.uid != null ? opts.uid : 'm' + (uidCounter++)) || 'm';
     var pad = 1.5;
     var gap = Math.max(1.5, W * 0.005);
     var tile = (W - 2 * pad - gap * (COLS - 1)) / COLS;
@@ -338,26 +318,20 @@
     var interactive = !!opts.interactive;
 
     var o = [];
-    o.push('<defs>' + patternDefs(uid) + '</defs>');
     var first = true;
     m.tiles.forEach(function (t) {
       var x = pad + t.col * (tile + gap), y = pad + t.row * (tile + gap);
-      var box, extra = '';
+      var box;
       if (t.v == null) {
         /* no data and withheld look the same */
         box = '<rect class="tm-box" x="' + f(x + 0.5) + '" y="' + f(y + 0.5) + '" width="' + f(tile - 1) + '" height="' + f(tile - 1) +
           '" fill="#fff" stroke="' + LIGHT + '" stroke-width="0.75" stroke-dasharray="2 1.5"/>';
       } else {
         box = '<rect class="tm-box" x="' + f(x + 0.25) + '" y="' + f(y + 0.25) + '" width="' + f(tile - 0.5) + '" height="' + f(tile - 0.5) +
-          '" fill="' + fillFor(t.level, uid) + '" stroke="' + (t.level ? INK : GREY) + '" stroke-width="0.5"/>';
-        /* white plate behind the label */
-        if (t.level) {
-          var pw = fs * 1.45, ph = fs * 1.05;
-          extra = '<rect class="tm-plate" x="' + f(x + (tile - pw) / 2) + '" y="' + f(y + (tile - ph) / 2) + '" width="' + f(pw) + '" height="' + f(ph) + '" fill="#fff"/>';
-        }
+          '" fill="' + fillFor(t.level) + '" stroke="' + (t.level ? 'none' : GREY) + '" stroke-width="0.5"/>';
       }
       var label = '<text x="' + f(x + tile / 2) + '" y="' + f(y + tile / 2) + '" dy="0.35em" text-anchor="middle" fill="' +
-        (t.v == null ? GREY : INK) + '">' + t.code + '</text>';
+        (t.v == null ? GREY : t.level > 2 ? '#fff' : INK) + '">' + t.code + '</text>';
       var ring = '<rect class="tm-ring" x="' + f(x - 1.5) + '" y="' + f(y - 1.5) + '" width="' + f(tile + 3) + '" height="' + f(tile + 3) +
         '" fill="none" stroke="' + INK + '" stroke-width="2.5"/>';
       var attrs = ' class="tm-tile tm-l' + t.level + (t.v == null ? ' tm-null' : '') + (opts.selected === t.code ? ' tm-selected' : '') + '" data-st="' + t.code + '"';
@@ -366,11 +340,11 @@
         attrs += ' tabindex="' + (focusFirst ? '0' : '-1') + '" role="button" aria-pressed="' + (opts.selected === t.code ? 'true' : 'false') + '" aria-label="' + esc(tileText(t, m)) + '"';
         first = false;
       }
-      o.push('<g' + attrs + '>' + box + extra + label + ring + '</g>');
+      o.push('<g' + attrs + '>' + box + label + ring + '</g>');
     });
 
     var aria = describe(m);
-    var head = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + f(W) + ' ' + f(H) + '" class="fi-chart tm-svg" ' +
+    var head = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + f(W) + ' ' + f(H) + '" class="fi-chart tm-svg" font-family="Arial, Helvetica, sans-serif" font-weight="bold" ' +
       (interactive ? 'role="group"' : 'role="img"') + ' aria-label="' + esc(aria) + '" font-size="' + f(fs) + '">';
     return head + '<g' + (interactive ? '' : ' aria-hidden="true"') + '>' + o.join('') + '</g></svg>';
   }
@@ -384,17 +358,16 @@
 
   /* ---------- legend (pure): one line, "fewer" swatches "more" ---------- */
 
-  function swatch(level, uid) {
-    var inner = '<rect x="0.25" y="0.25" width="11.5" height="11.5" fill="' + fillFor(level, uid) + '" stroke="' + INK + '" stroke-width="0.5"/>';
+  function swatch(level) {
+    var inner = '<rect x="0.25" y="0.25" width="11.5" height="11.5" fill="' + fillFor(level) + '" stroke="' + INK + '" stroke-width="0.5"/>';
     return '<svg class="tm-sw" viewBox="0 0 12 12" width="12" height="12" aria-hidden="true" focusable="false">' +
-      (level < 4 ? '<defs>' + patternDefs(uid) + '</defs>' : '') + inner + '</svg>';
+      inner + '</svg>';
   }
 
   function legendHTML(data, opts) {
     opts = opts || {};
     var m = opts.model || model(data, opts);
-    var base = cleanUid(opts.uid != null ? opts.uid : 'g' + (uidCounter++)) || 'g';
-    var sw = m.classes.map(function (k, i) { return swatch(k.level, base + 's' + i); }).join('');
+    var sw = m.classes.map(function (k) { return swatch(k.level); }).join('');
     var lab = m.classes.length ? m.classes[0].label + ' to ' + m.classes[m.classes.length - 1].label : '';
     /* the two unshaded tile styles are listed only when the map shows them: white = 0, dashed = no value shown
        (no data, or withheld because too few; both drawn alike) */
@@ -428,19 +401,18 @@
     return 'Highest: ' + (m.top.length <= 2 ? m.top.map(function (t) { return t.name; }).join(', ') : m.top.length + ' states') + ' ' + fmtUnit(m.max, m) + (m.unit === 'per_million' ? ' per million' : '');
   }
 
-  /* opts: width, uid, field, heading (omit with noHead), selected, onSelect(code|null) */
+  /* opts: width, field, heading (omit with noHead), selected, onSelect(code|null) */
   function card(data, opts) {
     opts = opts || {};
     var m = model(data, opts);
-    var uid = cleanUid(opts.uid != null ? opts.uid : 'k' + (uidCounter++)) || 'k';
     var art = el('article', 'card tm-card');
     if (/^[A-Za-z0-9_-]+$/.test(m.id)) { art.id = 'card-' + m.id + (opts.field === 'rates' ? '-rates' : ''); }
     if (!opts.noHead) { art.appendChild(el(/^h[2-6]$/.test(opts.heading || '') ? opts.heading : 'h3', 'card-h', m.title)); }
     var chartEl = el('div', 'chart tm-chart');
-    chartEl.innerHTML = render(data, { model: m, width: opts.width || 253, uid: uid, interactive: true, selected: opts.selected || null });
+    chartEl.innerHTML = render(data, { model: m, width: opts.width || 253, interactive: true, selected: opts.selected || null });
     art.appendChild(chartEl);
     var lg = el('div', 'tm-legend-wrap');
-    lg.innerHTML = legendHTML(data, { model: m, uid: uid + 'l' });
+    lg.innerHTML = legendHTML(data, { model: m });
     art.appendChild(lg);
     var foot = el('p', 'card-foot tm-foot');
     var fv = el('span', 'fv', fact(m));

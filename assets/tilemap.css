@@ -1,7 +1,7 @@
 /* Friction Index: tile-map rules only. Shared card rules (.card, .chart, .card-foot) live in style.css. */
 .tm-chart { aspect-ratio: auto; }
 .tm-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
-.tm-chart text { font-family: var(--serif); pointer-events: none; }
+.tm-chart text { font-family: var(--sans); pointer-events: none; }
 
 .tm-tile { cursor: pointer; }
 .tm-tile:focus, .tm-tile:focus-visible { outline: none; }
@@ -12,7 +12,7 @@
 .tm-tile.tm-selected .tm-ring { stroke-width: 5; }
 .tm-tile.tm-selected text { font-weight: bold; }
 
-.tm-legend { display: flex; align-items: center; gap: 4px; margin: 4px 0 0; font-size: 14px; color: #333; }
+.tm-legend { display: flex; align-items: center; gap: 4px; margin: 4px 0 0; font: 13px/1.4 var(--sans); color: #333; }
 .tm-legend { flex-wrap: wrap; }
 .tm-legend span { margin: 0 2px; }
 .tm-legend .tm-lg-item { display: inline-flex; align-items: center; gap: 4px; margin-left: 12px; }

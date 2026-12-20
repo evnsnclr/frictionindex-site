@@ -477,14 +477,6 @@
     return hl.latest ? { s: s, hl: hl, fresh: isFresh(hl.latest.t, FI.str(s.cadence)) } : null;
   }
 
-  /* the one signal colour: the latest drawn point of a cell's chart (a class on the mark chart.js drew) */
-  function markLast(box) {
-    var g = box.querySelector('svg.fi-chart .fi-data');
-    if (!g || g.querySelector('.hm-last')) { return; }
-    var c = g.querySelectorAll('circle'), r = c.length ? c : g.querySelectorAll('rect');
-    if (r.length) { r[r.length - 1].classList.add('hm-last'); }
-  }
-
   /* figures too wide for their cells (another font, a long value) step down a size, then another: all six together,
      so the row of figures stays one size */
   function fitCells(cells) {
@@ -503,8 +495,8 @@
     var num = numeral(x.hl.num, 'hm-c-num');
     var per = h('span', { class: 'hm-c-per' }), chg = h('span', { class: 'hm-c-chg' }), cmp = h('span', { class: 'hm-c-cmp' });
     a.appendChild(h('span', { class: 'hm-c-stage', text: st.label }));
-    a.appendChild(h('span', { class: 'hm-c-top' }, [num, h('span', { class: 'hm-c-side' }, [per, chg, cmp])]));
     a.appendChild(h('span', { class: 'hm-c-title', text: title }));
+    a.appendChild(h('span', { class: 'hm-c-top' }, [num, h('span', { class: 'hm-c-side' }, [per, chg, cmp])]));
     var box = h('span', { class: 'chart hm-spark', 'aria-hidden': 'true' });
     a.appendChild(box);
     function side(period, ch) {
@@ -537,7 +529,6 @@
       if (x.hl.n < 4) { box.classList.add('hm-spark-none'); return; }
       var rv = FI.drawInto(box, x.s, { range: '5y' });
       if (!rv || !rv.svg) { return; }
-      markLast(box);
       view = {
         key: 'hm-cell-' + st.id, svg: rv.svg, meta: rv.meta, series: x.s, noFocus: true,
         onRead: function (p) {
@@ -576,7 +567,7 @@
       h('h2', { class: 'sec-name', id: 'stage-h-' + st.id, text: st.label }),
       h('a', { class: 'hm-stage-all', href: '?stage=' + encodeURIComponent(st.id), text: 'all ' + n + ' →' })
     ]));
-    var grid = h('div', { class: 'hm-grid' });
+    var grid = h('div', { class: 'hm-grid' + (ids.length === 4 ? ' hm-feature' : '') });
     ids.forEach(function (id) { grid.appendChild(FI.card(id, { heading: 'h3', keySuffix: '-hm' }).el); });
     sec.appendChild(grid);
     return sec;

@@ -100,6 +100,7 @@
     function defaults() { FI.valueInto(fv, hl.value, of); fd.textContent = hl.delta || ''; fd.title = hl.deltaTitle || ''; rl.textContent = ''; }
     var keyEl = $('#m-key');
     keyEl.textContent = ''; keyEl.hidden = true;
+    $('#plot-notes').hidden = true;
     /* surveys with a few waves: the full answer split, one bar per wave */
     var sv = C.surveyModel(s);
     if (sv) {
@@ -136,6 +137,7 @@
     tb.setAttribute('aria-pressed', smoothOn() ? 'true' : 'false');
     var rv = FI.drawInto(box, s, { large: true, lineKey: narrow, smooth: smoothOn() ? undefined : false });
     if (!rv || !rv.svg) { return; }
+    FI.plotNotes($('#plot-notes'), rv.meta, s.cadence);
     /* second lines: labelled at the line ends when wide, in a key under the chart when narrow */
     if (narrow && s._lines && s._lines.length) { var k = FI.linesKey(s); if (k) { keyEl.appendChild(k); keyEl.hidden = false; } }
     defaults();
@@ -345,7 +347,12 @@
     if (!FI.isObj(s)) { return []; }
     var out = ['Axis: ' + FI.popLine(meta || {}, s)];
     var ls = Array.isArray(s._lines) ? s._lines : [];
-    if (ls.length) { out.push('Lines: black = ' + (s._share ? 'share' : FI.shortLabel(FI.str(s.title)) || 'value') + '; grey = ' + ls.map(function (l) { return FI.str(l.label); }).join('; ')); }
+    if (ls.length) { out.push('Additional series · ' + ls.map(function (l) { return FI.str(l.label); }).join(' · ')); }
+    var notes = $('#plot-notes');
+    if (notes && !notes.hidden) {
+      var labels = Array.from(notes.children).map(function (n) { return n.textContent; });
+      out.unshift(labels.join(' · '));
+    }
     return out;
   }
   function creditLines(d) {
@@ -386,7 +393,13 @@
     $('#act-link').onclick = function () { copyText(perm(), 'Link'); };
     $('#act-embed').onclick = function () { copyText(emb(), 'Embed code'); };
     $('#act-cite').onclick = function () { copyText(citation(d), 'Citation'); };
-    var info = function () { return { title: FI.str(d.title) || id, subtitle: FI.str(d.subtitle), lines: isSeriesLike(meta) && !window.FIGeography.single(d) ? exportLines() : [], credit: creditLines(d) }; };
+    var info = function () {
+      var series = isSeriesLike(meta) && !window.FIGeography.single(d);
+      var multi = $('#intl-host .chart[data-reading]');
+      return { title: FI.str(d.title) || id, subtitle: FI.str(d.subtitle),
+        reading: series ? FI.headline(shown()).value : (multi ? multi.getAttribute('data-reading') : ''),
+        lines: series ? exportLines() : [], credit: creditLines(d) };
+    };
     var stamp = asofInfo && asofInfo.vintage ? '-asof-' + asofInfo.vintage : '';
     var png = $('#dl-png');
     png.onclick = function () { var el = svgOf(); if (el && window.FIExport) { window.FIExport.png(el, info(), id + stamp + '.png').catch(function () { FI.fail('PNG export failed in this browser.'); }); } };
@@ -763,9 +776,14 @@
           if (country && !match) {
             host.appendChild(h('p', { class: 'notice', text: 'No observations for that economy. Showing the default selection.' }));
           }
-          host.appendChild(h('p', { class: 'panel-scope', text: d.subtitle }));
+          // Keep the population and exclusions together, including on phones.
+          // The short subtitle above the chart would repeat the opening sentence.
+          if (d.subtitle) {
+            $('#subtitle').hidden = true;
+            host.appendChild(h('p', { class: 'panel-scope', text: d.subtitle }));
+          }
         }
-        var art = window.FIIntl.card(d, { item: meta, large: true, heading: 'h2', countries: match,
+        var art = window.FIIntl.card(d, { item: meta, large: true, heading: 'h2', countries: match, allLabels: true,
           availability: availability, onPick: d.key === 'lang' ? null : function (codes) {
             var u = new URL(location.href);
             u.searchParams.delete('country');

@@ -7,7 +7,7 @@
   FI.hashExtra = ['base', 'mode'];
   var ids = [];
   var TINY = 10;  /* data/analysis/movers.json rules.tiny_count_below */
-  var LINE = [['', '#000', 2.2], ['', '#777', 1.6], ['4 3', '#000', 1.2], ['', '#bbb', 1.6]];
+  var LINE = [C.STYLES[0], ['', '#555', 1.8], ['6 3', '#222', 1.6], ['', '#888', 1.6]];
 
   function urlIds() {
     var m = /[?&]ids=([^&#]*)/.exec(location.search);

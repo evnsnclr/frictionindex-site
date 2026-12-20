@@ -246,10 +246,6 @@
   function defs(uid) {
     var p = 'fim-' + uid + '-';
     return '<defs>' +
-      '<pattern id="' + p + 'dd" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="3" height="3" fill="#fff"/>' +
-      '<rect x="0.5" y="0.5" width="1.6" height="1.6" fill="' + INK + '"/></pattern>' +
-      '<pattern id="' + p + 'sd" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#fff"/>' +
-      '<rect x="2" y="2" width="1.2" height="1.2" fill="' + INK + '"/></pattern>' +
       '<pattern id="' + p + 'dh" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">' +
       '<rect width="5" height="5" fill="#fff"/><line x1="0" y1="0" x2="0" y2="5" stroke="' + INK + '" stroke-width="1.4"/></pattern>' +
       '<pattern id="' + p + 'xh" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">' +
@@ -261,12 +257,12 @@
   function fillOf(i, uid) {
     var p = 'url(#fim-' + uid + '-';
     switch (i) {
-      case 0: return INK;
-      case 1: return p + 'dd)';
-      case 2: return p + 'sd)';
+      case 0: return '#245a88';
+      case 1: return '#dedede';
+      case 2: return '#474747';
       case 3: return p + 'dh)';
       case 4: return p + 'xh)';
-      case 5: return LIGHT;
+      case 5: return '#999';
       default: return '#fff';
     }
   }
@@ -300,7 +296,7 @@
     L.legend.forEach(function (it) {
       var cy = it.y + fs / 2 + 2;
       o.push('<rect x="' + f(it.x + 0.5) + '" y="' + f(cy - L.sw / 2 + 0.5) + '" width="' + f(L.sw - 1) + '" height="' + f(L.sw - 1) +
-        '" fill="' + fillOf(it.i, uid) + '" stroke="' + INK + '" stroke-width="0.75"/>');
+        '" fill="' + fillOf(it.i, uid) + '" stroke="' + INK + '" stroke-width="0.6"/>');
       o.push('<text x="' + f(it.x + L.sw + L.gap) + '" y="' + f(cy) + '" dy="0.35em" fill="' + INK + '">' +
         (it.label !== it.full ? '<title>' + esc(it.full) + '</title>' : '') + esc(it.label) + '</text>');
     });
@@ -317,7 +313,7 @@
       }
       if (!b.segs.length) {
         o.push('<rect x="' + f(b.x) + '" y="' + f(by) + '" width="' + f(b.width) + '" height="' + f(b.h) +
-          '" fill="none" stroke="' + LIGHT + '" stroke-width="0.75" stroke-dasharray="2 2"/>');
+          '" fill="none" stroke="' + LIGHT + '" stroke-width="0.6" stroke-dasharray="2 2"/>');
       }
       b.segs.forEach(function (g) {
         var lab = (L.single ? '' : b.label + (b.partial ? ' (so far)' : '') + ', ') + g.label + ': ' + fmtVal(g.value) +
@@ -325,7 +321,7 @@
         o.push('<g class="fim-seg" tabindex="' + (nSeg++ ? '-1' : '0') + '" role="img" aria-label="' + esc(lab) + '" data-label="' + esc(lab) + '">' +
           '<title>' + esc(lab) + '</title>' +
           '<rect x="' + f(g.x) + '" y="' + f(by) + '" width="' + f(g.width) + '" height="' + f(b.h) + '" fill="' + fillOf(g.ci, uid) +
-          '" stroke="' + INK + '" stroke-width="0.75"/></g>');
+          '" stroke="' + INK + '" stroke-width="0.6"/></g>');
       });
       o.push('<text x="' + f(b.x + b.width + 8) + '" y="' + f(cy) + '" dy="0.35em" fill="' + GREY + '" aria-hidden="true">' +
         esc(b.totalText) + '</text>');

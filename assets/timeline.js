@@ -144,7 +144,7 @@
     function line(x1, y1, x2, y2, stroke, width) {
       mark('line', { x1, y1, x2, y2, stroke, 'stroke-width': width || 1 });
     }
-    mark('rect', { x: x(0) - step / 2, y: 6, width: step, height: bottom - 6, fill: '#dceaf4' });
+    mark('rect', { x: x(0) - step / 2, y: 6, width: step, height: bottom - 6, fill: '#e4e4e4' });
     for (const value of new Set([lo, hi])) {
       line(left, y(value), right, y(value), '#d0d0d0');
       mark('text', { x: left - 7, y: y(value) + 4, 'text-anchor': 'end' }, fmt(d, value));
@@ -155,7 +155,7 @@
         line(xx, 5, xx, 14, '#777');
       }
     });
-    line(dateX(stamp), 0, dateX(stamp), bottom + 3, '#0f4c81', 2);
+    line(dateX(stamp), 0, dateX(stamp), bottom + 3, C.INK, 2);
     mark('text', { x: left, y: 133 }, label(data[0].t));
     mark('text', { x: x(0), y: 133, 'text-anchor': 'middle', class: 'tl-access-label' }, label(stamp));
     mark('text', { x: right, y: 133, 'text-anchor': 'end' }, label(data[24].t));
@@ -167,7 +167,7 @@
       }
       const use = i && Math.abs(i) <= n && (i < 0 ? row.result.a : row.result.b) != null;
       const dot = mark('circle', { cx: x(i), cy: y(p.v), r: use || p.partial ? 3.2 : 2,
-        fill: p.partial ? 'white' : use ? '#0f4c81' : '#222', stroke: p.partial ? '#111' : 'none', 'stroke-width': 1.4 });
+        fill: p.partial ? 'white' : use ? C.INK : '#222', stroke: p.partial ? '#111' : 'none', 'stroke-width': 1.4 });
       const tip = document.createElementNS(svg.namespaceURI, 'title');
       tip.textContent = label(t) + ' · ' + precise(d, p);
       dot.append(tip);

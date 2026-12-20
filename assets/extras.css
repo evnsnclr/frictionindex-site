@@ -1,5 +1,5 @@
 /* Friction Index extras: release-window small multiples (assets/windows.js, .fiw-*) and composition strips
-   (assets/mix.js, .fim-*). Load after assets/style.css. Monochrome only. */
+   (assets/mix.js, .fim-*). Load after assets/style.css. */
 
 /* ---------- release windows ---------- */
 .fiw { margin: 0 0 30px; min-width: 0; }
@@ -15,7 +15,7 @@
 .fiw-mini { min-width: 0; }
 .fiw-t { margin: 0 0 2px; font-size: 15px; font-weight: normal; line-height: 1.2; }
 .fiw-date { display: block; font-size: 14px; }
-.fiw-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.fiw-chart svg { font-family: var(--sans); display: block; width: 100%; height: auto; overflow: visible; }
 .fiw-foot { display: flex; justify-content: space-between; gap: 2px 8px; margin: 2px 0 0; font-size: 15px; font-variant-numeric: tabular-nums; }
 .fiw-flag { margin: 0; font-size: 13px; line-height: 1.25; }
 
@@ -39,7 +39,7 @@
 .fim-period, .fim-readout, .fim-src { color: #555; font-size: 15px; margin: 0; }
 .fim-period { margin-bottom: 8px; }
 .fim-chart { width: 100%; min-width: 0; }
-.fim-chart svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.fim-chart svg { font-family: var(--sans); display: block; max-width: 100%; height: auto; overflow: visible; }
 .fim-readout { min-height: 1.4em; font-size: 14px; margin-top: 2px; }
 .fim-src { font-size: 14px; }
 .fim-src a { color: #555; }

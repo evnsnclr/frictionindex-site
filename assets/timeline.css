@@ -3,7 +3,7 @@
 .tl-choices { display: flex; flex-wrap: wrap; gap: 12px 20px; border-top: 3px solid; padding: 12px 0 18px; }
 .tl-choices label { font-size: 15px; min-width: 0; flex: 1 1 auto; }
 .tl-choices select { display: block; min-height: 38px; color: #111; background: #fff; border-radius: 0; border: 1px solid; font: 18px var(--serif); width: 100%; padding: 7px 3px; margin: 4px 0 0; }
-.tl-access { display: grid; grid-template-columns: minmax(240px, 25%) 1fr; gap: 8px var(--gap); align-items: center; padding: 16px 20px; background: #eef4f8; border-left: 5px solid var(--signal); }
+.tl-access { display: grid; grid-template-columns: minmax(240px, 25%) 1fr; gap: 8px var(--gap); align-items: center; padding: 16px 20px; background: #f3f3f3; border-left: 5px solid var(--signal); }
 .tl-access p, .tl-access h2, .tl-info h3, .tl-info p { margin: 0; }
 #tl-date, #tl-cite { font-size: 15px; }
 #tl-date { color: var(--signal); }
@@ -18,7 +18,7 @@
 .tl-info p { margin-top: 6px; color: #444; font-size: 16px; }
 .tl-plot { width: 100%; min-width: 0; }
 .tl-plot svg { width: 100%; display: block; height: 143px; overflow: visible; }
-.tl-plot text { font: 14px var(--serif); fill: #333; }
+.tl-plot text { font: 12px var(--sans); fill: #333; }
 .tl-plot .tl-access-label { fill: var(--signal); font-weight: bold; }
 .tl-result { margin: 0; display: grid; grid-template-columns: auto auto; align-items: baseline; font-variant-numeric: tabular-nums; gap: 1px 8px; }
 .tl-result dd { margin: 0; text-align: right; font: bold 19px var(--num); }
@@ -30,7 +30,7 @@
 .tl-scroll { overflow-x: auto; margin: 12px 0; }
 .tl-scroll th { vertical-align: bottom; }
 .tl-scroll td { font-variant-numeric: tabular-nums; }
-.tl-scroll .tl-selected { background: #eef4f8; }
+.tl-scroll .tl-selected { background: #f3f3f3; }
 .tl-scroll tr th:first-child { text-align: left; white-space: nowrap; }
 .tl-scroll tr td, .tl-scroll thead th:not(:first-child) { text-align: right; }
 .tl-text { max-width: 48em; }
@@ -70,7 +70,7 @@
 .tl-plot .tl-cursor text { font-size: 15px; font-weight: bold; fill: #111; paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
 .tl-result dd.tl-diff { color: var(--signal); }
 
-#tl-timing { border-left: 5px solid var(--signal); background: #f6f9fb; padding: 0 20px; }
+#tl-timing { border-left: 5px solid var(--signal); background: #f7f7f7; padding: 0 20px; }
 #tl-timing summary { padding: 10px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 #tl-timing[open] { padding-bottom: 12px; }
 #tl-timing p { font-size: 16px; max-width: 60em; margin: 4px 0 10px; }

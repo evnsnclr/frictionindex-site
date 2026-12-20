@@ -247,18 +247,19 @@
     var art = h('article', { class: 'card st-card', 'data-series': key, 'data-pooled': pooled || byYear ? 'year' : null, 'data-head': head });
     art.appendChild(h('h3', { class: 'card-h', text: s.title + (pooled || byYear ? ', by year' : '') }));
     var box = h('div', { class: 'chart' });
-    art.appendChild(box);
-    var fv = h('span', { class: 'fv', text: head }), fd = h('span', { class: 'fd' });
+    var fv = h('span', { class: 'fv' }), fd = h('span', { class: 'fd' });
+    FI.valueInto(fv, head);
     art.appendChild(h('p', { class: 'card-foot' }, [fv, fd]));
+    art.appendChild(box);
     var drawn = false;
     function draw() {
       var rv = FI.drawInto(box, s, { range: 'all', domain: domain });
       if (!rv || !rv.svg) { return; }
       art.setAttribute('data-x0', domain ? C.isoDate(domain[0]) : '');
       FI.register({ key: s.id, svg: rv.svg, meta: rv.meta, series: s, onRead: function (p) {
-        if (!p) { fv.textContent = head; fd.textContent = ''; return; }
+        if (!p) { FI.valueInto(fv, head); fd.textContent = ''; return; }
         var r = FI.pointReadout(s, p);
-        fv.textContent = r.value; fd.textContent = r.delta;
+        FI.valueInto(fv, r.value); fd.textContent = r.delta;
       } });
       if (!drawn) { drawn = true; FI.onWidth(box, draw); }
     }

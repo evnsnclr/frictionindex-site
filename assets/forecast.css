@@ -1,8 +1,9 @@
-/* Friction Index: forecast.html, after brief.css. Black and white: the forecast is a dashed line with hollow marks,
+/* Friction Index: forecast.html, after brief.css. The forecast is a dashed line with hollow marks,
    what was measured a solid line. */
 .fc-key-i { white-space: nowrap; }
 .fc-key-i svg { vertical-align: -1px; }
 .fc-forecast-line { --pc: #555; }
+.fc-measured-line { --pc: var(--signal); }
 .fc-fig { min-height: 62px; }
 .fc-fig .fc-label { font-size: 20px; line-height: 1.15; }
 .fc-only-label { padding-bottom: 6px; }

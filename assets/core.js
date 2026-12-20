@@ -587,7 +587,7 @@
     /* short labels: the main line by its file label or the title (a share or not: the axis already says percent),
        each second line by its label up to a colon (the full label in its tooltip) */
     var mainLabel = str(s.line_label) || shortLabel(str(s.title)) || MEASURE[str(s.measure_kind)] || 'value';
-    ul.appendChild(h('li', null, [h('span', { class: 'sw', html: swatchSvg(['', '#000', 1.6]) }), h('span', { class: 'lk-label', text: mainLabel })]));
+    ul.appendChild(h('li', null, [h('span', { class: 'sw', html: swatchSvg(C.STYLES[0]) }), h('span', { class: 'lk-label', text: mainLabel })]));
     ls.forEach(function (l, i) {
       var st = C.LINE_STYLES[l.kind === 'alt' ? 0 : 1 + (i % (C.LINE_STYLES.length - 1))];
       var sw = swatchSvg(st);
@@ -653,7 +653,16 @@
     v.onRead(p);
   }
 
+  // A past observation may have no comparison. Keep the original caption's
+  // space until the cursor leaves, so the plot stays under the pointer.
+  function holdReadings(hold) {
+    var rows = $$('.card-foot:not(.intl-foot, .strip-read)');
+    var heights = hold && rows.map(function (el) { return el.getBoundingClientRect().height; });
+    rows.forEach(function (el, i) { el.style.minHeight = hold ? heights[i] + 'px' : ''; });
+  }
+
   function setCross(t, source, pinned) {
+    if ((t == null) !== (cross.t == null)) { holdReadings(t != null); }
     cross.t = t; cross.source = source || null;
     if (pinned != null) { cross.pinned = pinned; }
     views = views.filter(function (v) { return v.svg.isConnected; });
@@ -760,7 +769,7 @@
     var res;
     try {
       res = C.render(s, {
-        width: w, height: hgt || Math.round(w * 0.52), range: opts.range || state.range, today: TODAY, domain: opts.domain,
+        axisTitle: opts.axisTitle, width: w, height: hgt || Math.round(w * 0.52), range: opts.range || state.range, today: TODAY, domain: opts.domain,
         releases: state.rel ? store.releases : [], large: !!opts.large, uid: (opts.large ? 'L' : 'c') + (uidCounter++),
         /* second lines on the large chart, where they are labelled; on a card only when the file names its
            main line (line_label): then both lines are drawn and named in a key under the chart */
@@ -858,8 +867,9 @@
     var latest = C.latestPoint(pts);
     if (!latest) { return { latest: null, value: 'No data', delta: '', deltaTitle: '', within: false, n: 0 }; }
     var ch = changeOf(s, pts, latest);
-    return { latest: latest, value: valueText(s, latest) + ' · ' + C.periodLabel(latest.t, s.cadence), num: valueText(s, latest),
-      period: C.periodLabel(latest.t, s.cadence), delta: ch.full, deltaTitle: ch.title, within: ch.within, change: ch, n: pts.filter(function (q) { return q.v != null; }).length };
+    var period = C.periodLabel(latest.t, s.cadence) + (latest.partial ? ' (incomplete)' : '');
+    return { latest: latest, value: valueText(s, latest) + ' · ' + period, num: valueText(s, latest),
+      period: period, delta: ch.full, deltaTitle: ch.title, within: ch.within, change: ch, n: pts.filter(function (q) { return q.v != null; }).length };
   }
 
   function nearestRelease(t, tol) {
@@ -911,10 +921,28 @@
   function valueInto(el, text, of) {
     el.textContent = '';
     var t = str(text), i = t.indexOf(' · ');
-    if (!of || i < 0) { el.textContent = t; return; }
-    el.appendChild(document.createTextNode(t.slice(0, i)));
-    el.appendChild(h('span', { class: 'of-what', text: ' of ' + of }));
-    el.appendChild(document.createTextNode(t.slice(i)));
+    if (i < 0) { el.textContent = t; return; }
+    el.appendChild(h('span', { class: 'reading', text: t.slice(0, i) }));
+    if (of) { el.appendChild(h('span', { class: 'of-what', text: ' of ' + of })); }
+    el.appendChild(h('span', { class: 'period', text: t.slice(i) }));
+  }
+
+  /* A local key for exceptional marks, limited to the visible time window.
+     Summarise long runs rather than crowding data off a small screen. */
+  function plotNotes(host, meta, cadence) {
+    host.textContent = '';
+    var open = meta.pts.filter(function (p) { return p.partial; });
+    function label(p) { return C.periodLabel(p.t, cadence); }
+    if (open.length) {
+      host.appendChild(h('span', { class: 'note-open', text: open.length === 1 ?
+        label(open[0]) + ' is incomplete' : open.length + ' incomplete periods' }));
+    }
+    if (meta.breaks.length) {
+      var dates = meta.breaks.map(label);
+      host.appendChild(h('span', { class: 'note-break', text: dates.length > 2 ? dates.length + ' series breaks' :
+        (dates.length === 1 ? 'Series break' : 'Series breaks') + ' before ' + dates.join(' and ') }));
+    }
+    host.hidden = !host.children.length;
   }
 
   /* Lazy drawing when a card comes near the viewport. Printing shows the whole page at once, so everything still
@@ -944,9 +972,8 @@
     io.observe(el);
   }
 
-  /* Card: three elements. A one-line title link, the chart (own x-extent, last five years), and one footer line:
-     bold "value · period" on the left, the year-on-year change on the right. Fewer than 4 drawn points: a big number
-     instead of a chart. opts: heading, linkBase, target, eager, manual, height(), range, mode(), noFocus, keySuffix. */
+  /* Headline, dated reading and plot. The reading stays in document order for screen readers.
+     A section lead also carries a source credit. Fewer than four points use a single large number. */
   function card(id, opts) {
     opts = opts || {};
     var raw = store.series[id];
@@ -960,17 +987,26 @@
     var href = (opts.linkBase || '') + 'series.html?id=' + encodeURIComponent(id);
     art.appendChild(h(opts.heading || 'h3', { class: 'card-h' }, [h('a', { class: 'card-title', href: href, target: opts.target || null, title: fullTitle, text: titleText })]));
     var foot = footParts();
+    art.appendChild(foot.el);
     if (!raw) {
       art.classList.add('card-missing');
       art.appendChild(h('div', { class: 'chart chart-empty' }, [h('p', { class: 'grey', text: '–' })]));
       foot.fv.textContent = '–';
-      art.appendChild(foot.el);
       return { el: art, redraw: function () {}, id: id };
     }
     var box = h('div', { class: 'chart' });
     art.appendChild(box);
+    var notes;
+    if (opts.lead) {
+      art.classList.add('section-lead');
+      var aside = h('div', { class: 'card-aside' });
+      notes = h('p', { class: 'plot-notes', hidden: true });
+      aside.appendChild(notes);
+      var publisher = raw.source && shortSource(raw.source.name);
+      if (publisher) { aside.appendChild(h('p', { class: 'card-credit', text: 'Source · ' + publisher })); }
+      art.appendChild(aside);
+    }
     var fv = foot.fv, fd = foot.fd;
-    art.appendChild(foot.el);
     var s = null, hl = null, rv = null;
 
     /* phones: "of <what>" after a share's value (the subtitle that says it is not shown there), when the card stays
@@ -1028,10 +1064,12 @@
       }
       /* a card draws the main line only; second lines and their key are on the series page */
       box.className = 'chart';
-      rv = drawInto(box, s, { height: opts.height ? opts.height() : null, range: opts.range || '5y' });
+      rv = drawInto(box, s, { axisTitle: opts.axisTitle,
+        height: opts.height ? opts.height() : null, range: opts.range || '5y' });
       fitOf();
       defaults();
       if (!rv || !rv.svg) { return; }
+      if (notes) { plotNotes(notes, rv.meta, s.cadence); }
       register({
         key: 'card-' + id + (opts.keySuffix || ''), svg: rv.svg, meta: rv.meta, series: s, noFocus: !!opts.noFocus,
         onRead: function (p) {
@@ -1064,7 +1102,7 @@
     return ul;
   }
 
-  /* Card footer: one line, bold value on the left, change on the right. */
+  /* The value, period and comparison share one live readout. */
   function footParts() {
     var fv = h('span', { class: 'fv' }), fd = h('span', { class: 'fd' });
     return { el: h('p', { class: 'card-foot' }, [fv, fd]), fv: fv, fd: fd };
@@ -1076,8 +1114,8 @@
     var e = store.byId[id] || {};
     var art = h('article', { class: 'card card-pending', id: 'card-' + id, 'data-id': id, 'data-stage': e.stage || '', 'aria-busy': 'true' });
     art.appendChild(h(opts.heading || 'h3', { class: 'card-h' }, [h('span', { class: 'card-title grey', text: ' ' })]));
-    art.appendChild(h('div', { class: 'chart chart-pending' }));
     art.appendChild(footParts().el);
+    art.appendChild(h('div', { class: 'chart chart-pending' }));
     return { el: art, redraw: function () {}, id: id, pending: true, isDrawn: function () { return false; } };
   }
 
@@ -1413,7 +1451,7 @@
     C: C, ROOT: ROOT, TODAY: TODAY, DAY: DAY, $: $, $$: $$, h: h, str: str, isObj: isObj, safeUrl: safeUrl, hostOf: hostOf,
     extLink: extLink, feedbackLink: feedbackLink, relPath: relPath, validId: validId, loadedText: loadedText, loadJSON: loadJSON, loadCore: loadCore, loadSeries: loadSeries,
     store: store, state: state, readHash: readHash, writeHash: writeHash, hashString: hashString, onState: onState, hashExtra: null,
-    view: view, summaryOf: summaryOf, headline: headline, valueText: valueText, register: register, setCross: setCross, clearCross: clearCross,
+    view: view, summaryOf: summaryOf, headline: headline, valueText: valueText, plotNotes: plotNotes, register: register, setCross: setCross, clearCross: clearCross,
     cross: cross, announce: announce, drawInto: drawInto, onWidth: onWidth, pointReadout: pointReadout, nearestRelease: nearestRelease,
     card: card, shell: shell, ofWhat: ofWhat, valueInto: valueInto, headNoun: headNoun, countWords: countWords, CARD_WORDS: CARD_WORDS, surveyKey: surveyKey, changeOf: changeOf, cleanOf: cleanOf, isCount: isCount, isIndex: isIndex, footUpdated: footUpdated, jump: jump, shortSource: shortSource, shortLicence: shortLicence, ordinal: ordinal, words: words, updaterAge: updaterAge, notChecked: notChecked, fail: fail, bindControls: bindControls, csvOf: csvOf, csvCell: csvCell, tabular: tabular, copyButton: copyButton, lazy: lazy,
     metaOf: metaOf, qaOf: qaOf, qaCheck: qaCheck, minN: minN, staleInfo: staleInfo, extraRef: extraRef, popLine: popLine, licenceIds: licenceIds, licenceTags: licenceTags,

@@ -1,4 +1,4 @@
-/* Friction Index: party colours. The only colours on the site besides the home page's --signal, and only for party
+/* Friction Index: party colours. The only colours on the site besides the editorial accent --signal, and only for party
    marks: a line, a bar, a dot, the small mark beside a name. Never a background, a panel or a large fill.
    Which colour a mark takes is decided by the `party` field of the data (d, r, i, other), never by a name:
    brief.js and core.js class the mark pt-<party>, and the rules below colour that class.

@@ -1,16 +1,15 @@
 /* Friction Index: the home page (index.html with no ?stage=). Loaded after style.css and tilemap.css; view.js names
    the view on <html> ("home" or "stage"). The page shell (masthead, the line under it, the bar that follows down the
    page, section heads, footer) and every token used here are style.css's; this file styles the home page's own
-   content. Black and white, the site's serif for words, a condensed sans for large figures only, one signal colour
-   (--signal): the state pointed at and its figure, a figure read off a chart, the latest point of the six lead
-   charts, the selected place. Motion: once each, short, never looping; none under prefers-reduced-motion (style.css turns
+   content. Use ink for headlines, the accent for data, and fine rules between stories.
+   Motion: once each, short, never looping; none under prefers-reduced-motion (style.css turns
    every animation and transition off there, and home.js then adds none of the classes below). */
 html:not(.home) .home-only, html.home .stage-only { display: none; }
 /* the home page's h1 is read, not shown: the hero's headline leads the page */
 html.home .home-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .hm-num {
-  font-family: var(--num); font-stretch: condensed; font-weight: 700; font-variant-numeric: lining-nums tabular-nums;
-  letter-spacing: -0.015em; line-height: 0.9;
+  font-family: var(--num); font-weight: 700; font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: -0.044em; line-height: 0.9;
 }
 .hm-unit { font-size: 0.58em; letter-spacing: 0; margin-left: 0.04em; }
 .hm-unit-pre { margin: 0 0.04em 0 0; }
@@ -21,9 +20,9 @@ html.home .home-sr { position: absolute; width: 1px; height: 1px; padding: 0; ma
 html.home:not(.fi-ready) :is(.hm-band, .hm-world, .hm-studies, .hm-checks, #hm-stages) { visibility: hidden; }
 .hm-mapcol, .hm-world { scroll-margin-top: calc(var(--jump) + 14px); }
 
-/* small-caps labels and section headings */
-.hm-kicker { margin: 0; font-size: var(--fs-label); font-weight: normal; font-variant: small-caps; letter-spacing: var(--ls-label); line-height: 24px; }
-.hm-kicker a { text-decoration: none; }
+/* Section labels and headlines */
+.hm-kicker { margin: 0; font: bold 12px/24px var(--sans); text-transform: uppercase; letter-spacing: 0.1em; color: var(--section); }
+.hm-kicker a { color: inherit; text-decoration: none; }
 .hm-kicker a::after { content: " \2192"; display: inline-block; margin-left: 0.3em; transition: transform 140ms ease-out; }
 .hm-kicker a:hover::after, .hm-kicker a:focus-visible::after { transform: translateX(4px); }
 .hm-h, .hm-pubs .wl-h { margin: 0; font-weight: bold; font-size: var(--fs-head); line-height: 1.1; }
@@ -32,20 +31,20 @@ html.home:not(.fi-ready) :is(.hm-band, .hm-world, .hm-studies, .hm-checks, #hm-s
 /* ---------- hero: the map, the six stages ---------- */
 .hm-hero { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; padding-top: 12px; }
 .hm-mapcol, .hm-tallycol { min-width: 0; }
-.hm-headline { margin: 0; font-weight: bold; font-size: clamp(30px, 4.4vw, 56px); line-height: 1.02; letter-spacing: -0.01em; min-height: 1.02em; }
+.hm-headline { margin: 0; font-weight: bold; font-size: clamp(30px, 4.15vw, 52px); line-height: 1.07; letter-spacing: -0.036em; min-height: 1.02em; }
 .hm-maptools { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 20px; margin: 6px 0 0; min-height: 30px; }
 .hm-dek { margin: 0; font-size: 17px; color: #333; }
 /* the other measures: one row of words after a small label; the row never wraps (home.js drops the label where
    the row would not hold it, and past that the row scrolls) */
 .hm-layers {
-  display: flex; flex-wrap: nowrap; align-items: baseline; gap: 0 16px; font-size: 16px; min-width: 0; max-width: calc(100% + 8px);
+  display: flex; flex-wrap: nowrap; align-items: baseline; gap: 0 16px; font: 14px/1.35 var(--sans); min-width: 0; max-width: calc(100% + 8px);
   padding: 4px; margin: -4px; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain;
 }
 .hm-layers::-webkit-scrollbar { display: none; }
 /* the row keeps its place while the measures load */
 .hm-layers { min-height: 36px; }
 .hm-layers:not(.hm-ready) { visibility: hidden; }
-.hm-also { font-size: 14px; font-variant: small-caps; letter-spacing: 0.1em; color: #555; }
+.hm-also { font-size: 12px; color: #555; }
 .hm-layers.hm-tight .hm-also { display: none; }
 .hm-layers button {
   flex: 0 0 auto; font: inherit; color: #000; background: none; border: 0; padding: 2px 0; cursor: pointer; min-height: 28px; white-space: nowrap;
@@ -58,14 +57,14 @@ html.home:not(.fi-ready) :is(.hm-band, .hm-world, .hm-studies, .hm-checks, #hm-s
    to that state's page */
 .hm-mapcol { display: flex; flex-direction: column; }
 .hm-map { order: 1; }
-.hm-readout { display: flex; align-items: flex-end; gap: 12px; margin: 10px 0 10px; min-height: 72px; border-top: 1px solid #000; padding-top: 10px; }
-.hm-ro-val { font-size: clamp(46px, 6vw, 64px); color: #000; white-space: nowrap; transition: color 120ms; }
+.hm-readout { display: flex; align-items: flex-end; gap: 12px; margin: 10px 0 10px; min-height: 66px; border-top: 1px solid var(--rule); padding-top: 10px; }
+.hm-ro-val { font-size: clamp(40px, 5.25vw, 56px); color: var(--ink); white-space: nowrap; transition: color 120ms; }
 .hm-readout.hm-on .hm-ro-val { color: var(--signal); }
 .hm-ro-side { display: flex; flex-direction: column; min-width: 0; padding-bottom: 1px; }
 .hm-ro-name { font-size: 20px; line-height: 1.15; min-height: 24px; font-weight: bold; text-decoration: none; }
 .hm-ro-name:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .hm-ro-name:focus-visible { outline-offset: 0; }
-.hm-ro-note { font-size: 15px; color: #333; line-height: 1.25; font-variant-numeric: tabular-nums; }
+.hm-ro-note { font: 14px/1.25 var(--sans); color: #333; line-height: 1.25; font-variant-numeric: tabular-nums; }
 
 /* the map keeps its place while its data arrives: eleven tiles by eight, and the key under them */
 .hm-map { position: relative; width: 100%; max-width: 720px; }
@@ -77,7 +76,7 @@ html.home:not(.fi-ready) :is(.hm-band, .hm-world, .hm-studies, .hm-checks, #hm-s
 /* the one signal colour: the state pointed at or chosen */
 .hm-map .tm-ring { stroke: var(--signal); stroke-width: 3; }
 .hm-map .tm-tile.tm-selected .tm-ring { stroke-width: 5; }
-.hm-map .tm-legend { font-size: 15px; margin-top: 8px; }
+.hm-map .tm-legend { font-size: 13px; margin-top: 8px; }
 /* the line above the map already names the highest state */
 .hm-map .tm-foot { display: none; }
 /* tiles arrive in a sweep from the north-west; a new measure fades in under the old one */
@@ -99,43 +98,36 @@ main a.hm-cell {
   padding: 9px 0 12px; text-decoration: none; color: #000;
 }
 /* a cell's rule thickens under the pointer and under keyboard focus */
-.hm-cell::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: var(--mid); background: #000; transform-origin: top; transition: transform 150ms ease-out; }
-a.hm-cell:hover::before, a.hm-cell:focus-visible::before { transform: scaleY(2.34); }
+.hm-cell::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--rule); transform-origin: top; transition: transform 150ms ease-out; }
+a.hm-cell:hover::before, a.hm-cell:focus-visible::before { transform: scaleY(2); background: var(--signal); }
 a.hm-cell:focus-visible { outline-offset: 4px; }
-.hm-c-stage { font-size: 14px; font-variant: small-caps; letter-spacing: 0.1em; color: #333; line-height: 1.3; }
+.hm-c-stage { margin: 1px 0 4px; font: bold 11px/1.3 var(--sans); text-transform: uppercase; letter-spacing: 0.09em; color: var(--muted); }
 .hm-c-stage::after { content: "\2192"; display: inline-block; margin-left: 0.4em; opacity: 0; transform: translateX(-4px); transition: opacity 140ms, transform 140ms ease-out; }
 a.hm-cell:hover .hm-c-stage::after, a.hm-cell:focus-visible .hm-c-stage::after { opacity: 1; transform: none; }
-a.hm-cell:hover .hm-c-stage, a.hm-cell:focus-visible .hm-c-stage { color: #000; }
-.hm-c-top { display: flex; align-items: flex-end; gap: 4px 10px; margin: 5px 0 6px; min-width: 0; }
-.hm-c-num { --cn: clamp(40px, 15vw, 60px); font-size: var(--cn); flex: 0 0 auto; white-space: nowrap; transition: color 120ms; }
-@supports (font-size: 1cqi) { .hm-c-num { --cn: clamp(40px, 12.6cqi, 66px); } }
+a.hm-cell:hover .hm-c-stage, a.hm-cell:focus-visible .hm-c-stage { color: var(--signal); }
+.hm-c-top { display: flex; align-items: center; gap: 4px 10px; margin: 5px 0 6px; min-width: 0; }
+.hm-c-num { --cn: clamp(32px, 10vw, 46px); font-size: var(--cn); flex: 0 0 auto; white-space: nowrap; transition: color 120ms; }
+@supports (font-size: 1cqi) { .hm-c-num { --cn: clamp(32px, 8.3cqi, 48px); } }
 .hm-c-num.hm-tight { font-size: calc(var(--cn) * 0.82); }
 .hm-c-num.hm-tighter { font-size: calc(var(--cn) * 0.66); }
 .hm-cell.hm-reading .hm-c-num { color: var(--signal); }
-.hm-c-side { display: flex; flex-direction: column; min-width: 0; padding-bottom: 2px; font-size: 13.5px; line-height: 1.2; color: #555; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hm-c-side { display: flex; flex-direction: column; min-width: 0; padding-bottom: 2px; font: 12px/1.32 var(--sans); color: #555; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .hm-c-per, .hm-c-chg { color: #000; }
 .hm-c-side span:empty { display: none; }
-.hm-c-title { font-size: 16px; line-height: 1.2; min-height: 2.4em; }
+.hm-c-title { font: bold 17px/1.2 var(--serif); letter-spacing: -0.02em; min-height: 2.4em; text-wrap: pretty; }
 a.hm-cell:hover .hm-c-title { text-decoration: underline; text-underline-offset: 2px; }
 /* the chart takes what the cell has left and sits on its floor, so six baselines line up */
 .hm-spark { display: none; }
 .hm-spark svg { cursor: crosshair; }
 .hm-spark.hm-spark-none { visibility: hidden; }
-/* the one signal colour: the latest point of the six lead charts, and the point being read */
-.hm-spark .fi-chart circle.hm-last { fill: var(--signal); stroke: var(--signal); }
-.hm-spark .fi-chart circle.hm-last.fi-partial { fill: #fff; stroke: var(--signal); stroke-width: 1.8; }
-.hm-spark .fi-chart rect.hm-last { fill: var(--signal); }
-.hm-spark .fi-chart rect.hm-last.fi-partial-bar { fill: #fff; stroke: var(--signal); }
-.hm-spark .fi-hover-dot { fill: var(--signal); stroke: var(--signal); }
-
 /* tablets: the map across the page (never taller than the screen), then the six cells three abreast, each with
    its chart */
 @media (min-width: 600px) and (max-width: 979px) {
   .hm-map { max-width: min(100%, max(480px, calc((100vh - 120px) * 1.286))); }
   .hm-tally { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 4px; }
   .hm-tally:empty { min-height: 460px; }
-  .hm-c-num { --cn: clamp(44px, 7.4vw, 60px); }
-  @supports (font-size: 1cqi) { .hm-c-num { --cn: clamp(44px, 7.6cqi, 60px); } }
+  .hm-c-num { --cn: clamp(32px, 5.2vw, 40px); }
+  @supports (font-size: 1cqi) { .hm-c-num { --cn: clamp(32px, 5.2cqi, 40px); } }
   main a.hm-cell { padding-bottom: 16px; }
   .hm-spark { display: block; position: relative; height: 84px; aspect-ratio: auto; margin-top: auto; }
   .hm-spark.hm-spark-survey { height: auto; min-height: 84px; display: flex; flex-direction: column; justify-content: flex-end; }
@@ -146,10 +138,12 @@ a.hm-cell:hover .hm-c-title { text-decoration: underline; text-underline-offset:
   /* the map is as large as leaves the whole hero on the first screen; the six cells take the rest */
   .hm-hero {
     --mapw: min(720px, max(430px, calc((100vh - 408px) * 1.375)));
-    grid-template-columns: minmax(0, min(var(--mapw), 58%)) minmax(0, 1fr); gap: clamp(22px, 3vw, 48px); padding-top: 14px;
+    grid-template-columns: minmax(0, min(var(--mapw), 58%)) minmax(0, 1fr); gap: clamp(22px, 3vw, 48px); padding-top: 8px;
   }
+  .hm-maptools { margin-top: 2px; gap: 2px 10px; }
+  .hm-readout { margin: 6px 0 8px; padding-top: 6px; min-height: 60px; }
   .hm-hero.hm-hero-one { grid-template-columns: minmax(0, 1fr); }
-  .hm-tallycol { border-left: 1px solid #000; padding-left: clamp(18px, 2.2vw, 34px); display: flex; flex-direction: column; }
+  .hm-tallycol { border-left: 1px solid var(--rule); padding-left: clamp(18px, 2.2vw, 34px); display: flex; flex-direction: column; }
   .hm-hero-one .hm-tallycol { border-left: 0; padding-left: 0; }
   /* the cells run the height of the map */
   .hm-tally { flex: 1; margin-top: 4px; }
@@ -183,7 +177,7 @@ svg.hm-go .hm-d7 { animation-delay: 210ms; }
 html:not(.fi-ready) .hm-entries { visibility: hidden; }
 .hm-entries { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 clamp(28px, 3.6vw, 56px); margin-top: 34px; }
 main a.hm-entry { position: relative; display: flex; flex-direction: column; min-width: 0; min-height: 0; line-height: 1.25; padding: 9px 0 12px; text-decoration: none; color: #000; }
-.hm-entry::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: var(--mid); background: #000; transform-origin: top; transition: transform 150ms ease-out; }
+.hm-entry::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--rule); transform-origin: top; transition: transform 150ms ease-out; }
 a.hm-entry:hover::before, a.hm-entry:focus-visible::before { transform: scaleY(2.34); }
 .hm-entry-k { font-size: 14px; font-variant: small-caps; letter-spacing: 0.1em; color: #333; }
 .hm-entry-k::after { content: " \2192"; }
@@ -265,24 +259,33 @@ main a.hm-mover-stage:hover { text-decoration: underline; color: #000; }
 }
 
 /* ---------- stages: each a part of the page (.sec in style.css), small charts ---------- */
-.hm-stage-all { font-size: 17px; white-space: nowrap; }
+.hm-stage-all { font: bold 14px/1.4 var(--sans); color: var(--signal); text-decoration: none; white-space: nowrap; }
+.hm-stage-all:hover { text-decoration: underline; }
 .hm-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s5) var(--gap); }
-.hm-grid .card { position: relative; max-width: none; padding-top: 7px; display: flex; flex-direction: column; }
-.hm-grid .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: #000; transform-origin: top; transition: transform 150ms ease-out; }
-.hm-grid .card:hover::before, .hm-grid .card:focus-within::before { transform: scaleY(3); }
-/* titles are read whole; two lines kept so the charts of a row start level */
-.hm-grid .card-h { font-size: 17px; line-height: 1.2; margin-bottom: 4px; }
-.hm-grid .card-title { white-space: normal; overflow: visible; display: block; line-height: 1.2; min-height: 24px; margin: 0; padding: 2px 0; }
-.hm-grid .card-foot { display: block; margin-top: 4px; }
-.hm-grid .card-foot > span { display: block; white-space: normal; font-variant-numeric: tabular-nums; }
-.hm-grid .card-foot .fv { font-size: 21px; line-height: 1.2; }
-.hm-grid .card-foot .fd { text-align: left; margin: 0; font-size: 15px; color: #555; }
+.hm-grid .card { max-width: none; min-width: 0; border-top: 1px solid var(--rule); padding-top: 12px; }
+.hm-grid .chart:not(.chart-survey) { aspect-ratio: 2.35; }
 @media (min-width: 600px) {
   .hm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .hm-grid .card-h { min-height: 2.4em; }
 }
-@media (min-width: 1000px) { .hm-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-
+/* The left-hand feature and three short readings fit the same space as a newspaper column. */
+@media screen and (min-width: 980px) {
+  .hm-stage { --sec-gap: 32px; }
+  .hm-stage-all { align-self: center; }
+  .hm-feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); row-gap: 12px; }
+  .hm-feature .card:first-child { grid-row: 1 / 4; }
+  .hm-feature .card:first-child .card-h { font-size: clamp(22px, 2vw, 27px); }
+  .hm-feature .card:first-child .reading { font-size: 36px; }
+  .hm-feature .card:first-child .chart:not(.chart-survey) { height: clamp(235px, 20vw, 266px); aspect-ratio: auto; }
+  .hm-feature .card:not(:first-child) {
+    display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; column-gap: 20px; align-content: center;
+  }
+  .hm-feature .card:not(:first-child) .card-h { font-size: 18px; align-self: end; }
+  .hm-feature .card:not(:first-child) .reading { font-size: 23px; }
+  .hm-feature .card:not(:first-child) .card-foot { margin: 0; display: block; }
+  .hm-grid .fd:not(:empty) { display: block; margin-top: 3px; }
+  .hm-feature .card:not(:first-child) .chart { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+  .hm-feature .card:not(:first-child) .chart:not(.chart-survey) { aspect-ratio: auto; height: 96px; }
+}
 /* phones: two charts a stage, the rest one tap away */
 @media (max-width: 599px) {
   .hm-hero { padding-top: 6px; gap: 18px; }
@@ -290,12 +293,13 @@ main a.hm-mover-stage:hover { text-decoration: underline; color: #000; }
   .hm-maptools { margin-top: 2px; }
   /* two rows from the start: what the map shows, then the other measures */
   .hm-dek { flex: 1 0 100%; min-height: 24px; }
-  .hm-layers { font-size: 15px; gap: 0 14px; }
+  .hm-layers { font-size: 13px; gap: 0 14px; }
   .hm-readout { margin: 6px 0 8px; padding-top: 8px; min-height: 62px; }
-  main a.hm-cell { padding: 8px 0 12px; }
-  .hm-c-top { flex-wrap: wrap; align-items: baseline; margin: 4px 0 4px; }
+  main a.hm-cell { padding: 16px 0 21px; }
+  .hm-c-top { flex-wrap: wrap; align-items: baseline; margin: 7px 0 6px; }
+  .hm-c-num { --cn: clamp(36px, 10vw, 44px); }
   .hm-c-side { flex-direction: row; flex-wrap: wrap; gap: 0 6px; white-space: normal; flex: 1 1 100%; }
-  .hm-c-title { font-size: 15px; min-height: 2.4em; }
+  .hm-c-title { font-size: 16px; min-height: 2.4em; }
   .hm-grid { gap: 20px var(--gap); }
   .hm-grid .card:nth-child(n+3) { display: none; }
   .hm-grid .chart:not(.chart-survey):not(.chart-big) { aspect-ratio: 100 / 44; }
@@ -319,7 +323,7 @@ main a.hm-mover-stage:hover { text-decoration: underline; color: #000; }
 @media print {
   .hm-layers { display: none !important; }
   .hm-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-  .hm-grid .card { display: flex !important; }
+  .hm-grid .card { display: block !important; }
   .sec, .hm-panel, .hm-world { break-inside: avoid; }
   /* nothing waits for its entrance on paper */
   svg.hm-pre .hm-a-line { stroke-dasharray: none !important; stroke-dashoffset: 0 !important; }
