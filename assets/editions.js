@@ -15,31 +15,52 @@
   const placeholder = result.textContent;
   const capable = window.crypto && window.crypto.subtle;
   const digest = FI.sha256;
-  function history(ed) {
+  function history(ed, manifest) {
     const select = $('#edition-date');
     if (!ed.previous.length) { return; }
+    const reset = FIArchive.controls(ed.current, manifest);
+    const wanted = new URLSearchParams(location.search).get('build');
     for (const row of ed.previous) {
-      if (!oid.test(row.ref) || !sha.test(row.manifest) || (row.checksums && !sha.test(row.checksums))) {
+      if (!oid.test(row.ref) || !sha.test(row.manifest) || !sha.test(row.checksums || row.inventory)) {
         throw new Error('Invalid archive reference');
       }
-      select.add(h('option', { value: row.ref, text: date(row.published) + ' · ' + row.ref.slice(0, 8) }));
+      select.add(h('option', { value: row.ref, selected: row.ref === wanted, text: date(row.published) + ' · ' + row.ref.slice(0, 8) }));
     }
     const show = () => {
+      if (select.selectedIndex < 0) { return; }
       const previous = ed.previous[select.selectedIndex], ref = previous.ref;
-      $('#past-links').replaceChildren(
+      reset(previous);
+      const links = $('#past-links');
+      links.replaceChildren(
         link(repo + '/archive/' + ref + '.zip', 'Download ZIP'),
         link(raw + ref + '/data/manifest.json', 'File manifest'),
-        link(repo + '/tree/' + ref, 'Browse'),
-        link(repo + '/compare/' + ref + '...' + ed.current.ref, 'Compare to this edition'));
+        link(repo + '/tree/' + ref, 'Browse'));
+      if (previous.workflow) { links.append(link(repo + '/actions/runs/' + previous.workflow, 'Publication record')); }
+      if (ed.current.ref && !previous.recovered) {
+        links.append(link(repo + '/compare/' + ref + '...' + ed.current.ref, 'Git changes'));
+      }
+      links.append(link('editions.html?build=' + ref + '#edition-history', 'Link to build'));
       $('#past-note').textContent = previous.manifest === ed.current.manifest ?
         'Both editions list the same data files and hashes. The pages or charts may differ.' :
         'The file manifests differ. Changes can include dates or source notes as well as measurements.';
       const receipt = $('#past-digest');
       receipt.replaceChildren('File manifest · SHA-256', code(previous.manifest));
       if (previous.checksums) { receipt.append('Checksum list · SHA-256', code(previous.checksums)); }
+      else { receipt.append('Inventory calculated during recovery · SHA-256', code(previous.inventory)); }
     };
-    select.addEventListener('change', show);
-    show();
+    select.addEventListener('change', () => {
+      $('#past-unavailable').hidden = true;
+      show();
+      const url = new URL(location.href);
+      url.searchParams.set('build', select.value);
+      window.history.replaceState(null, '', url);
+    });
+    if (wanted !== null && !ed.previous.some(row => row.ref === wanted)) {
+      $('#past-unavailable').hidden = false;
+      select.selectedIndex = -1;
+      $('#past-input').disabled = true;
+      select.addEventListener('change', () => { $('#past-input').disabled = false; }, { once: true, capture: true });
+    } else { show(); }
     $('#edition-history').hidden = false;
   }
   function inspect(rows, ref) {
@@ -89,8 +110,11 @@
   async function start() {
     const meta = $('meta[name="fi-manifest"]');
     if (!meta) { FI.fail('This source preview has no edition. See the published site for downloads.'); return; }
-    const [ed, response] = await Promise.all([FI.loadJSON('editions.json'),
+    const [index, response] = await Promise.all([fetch('editions.json', { cache: 'no-cache', credentials: 'omit' }),
       fetch('data/manifest.json', { cache: 'no-cache', credentials: 'omit' })]);
+    const indexBytes = await index.arrayBuffer();
+    if (!index.ok || !capable || await digest(indexBytes) !== $('meta[name="fi-editions"]').content) { throw new Error(); }
+    const ed = JSON.parse(new TextDecoder().decode(indexBytes));
     if (!response.ok || !ed || ed.schema !== 1 || !ed.current || !Array.isArray(ed.previous)) { throw new Error(); }
     const bytes = await response.arrayBuffer();
     const manifest = JSON.parse(new TextDecoder().decode(bytes));
@@ -105,7 +129,7 @@
         link(repo + '/tree/' + ref, 'Browse edition'));
     }
     links.append(link('SHA256SUMS', 'Checksums'), link('editions.json', 'Edition index'));
-    history(ed);
+    history(ed, manifest);
     inspect([{ path: 'data/manifest.json', sha256: info.manifest }, ...manifest.files], ref);
     $('#edition-tools').hidden = false;
   }

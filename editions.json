@@ -1,12 +1,18 @@
 {
  "schema": 1,
  "current": {
-  "ref": "edition-632b73fb1ed56680f43530737b7030b92b1e031e",
+  "ref": "edition-88f35a4bdc6f55e8f897cf5617170c91286c6ab4",
   "generated": "2026-12-20",
   "files": 324,
   "manifest": "8a3fcbe3bf663812676181c265288f02fcf0370a678a0d9bb94ef437349897eb"
  },
  "previous": [
+  {
+   "ref": "7014f2ecaf5b6bd7ee04884f350bea323524798f",
+   "published": "2026-12-20T08:30:55Z",
+   "manifest": "8a3fcbe3bf663812676181c265288f02fcf0370a678a0d9bb94ef437349897eb",
+   "checksums": "1e976a55dfe306830b7ed0790013098057b387d8e06ce364cc104a9731efd558"
+  },
   {
    "ref": "f17bb941c7dd0e41f67292373c7796af05fbc4a2",
    "published": "2026-12-20T07:57:58Z",
@@ -17,13 +23,133 @@
    "ref": "bb112572c5b0bb6ddb12a96695fcde6673c00116",
    "published": "2026-12-20T06:47:35Z",
    "manifest": "44ad78421484aa0459f3e48c3f7ffbf58381626482b771915dd8a181b4be2db2",
-   "checksums": null
+   "files": 322,
+   "total": 535,
+   "workflow": 50592971843,
+   "deployment": 8700415451,
+   "inventory": "629c8e7a4d1cb053808517a2f4e3d0b48958687a7f34207f287299663d6a31af",
+   "checksums": null,
+   "recovered": false
   },
   {
    "ref": "02775768110757562fa03ee036a305379579432e",
    "published": "2026-12-20T00:51:59Z",
    "manifest": "6829e6cf051ca7d59635a8e13e5262bc45818a58ad74977cf4bc33dd8d0c29ce",
-   "checksums": null
+   "files": 310,
+   "total": 508,
+   "workflow": 50561694687,
+   "deployment": 8696588296,
+   "inventory": "c108f01b467417f32052bda1e1417743e97fb23b2014de79a5b55bcc852fe943",
+   "checksums": null,
+   "recovered": false
+  },
+  {
+   "ref": "42bf435460aa8808bb22505349df096c68499f28",
+   "published": "2026-12-20T00:07:31Z",
+   "manifest": "6829e6cf051ca7d59635a8e13e5262bc45818a58ad74977cf4bc33dd8d0c29ce",
+   "files": 310,
+   "total": 508,
+   "workflow": 50557520366,
+   "deployment": 8696062043,
+   "inventory": "82f446e42ce5f6fe6ec64691c495ea4109aa05e9e3acde0bef07bfcfc72e7377",
+   "checksums": null,
+   "recovered": true
+  },
+  {
+   "ref": "dd35920df8250306d81ce9da9541ad853e23d456",
+   "published": "2026-12-19T23:52:51Z",
+   "manifest": "ed4bdb676c5311f4ad7d663ebebdad267109e8a7bf449eebc4315b949287e17e",
+   "files": 310,
+   "total": 508,
+   "workflow": 50556135072,
+   "deployment": 8695895481,
+   "inventory": "9a59b8bca18878f2ab5742015979929950fde22f90344622d70fbeea285645ba",
+   "checksums": null,
+   "recovered": true
+  },
+  {
+   "ref": "bac6351daae47395c55775a89fbed96e4f12dd0b",
+   "published": "2026-12-19T21:36:35Z",
+   "manifest": "f0e8d32187dbfa6c0287ce6ae0660059bcccdfb8a5c3d088c33c43b06245bb97",
+   "files": 270,
+   "total": 436,
+   "workflow": 50542786433,
+   "deployment": 8694256920,
+   "inventory": "f719c9e49a6593a92f822720fde2d1387842e044a15f445dc6098d9aec7819d4",
+   "checksums": null,
+   "recovered": true
+  },
+  {
+   "ref": "32ef591b119727659bee00606004d0ea979dd224",
+   "published": "2026-12-19T15:47:07Z",
+   "manifest": "f0e8d32187dbfa6c0287ce6ae0660059bcccdfb8a5c3d088c33c43b06245bb97",
+   "files": 270,
+   "total": 435,
+   "workflow": 50506893476,
+   "deployment": 8689652055,
+   "inventory": "f7f86452f6dc9153e5bc459591fbf4cfdb3fc0200c0bca094456a24beb2e1406",
+   "checksums": null,
+   "recovered": true
+  },
+  {
+   "ref": "c0d7a821e30cf4c31ed50ff8ec6afefb7d172aa3",
+   "published": "2026-12-19T00:02:06Z",
+   "manifest": "0f3eca791ac800fd6289c3358e74ec1a6feadc3e590f537c7b48ea40280cdbdb",
+   "files": 270,
+   "total": 435,
+   "workflow": 50414931925,
+   "deployment": 8677926713,
+   "inventory": "7719a5f1dade1d9d5fcedb56f31b4684b94a6697fdad13f62783c2994b5e2c79",
+   "checksums": null,
+   "recovered": true
+  },
+  {
+   "ref": "9884019406ace31d81b823f61590a5f74d204d63",
+   "published": "2026-12-18T21:50:33Z",
+   "manifest": "f9cbfa12b3487d4ef225274db9e144e5164eb2dbf3ff4eaa66be22dd0fab73e5",
+   "files": 270,
+   "total": 435,
+   "workflow": 50395694918,
+   "deployment": 8675649489,
+   "inventory": "69f1bf0b13c29bda774a0304b17fbb494751da62623b149171bb68a407ab8af9",
+   "checksums": null,
+   "recovered": true
+  },
+  {
+   "ref": "531efb7ad5ba4a2d8ee0ef63c499680a9d5e93e9",
+   "published": "2026-12-18T19:32:12Z",
+   "manifest": "f9cbfa12b3487d4ef225274db9e144e5164eb2dbf3ff4eaa66be22dd0fab73e5",
+   "files": 270,
+   "total": 432,
+   "workflow": 50372363248,
+   "deployment": 8672829322,
+   "inventory": "e2c30238012f0ac115081518a717813178a9a6c08077c33a8fddc42cd73fc43e",
+   "checksums": null,
+   "recovered": true
+  },
+  {
+   "ref": "6967aa31610eaa71d80094428683cc501740654d",
+   "published": "2026-12-18T19:14:28Z",
+   "manifest": "1975fdbd00536644c8b3038c8d9b11c1d3464c511cb88823e697bb646de241a8",
+   "files": 264,
+   "total": 423,
+   "workflow": 50369162092,
+   "deployment": 8672441574,
+   "inventory": "90fd5b5a74382b76253b09ffd1c45b592a972ba97dab88580204e90f0146b6aa",
+   "checksums": null,
+   "recovered": true
+  },
+  {
+   "ref": "f9cc18aa721d3b7d366c97e8cda82d88ba7ef1cf",
+   "published": "2026-12-18T18:51:47Z",
+   "manifest": "3026f428c2a5660b639e7172bf9e9b2f94756afab6224fbd9fcd3c1b3520b409",
+   "files": 264,
+   "total": 423,
+   "workflow": 50365056977,
+   "deployment": 8671949845,
+   "inventory": "a2eefa822f0d1fdc65b7b5ecbdb5bd6c775d9d6abc0b67b3de770490eab8b345",
+   "checksums": null,
+   "recovered": true
   }
  ]
 }

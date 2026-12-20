@@ -60,3 +60,22 @@
   .review-picker select { margin-top: 4px; }
   #review-task { border-top: 1px solid; padding-top: var(--s3); }
 }
+/* A saved build and its local comparison. */
+#edition-history .evidence-choices > label { min-width: 0; }
+#edition-history select { min-width: 0; max-width: 100%; width: 100%; }
+.archive-verify { margin-top: var(--s4); padding: var(--s3) 0; border-top: 1px solid; }
+.archive-verify .file-choose { display: block; margin-top: 0; font-weight: bold; }
+.archive-verify input { display: block; max-width: 100%; font: inherit; font-size: var(--fs-small); margin-top: var(--s2); }
+.archive-verify input::file-selector-button { border: 1px solid; background: #fff; color: #000; font: inherit; padding: 9px 12px; cursor: pointer; }
+.archive-verify p { margin: var(--s2) 0; max-width: 70ch; }
+#archive-status[data-match] { font-weight: bold; }
+#archive-comparison { margin-top: var(--s3); }
+#archive-comparison h3 { font-size: var(--fs-head); margin: var(--s3) 0; }
+.archive-table { width: 100%; max-width: 46rem; table-layout: fixed; font-variant-numeric: tabular-nums; border-collapse: collapse; margin: var(--s3) 0; }
+.archive-table caption { text-align: left; margin-bottom: var(--s2); }
+.archive-table th, .archive-table td { border-top: 1px solid #bbb; padding: 6px 4px; text-align: right; vertical-align: top; overflow-wrap: anywhere; }
+.archive-table th:first-child { text-align: left; width: 29%; }
+@media(max-width: 520px) {
+  .archive-table th, .archive-table td { padding: 6px 1px; font-size: 14px; }
+  #edition-history select { font-size: 16px; }
+}

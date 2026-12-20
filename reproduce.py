@@ -3,7 +3,8 @@
 Run python3 -B reproduce.py in the site directory to verify the published file
 list and recompute three geographic charts and the country coverage table. Provide
 the optional original downloads listed at editions.html#reproduce to also check
-against the source tables and research copies. This program reads local files,
+against the source tables and research copies. Use --archive to check downloaded
+site ZIPs against this edition's records. This program reads local files,
 makes no requests and writes no data. See LICENSE for the MIT licence.
 
 Checksums detect changes relative to the included list. Compare the list itself
@@ -63,6 +64,52 @@ def edition(site):
         check(listed[item["path"]] == item["sha256"], "Manifest and edition disagree on " + item["path"])
     print(f"Matched {len(listed)} listed files including {len(manifest['files'])} data entries.")
     print("SHA256SUMS digest", digest(sums))
+
+
+def compare_archive(path, records, current):
+    """Match the sorted file list, never the ZIP container or the download name."""
+    files = {}
+    payload = checksum_bytes = None
+    root = None
+    with zipfile.ZipFile(path) as z:
+        info = z.infolist()
+        check(0 < len(info) <= 10000 and sum(f.file_size for f in info) <= 128 * 1024 ** 2,
+              "Expected a small site ZIP")
+        for item in info:
+            parent, slash, name = item.filename.partition("/")
+            if root is None:
+                root = parent
+            check(slash and parent == root and re.fullmatch(r"[A-Za-z0-9_-]+", parent)
+                  and re.fullmatch(r"[A-Za-z0-9._/-]*", name) and not name.startswith("/")
+                  and ".." not in name.split("/") and (item.external_attr >> 28) != 10, "Invalid ZIP member")
+            if item.is_dir():
+                check(item.file_size == 0, "Nonempty directory in ZIP")
+                continue
+            check(name and name not in files and item.file_size <= 25 * 1024 ** 2, "Duplicate or oversized ZIP entry")
+            data = z.read(item)
+            files[name] = digest(data)
+            if name == "data/manifest.json":
+                payload = data
+            if name == "SHA256SUMS":
+                checksum_bytes = data
+    supplied = files.pop("SHA256SUMS", None)
+    lines = [f"{files[k]}  {k}" for k in sorted(files)]
+    if checksum_bytes is not None:
+        # Preserve the original file order in the published checksum list.
+        check(sorted(checksum_bytes.decode("ascii").splitlines()) == sorted(lines),
+              "ZIP contents disagree with included SHA256SUMS")
+    inventory = supplied or digest(("\n".join(lines) + "\n").encode("ascii"))
+    matches = [r for r in records if (r.get("checksums") or r.get("inventory")) == inventory
+               and r.get("checksums") == supplied and files.get("data/manifest.json") == r["manifest"]]
+    check(len(matches) == 1 and payload, "ZIP does not match a known edition in this index")
+    record = matches[0]
+    before = {f["path"]: f["sha256"] for f in json.loads(payload)["files"]}
+    check(all(files.get(k) == h for k, h in before.items()), "ZIP does not match its file manifest")
+    edits = sum(before[k] != current[k] for k in before.keys() & current.keys())
+    print(f"Archive {record['ref']} | matched {len(files) + int(bool(supplied))} files. "
+          f"Data files since then | {len(current.keys() - before.keys())} added, "
+          f"{len(before.keys() - current.keys())} removed, {edits} different.")
+    return record["ref"]
 
 
 def m1(book, key):
@@ -410,6 +457,7 @@ def coverage(site, policy, downloaded):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--site", type=Path, default=Path(__file__).resolve().parent, help="unzipped edition directory")
+    parser.add_argument("--archive", type=Path, nargs="+", metavar="ZIP", help="check one or more archived site ZIPs")
     parser.add_argument("--brazil", type=Path, metavar="ZIP", help="English ODS archive for TIC Domicílios 2025")
     parser.add_argument("--govtech", type=Path, metavar="XLSX", help="December 2025 GovTech workbook")
     parser.add_argument("--debate", type=Path, nargs=2, metavar=("ZIP", "CSV"), help="sessions 65–79 and 77–80")
@@ -421,6 +469,12 @@ def main():
         return json.loads((site / "data/intl" / f"intl_{suffix}.json").read_bytes())
     try:
         edition(site)
+        if args.archive:
+            index = json.loads((site / "editions.json").read_bytes())
+            here = dict(index["current"], checksums=digest((site / "SHA256SUMS").read_bytes()))
+            current = json.loads((site / "data/manifest.json").read_bytes())
+            for path in args.archive:
+                compare_archive(path, [here, *index["previous"]], {x["path"]: x["sha256"] for x in current["files"]})
         brazil(read("br_genai_use"), args.brazil)
         policy = read("govtech_ai_guidelines")
         government(policy, args.govtech)
