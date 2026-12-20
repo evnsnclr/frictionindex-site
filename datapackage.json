@@ -3532,6 +3532,29 @@
    ]
   },
   {
+   "name": "intl-sg-business-ai-use",
+   "path": "data/intl/intl_sg_business_ai_use.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "AI use by enterprises in Singapore",
+   "description": "Share of enterprises using AI. Singapore’s definition includes spam filters, recommendation systems and chatbots. The survey does not isolate generative AI.",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "Singapore-Open-Data-Licence",
+     "title": "Singapore Open Data Licence https://data.gov.sg/open-data-licence",
+     "path": "https://data.gov.sg/open-data-licence"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IMDA / SingStat, Infocomm Usage By Enterprises, Annual",
+     "path": "https://data.gov.sg/datasets/d_8cee89bd1611ca7c04d937024283512f/view"
+    }
+   ]
+  },
+  {
    "name": "overlay-releases",
    "path": "data/overlays/releases.json",
    "format": "json",

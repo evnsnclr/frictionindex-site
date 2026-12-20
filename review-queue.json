@@ -1,6 +1,6 @@
 {
  "version": 1,
- "manifest": "8a3fcbe3bf663812676181c265288f02fcf0370a678a0d9bb94ef437349897eb",
+ "manifest": "c0e0b94c2aabc38b03e38adcfb4ceec49753ccf270ee6862c129b0b663b362d8",
  "tasks": [
   {
    "id": "brazil-use",
@@ -286,6 +286,35 @@
    "task_sha256": "b36665717f8b377d32deca770a25a764b8fc2f83d1d67562b808ae71c44f9782",
    "file_sha256": "7892067bc071f69e03015cd9f8be99ce44ad673f19093523da58f4261faeaf03",
    "dataset": "exp_state_business_names_ai",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "singapore-use",
+   "title": "What counted as an enterprise using AI in Singapore?",
+   "place": "Singapore",
+   "language": "English",
+   "file": "data/intl/intl_sg_business_ai_use.json",
+   "sources": {
+    "SingStat · table M651551": "https://tablebuilder.singstat.gov.sg/table/TS/M651551",
+    "SingStat · values and row definitions (JSON)": "https://tablebuilder.singstat.gov.sg/api/table/tabledata/M651551",
+    "Department of Statistics · data.gov.sg": "https://data.gov.sg/datasets/d_8cee89bd1611ca7c04d937024283512f/view",
+    "IMDA · 2025 report, figure 7": "https://www.imda.gov.sg/-/media/imda/files/about/resources/corporate-publications/annual-report/imda-sgde-report-fy2024-2025.pdf"
+   },
+   "steps": [
+    "Read table M651551 and the AI row’s footnote. Identify the population and list two activities that could qualify without using a generative model.",
+    "Record the annual percentages for 2024 and 2025 and the difference in percentage points. Check the same row on data.gov.sg. Note any later revisions.",
+    "Compare the 2024 definition and denominator with IMDA’s figures for SMEs and larger enterprises. Explain which figure belongs on this chart and whether the source establishes comparable wording over time."
+   ],
+   "answer": {
+    "2024 percent, all enterprises": 14.7,
+    "2025 percent, all enterprises": 23.5,
+    "Source population": "enterprises in Singapore, IMDA Annual Survey on Infocomm Usage by Enterprises"
+   },
+   "task_sha256": "d25cebbc282c87e9ccbfa4e114d4bbad7d7efb416b4a2da6ce1024c81c278c30",
+   "file_sha256": "cbaf4eec91df82bdc445670be92836b16a63558eab93b7ac5c217c2236dcb9e7",
+   "dataset": "intl_sg_business_ai_use",
    "model": null,
    "reports": [],
    "status": "open"

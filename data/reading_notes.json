@@ -155,6 +155,7 @@
     "wiki_ai_risk_views": "User page views of selected English articles. Repeat readers and news events can drive spikes.",
     "intl_uk_ai_headcount": "The ONS weights answers by business count. The survey includes firms unsure whether they use AI. A business can report a reduction of any size. The share cannot tell us how many jobs disappeared or establish causality. The intervals measure uncertainty in each estimate separately.",
     "intl_br_genai_use": "TIC Domicílios 2025 asked internet users aged 10 and older about the previous three months. The 95% intervals reflect sampling error. Area and region are two views of the same population. Compare estimates within this survey.",
-    "intl_govtech_ai_guidelines": "The World Bank reported survey responses for 158 economies and used public evidence for 39 others. A “No” may reflect limited public documentation. The indicator first asked about AI ethics in 2025. It cannot show enforcement or effects on people."
+    "intl_govtech_ai_guidelines": "The World Bank reported survey responses for 158 economies and used public evidence for 39 others. A “No” may reflect limited public documentation. The indicator first asked about AI ethics in 2025. It cannot show enforcement or effects on people.",
+    "intl_sg_business_ai_use": "IMDA includes AI features embedded in other products. The official all-enterprise row differs from the SME estimate. The table supplies no confidence intervals or information about which models firms used. A rise cannot identify the effect of any release."
   }
 }

@@ -87,7 +87,7 @@
       h('span', { class: 'coverage-track', 'aria-hidden': 'true' }, [fill])]);
   }
 
-  function mount(sets, names, frame, yearCheck) {
+  function mount(sets, names, frame, yearCheck, nationalLinks) {
     if (!matched(sets, frame)) { $('#coverage-error').hidden = false; return; }
     const sorted = sets.slice().sort((a, b) => a.doc.id.localeCompare(b.doc.id));
     const rows = matrix(sorted, frame, names, yearCheck);
@@ -143,6 +143,7 @@
         caption.append(h('span', { class: 'coverage-sample', text: 'IMF · ' + p.year + ' Lightcast group ' + p.group +
           '. Of the captured ads, ' + p.english_pct + '% were in English and ' + p.skills_pct + '% listed a skill.' }));
       }
+      nationalLinks($('#coverage-studies'), [row.iso2]);
       const body = $('#coverage-items');
       body.replaceChildren();
       const order = e => !e.date ? 2 : e.reason || excluded(e) || !current(e) ? 1 : 0;
@@ -198,6 +199,8 @@
           businesses: 'Businesses with at least 10 people reporting AI use. The technologies and industries covered can vary.' };
         host.append(h('p', { class: 'geo-caption', text: scope[measure.value] +
           ' The surveys can overlap. Counts show where a comparison is possible, regardless of the direction of change.' }));
+        host.append(h('p', { class: 'geo-caption' }, [h('a', { href: '#national', text: 'National studies' }),
+          ' use different questions and stay outside these counts.']));
       }
       if (measure.value === 'all' && only) {
         host.append(h('p', {}, ['For ' + only + ', the only year-to-year comparison uses ',

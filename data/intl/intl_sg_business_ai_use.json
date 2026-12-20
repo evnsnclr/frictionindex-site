@@ -1,0 +1,70 @@
+{
+ "id": "intl_sg_business_ai_use",
+ "title": "AI use by enterprises in Singapore",
+ "subtitle": "Share of enterprises using AI. Singapore’s definition includes spam filters, recommendation systems and chatbots. The survey does not isolate generative AI.",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "enterprises in Singapore, IMDA Annual Survey on Infocomm Usage by Enterprises",
+ "measure_kind": "survey_share",
+ "geo": "SG",
+ "cadence": "annual",
+ "chart": "points",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2017-01-01",
+   "v": 1.3
+  },
+  {
+   "t": "2018-01-01",
+   "v": 3.5
+  },
+  {
+   "t": "2019-01-01",
+   "v": 3.7
+  },
+  {
+   "t": "2020-01-01",
+   "v": 3.9
+  },
+  {
+   "t": "2021-01-01",
+   "v": 3.3
+  },
+  {
+   "t": "2022-01-01",
+   "v": 3.5
+  },
+  {
+   "t": "2023-01-01",
+   "v": 4.4
+  },
+  {
+   "t": "2024-01-01",
+   "v": 14.7
+  },
+  {
+   "t": "2025-01-01",
+   "v": 23.5
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "IMDA / SingStat, Infocomm Usage By Enterprises, Annual",
+  "url": "https://data.gov.sg/datasets/d_8cee89bd1611ca7c04d937024283512f/view",
+  "license": "Singapore Open Data Licence https://data.gov.sg/open-data-licence",
+  "attribution": "Singapore Department of Statistics, Infocomm Usage By Enterprises, Annual. IMDA survey, SingStat M651551, via data.gov.sg. Annual AI row selected by Friction Index.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "c7aa2b0d3bcfcb49ff33819ec9a608283a74a5e69202b7356de1118669268e34"
+ },
+ "refresh": "Monthly check of the annual table on data.gov.sg and SingStat.",
+ "pipeline": "pipelines/intl_sg_business.py",
+ "updated": "2026-12-20",
+ "source_snapshot": "{\"success\":true,\"result\":{\"resource_id\":\"d_8cee89bd1611ca7c04d937024283512f\",\"fields\":[{\"type\":\"text\",\"id\":\"DataSeries\"},{\"type\":\"numeric\",\"id\":\"2025\"},{\"type\":\"numeric\",\"id\":\"2024\"},{\"type\":\"numeric\",\"id\":\"2023\"},{\"type\":\"numeric\",\"id\":\"2022\"},{\"type\":\"numeric\",\"id\":\"2021\"},{\"type\":\"numeric\",\"id\":\"2020\"},{\"type\":\"numeric\",\"id\":\"2019\"},{\"type\":\"numeric\",\"id\":\"2018\"},{\"type\":\"numeric\",\"id\":\"2017\"},{\"type\":\"int4\",\"id\":\"_id\"}],\"records\":[{\"2017\":\"1.3\",\"2018\":\"3.5\",\"2019\":\"3.7\",\"2020\":\"3.9\",\"2021\":\"3.3\",\"2022\":\"3.5\",\"2023\":\"4.4\",\"2024\":\"14.7\",\"2025\":\"23.5\",\"_id\":6,\"DataSeries\":\"Business Usage Of Artificial Intelligence\"}],\"_links\":{\"start\":\"/api/action/datastore_search?resource_id=d_8cee89bd1611ca7c04d937024283512f&filters=%7B%22DataSeries%22%3A%22Business%20Usage%20Of%20Artificial%20Intelligence%22%7D\",\"next\":\"/api/action/datastore_search?resource_id=d_8cee89bd1611ca7c04d937024283512f&offset=100&filters=%7B%22DataSeries%22%3A%22Business%20Usage%20Of%20Artificial%20Intelligence%22%7D\"},\"total\":1,\"filters\":\"{\\\"DataSeries\\\":\\\"Business Usage Of Artificial Intelligence\\\"}\"}}"
+}

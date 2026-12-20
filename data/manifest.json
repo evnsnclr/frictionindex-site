@@ -14,8 +14,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 41392,
-   "sha256": "028f0efa0403b1ce5b0213997780cb0762143be8550e86ccc1cc9a2ad08ea636"
+   "bytes": 41641,
+   "sha256": "7ab1e2b80ef3fea9072c57c12ff49f0c2892c1d07ad5b58ba71657d4d83c8f58"
   },
   {
    "path": "data/analysis/forecast_vs_actual.json",
@@ -39,8 +39,8 @@
     "CC-BY-SA-4.0",
     "ILOSTAT-reuse"
    ],
-   "bytes": 14656,
-   "sha256": "8528e48e89a97201e47eeb1021fdea32fbb09a1f08e42a9aba43102ca23fb1fe"
+   "bytes": 15132,
+   "sha256": "7c3c1abea575f46379c1ad2e63a23dad6d1b1e412ada04aa1a15e26b2343ecd5"
   },
   {
    "path": "data/analysis/movers.json",
@@ -97,8 +97,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 35155,
-   "sha256": "3dc431467611917bd7f6959fbbfd1cd7d4c5f5e644dc822e7ce4d1f75a6c489d"
+   "bytes": 35800,
+   "sha256": "4ae3ef2e3d1bbab70e8d25173acfe6ea5472c69f8437c1e8f7fdc6bb971ec09d"
   },
   {
    "path": "data/feed.json",
@@ -484,6 +484,16 @@
    "sha256": "826f37d66d4c8a6e2b6a48b21306d8be0a59381b702d80e0e36a0603448e3d2c"
   },
   {
+   "path": "data/intl/intl_sg_business_ai_use.json",
+   "kind": "intl_series",
+   "licence": [
+    "Singapore-Open-Data-Licence"
+   ],
+   "bytes": 2976,
+   "id": "intl_sg_business_ai_use",
+   "sha256": "cbaf4eec91df82bdc445670be92836b16a63558eab93b7ac5c217c2236dcb9e7"
+  },
+  {
    "path": "data/intl/intl_uk_ai_headcount.json",
    "kind": "intl_series",
    "licence": [
@@ -640,7 +650,7 @@
     "CC-BY-4.0"
    ],
    "bytes": 938657,
-   "sha256": "b1784a63f461187146594f025babcf17fc75659ee8eb97c69f66f20a588176da"
+   "sha256": "51d09cd2435d3356b71c02294d06a90037515ad202e9e04f3d17489518f2bc0f"
   },
   {
    "path": "data/reading_notes.json",
@@ -648,8 +658,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 28954,
-   "sha256": "f88900eac9ceef5a04c1080b6bdd3b85e294275d468f78870860da2a73d4d7dd"
+   "bytes": 29244,
+   "sha256": "c1bb8e83acff3fa794a55803bbd8233300b01545cefca8858c52e65a8c31cd69"
   },
   {
    "path": "data/registry.json",
@@ -1686,8 +1696,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 787,
-   "sha256": "f67b33915e1ccff694b5e4aa05637ef22f8f30578ec18825680ffe1c4e713992"
+   "bytes": 788,
+   "sha256": "6d54ce8b33bca0d7752da31739910a6013a0b467dfd6a6b7befa7606a8301e82"
   },
   {
    "path": "data/states/AK.json",
@@ -2371,8 +2381,8 @@
    "licence": [
     "CC-BY-4.0"
    ],
-   "bytes": 72184,
-   "sha256": "e0c3fb1d2b22f15e172ac88602abeed6d10bc7e50fcef6f08ab6bcc8b5012b2b"
+   "bytes": 72771,
+   "sha256": "91cde6d3e955aaae8f61351b15f1897455f8397e3b82a884749de7a5dc1e4386"
   },
   {
    "path": "data/vintages/att_beigebook_districts_naming_ai/2026.jsonl",
@@ -3422,7 +3432,7 @@
   "geo": 13,
   "intl_compare": 17,
   "intl_cross_section": 2,
-  "intl_series": 9,
+  "intl_series": 10,
   "items": 2,
   "members": 1,
   "mix": 5,

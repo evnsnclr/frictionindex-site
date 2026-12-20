@@ -151,6 +151,18 @@
     var sets = docs.map(function (doc) { return dataset(doc, names); }).filter(function (set) { return set.dates.length; });
     var keys = Object.keys(names).sort(function (a, b) { return names[a].localeCompare(names[b]); });
     if (!keys.length) { $('#coverage-error').hidden = false; return; }
+    // A study that uses its own population stays outside ranks, counts and the paired CSV.
+    var local = singles.filter(function (d) { return d && /^[A-Z]{2}$/.test(d.geo); });
+    function nationalLinks(parent, codes) {
+      var studies = local.filter(function (d) { return codes.includes(d.geo); });
+      parent.replaceChildren();
+      parent.hidden = studies.length === 0;
+      if (!studies.length) { return; }
+      parent.append('National sources outside this table');
+      studies.forEach(function (d) {
+        parent.append(' · ', h('a', { href: 'series.html?id=' + encodeURIComponent(d.id), text: d.title }));
+      });
+    }
     var focus = $('#country'), peer = $('#peer'), params = new URLSearchParams(location.search);
     var annual = params.get('view') === 'change';
     names.EU = 'European Union';
@@ -207,6 +219,7 @@
       var label = annual ? 'change' : 'measure';
       $('#country-desc').textContent = rows.length ? k + ' · ' + rows.length + ' ' + label + (rows.length === 1 ? '' : 's') +
         (other ? ' · ' + paired + ' with ' + other : '') : 'No comparable year for ' + k + '. Try Latest values.';
+      nationalLinks($('#country-studies'), [k, other]);
       var missing = $('#country-missing');
       var omitted = sets.filter(function (set) {
         return !rows.some(function (r) { return r.doc.id === set.doc.id && (!other || r.b != null); });
@@ -238,7 +251,8 @@
     $('#country-annual').addEventListener('click', function () { annual = true; update(true); });
     $('.country-lens').hidden = false;
     update(false);
-    window.FICoverage.mount(sets, names, singles.find(function (d) { return d && d.id === window.FIGeography.policy; }), yearCheck);
+    window.FICoverage.mount(sets, names, singles.find(function (d) { return d && d.id === window.FIGeography.policy; }),
+      yearCheck, nationalLinks);
     var choice = $('#chart-choice');
     docs.slice().sort(function (a, b) { return a.title.localeCompare(b.title); }).forEach(function (d) {
       choice.appendChild(h('option', { value: d.id, text: d.title }));
@@ -259,6 +273,7 @@
       var pts = doc.points.filter(function (p) { return !p.partial && C.toNum(p.v) != null; });
       var last = pts[pts.length - 1];
       if (!last) { return; }
+      if (doc.id === 'intl_sg_business_ai_use') { $('#singapore-credit').hidden = false; }
       national.appendChild(h('li', null, [
         h('a', { href: 'series.html?id=' + encodeURIComponent(doc.id), text: doc.title }),
         h('span', { text: C.fmtValue(last.v, doc.format) + ' · ' + period(doc, last.t) })
@@ -281,7 +296,10 @@
       })); }
       singles.forEach(function (it, i) {
         jobs.push(FI.loadJSON(FI.ROOT + it.file).then(function (doc) {
-          if (FI.isObj(doc) && Array.isArray(doc.points)) { national[i] = doc; window.FIGeography.mount(doc); }
+          if (FI.isObj(doc) && Array.isArray(doc.points) && doc.id === it.id && FI.sameEdition(it.file, doc)) {
+            national[i] = doc;
+            window.FIGeography.mount(doc);
+          }
         }));
       });
       var host = $('#world');
@@ -303,18 +321,15 @@
       });
       if (singles.length) {
         var det = $('#world-other'), grid = $('#world-other-grid');
-        det.hidden = false;
         var built = false;
         det.addEventListener('toggle', function () {
           if (!det.open || built) { return; }
           built = true;
-          singles.forEach(function (it) {
-            FI.loadJSON(FI.ROOT + it.file).then(function (doc) {
-              if (!FI.isObj(doc)) { return; }
-              var c = window.FIIntl.seriesCard(doc, it, { keySuffix: '-w' });
-              grid.appendChild(c.el);
-              if (c.start) { c.start(); }
-            });
+          singles.forEach(function (it, i) {
+            if (!national[i]) { return; }
+            var c = window.FIIntl.seriesCard(national[i], it, { keySuffix: '-w' });
+            grid.appendChild(c.el);
+            if (c.start) { c.start(); }
           });
         });
       }
@@ -327,6 +342,7 @@
           if (slot.querySelector('svg.fi-strip, .strip')) { strips.appendChild(slot); }
         });
         strips.hidden = !strips.children.length;
+        $('#world-other').hidden = !national.some(Boolean);
         explorer(docs.filter(Boolean), national);
         if (docs.filter(Boolean).length < cards.length || national.filter(Boolean).length < singles.length) {
           $('#load-error').hidden = false;

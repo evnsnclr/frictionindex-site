@@ -1162,6 +1162,27 @@
    "measure_kind": "share",
    "denominator": "economies with a 2025 response to I-41, including planned guidelines and negative responses",
    "default_view": null
+  },
+  {
+   "id": "intl_sg_business_ai_use",
+   "file": "data/intl/intl_sg_business_ai_use.json",
+   "kind": "intl_series",
+   "stage": "exposure",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_sg_business.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "AI use by enterprises in Singapore",
+   "licence": [
+    "Singapore-Open-Data-Licence"
+   ],
+   "chain": true,
+   "names_ai": true,
+   "population": "enterprises in Singapore, IMDA Annual Survey on Infocomm Usage by Enterprises",
+   "measure_kind": "survey_share",
+   "denominator": null,
+   "default_view": null
   }
  ],
  "geo": [
@@ -1217,7 +1238,8 @@
   "data/intl/intl_un_debate_ai.json",
   "data/intl/intl_uk_ai_headcount.json",
   "data/intl/intl_br_genai_use.json",
-  "data/intl/intl_govtech_ai_guidelines.json"
+  "data/intl/intl_govtech_ai_guidelines.json",
+  "data/intl/intl_sg_business_ai_use.json"
  ],
  "lists": [
   "data/items/resp_cyber_agency_ai_items.json",

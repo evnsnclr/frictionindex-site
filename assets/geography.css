@@ -158,7 +158,8 @@
 .coverage-track { height: 7px; background: #e5e5e5; display: block; margin-top: 4px; }
 .coverage-track span { display: block; height: 100%; background: #111; }
 #coverage-detail .geo-fields { max-width: 415px; margin: var(--s2) 0; }
-#coverage-place-caption { margin-bottom: var(--s2); }
+#coverage-place-caption, #coverage-studies, .national > p { margin-bottom: var(--s2); }
+.national { scroll-margin-top: var(--s3); }
 .coverage-sample { display: block; margin-top: var(--s1); }
 .coverage-breakdown td { overflow-wrap: anywhere; }
 #coverage-method p { max-width: 80ch; }

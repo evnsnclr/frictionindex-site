@@ -1,7 +1,7 @@
 """Check an unpacked Friction Index edition. Python 3.10+, standard library only.
 
 Run python3 -B reproduce.py in the site directory to verify the published file
-list and recompute three geographic charts and the country coverage table. Provide
+list and recompute national results and country coverage. Provide
 the optional original downloads listed at editions.html#reproduce to also check
 against the source tables and research copies. Use --archive to check downloaded
 site ZIPs against this edition's records. This program reads local files,
@@ -357,6 +357,46 @@ def postings(doc, frame, files):
           f"Ignored {extra} later monthly records.")
 
 
+def singapore(doc, table):
+    """Rebuild each year directly from the licensed response in this edition."""
+    encoded = doc["source_snapshot"].encode("utf-8")
+    check(digest(encoded) == doc["source"]["data_sha256"], "Singapore input checksum differs")
+    wire = json.loads(encoded)
+    data = wire["result"]
+    check(wire["success"] is True and data["resource_id"] == "d_8cee89bd1611ca7c04d937024283512f"
+          and data["total"] == 1 and len(data["records"]) == 1, "Expected a single Singapore enterprise row")
+    row = data["records"][0]
+    check(row["DataSeries"] == "Business Usage Of Artificial Intelligence" and doc["geo"] == "SG"
+          and doc["cadence"] == "annual" and doc["format"]["kind"] == "percent", "Singapore series changed")
+    labels = sorted(key for key in row if key not in {"DataSeries", "_id"})
+    years = [str(2017 + n) for n in range(len(labels))]
+    check(labels == years and "2025" in years and years[-1] < doc["source"]["retrieved"][:4],
+          "Missing or incomplete survey year")
+    points = {p["t"]: p["v"] for p in doc["points"] if not p.get("partial")}
+    expected = {y + "-01-01": float(row[y]) for y in years}
+    check(points == expected and len(doc["points"]) == len(years) and all(0 <= v <= 100 for v in points.values()),
+          "Singapore observations do not match the saved response")
+    difference = float(row[years[-1]]) - float(row[years[-2]])
+    print(f"Singapore | {len(years)} enterprise estimates match the saved data.gov.sg row. "
+          f"{years[-2]} to {years[-1]} change {difference:+.1f} percentage points.")
+    if not table:
+        return
+    raw = json.loads(table.read_bytes())["Data"]
+    check(raw["id"] == "M651551" and raw["frequency"] == "Annual" and
+          raw["footnote"] == "Enterprises refers to all enterprises.", "SingStat population differs")
+    records = [r for r in raw["row"] if r["rowText"] == row["DataSeries"]]
+    check(len(records) == 1 and records[0]["uoM"] == "Per Cent" and records[0]["seriesNo"] == "6"
+          and digest(records[0]["footnote"].encode()) == "78f4fe389f1a50a7c25c07c29b6e96aa14723b8c07ee4f8b4b3eed6fa02f6103",
+          "Check the SingStat AI definition and unit")
+    cells = records[0]["columns"]
+    values = {c["key"]: float(c["value"]) for c in cells}
+    check(len(values) == len(cells) and all(values.get(y) == float(row[y]) for y in years)
+          and all(re.fullmatch(r"[0-9]{4}", y) and (y in years or y > years[-1]) for y in values),
+          "SingStat data changed or missing")
+    print(f"Source | SingStat M651551 matches all {len(years)} years and the definition. "
+          f"Ignored {len(values) - len(years)} later years.")
+
+
 def year_window(doc, points, last):
     """Verify all observations in the year ending at the latest local point."""
     if not last:
@@ -521,6 +561,7 @@ def main():
     parser.add_argument("--site", type=Path, default=Path(__file__).resolve().parent, help="unzipped edition directory")
     parser.add_argument("--archive", type=Path, nargs="+", metavar="ZIP", help="check one or more archived site ZIPs")
     parser.add_argument("--brazil", type=Path, metavar="ZIP", help="English ODS archive for TIC Domicílios 2025")
+    parser.add_argument("--singapore", type=Path, metavar="JSON", help="SingStat M651551 table with row definitions")
     parser.add_argument("--govtech", type=Path, metavar="XLSX", help="December 2025 GovTech workbook")
     parser.add_argument("--debate", type=Path, nargs=2, metavar=("ZIP", "CSV"), help="sessions 65–79 and 77–80")
     parser.add_argument("--coverage", type=Path, metavar="CSV", help="All places CSV from the World page")
@@ -541,13 +582,14 @@ def main():
             for path in args.archive:
                 compare_archive(path, [here, *index["previous"]], hashes, frame)
         brazil(read("br_genai_use"), args.brazil)
+        singapore(read("sg_business_ai_use"), args.singapore)
         government(policy, args.govtech)
         postings(read("imf_aiax_postings"), policy, args.postings)
         coverage(site, policy, args.coverage)
         speeches(read("un_debate_ai"), args.debate)
-        if not (args.brazil and args.govtech and args.debate and args.postings):
+        if not (args.brazil and args.govtech and args.debate and args.postings and args.singapore):
             print("Only supplied source files were compared. See --help for the optional inputs.")
-    except (ValueError, TypeError, OSError, KeyError, IndexError, ET.ParseError, zipfile.BadZipFile, StopIteration) as exc:
+    except (ValueError, TypeError, AttributeError, OSError, KeyError, IndexError, ET.ParseError, zipfile.BadZipFile, StopIteration) as exc:
         parser.exit(1, f"Check failed. {exc}\n")
 
 

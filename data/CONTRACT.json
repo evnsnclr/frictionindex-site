@@ -208,6 +208,7 @@
   "intl_series": {
    "$comment": "One national or international aggregate over time. A single survey wave supplies one point.",
    "keys": "as series, with geo required. Three named datasets include a breakdown verified against the aggregate.",
+   "source_snapshot": "Only intl_sg_business_ai_use. Exact UTF-8 response text for one licensed national percentage row and its public data.gov.sg query metadata. Matches source.data_sha256. Reject unexpected fields, periods or mismatched points.",
    "breakdown": {
     "intl_br_genai_use": "Eight M1 geographic rows. Name, original Portuguese label, sheet row, percent v, 95% margin moe, endpoints ci95_low/high, weighted_yes and weighted_base (population estimates). National, area and region are different partitions.",
     "intl_govtech_ai_guidelines": "One row per covered economy. Original code, two-letter comparison key (iso2, including KSV to XK and WBG to PS), name, region, collection method (S survey or R remote research), answer (no, draft, yes) and sheet row. Only 2025 has this question.",

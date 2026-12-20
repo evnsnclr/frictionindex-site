@@ -11,10 +11,10 @@
 <meta name="description" content="Compare countries on AI use, work, public attitudes and government activity using dated, source-linked observations.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
-<link rel="stylesheet" href="assets/geography.css?v=0feba69d7b9aeb8a">
-<meta name="fi-manifest" content="8a3fcbe3bf663812676181c265288f02fcf0370a678a0d9bb94ef437349897eb">
+<link rel="stylesheet" href="assets/geography.css?v=74007bd61badc1be">
+<meta name="fi-manifest" content="c0e0b94c2aabc38b03e38adcfb4ceec49753ccf270ee6862c129b0b663b362d8">
 <meta name="fi-day" content="2026-12-20">
-<meta name="fi-edition" content="edition-64bdcc8227b4c87c4cfa83f4820dd4e1f075a946">
+<meta name="fi-edition" content="edition-3c48f2189833aff183777e5dcfd00642a1e82fdd">
 </head>
 <body data-page="world">
 <a class="skip" href="#main">Skip to content</a>
@@ -32,7 +32,7 @@
 <main id="main" class="page page-whole">
   <div class="page-head">
     <h1 class="page-title">World</h1>
-    <p class="page-aside"><a href="#coverage">Coverage</a> · <a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#guidelines">Governments</a> · <a href="#brazil">Brazil</a></p>
+    <p class="page-aside"><a href="#coverage">Coverage</a> · <a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#guidelines">Governments</a> · <a href="#brazil">Brazil</a> · <a href="#national">National sources</a></p>
   </div>
   <p id="load-error" class="notice" role="alert" hidden></p>
   <section class="country-lens" aria-label="Compare countries" hidden>
@@ -54,6 +54,7 @@
       <p class="country-desc" id="country-desc" aria-live="polite"></p>
       <button type="button" class="btn" id="country-save" aria-label="Download this country table as CSV">Save table</button>
     </div>
+    <p class="country-guide" id="country-studies" hidden></p>
     <p class="country-guide" id="annual-guide" hidden>Each row uses the latest complete period shared by the pair when possible and the same period a year earlier. A rise from 4% to 5% is +1 percentage point (pp). Changes use unrounded inputs. Gaps, unfinished periods, quality flags and changed definitions can prevent a comparison. A dash means there is no comparable change. These comparisons cannot establish the effect of AI.</p>
     <p class="country-examples">Try <a href="?country=KE&amp;peer=ZA">Kenya and South Africa</a> · <a href="?country=ID&amp;peer=PH">Indonesia and the Philippines</a> · <a href="?country=DE&amp;peer=FR">Germany and France</a> · <a href="?country=US&amp;peer=GB">US and UK</a></p>
     <p class="country-guide" id="country-guide">Each row uses the latest complete period shared by the pair when possible.
@@ -92,6 +93,7 @@
         <summary>Check an economy and see what’s missing</summary>
         <div class="geo-fields"><label for="coverage-place">Economy or territory <select id="coverage-place"></select></label></div>
         <p id="coverage-place-caption" class="geo-caption"></p>
+        <p id="coverage-studies" class="geo-caption" hidden></p>
         <table class="geo-table coverage-breakdown" aria-label="Availability and reasons for missing year comparisons">
           <thead><tr><th scope="col">Measure</th><th scope="col">Latest here</th><th scope="col">One-year change</th></tr></thead>
           <tbody id="coverage-items"></tbody>
@@ -103,7 +105,7 @@
       <p>The denominator is the 197 economies in the <a href="#guidelines">2025 World Bank GovTech study</a>. This gives us a fixed list and regions including places with no country comparisons. It excludes Nicaragua. The Bank’s KSV and WBG link to XK and PS. Other two-letter keys use <a href="https://www.geonames.org/export/">GeoNames</a>. We list additional places separately.</p>
       <p>We count each economy once if any selected measure qualifies. A value can be old or flagged. A year of change requires both endpoints and every intervening period with a consistent definition, no quality flags and no break across the interval. The second date option requires a place to reach the newest complete period reported anywhere for that measure. Different measures can end in different years.</p>
       <p>Only the country comparison files above enter the count. EU totals, language audiences, national studies and the separate speech and policy tables are outside it. A missing observation cannot tell us how much AI is used. Related survey questions can share the same sample.</p>
-      <p>The <strong>Surveys of AI use</strong> filter covers seven measures. Eurostat publishes four measures of individual generative AI use and the OECD publishes one. The other two are their enterprise surveys. The two populations can have different reporting years. The filter excludes vendor estimates, attitudes, job ads and occupational shares. Single-country evidence such as the <a href="#brazil">Brazilian survey</a> is shown separately.</p>
+      <p>The <strong>Surveys of AI use</strong> filter covers seven measures. Eurostat publishes four measures of individual generative AI use and the OECD publishes one. The other two are their enterprise surveys. The two populations can have different reporting years. The filter excludes vendor estimates, attitudes, job ads and occupational shares. See <a href="#national">national studies</a> for other definitions, including <a href="#brazil">Brazilian households</a> and <a href="series.html?id=intl_sg_business_ai_use">Singapore enterprises</a>.</p>
       <p>Try excluding the IMF job-posting series or limiting it to Lightcast groups 1 and 2. These groups have more comprehensive coverage, as described in <a href="https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf">note 17 of IMF Working Paper 26/220</a>. Our filter uses the <a href="https://data.imf.org/en/datasets/IMF.STA:WPAIAX">2025 IMF indicators</a>. Its sample can differ from the paper’s. The English and skills percentages describe ads in the database. The share of all vacancies captured is unknown.</p>
       <p>The CSV includes every place and measure, both dates and missing values, regardless of filters. The <code>ai_use_survey</code> column labels the individual and business survey measures. <a href="editions.html#reproduce">Repeat the calculation offline</a> or <a href="review.html">check the source</a>.</p>
     </details>
@@ -114,7 +116,9 @@
   <section class="sec" id="brazil" tabindex="-1" hidden></section>
   <section class="national" id="national" hidden>
     <h2>National sources</h2>
+    <p class="geo-caption">Each chart follows one national definition. Canada asks about producing goods or delivering services. Singapore includes AI features built into other products. These sources sit outside the country comparison table.</p>
     <ul id="national-links"></ul>
+    <p class="geo-caption" id="singapore-credit" hidden>Singapore figures from IMDA and the Department of Statistics, <a href="https://data.gov.sg/datasets/d_8cee89bd1611ca7c04d937024283512f/view">Infocomm Usage By Enterprises, Annual</a> under the <a href="https://data.gov.sg/open-data-licence">Singapore Open Data Licence</a>.</p>
   </section>
   <div class="world-heading">
     <h2>Across countries</h2>
@@ -142,7 +146,7 @@
 <script src="assets/lists.js?v=74d9b522626fd614"></script>
 <script src="assets/intl.js?v=8bf8c8ec513998ae"></script>
 <script src="assets/debate.js?v=9371b46466bacb2d"></script>
-<script src="assets/coverage.js?v=33488b9187bf7bd1"></script>
-<script src="assets/world.js?v=280122129918d2b4"></script>
+<script src="assets/coverage.js?v=db43dc66b4fcad0a"></script>
+<script src="assets/world.js?v=9939c3fdd8b39abc"></script>
 </body>
 </html>

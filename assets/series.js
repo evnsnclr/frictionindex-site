@@ -309,6 +309,9 @@
       if (up != null) { el.appendChild(document.createTextNode(' · ')); }
     }
     if (up != null) { el.appendChild(document.createTextNode('Updated ' + C.dateLabel(up))); }
+    if (d.id === 'intl_sg_business_ai_use') {
+      el.append(' · ', FI.extLink('https://data.gov.sg/open-data-licence', 'Singapore Open Data Licence'));
+    }
     if (!d.history_date) { FI.reviewLinks(el, meta.file); }
   }
 
@@ -399,6 +402,12 @@
     var js = h('button', { type: 'button', class: 'btn', text: 'JSON' });
     js.onclick = function () { FI.download(id + stamp + '.json', FI.jsonOf(d, head()), 'application/json'); };
     links.push(js);
+    if (id === 'intl_sg_business_ai_use' && typeof d.source_snapshot === 'string') {
+      var original = h('button', { type: 'button', class: 'btn', id: 'sg-source', text: 'Original AI row (JSON)' });
+      original.onclick = function () { FI.download('singapore-enterprises-' + d.source.retrieved + '.json',
+        d.source_snapshot, 'application/json'); };
+      links.push(original, FI.extLink('https://tablebuilder.singstat.gov.sg/api/table/tabledata/M651551', 'Check SingStat table'));
+    }
     /* a link list has no chart to save */
     if (!(store.itemById[id] && store.itemById[id].kind === 'items')) {
       var sv = h('button', { type: 'button', class: 'btn', text: 'SVG' });
@@ -530,7 +539,10 @@
     function noPaths(x) { return x.replace(/,?\s*\b(?:(?:in|from|see)\s+)?(?:data|pipelines)\/[^\s),;]+(?:\s+rules)?/g, '').replace(/\(\s*[,;]?\s*\)/g, '').replace(/\(\s*[,;]\s*/g, '(').replace(/\s{2,}/g, ' ').trim(); }
     short = noPaths(short);
     var full = noPaths(sub);
-    if (Array.isArray(d.points) && d.points.some(function (p) { return p.ci95_low != null; })) {
+    // A national survey's question and eligible population belong beside the
+    // chart, including on small screens and where no interval is published.
+    if ((meta.kind === 'intl_series' && d.measure_kind === 'survey_share') ||
+        (Array.isArray(d.points) && d.points.some(function (p) { return p.ci95_low != null; }))) {
       short = full;
       $('#subtitle').classList.add('survey-scope');
     }

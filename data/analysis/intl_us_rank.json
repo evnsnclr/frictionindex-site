@@ -602,6 +602,27 @@
    "reason": "multi-economy aggregate",
    "latest_any": null,
    "n_at_latest_any": null
+  },
+  {
+   "id": "intl_sg_business_ai_use",
+   "file": "data/intl/intl_sg_business_ai_use.json",
+   "kind": "intl_series",
+   "title": "AI use by enterprises in Singapore",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (SG)",
+   "latest_any": null,
+   "n_at_latest_any": null
   }
  ],
  "inputs": [

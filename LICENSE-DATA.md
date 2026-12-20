@@ -20,6 +20,7 @@
 | OGL-UK-3.0 | 2 | https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ |
 | Eurostat-reuse | 6 | https://ec.europa.eu/eurostat/help/copyright-notice |
 | ILOSTAT-reuse | 3 | https://ilostat.ilo.org/about/dissemination-and-analysis/ |
+| Singapore-Open-Data-Licence | 1 | https://data.gov.sg/open-data-licence |
 | StatCan-Open-Licence | 1 | https://www.statcan.gc.ca/en/terms-conditions/open-licence |
 | IMF-Copyright-and-Usage | 3 | https://www.imf.org/en/About/copyright-and-terms |
 | US-Government-Work | 126 | https://www.copyright.gov/title17/92chap1.html#105 |
@@ -511,6 +512,7 @@
 | ILOSTAT-reuse | `data/analysis/intl_us_rank.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | ILOSTAT-reuse | `data/intl/intl_ilo_clerks_employment.json` | International Labour Organization, ILOSTAT | ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/ |
 | ILOSTAT-reuse | `data/intl/intl_ilo_ict_employment.json` | International Labour Organization, ILOSTAT | ILOSTAT free use with citation. https://ilostat.ilo.org/about/dissemination-and-analysis/ |
+| Singapore-Open-Data-Licence | `data/intl/intl_sg_business_ai_use.json` | IMDA / SingStat, Infocomm Usage By Enterprises, Annual | Singapore Open Data Licence https://data.gov.sg/open-data-licence |
 | StatCan-Open-Licence | `data/intl/intl_ca_business_ai_use.json` | Statistics Canada, Canadian Survey on Business Conditions | Statistics Canada Open Licence |
 | IMF-Copyright-and-Usage | `data/analysis/intl_us_rank.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | IMF-Copyright-and-Usage | `data/intl/intl_imf_aiax_postings.json` | International Monetary Fund, AI Adoption Index | IMF Copyright and Usage, Data Usage section: reuse permitted with attribution to the IMF |
