@@ -206,8 +206,13 @@
    "readout": "context cards (chain false) carry no 'since ChatGPT' readout; the UI prints ai_named_share instead"
   },
   "intl_series": {
-   "$comment": "a series for one country outside the US",
-   "keys": "as series; geo required"
+   "$comment": "One national or international aggregate over time. A single survey wave supplies one point.",
+   "keys": "as series, with geo required. Three named datasets include a breakdown verified against the aggregate.",
+   "breakdown": {
+    "intl_br_genai_use": "Eight M1 geographic rows. Name, original Portuguese label, sheet row, percent v, 95% margin moe, endpoints ci95_low/high, weighted_yes and weighted_base (population estimates). National, area and region are different partitions.",
+    "intl_govtech_ai_guidelines": "One row per covered economy. Original code, name, region, collection method (S survey or R remote research), answer (no, draft, yes) and sheet row. Only 2025 has this question.",
+    "intl_un_debate_ai": "One row per delegation. Corpus code, iso2 lookup, name and a matches array aligned to points. phrase, initials alone, neither, or null for no text. EU is a delegation."
+   }
   },
   "geo": {
    "keys": [

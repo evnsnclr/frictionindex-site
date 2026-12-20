@@ -3,7 +3,7 @@
    page, section heads, footer) and every token used here are style.css's; this file styles the home page's own
    content. Black and white, the site's serif for words, a condensed sans for large figures only, one signal colour
    (--signal): the state pointed at and its figure, a figure read off a chart, the latest point of the six lead
-   charts, the US row. Motion: once each, short, never looping; none under prefers-reduced-motion (style.css turns
+   charts, the selected place. Motion: once each, short, never looping; none under prefers-reduced-motion (style.css turns
    every animation and transition off there, and home.js then adds none of the classes below). */
 html:not(.home) .home-only, html.home .stage-only { display: none; }
 /* the home page's h1 is read, not shown: the hero's headline leads the page */
@@ -18,7 +18,7 @@ html.home .home-sr { position: absolute; width: 1px; height: 1px; padding: 0; ma
 .hm-wait .hm-vis { opacity: 0; }
 
 /* what is under the hero arrives whole, not piece by piece */
-html:not(.fi-ready) .hm-band, html:not(.fi-ready) .hm-world, html:not(.fi-ready) #hm-stages { visibility: hidden; }
+html.home:not(.fi-ready) :is(.hm-band, .hm-world, .hm-studies, .hm-checks, #hm-stages) { visibility: hidden; }
 .hm-mapcol, .hm-world { scroll-margin-top: calc(var(--jump) + 14px); }
 
 /* small-caps labels and section headings */
@@ -241,7 +241,7 @@ main a.hm-mover-stage:hover { text-decoration: underline; color: #000; }
 .hm-w-h a { text-decoration: none; line-height: 1.1; min-height: 0; }
 .hm-w-h a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .hm-w-place { display: flex; align-items: flex-end; gap: 12px; margin: 0 0 8px; }
-.hm-w-rank { font-size: clamp(60px, 7vw, 96px); color: var(--signal); white-space: nowrap; }
+.hm-w-rank { font-size: clamp(46px, 5vw, 76px); color: var(--signal); white-space: nowrap; }
 .hm-w-rank .hm-unit { font-size: 0.42em; vertical-align: 0.9em; }
 .hm-w-of { font-size: 16px; color: #333; line-height: 1.25; padding-bottom: 2px; }
 .hm-w-of b { display: block; font-size: 20px; color: #000; }
@@ -256,9 +256,9 @@ main a.hm-mover-stage:hover { text-decoration: underline; color: #000; }
 .hm-bars.hm-pre .hm-bar { transform: scaleX(0); }
 .hm-bars.hm-go .hm-bar { animation: hm-grow 480ms cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--hm-i, 0) * 45ms); }
 .hm-bar-val { text-align: right; }
-.hm-us { font-weight: bold; }
-.hm-us .hm-bar { background: var(--signal); }
-.hm-us .hm-bar-rank, .hm-us .hm-bar-val { color: var(--signal); }
+.hm-selected { font-weight: bold; }
+.hm-selected .hm-bar { background: var(--signal); }
+.hm-selected .hm-bar-rank, .hm-selected .hm-bar-val { color: var(--signal); }
 .hm-bar-row.hm-gap { border-top: 1px dashed #000; }
 @media (min-width: 980px) {
   .hm-world { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
@@ -334,3 +334,21 @@ main a.hm-mover-stage:hover { text-decoration: underline; color: #000; }
 
 .sub-tools { margin: 0; white-space: nowrap; }
 @media (max-width: 900px) { .sub-line .sub-desc { display: none; } }
+
+.hm-w-plot { align-self: center; min-width: 0; }
+.hm-w-plot .hm-bar-name { white-space: normal; overflow: visible; line-height: 1.15; }
+.hm-w-plot .hm-bar-track { background: #eee; }
+.hm-w-plot .hm-bar-row { line-height: 1.2; }
+.hm-w-note { font-size: var(--fs-small); color: #333; margin: var(--s2) 0; line-height: 1.3; max-width: 54ch; }
+.hm-pick { display: flex; gap: 10px; align-items: center; margin: var(--s3) 0 var(--s2); }
+.hm-pick select { min-width: 0; max-width: 21em; width: 100%; border: 1px solid; border-radius: 0; background: #fff; color: #000; min-height: 42px; padding: 4px 8px; font: inherit; }
+.hm-studies { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); margin-top: var(--s4); padding: var(--s3) 0; border-block: 1px solid; }
+main .hm-studies a { display: block; font-size: clamp(19px, 1.85vw, 25px); font-weight: bold; line-height: 1.14; text-decoration: none; }
+.hm-studies a span { display: block; margin-bottom: var(--s1); font-size: 15px; font-weight: normal; font-variant: small-caps; letter-spacing: .04em; }
+.hm-studies a:hover, .hm-studies a:focus { text-decoration: underline; }
+.hm-checks { margin: var(--s2) 0 0; font-size: 16px; }
+@media (max-width: 660px) {
+  .hm-studies { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0; }
+  main .hm-studies a { padding: var(--s2) 0; }
+  .hm-studies a + a { border-top: 1px solid #ccc; }
+}

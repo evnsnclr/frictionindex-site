@@ -33,7 +33,7 @@
       var date = str(it.date), t = /^\d{4}-\d{2}-\d{2}$/.test(date) ? C.parseDate(date) : null;
       if (t != null && (!isFinite(t) || new Date(t).toISOString().slice(0, 10) !== date)) { t = null; }
       /* nor a date that has not happened yet (two days' grace for time zones) */
-      if (t != null && t > Date.now() + 2 * C.DAY) { t = null; }
+      if (t != null && t > FI.TODAY + 2 * C.DAY) { t = null; }
       var title = str(it.title).trim();
       var url = pub ? allowedUrl(it.url, pub) : null;
       if (!pub || t == null || !title || !url) { return; }

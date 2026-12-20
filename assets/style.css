@@ -525,3 +525,9 @@ main .wl a.wl-link { display: inline; min-height: 0; min-width: 0; line-height: 
 @media (forced-colors: active) {
   .country-picks select, .catalog-filters select, .tl-choices label select, .un-legend .un-hint { appearance: auto; background-image: none; }
 }
+
+/* Saved values carry fewer fields than complete editions. */
+.history-date { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.history-date input { padding: 6px; font: inherit; color: #000; background: #fff; border: 1px solid; }
+.history-explain { display: block; max-width: 72ch; }
+#citation { overflow-wrap: anywhere; }

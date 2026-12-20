@@ -212,6 +212,9 @@
   function seOf(p) {
     var se = toNum(p && p.se);
     if (se != null && se >= 0) { return se; }
+    // If the publisher supplied 95% endpoints, draw those directly. Do not
+    // also reinterpret the published margin as a 90% margin.
+    if (p && toNum(p.ci95_low) != null && toNum(p.ci95_high) != null) { return null; }
     var moe = toNum(p && p.moe);
     if (moe != null && moe >= 0) { return moe / 1.645; }
     return null;

@@ -351,6 +351,7 @@
   function todayOf(opts) {
     var t = toNum(opts && opts.today);
     if (t != null) { return t; }
+    if (typeof window !== 'undefined' && window.FI && window.FI.TODAY != null) { return window.FI.TODAY; }
     var n = new Date();
     return Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate());
   }

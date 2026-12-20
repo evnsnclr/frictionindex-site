@@ -536,7 +536,7 @@
    "of": null,
    "t": null,
    "value": null,
-   "reason": "single-country file (multi)",
+   "reason": "multi-economy aggregate",
    "latest_any": null,
    "n_at_latest_any": null
   },
@@ -558,6 +558,48 @@
    "t": null,
    "value": null,
    "reason": "single-country file (GB)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_br_genai_use",
+   "file": "data/intl/intl_br_genai_use.json",
+   "kind": "intl_series",
+   "title": "Generative AI use in Brazil",
+   "stage": "exposure",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "single-country file (BR)",
+   "latest_any": null,
+   "n_at_latest_any": null
+  },
+  {
+   "id": "intl_govtech_ai_guidelines",
+   "file": "data/intl/intl_govtech_ai_guidelines.json",
+   "kind": "intl_series",
+   "title": "Economies with recorded AI ethics guidelines",
+   "stage": "response",
+   "chain": true,
+   "cadence": "annual",
+   "format": {
+    "kind": "percent",
+    "decimals": 1,
+    "suffix": "%"
+   },
+   "rank": null,
+   "of": null,
+   "t": null,
+   "value": null,
+   "reason": "multi-economy aggregate",
    "latest_any": null,
    "n_at_latest_any": null
   }

@@ -10,8 +10,11 @@
 <title>World · Friction Index</title>
 <meta name="description" content="Compare countries on AI use, work, public attitudes and government activity using dated, source-linked observations.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
-<link rel="stylesheet" href="assets/debate.css?v=2bf6c6eea3a637ab">
+<link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
+<link rel="stylesheet" href="assets/geography.css?v=cb37282694b7c54b">
+<meta name="fi-manifest" content="13b590bb9df71c251a74bfe15b8c7a3df339411a95227881c1c4e1b429f33a78">
+<meta name="fi-day" content="2026-12-20">
+<meta name="fi-edition" content="edition-b516c99b09f2878fcbb4c0d749768afdd7f8594c">
 </head>
 <body data-page="world">
 <a class="skip" href="#main">Skip to content</a>
@@ -29,7 +32,7 @@
 <main id="main" class="page page-whole">
   <div class="page-head">
     <h1 class="page-title">World</h1>
-    <p class="page-aside"><a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#national">National sources</a></p>
+    <p class="page-aside"><a href="#world">All charts</a> · <a href="#diplomacy">UN speeches</a> · <a href="#guidelines">Governments</a> · <a href="#brazil">Brazil</a></p>
   </div>
   <p id="load-error" class="notice" role="alert" hidden></p>
   <section class="country-lens" aria-label="Compare countries" hidden>
@@ -52,13 +55,17 @@
       <button type="button" class="btn" id="country-save" aria-label="Download this country table as CSV">Save table</button>
     </div>
     <p class="country-guide" id="annual-guide" hidden>Each row uses the latest complete period shared by the pair when possible and the same period a year earlier. A rise from 4% to 5% is +1 percentage point (pp). Changes use unrounded inputs. Gaps, unfinished periods, quality flags and changed definitions can prevent a comparison. A dash means there is no comparable change. These comparisons cannot establish the effect of AI.</p>
-    <p class="country-examples">Try <a href="?country=DE&amp;peer=FR">Germany and France</a> · <a href="?country=BR&amp;peer=IN">Brazil and India</a></p>
+    <p class="country-examples">Try <a href="?country=DE&amp;peer=FR">Germany and France</a> · <a href="?country=BR&amp;peer=IN">Brazil and India</a> · <a href="?country=KE&amp;peer=ZA">Kenya and South Africa</a> · <a href="?country=ID&amp;peer=PH">Indonesia and the Philippines</a></p>
     <p class="country-guide" id="country-guide">Each row uses the latest complete period shared by the pair when possible.
       A dash means no comparable observation. Place counts from the highest reported value, with ties sharing a place.
       Ranks exclude regional totals, employment context, government press offices and figures with different definitions. Coverage and methods vary by source.</p>
+    <details class="geo-fold" id="missing-coverage"><summary>Which comparisons are missing?</summary><div id="country-missing"></div></details>
     <p id="country-gaps" class="small"></p>
   </section>
   <section class="sec" id="diplomacy" aria-labelledby="debate-title" tabindex="-1" hidden></section>
+  <section class="sec" id="delegations" tabindex="-1" hidden></section>
+  <section class="sec" id="guidelines" tabindex="-1" hidden></section>
+  <section class="sec" id="brazil" tabindex="-1" hidden></section>
   <section class="national" id="national" hidden>
     <h2>National sources</h2>
     <ul id="national-links"></ul>
@@ -83,11 +90,12 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
-<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
-<script src="assets/lists.js?v=aa076c0932d828bb"></script>
+<script src="assets/chart.js?v=dcb77df5b3c0e259"></script>
+<script src="assets/core.js?v=6cfc228bdf07c888"></script>
+<script src="assets/geography.js?v=87ea99f7ad2cfd6b"></script>
+<script src="assets/lists.js?v=74d9b522626fd614"></script>
 <script src="assets/intl.js?v=8bf8c8ec513998ae"></script>
-<script src="assets/debate.js?v=1ea39dfe0039b164"></script>
-<script src="assets/world.js?v=115a1fc6a88295b5"></script>
+<script src="assets/debate.js?v=9371b46466bacb2d"></script>
+<script src="assets/world.js?v=4ceced81fc4de3cc"></script>
 </body>
 </html>

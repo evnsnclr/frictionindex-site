@@ -3451,7 +3451,7 @@
    "licenses": [
     {
      "name": "CC0-1.0",
-     "title": "CC0 1.0 for the research corpus. Only aggregate counts and shares are published.",
+     "title": "CC0 1.0 for the research corpus. Counts, shares and delegation-level match categories by Friction Index.",
      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
    ],
@@ -3482,6 +3482,52 @@
     {
      "title": "Office for National Statistics, Business Insights and Conditions Survey",
      "path": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomyconfidenceintervals"
+    }
+   ]
+  },
+  {
+   "name": "intl-br-genai-use",
+   "path": "data/intl/intl_br_genai_use.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Generative AI use in Brazil",
+   "description": "Internet users aged 10+ who reported using AI tools in the previous three months. TIC Domicílios, March–September 2025. The interval uses the published 95% sampling margin.",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Translation, selection and interval endpoints by Friction Index.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NIC.br / Cetic.br, TIC Domicílios 2025, M1",
+     "path": "https://cetic.br/pt/arquivos/domicilios/2025/individuos/"
+    }
+   ]
+  },
+  {
+   "name": "intl-govtech-ai-guidelines",
+   "path": "data/intl/intl_govtech_ai_guidelines.json",
+   "format": "json",
+   "mediatype": "application/json",
+   "encoding": "utf-8",
+   "title": "Economies with recorded AI ethics guidelines",
+   "description": "Share of economies coded as having institutionalized guidelines for AI adoption in the World Bank’s 2025 GovTech survey and desk research. Drafts are separate. The question first appeared in 2025. A recorded guideline does not establish implementation.",
+   "profile": "friction-index-intl_series-v1",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Selection, category labels and aggregation by Friction Index.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "World Bank, GovTech Dataset, December 2025, I-41",
+     "path": "https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset"
     }
    ]
   },

@@ -3,7 +3,7 @@
    moved against a year earlier beside the newest publications; the US among countries; then every stage as a row of
    small charts. Nothing is written by hand: every name, number, period and count comes from data/registry.json,
    data/status.json, data/extras.json, data/states/index.json, data/geo, data/analysis/movers.json,
-   data/analysis/intl_us_rank.json, data/intl and the series files. Charts, map and list are drawn by the shared
+   data/intl and the series files. Charts, map and list are drawn by the shared
    modules (FI, FITileMap, FIList); this file arranges them and animates what they drew. stage.js starts it
    (window.FIHome.render) once the registry is in.
 
@@ -28,8 +28,8 @@
                    phrase and value. (4) A change that prints as less than one point or one percent is not
                    listed. At most two rows per stage while other stages still have rows; five rows. The file's
                    rows are read in its order, a few files at a time, until five rows stand.
-     World         of the fresh comparisons with a US place (data/analysis/intl_us_rank.json), the one that places
-                   the US among the most countries (newest period breaks a tie): top five and the United States.
+     World         latest complete quarterly Microsoft estimates. Show the top five and the reader's
+                   selection, defaulting to the unweighted median across the reporting places.
 
    MOTION (once each, never looping, none under prefers-reduced-motion; all styles set through classes or CSSOM)
      charts draw in when first seen (lines left to right, bars up from the baseline, fills after); large figures
@@ -706,66 +706,88 @@
   /* ====================================================================== world */
 
   function bootWorld() {
-    return FI.loadJSON(FI.ROOT + 'data/analysis/intl_us_rank.json').then(function (d) {
-      if (!FI.isObj(d) || !Array.isArray(d.files)) { return null; }
-      var rows = d.files.filter(function (r) {
-        return FI.isObj(r) && r.chain === true && store.itemById[r.id] && C.toNum(r.rank) != null && C.toNum(r.of) != null && C.toNum(r.value) != null &&
-          isFresh(C.parseDate(FI.str(r.t)), FI.str(r.cadence));
-      }).sort(function (a, b) { return C.toNum(b.of) - C.toNum(a.of) || C.parseDate(b.t) - C.parseDate(a.t); });
-      var pick = rows[0];
-      if (!pick) { return null; }
-      var it = store.itemById[pick.id];
-      var nAll = store.items.filter(function (x) { return /^intl_/.test(x.kind); }).length;
-      return FI.loadJSON(FI.ROOT + it.file).then(function (doc) {
-        if (!FI.isObj(doc) || !Array.isArray(doc.countries)) { return null; }
-        var fmt = doc.format || pick.format || { kind: 'number', decimals: 1 };
-        var arr = [];
-        doc.countries.forEach(function (c) {
-          if (!FI.isObj(c) || !Array.isArray(c.points)) { return; }
-          var p = c.points.filter(function (q) { return FI.isObj(q) && q.t === pick.t && C.toNum(q.v) != null; })[0];
-          if (p && !p.partial && !p.definition_differs && c.iso2 !== 'EU') { arr.push({ code: FI.str(c.iso2), name: FI.str(c.name) || FI.str(c.iso2), v: C.toNum(p.v) }); }
+    // A common-period estimate. Coverage never depends on a US observation.
+    var item = store.itemById.intl_ms_ai_diffusion;
+    if (!item) { return Promise.resolve(null); }
+    return FI.loadJSON(FI.ROOT + item.file).then(function (doc) {
+      if (!FI.isObj(doc) || !Array.isArray(doc.countries) || !FI.sameEdition(item.file, doc)) { return null; }
+      var quarters = {};
+      doc.countries.forEach(function (c) {
+        if (!FI.isObj(c) || !Array.isArray(c.points) || !/^[A-Z]{2}$/.test(c.iso2) || c.iso2 === 'EU') { return; }
+        c.points.forEach(function (p) {
+          if (!p || p.partial || p.quality || p.definition_differs || p.segment !== 'Quarterly estimates' ||
+              !p.t || C.toNum(p.v) == null || C.toNum(p.v) < 0 || C.toNum(p.v) > 100) { return; }
+          (quarters[p.t] = quarters[p.t] || []).push({ code: c.iso2, name: c.name || c.iso2, v: C.toNum(p.v) });
         });
-        arr.sort(function (a, b) { return b.v - a.v || (a.code < b.code ? -1 : 1); });
-        arr.forEach(function (x, i) { x.rank = i && arr[i - 1].v === x.v ? arr[i - 1].rank : i + 1; });
-        var us = arr.filter(function (x) { return x.code === 'US'; })[0];
-        if (!us || arr.length < TOP || us.rank !== pick.rank || arr.length !== pick.of) { return null; }
-        var show = arr.slice(0, TOP);
-        if (show.indexOf(us) < 0) { show.push(us); }
-        var max = arr[0].v > 0 ? arr[0].v : 1;
-        var title = (FI.str(doc.title) || it.title).replace(/\s*\([^)]*\)\s*$/, '');
-        var href = 'world.html#' + encodeURIComponent(it.id);
-        var sec = $('#hm-world');
-        var rank = numeral(FI.ordinal(us.rank), 'hm-w-rank');
-        sec.appendChild(h('div', { class: 'hm-w-lead' }, [
-          h('p', { class: 'hm-kicker' }, [h('a', { href: 'world.html', text: 'World' })]),
-          h('h2', { class: 'hm-h hm-w-h', id: 'hm-world-h' }, [h('a', { href: href, text: title })]),
-          h('p', { class: 'hm-w-place' }, [
-            rank,
-            h('span', { class: 'hm-w-of' }, [h('b', { text: us.name }), ' of ' + arr.length + ' countries · ' + C.periodLabel(C.parseDate(pick.t), FI.str(doc.cadence))])
-          ]),
-          h('p', { class: 'hm-more' }, [h('a', { href: 'world.html', text: nAll ? 'all ' + nAll + ' comparisons →' : 'all countries →' })])
-        ]));
-        var ol = h('ol', { class: 'hm-bars', role: 'list' });
-        show.forEach(function (x, i) {
+      });
+      var date = Object.keys(quarters).sort().reverse().find(function (t) { return quarters[t].length >= TOP; });
+      if (!date) { return null; }
+      var arr = quarters[date], count = arr.length, quarter = C.periodLabel(C.parseDate(date), 'quarterly');
+      if (new Set(arr.map(function (r) { return r.code; })).size !== count) { return null; }
+      arr.sort(function (a, b) { return b.v - a.v || a.code.localeCompare(b.code); });
+      arr.forEach(function (x, i) { x.rank = i && arr[i - 1].v === x.v ? arr[i - 1].rank : i + 1; });
+      var mid = Math.floor(count / 2);
+      var median = (arr[mid].v + arr[Math.floor((count - 1) / 2)].v) / 2;
+      var sec = $('#hm-world'), prompt = h('select', { id: 'hm-country' }, [h('option', { value: '', text: 'Median across places' })]);
+      var url = new URL(location.href);
+      arr.slice().sort(function (a, b) { return a.name.localeCompare(b.name); }).forEach(function (x) {
+        prompt.add(h('option', { value: x.code, text: x.name, selected: x.code === url.searchParams.get('place') }));
+      });
+      var title = h('a', { text: 'Generative AI use' });
+      var readout = h('p', { class: 'hm-w-place', 'aria-live': 'polite', 'aria-atomic': 'true' });
+      var compare = h('a', { text: 'Compare countries →' });
+      var more = h('p', { class: 'hm-more' }, [compare, ' · ', FI.extLink(doc.source.url, 'Original data')]);
+      var pick = h('label', { for: 'hm-country', class: 'hm-pick' }, ['Show', prompt]);
+      var lead = h('div', { class: 'hm-w-lead' }, [
+        h('p', { class: 'hm-kicker' }, [h('a', { href: 'world.html', text: 'World' })]),
+        h('h2', { class: 'hm-h hm-w-h', id: 'hm-world-h' }, [title]), readout, pick,
+        h('p', { class: 'hm-w-note', text: 'Microsoft estimates use among working-age people from device activity. Each place counts equally.' }), more
+      ]);
+      var ol = h('ol', { class: 'hm-bars', role: 'list', 'aria-label': 'Highest estimates and selection' });
+      var plot = h('div', { class: 'hm-w-plot' }, [
+        h('p', { class: 'hm-kicker', text: 'Highest estimates · ' + quarter }), ol,
+        h('p', { class: 'hm-w-note', text: 'Scale 0–100%. Ties share a rank.' })]);
+      sec.append(lead, plot);
+
+      function show(write) {
+        var focus = arr.find(function (r) { return r.code === prompt.value; });
+        var chosen = focus || { v: median, name: 'Median', rank: '—' };
+        var num = numeral(C.fmtValue(chosen.v, doc.format), 'hm-w-rank');
+        readout.replaceChildren(num, h('span', { class: 'hm-w-of' }, [
+          h('b', { text: focus ? focus.name : 'Median' }),
+          (focus ? FI.ordinal(focus.rank) + ' of ' : '') + count + ' places · ' + quarter]));
+        title.href = 'series.html?id=' + item.id + (focus ? '&country=' + focus.code : '');
+        compare.href = 'world.html' + (focus ? '?country=' + focus.code : '');
+        ol.replaceChildren();
+        var rows = arr.slice(0, TOP);
+        if (!rows.includes(chosen)) { rows.push(chosen); }
+        rows.forEach(function (row, i) {
           var bar = h('span', { class: 'hm-bar' });
-          bar.style.width = Math.max(0.5, 100 * x.v / max).toFixed(2) + '%';
+          bar.style.width = row.v + '%';
           bar.style.setProperty('--hm-i', String(i));
-          ol.appendChild(h('li', { class: 'hm-bar-row' + (x === us ? ' hm-us' : '') + (x === us && i === TOP ? ' hm-gap' : '') }, [
-            h('span', { class: 'hm-bar-rank', text: String(x.rank) }),
-            h('span', { class: 'hm-bar-name', text: x.name }),
+          ol.appendChild(h('li', { class: 'hm-bar-row' + (row === chosen ? ' hm-selected' : '') + (i === TOP ? ' hm-gap' : ''),
+            'data-country': row.code || 'median' }, [
+            h('span', { class: 'hm-bar-rank', text: String(row.rank) }),
+            h('span', { class: 'hm-bar-name', text: row.name }),
             h('span', { class: 'hm-bar-track', 'aria-hidden': 'true' }, [bar]),
-            h('span', { class: 'hm-bar-val', text: C.fmtValue(x.v, fmt) })
+            h('span', { class: 'hm-bar-val', text: C.fmtValue(row.v, doc.format) })
           ]));
         });
-        sec.appendChild(ol);
-        sec.hidden = false;
-        rollWhenSeen(rank, sec);
-        if (motion()) {
-          ol.classList.add('hm-pre');
-          seen(ol, function () { ol.classList.add('hm-go'); setTimeout(function () { ol.classList.remove('hm-pre', 'hm-go'); }, 1200); });
+        if (write) {
+          var locationURL = new URL(location.href);
+          if (focus) { locationURL.searchParams.set('place', focus.code); } else { locationURL.searchParams.delete('place'); }
+          locationURL.hash = 'hm-world';
+          history.replaceState(null, '', locationURL);
         }
-        return true;
-      });
+      }
+      prompt.addEventListener('change', function () { show(true); });
+      show(false);
+      sec.hidden = false;
+      if (motion()) {
+        ol.classList.add('hm-pre');
+        seen(ol, function () { ol.classList.add('hm-go'); setTimeout(function () { ol.classList.remove('hm-pre', 'hm-go'); }, 1200); });
+      }
+      return true;
     });
   }
 

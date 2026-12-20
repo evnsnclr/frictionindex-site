@@ -12,7 +12,7 @@
 | CC-BY-SA-4.0 | 7 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | CC-BY-SA | 3 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | ODbL-1.0 | 8 | https://opendatacommons.org/licenses/odbl/1-0/ |
-| CC-BY-4.0 | 121 | https://creativecommons.org/licenses/by/4.0/ |
+| CC-BY-4.0 | 123 | https://creativecommons.org/licenses/by/4.0/ |
 | CC-BY | 60 | https://creativecommons.org/licenses/ |
 | CC0-1.0 | 88 | https://creativecommons.org/publicdomain/zero/1.0/ |
 | MIT | 55 | https://opensource.org/license/mit |
@@ -182,7 +182,9 @@
 | CC-BY-4.0 | `data/geo/geo_dc_moratoria_adopted_ytd.json` | Moratorium Nation: U.S. Infrastructure Moratorium Data | CC-BY-4.0 (data); MIT (code) |
 | CC-BY-4.0 | `data/geo/geo_state_ai_bills_introduced_all.json` | LegiScan | CC BY 4.0 (as stated by LegiScan) |
 | CC-BY-4.0 | `data/geo/geo_state_ai_bills_introduced_ytd.json` | LegiScan | CC BY 4.0 (as stated by LegiScan) |
+| CC-BY-4.0 | `data/intl/intl_br_genai_use.json` | NIC.br / Cetic.br, TIC Domicílios 2025, M1 | CC BY 4.0. Translation, selection and interval endpoints by Friction Index. |
 | CC-BY-4.0 | `data/intl/intl_epoch_ai_dc_power_non_us.json` | Epoch AI, AI data centers | CC BY 4.0 (Epoch AI licensing note in the dataset download) |
+| CC-BY-4.0 | `data/intl/intl_govtech_ai_guidelines.json` | World Bank, GovTech Dataset, December 2025, I-41 | CC BY 4.0. Selection, category labels and aggregation by Friction Index. |
 | CC-BY-4.0 | `data/intl/intl_ie_datacentre_electricity_share.json` | Central Statistics Office Ireland, Data Centres Metered Electricity Consumption | CC BY 4.0 (CSO copyright policy: statistical information licensed under Creative Commons Attribution 4.0) |
 | CC-BY-4.0 | `data/intl/intl_indeed_ai_postings.json` | Indeed Hiring Lab, AI Tracker | CC BY 4.0 |
 | CC-BY-4.0 | `data/intl/intl_oecd_business_ai.json` | OECD, ICT Access and Usage database | CC BY 4.0 (OECD terms and conditions) |
@@ -364,7 +366,7 @@
 | CC0-1.0 | `data/geo/geo_ccc_dc_protests_all.json` | Crowd Counting Consortium (Harvard Ash Center / University of Connecticut) | CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU) |
 | CC0-1.0 | `data/geo/geo_meetings_datacenters_12m.json` | LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko | CC0 1.0 (Harvard Dataverse dataset license) |
 | CC0-1.0 | `data/geo/geo_meetings_datacenters_all.json` | LocalView Public Meetings Database (Harvard Dataverse); replication data by Rauh, Reece & Simko | CC0 1.0 (Harvard Dataverse dataset license) |
-| CC0-1.0 | `data/intl/intl_un_debate_ai.json` | UN General Debate Corpus, v14, sessions 65–80 | CC0 1.0 for the research corpus. Only aggregate counts and shares are published. |
+| CC0-1.0 | `data/intl/intl_un_debate_ai.json` | UN General Debate Corpus, v14, sessions 65–80 | CC0 1.0 for the research corpus. Counts, shares and delegation-level match categories by Friction Index. |
 | CC0-1.0 | `data/intl/intl_wiki_ai_views_by_language.json` | Wikimedia Foundation, Wikipedia pageviews and Wikidata | CC0 1.0 (pageview data, AQS access policy; Wikidata) |
 | CC0-1.0 | `data/mix/mix_ccc_ai_protest_categories_by_year.json` | Crowd Counting Consortium (Harvard Ash Center / University of Connecticut) | CC0 1.0 (Phase 2 doi:10.7910/DVN/9MMYDI; Phase 3 doi:10.7910/DVN/RI9JFU) |
 | CC0-1.0 | `data/series/att_openalex_ai_ethics_works.json` | OpenAlex (OurResearch) | CC0 1.0 (OpenAlex data) |

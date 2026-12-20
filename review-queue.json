@@ -1,0 +1,270 @@
+{
+ "version": 1,
+ "manifest": "13b590bb9df71c251a74bfe15b8c7a3df339411a95227881c1c4e1b429f33a78",
+ "tasks": [
+  {
+   "id": "brazil-use",
+   "title": "How large was the urban–rural gap in generative AI use?",
+   "place": "Brazil",
+   "language": "Portuguese",
+   "file": "data/intl/intl_br_genai_use.json",
+   "sources": {
+    "NIC.br · survey, questionnaire and tables": "https://cetic.br/pt/arquivos/domicilios/2025/individuos/",
+    "M1 · published summary": "https://cetic.br/pt/tics/domicilios/2025/individuos/M1/expandido/",
+    "M1 · Portuguese workbooks in ZIP": "https://cetic.br/media/microdados/986/tic_domicilios_2025_individuos_tabelas_xlsx_v1.0.zip",
+    "Questionnaire · C13A (ODT)": "https://cetic.br/media/microdados/985/tic_domicilios_2025_questionario_v1.0.odt"
+   },
+   "steps": [
+    "In TIC Domicílios 2025, check question C13A and who was eligible. Record the age range, reference period and population.",
+    "Open the Portuguese proportions and sampling margins workbooks. In M1, read the “Sim” column for Urbana and Rural. Use the underlying cells before rounding.",
+    "Subtract the rural estimate from the urban estimate in percentage points. Note which confidence statement the publisher supports."
+   ],
+   "answer": {
+    "Urban percent": 34.2132,
+    "Urban margin in points": 2.3148,
+    "Rural percent": 18.0721,
+    "Rural margin in points": 3.097
+   },
+   "task_sha256": "6e848d5532261c0713b27fddb21dc59248b12782393fec90146e738623544d47",
+   "file_sha256": "f39e2ba80c0bc0fd5f6c7a0d0dbacfdae88ca12cd7fcf6869527502f9c0e3ac3",
+   "dataset": "intl_br_genai_use",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "africa-guidelines",
+   "title": "Does the recorded guideline status match the evidence?",
+   "place": "Kenya, South Africa and Chad",
+   "language": "English or French",
+   "file": "data/intl/intl_govtech_ai_guidelines.json",
+   "sources": {
+    "World Bank · GovTech dataset": "https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset",
+    "I-41 · survey guidance": "https://thedocs.worldbank.org/en/doc/8218575fa324a97607814ead723d2423-0350052025/original/2025-GTMI-Online-Survey-Guidance-Note-eng-update.pdf",
+    "GTMI_Data · December 2025 workbook": "https://datacatalogfiles.worldbank.org/ddh-published/0037889/DR0095721/WBG_GovTech_Dataset_Dec2025.xlsx"
+   },
+   "steps": [
+    "Use the December 2025 workbook. Read Metadata row 367. Check whether older I-41 values describe the same question.",
+    "In GTMI_Data, restrict Year to 2025. Find KEN, ZAF and TCD. Record the I-41 response and the Src code for each.",
+    "Distinguish drafts from guidelines in place, and survey returns from remote research. Where possible, link dated local evidence. Report any disagreement separately from a transcription error."
+   ],
+   "answer": {
+    "KEN · answer": "yes",
+    "KEN · method": "S",
+    "ZAF · answer": "draft",
+    "ZAF · method": "S",
+    "TCD · answer": "no",
+    "TCD · method": "R"
+   },
+   "task_sha256": "c08429619d1837d627a7ff5ab1312693ec2a94a70dee93ae31c9832b9d4d672d",
+   "file_sha256": "6f641fddb821e406a9cf0db3b23aecc4671be6d51e7c57165891580207bfafbb",
+   "dataset": "intl_govtech_ai_guidelines",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "un-language",
+   "title": "What did “AI” refer to in two General Debate speeches?",
+   "place": "Nigeria and Samoa",
+   "language": "English",
+   "file": "data/intl/intl_un_debate_ai.json",
+   "sources": {
+    "Nigeria · UN transcript": "https://transcripts.un.org/en/ga/80/7",
+    "Samoa · UN transcript": "https://transcripts.un.org/en/ga/80/11",
+    "UN General Debate Corpus · v14": "https://doi.org/10.7910/DVN/0TJX8Y",
+    "Harvard Dataverse · edition metadata": "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/0TJX8Y",
+    "Research copy · 2022–25 English texts": "https://raw.githubusercontent.com/elena-urso/money-talks-ai-un/7b5ad35679d666d2e742c23df9f093195586531b/data/discorsi_2025.csv"
+   },
+   "steps": [
+    "Locate NGA and WSM in the 2025 English research copy. Compare each address with the official English transcript and flag differences in wording or translation.",
+    "For each address, record the full phrase “artificial intelligence” including hyphenated forms, standalone AI or A.I. alone, neither, or missing text.",
+    "Read the surrounding paragraph. Explain any ambiguity, wordplay or difference between the literal match and the speaker’s meaning."
+   ],
+   "answer": {
+    "Nigeria · 2025": "initials",
+    "Samoa · 2025": "initials"
+   },
+   "task_sha256": "085b8743769c0f8a72d1109790ee21fd4b9ae1d5c40daa649a921bdaf954f7cf",
+   "file_sha256": "0fa007fa3f5bebeebbaf06bed43a516cb1cbeaa8d88e3f08d9c3e6719afea6f8",
+   "dataset": "intl_un_debate_ai",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "kenya-poll",
+   "title": "Who counted in the Kenyan survey on AI helping or harming people?",
+   "place": "Kenya",
+   "language": "English",
+   "file": "data/intl/intl_wrp_ai_help_harm_2021.json",
+   "sources": {
+    "Lloyd’s Register Foundation · 2021 World Risk Poll": "https://github.com/lrfoundation/world_risk_poll_data/releases/tag/2021"
+   },
+   "steps": [
+    "Filter the 2021 file to Kenya and read the wording of WP22227. Verify whether respondents were asked about the next 20 years.",
+    "Use within-country weights WGT. Divide the weighted totals for codes 1 and 2 separately by the weight of all respondents, including nonanswers.",
+    "Record both percentages to one decimal and the unweighted sample size. Keep individual survey records private."
+   ],
+   "answer": {
+    "Mostly help (%)": 18.6,
+    "Mostly harm (%)": 57.0,
+    "Respondents": 1003
+   },
+   "task_sha256": "5b517489636b537cb0d59aaf81481c7ea3aec95499940e0897753e2121aad762",
+   "file_sha256": "40a59983fac7b55067e01d88de1dcc136756a0b4c8f9e96da9163059b735d9bd",
+   "dataset": "intl_wrp_ai_help_harm_2021",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "r1-access",
+   "title": "Which forms of access opened at the DeepSeek-R1 launch?",
+   "place": "China · model access",
+   "language": "English or Chinese",
+   "file": "data/overlays/access.json",
+   "sources": {
+    "DeepSeek · original release note": "https://api-docs.deepseek.com/news/news250120"
+   },
+   "steps": [
+    "Read the original announcement. Record the date and which interfaces or downloads it identifies as available that day.",
+    "Distinguish an announcement from documented access. Check the scope of the word “open” against the licence. Flag unsupported claims about regional availability."
+   ],
+   "answer": {
+    "Date": "2025-01-20",
+    "Channel": "Web and API",
+    "Access": "DeepSeek announced R1 through its DeepThink chat option, developer API and downloadable model weights."
+   },
+   "task_sha256": "4b954b766bd4810069d045f95f63164606132e82ac5315c51ec1f91997c067c5",
+   "file_sha256": "1dac7d3800f309488e8d42120a7080062bc312965dfb557949196ac88da862f4",
+   "dataset": null,
+   "model": "deepseek-r1",
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "nigeria-employment",
+   "title": "Which workers are in the clerical employment share?",
+   "place": "Nigeria",
+   "language": "English",
+   "file": "data/intl/intl_ilo_clerks_employment.json",
+   "sources": {
+    "ILOSTAT · quarterly employment CSV": "https://rplumber.ilo.org/data/indicator/?id=EMP_5EMP_SEX_OC2_NB_Q",
+    "ILOSTAT · bulk downloads": "https://ilostat.ilo.org/data/bulk/"
+   },
+   "steps": [
+    "Open the quarterly employment by occupation file EMP_5EMP_SEX_OC2_NB. Select NGA and 2025 Q2 with sex set to SEX_T.",
+    "Within the same survey source, divide the thousands of workers in OC2_ISCO08_41 by OC2_ISCO08_TOTAL and multiply by 100. Record any observation flags.",
+    "Check the period and definition. A change in occupational share alone cannot establish job displacement by AI."
+   ],
+   "answer": {
+    "Clerks (thousands)": 207.85,
+    "Employed (thousands)": 90769.408,
+    "Percent": 0.229,
+    "Survey source": "ILOSTAT BA:8313"
+   },
+   "task_sha256": "423b5dc1755589daac56476d0434a60adef06f0dc727b53a258d53b6e3234f7a",
+   "file_sha256": "93542265f7c178668edd993168e593c74cab45bff8ac1f72e7b8f46d3106c9bb",
+   "dataset": "intl_ilo_clerks_employment",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "brazil-bills",
+   "title": "How many lower-house bills explicitly named AI?",
+   "place": "Brazil",
+   "language": "Portuguese",
+   "file": "data/intl/intl_br_bills_ai.json",
+   "sources": {
+    "Câmara dos Deputados · open data": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=staticfiles",
+    "Proposições · 2025 CSV": "https://dadosabertos.camara.leg.br/arquivos/proposicoes/csv/proposicoes-2025.csv"
+   },
+   "steps": [
+    "Read the 2025 semicolon-delimited file. Select unique IDs with siglaTipo PL, ano 2025 and a nonblank ementa.",
+    "Count each summary once if it contains the full words “inteligência artificial”, ignoring case and repeated whitespace. Flag potential missed terms separately.",
+    "Record the numerator, denominator and share. These are proposals, regardless of passage."
+   ],
+   "answer": {
+    "Matching summaries": 68,
+    "Eligible summaries": 6588,
+    "Percent": 1.032
+   },
+   "task_sha256": "ee374f09b356ea72d21ea1e57526c504aec23be4f4117db95554a437cbfd9431",
+   "file_sha256": "81bbb45d672b59fbda75390e158dd225bedc3709680bd15d7ae04446ea3bfdfa",
+   "dataset": "intl_br_bills_ai",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "uk-headcount",
+   "title": "Does the headcount estimate use the correct business population?",
+   "place": "United Kingdom",
+   "language": "English",
+   "file": "data/intl/intl_uk_ai_headcount.json",
+   "sources": {
+    "ONS · survey results": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomy",
+    "ONS · confidence intervals": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomyconfidenceintervals"
+   },
+   "steps": [
+    "Open BICS wave 141 in both workbooks. In “AI Impact on Headcount”, identify the businesses eligible for the headcount question.",
+    "Use the all-size band excluding 0–9 employees. Find the category for decreased headcount and the two confidence limits.",
+    "Record the field dates, percent and limits. Check whether this counts businesses or workers."
+   ],
+   "answer": {
+    "Wave": 141,
+    "Fieldwork began": "2025-09-15",
+    "Fieldwork ended": "2025-09-28",
+    "Percent": 4.9,
+    "Lower 95% limit": 3.6,
+    "Upper 95% limit": 6.2
+   },
+   "task_sha256": "9346123a14f09dca19ad7f6bae1c49beb8e897af78296266062a284f229c0c71",
+   "file_sha256": "fadb948be0344e76e77b0a6984a0ce4954ca6bd77584ee4bbc49588c05a051fe",
+   "dataset": "intl_uk_ai_headcount",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  },
+  {
+   "id": "us-registrations",
+   "title": "Can the corrected business-name count be reproduced?",
+   "place": "United States",
+   "language": "English",
+   "file": "data/series/exp_state_business_names_ai.json",
+   "sources": {
+    "Colorado · 4ykn-tg5h": "https://data.colorado.gov/Business/Business-Entities-in-Colorado/4ykn-tg5h",
+    "Connecticut · n7gp-d28j": "https://data.ct.gov/Business/Connecticut-Business-Registry-Business-Master/n7gp-d28j"
+   },
+   "steps": [
+    "Use January 2025 by formation date in Colorado and registration date in Connecticut. Count all statuses in the base.",
+    "Count each registration once if the current name contains standalone AI or the full phrase “artificial intelligence”, ignoring case. Check names with both forms for double counting.",
+    "Report only aggregate counts and your retrieval date. Flag registry revisions as possible causes of differences. Names and record identifiers should stay private."
+   ],
+   "answer": {
+    "Colorado matches": 32,
+    "Connecticut matches": 6,
+    "Combined matches": 38,
+    "All registrations": 22286
+   },
+   "task_sha256": "b36665717f8b377d32deca770a25a764b8fc2f83d1d67562b808ae71c44f9782",
+   "file_sha256": "7892067bc071f69e03015cd9f8be99ce44ad673f19093523da58f4261faeaf03",
+   "dataset": "exp_state_business_names_ai",
+   "model": null,
+   "reports": [],
+   "status": "open"
+  }
+ ],
+ "declarations": [
+  "I checked the source myself and did not prepare this result.",
+  "I have no conflicting interest in this check.",
+  "I agree to public credit by my GitHub username."
+ ],
+ "fields": [
+  "Source and edition",
+  "My method and result",
+  "Limits or discrepancies"
+ ]
+}

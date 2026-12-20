@@ -1120,6 +1120,48 @@
    "measure_kind": "survey_share",
    "denominator": null,
    "default_view": null
+  },
+  {
+   "id": "intl_br_genai_use",
+   "file": "data/intl/intl_br_genai_use.json",
+   "kind": "intl_series",
+   "stage": "exposure",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_br_genai.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "Generative AI use in Brazil",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "chain": true,
+   "names_ai": true,
+   "population": "internet users aged 10 or older in Brazil, TIC Domicílios 2025",
+   "measure_kind": "survey_share",
+   "denominator": null,
+   "default_view": null
+  },
+  {
+   "id": "intl_govtech_ai_guidelines",
+   "file": "data/intl/intl_govtech_ai_guidelines.json",
+   "kind": "intl_series",
+   "stage": "response",
+   "tier": "A",
+   "live": true,
+   "pipeline": "pipelines/intl_govtech.py",
+   "key_env": null,
+   "schedule": "monthly",
+   "title": "Economies with recorded AI ethics guidelines",
+   "licence": [
+    "CC-BY-4.0"
+   ],
+   "chain": true,
+   "names_ai": true,
+   "population": "economies in the 2025 World Bank GovTech Dataset, including desk research",
+   "measure_kind": "share",
+   "denominator": "economies with a 2025 response to I-41, including planned guidelines and negative responses",
+   "default_view": null
   }
  ],
  "geo": [
@@ -1173,7 +1215,9 @@
   "data/intl/intl_ilo_ict_employment.json",
   "data/intl/intl_ilo_clerks_employment.json",
   "data/intl/intl_un_debate_ai.json",
-  "data/intl/intl_uk_ai_headcount.json"
+  "data/intl/intl_uk_ai_headcount.json",
+  "data/intl/intl_br_genai_use.json",
+  "data/intl/intl_govtech_ai_guidelines.json"
  ],
  "lists": [
   "data/items/resp_cyber_agency_ai_items.json",

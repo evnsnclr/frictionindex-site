@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Independent review · Friction Index</title>
+<meta name="description" content="Check a specific result, trace its version and see the evidence behind independent human review.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
+<link rel="stylesheet" href="assets/evidence.css?v=1ad84d1944906fab">
+<meta name="fi-manifest" content="13b590bb9df71c251a74bfe15b8c7a3df339411a95227881c1c4e1b429f33a78">
+<meta name="fi-day" content="2026-12-20">
+<meta name="fi-edition" content="edition-b516c99b09f2878fcbb4c0d749768afdd7f8594c">
+<meta name="fi-review" content="b699a5d8a50793312bcb59c207a270ffa3ce84a325f8b6023c37bc6eb447eee7">
+</head>
+<body data-page="review">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+    <a href="politics.html">Politics</a>
+    <a href="forecast.html">Forecasts</a>
+  </nav>
+  <div class="mast-rule" aria-hidden="true"></div>
+</header>
+<main id="main" class="page page-whole">
+  <div class="page-head">
+    <h1 class="page-title">Independent review</h1>
+    <p class="page-aside"><a href="editions.html">Editions</a> · <a href="changes.html">Corrections</a></p>
+  </div>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+  <p class="evidence-intro">Can you reproduce a result from the original records? Pick a question, write down your answer, then compare it with the published file.</p>
+  <div id="review-overview" class="review-overview" role="status"></div>
+  <div class="review-grid" id="review-grid" hidden>
+    <nav aria-label="Questions for review">
+      <h2>Choose a check</h2>
+      <label class="review-filter" for="review-filter">Filter by status <select id="review-filter">
+        <option value="">All checks</option><option value="open">Awaiting review</option><option value="changed">Changed</option>
+        <option value="disputed">Disputed</option><option value="unclear">Inconclusive</option><option value="confirmed">Confirmed</option>
+      </select></label>
+      <label class="review-picker" for="review-choice">Question <select id="review-choice"></select></label>
+      <div id="review-list"></div>
+    </nav>
+    <section id="review-task" aria-labelledby="task-name" tabindex="-1"></section>
+  </div>
+  <section class="sec" id="independence" aria-labelledby="review-policy">
+    <div class="sec-head"><h2 id="review-policy" class="sec-name">What counts as a review?</h2></div>
+    <div class="reader-guide">
+      <p>A person independent of the project checks the source, explains the calculation and discloses any conflicts. A maintainer evaluates that evidence in a separate public comment. Automated checks and maintainer calculations are excluded from the confirmation count.</p>
+      <p>A confirmation covers the question and file version shown here. A discrepancy takes priority over an agreement. If the file or instructions change, the question reopens and the previous report stays attached to the older version.</p>
+      <p>GitHub records authorship under a public username. Account checks alone cannot establish independence. Never post personal records or restricted data. You can also <a href="about.html#contribute">report a correction</a> without making an independence declaration.</p>
+      <p><a href="https://github.com/evnsnclr/frictionindex-site/issues">Public reports</a> · <a id="queue-file" href="review-queue.json">Download the review register</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<script src="assets/chart.js?v=dcb77df5b3c0e259"></script>
+<script src="assets/core.js?v=6cfc228bdf07c888"></script>
+<script src="assets/review.js?v=d36c4b5310fd5ac3"></script>
+</body>
+</html>

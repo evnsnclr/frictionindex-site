@@ -97,3 +97,13 @@
   .chg-text { display: inline-block; padding: 4px 0; }
 }
 .changed > summary .count { margin-left: 0.4em; }
+
+.audit-pairs { width: 100%; max-width: 36em; font-size: var(--fs-body); font-variant-numeric: tabular-nums; }
+.audit-pairs td, .audit-pairs th { vertical-align: middle; text-align: right; padding: 4px 0 4px 8px; }
+.audit-pairs th:first-child { text-align: left; padding-left: 0; }
+.audit-pairs tbody th { font-weight: normal; }
+@media (max-width: 500px) {
+  .audit-pairs { font-size: 14px; }
+  main .audit-pairs a { line-height: 1.2; display: flex; align-items: center; }
+  .audit-pairs td, .audit-pairs th { padding-left: 4px; }
+}

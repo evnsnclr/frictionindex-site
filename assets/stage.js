@@ -22,10 +22,13 @@
   }
 
   /* the home page's scripts, in order, once */
+  // These two attributes are versioned by the same public build as normal script URLs.
+  var loader = document.currentScript;
+  var homeScripts = [loader.dataset.mapSrc, loader.dataset.homeSrc];
   var homeJob = null;
   function loadHome() {
     if (homeJob) { return homeJob; }
-    homeJob = Promise.all(['assets/tilemap.js', 'assets/home.js'].map(function (src) {
+    homeJob = Promise.all(homeScripts.map(function (src) {
       return new Promise(function (resolve, reject) {
         var s = document.createElement('script');
         s.src = FI.ROOT + src;

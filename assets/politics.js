@@ -649,9 +649,11 @@
     FI.loadCore({ series: ids, metadata: false, qa: false }).then(function (ok) {
       if (!ok) { FI.fail('The data registry could not be loaded.'); B.ready(); return; }
       function extra(id) { var it = store.itemById[id]; return it ? FI.loadJSON(FI.ROOT + it.file) : Promise.resolve(null); }
-      return Promise.all([extra(X.members), extra(X.map), extra(X.mix), extra(window.FIDebate.id)]).then(function (res) {
+      return Promise.all([extra(X.members), extra(X.map), extra(X.mix), extra(window.FIDebate.id), extra(window.FIGeography.policy)]).then(function (res) {
         key();
         window.FIDebate.mount(res[3]);
+        window.FIGeography.mount(res[3]);
+        window.FIGeography.mount(res[4]);
         var used = congress();
         policyAreas(res[2]);
         if (!used.length && !res[2]) { $('#congress').hidden = true; } else { sources($('#congress-src'), used.concat([res[2]])); }
@@ -662,9 +664,9 @@
         sources($('#whitehouse-src'), wh);
         return stateCards();
       }).then(function () {
-        B.jump([{ id: 'diplomacy', label: 'UN speeches' }, { id: 'congress', label: 'Congress' }, { id: 'members', label: 'Members' }, { id: 'public', label: 'The public' }, { id: 'whitehouse', label: 'White House' }]);
+        B.jump([{ id: 'diplomacy', label: 'UN speeches' }, { id: 'guidelines', label: 'AI guidelines' }, { id: 'congress', label: 'Congress' }, { id: 'members', label: 'Members' }, { id: 'public', label: 'The public' }, { id: 'whitehouse', label: 'White House' }]);
         B.ready();
-        if (/^#(diplomacy|congress|members|public|whitehouse)$/.test(location.hash)) { var el = document.getElementById(location.hash.slice(1)); if (el) { el.scrollIntoView({ block: 'start' }); } }
+        if (/^#(diplomacy|delegations|guidelines|congress|members|public|whitehouse)$/.test(location.hash)) { var el = document.getElementById(location.hash.slice(1)); if (el) { el.scrollIntoView({ block: 'start' }); } }
       });
     }).catch(function (err) { FI.fail('Part of the page could not be drawn: ' + (err && err.message || 'error')); B.ready(); });
   }

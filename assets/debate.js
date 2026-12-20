@@ -100,6 +100,7 @@
     draw(false);
     grid.append(side, h('div', { class: 'un-figure' }, [key, plot]));
     const links = h('p', { class: 'un-links' }, [
+      h('a', { href: '#delegations', text: 'Compare delegations' }), ' · ',
       h('a', { href: 'series.html?id=intl_br_bills_ai', text: 'Brazilian bills' }), ' · ',
       h('a', { href: 'series.html?id=intl_uk_spoken_contributions_ai', text: 'UK debates' }), ' · ',
       h('a', { href: 'timeline.html?view=policy', text: 'Model launches' })]);

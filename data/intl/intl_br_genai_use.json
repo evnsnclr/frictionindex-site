@@ -1,0 +1,130 @@
+{
+ "id": "intl_br_genai_use",
+ "title": "Generative AI use in Brazil",
+ "subtitle": "Internet users aged 10+ who reported using AI tools in the previous three months. TIC Domicílios, March–September 2025. The interval uses the published 95% sampling margin.",
+ "stage": "exposure",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "internet users aged 10 or older in Brazil, TIC Domicílios 2025",
+ "measure_kind": "survey_share",
+ "geo": "BR",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2025-01-01",
+   "v": 32.499,
+   "moe": 2.0741,
+   "ci95_low": 30.4249,
+   "ci95_high": 34.5731
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "NIC.br / Cetic.br, TIC Domicílios 2025, M1",
+  "url": "https://cetic.br/pt/arquivos/domicilios/2025/individuos/",
+  "license": "CC BY 4.0. Translation, selection and interval endpoints by Friction Index.",
+  "attribution": "Núcleo de Informação e Coordenação do Ponto BR (2025). TIC Domicílios 2025, Indivíduos, tabelas M1, v1.0. CGI.br / NIC.br / Cetic.br.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "0070bed011149b7ebaa39571eaea7dd453f2d421d3e7b7cd11a3b1304ee7c6a3"
+ },
+ "refresh": "Monthly check for a new annual survey or revised M1 workbook. Review wording before combining waves.",
+ "pipeline": "pipelines/intl_br_genai.py",
+ "updated": "2026-12-20",
+ "breakdown": [
+  {
+   "name": "Brazil",
+   "label_pt": "Total",
+   "row": 5,
+   "v": 32.499,
+   "moe": 2.0741,
+   "ci95_low": 30.4249,
+   "ci95_high": 34.5731,
+   "weighted_yes": 51171286,
+   "weighted_base": 157454854
+  },
+  {
+   "name": "Urban",
+   "label_pt": "Urbana",
+   "row": 6,
+   "v": 34.2132,
+   "moe": 2.3148,
+   "ci95_low": 31.8984,
+   "ci95_high": 36.528,
+   "weighted_yes": 48149329,
+   "weighted_base": 140733209
+  },
+  {
+   "name": "Rural",
+   "label_pt": "Rural",
+   "row": 7,
+   "v": 18.0721,
+   "moe": 3.097,
+   "ci95_low": 14.9751,
+   "ci95_high": 21.1691,
+   "weighted_yes": 3021957,
+   "weighted_base": 16721643
+  },
+  {
+   "name": "Southeast",
+   "label_pt": "Sudeste",
+   "row": 8,
+   "v": 33.4811,
+   "moe": 4.454,
+   "ci95_low": 29.0271,
+   "ci95_high": 37.9351,
+   "weighted_yes": 22387050,
+   "weighted_base": 66864813
+  },
+  {
+   "name": "Northeast",
+   "label_pt": "Nordeste",
+   "row": 9,
+   "v": 25.4092,
+   "moe": 2.3965,
+   "ci95_low": 23.0127,
+   "ci95_high": 27.8057,
+   "weighted_yes": 10305450,
+   "weighted_base": 40557929
+  },
+  {
+   "name": "South",
+   "label_pt": "Sul",
+   "row": 10,
+   "v": 39.4876,
+   "moe": 5.2304,
+   "ci95_low": 34.2572,
+   "ci95_high": 44.718,
+   "weighted_yes": 9700074,
+   "weighted_base": 24564850
+  },
+  {
+   "name": "North",
+   "label_pt": "Norte",
+   "row": 11,
+   "v": 35.7703,
+   "moe": 6.1076,
+   "ci95_low": 29.6627,
+   "ci95_high": 41.8779,
+   "weighted_yes": 4563956,
+   "weighted_base": 12759069
+  },
+  {
+   "name": "Central-West",
+   "label_pt": "Centro-Oeste",
+   "row": 12,
+   "v": 33.1657,
+   "moe": 4.3004,
+   "ci95_low": 28.8653,
+   "ci95_high": 37.4661,
+   "weighted_yes": 4214757,
+   "weighted_base": 12708194
+  }
+ ]
+}

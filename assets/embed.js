@@ -15,9 +15,9 @@
   function footer(id, d, meta, asofV) {
     var src = FI.isObj(d.source) ? d.source : {};
     var a = $('#embed-src');
-    a.textContent = 'Source: ' + (FI.shortSource(src.name) || 'see chart page');
+    a.textContent = (asofV ? 'Saved values ' + asofV + ' · Current credit ' : 'Source: ') + (FI.shortSource(src.name) || 'see chart page');
     a.title = [FI.str(src.attribution) || FI.str(src.name), FI.str(src.license) ? 'License: ' + FI.str(src.license) : '', FI.str(src.retrieved) ? 'Retrieved ' + src.retrieved : '', asofV ? 'As of ' + asofV : ''].filter(Boolean).join(' · ');
-    a.href = 'series.html?id=' + encodeURIComponent(id) + (asofV ? '&asof=' + asofV : '') + FI.hashString();
+    a.href = 'series.html?id=' + encodeURIComponent(id) + window.FIGeography.query(d) + (asofV ? '&asof=' + asofV : '') + FI.hashString();
     void meta;
   }
 
@@ -28,16 +28,30 @@
       : FI.loadJSON(FI.ROOT + meta.file).then(function (d) { if (FI.isObj(d)) { store.series[id] = d; if (!store.byId[id]) { store.byId[id] = meta; } } return store.series[id]; });
     return load.then(function (raw) {
       if (!raw) { FI.fail('no data'); ready(); return; }
+      if (!FI.sameEdition(meta.file, raw)) { FI.fail('This file could not be verified against its edition.'); return; }
       return (asof ? FI.loadVintage(id, asof) : Promise.resolve(null)).then(function (vi) {
         var asofV = null;
-        if (vi && vi.points) {
-          var copy = {};
-          Object.keys(raw).forEach(function (k) { copy[k] = raw[k]; });
-          copy.points = vi.points; copy.lines = [];
-          store.series[id] = copy;
+        if (vi && !vi.points) { FI.fail('No verified snapshot for this date.'); ready(); return; }
+        if (vi) {
+          store.series[id] = FI.historicalData(raw, vi);
+          store.releases = []; FI.state.rel = false;
           asofV = vi.vintage;
         }
         var host = $('#embed-host');
+        if (!vi && window.FIGeography.single(raw)) {
+          var heading = h('h1', { class: 'card-h', text: raw.title });
+          var frame = h('div');
+          host.append(heading, frame);
+          footer(id, raw, meta, null);
+          var paint = function () {
+            var avail = window.innerHeight - frame.getBoundingClientRect().top - $('.embed-foot').offsetHeight - 22;
+            frame.replaceChildren(window.FIGeography.snapshot(raw, frame.clientWidth, avail));
+          };
+          window.addEventListener('resize', paint);
+          paint();
+          ready();
+          return;
+        }
         var c = FI.card(id, { manual: true, target: '_blank', heading: 'h1', height: chartHeight });
         host.appendChild(c.el);
         footer(id, store.series[id], meta, asofV);
@@ -83,6 +97,7 @@
   function extraEmbed(id, meta) {
     return FI.loadJSON(FI.ROOT + meta.file).then(function (d) {
       if (!FI.isObj(d)) { FI.fail('no data'); ready(); return; }
+      if (!FI.sameEdition(meta.file, d)) { FI.fail('This file could not be verified against its edition.'); return; }
       var host = $('#embed-host');
       var k = meta.kind;
       if (k === 'geo' && window.FITileMap) { host.appendChild(window.FITileMap.card(d, { heading: 'h1', width: Math.min(520, Math.max(260, window.innerWidth - 24)) })); }
@@ -116,6 +131,9 @@
     FI.loadCore({ series: false }).then(function (ok) {
       var meta = ok && FI.validId(id) ? FI.metaOf(id) : null;
       if (!meta) { FI.fail('no data'); ready(); return; }
+      if (new URLSearchParams(location.search).has('asof') && (!FI.realDay(a) || !FI.vintageYears(id).length)) {
+        FI.fail('No saved series for this date.'); ready(); return;
+      }
       return meta.kind === 'series' || meta.kind === 'intl_series' ? seriesEmbed(id, meta, asof) : extraEmbed(id, meta);
     }).catch(function () { FI.fail('no data'); ready(); });
   }

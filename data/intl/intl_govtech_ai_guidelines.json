@@ -1,0 +1,1618 @@
+{
+ "id": "intl_govtech_ai_guidelines",
+ "title": "Economies with recorded AI ethics guidelines",
+ "subtitle": "Share of economies coded as having institutionalized guidelines for AI adoption in the World Bank’s 2025 GovTech survey and desk research. Drafts are separate. The question first appeared in 2025. A recorded guideline does not establish implementation.",
+ "stage": "response",
+ "tier": "A",
+ "chain": true,
+ "names_ai": true,
+ "population": "economies in the 2025 World Bank GovTech Dataset, including desk research",
+ "measure_kind": "share",
+ "denominator": "economies with a 2025 response to I-41, including planned guidelines and negative responses",
+ "geo": "multi",
+ "cadence": "annual",
+ "chart": "bars",
+ "format": {
+  "kind": "percent",
+  "decimals": 1,
+  "suffix": "%"
+ },
+ "points": [
+  {
+   "t": "2025-01-01",
+   "v": 39.0863,
+   "n": 197,
+   "count": 77
+  }
+ ],
+ "breaks": [],
+ "source": {
+  "name": "World Bank, GovTech Dataset, December 2025, I-41",
+  "url": "https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset",
+  "license": "CC BY 4.0. Selection, category labels and aggregation by Friction Index.",
+  "attribution": "World Bank (2025). GovTech Dataset, December 2025, GTMI_Data and Metadata, I-41. Economy codes and regions follow that edition.",
+  "retrieved": "2026-12-20",
+  "data_sha256": "751fc8e567bcfcbe5002e47c8a84b8605c53b71ad188c7c1323b13ba886c1e25"
+ },
+ "refresh": "Monthly catalogue check. Review wording and response codes before adding a wave.",
+ "pipeline": "pipelines/intl_govtech.py",
+ "updated": "2026-12-20",
+ "breakdown": [
+  {
+   "code": "AFG",
+   "name": "Afghanistan",
+   "region": "MNA",
+   "method": "R",
+   "answer": "no",
+   "row": 4
+  },
+  {
+   "code": "ALB",
+   "name": "Albania",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 7
+  },
+  {
+   "code": "DZA",
+   "name": "Algeria",
+   "region": "MNA",
+   "method": "S",
+   "answer": "draft",
+   "row": 10
+  },
+  {
+   "code": "AND",
+   "name": "Andorra",
+   "region": "ECA",
+   "method": "R",
+   "answer": "draft",
+   "row": 13
+  },
+  {
+   "code": "AGO",
+   "name": "Angola",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 16
+  },
+  {
+   "code": "ATG",
+   "name": "Antigua and Barbuda",
+   "region": "LCR",
+   "method": "R",
+   "answer": "no",
+   "row": 19
+  },
+  {
+   "code": "ARG",
+   "name": "Argentina",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 22
+  },
+  {
+   "code": "ARM",
+   "name": "Armenia",
+   "region": "ECA",
+   "method": "S",
+   "answer": "no",
+   "row": 25
+  },
+  {
+   "code": "AUS",
+   "name": "Australia",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 28
+  },
+  {
+   "code": "AUT",
+   "name": "Austria",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 31
+  },
+  {
+   "code": "AZE",
+   "name": "Azerbaijan",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 34
+  },
+  {
+   "code": "BHS",
+   "name": "Bahamas",
+   "region": "LCR",
+   "method": "S",
+   "answer": "draft",
+   "row": 37
+  },
+  {
+   "code": "BHR",
+   "name": "Bahrain",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 40
+  },
+  {
+   "code": "BGD",
+   "name": "Bangladesh",
+   "region": "SAR",
+   "method": "S",
+   "answer": "yes",
+   "row": 43
+  },
+  {
+   "code": "BRB",
+   "name": "Barbados",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 46
+  },
+  {
+   "code": "BLR",
+   "name": "Belarus",
+   "region": "ECA",
+   "method": "S",
+   "answer": "draft",
+   "row": 49
+  },
+  {
+   "code": "BEL",
+   "name": "Belgium",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 52
+  },
+  {
+   "code": "BLZ",
+   "name": "Belize",
+   "region": "LCR",
+   "method": "S",
+   "answer": "draft",
+   "row": 55
+  },
+  {
+   "code": "BEN",
+   "name": "Benin",
+   "region": "AFR",
+   "method": "S",
+   "answer": "yes",
+   "row": 58
+  },
+  {
+   "code": "BTN",
+   "name": "Bhutan",
+   "region": "SAR",
+   "method": "S",
+   "answer": "yes",
+   "row": 61
+  },
+  {
+   "code": "BOL",
+   "name": "Bolivia",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 64
+  },
+  {
+   "code": "BIH",
+   "name": "Bosnia and Herzegovina",
+   "region": "ECA",
+   "method": "S",
+   "answer": "no",
+   "row": 67
+  },
+  {
+   "code": "BWA",
+   "name": "Botswana",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 70
+  },
+  {
+   "code": "BRA",
+   "name": "Brazil",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 73
+  },
+  {
+   "code": "BRN",
+   "name": "Brunei Darussalam",
+   "region": "EAP",
+   "method": "R",
+   "answer": "no",
+   "row": 76
+  },
+  {
+   "code": "BGR",
+   "name": "Bulgaria",
+   "region": "ECA",
+   "method": "S",
+   "answer": "no",
+   "row": 79
+  },
+  {
+   "code": "BFA",
+   "name": "Burkina Faso",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 82
+  },
+  {
+   "code": "BDI",
+   "name": "Burundi",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 85
+  },
+  {
+   "code": "CPV",
+   "name": "Cabo Verde",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 88
+  },
+  {
+   "code": "KHM",
+   "name": "Cambodia",
+   "region": "EAP",
+   "method": "S",
+   "answer": "draft",
+   "row": 91
+  },
+  {
+   "code": "CMR",
+   "name": "Cameroon",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 94
+  },
+  {
+   "code": "CAN",
+   "name": "Canada",
+   "region": "NAM",
+   "method": "S",
+   "answer": "yes",
+   "row": 97
+  },
+  {
+   "code": "CAF",
+   "name": "Central African Republic",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 100
+  },
+  {
+   "code": "TCD",
+   "name": "Chad",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 103
+  },
+  {
+   "code": "CHL",
+   "name": "Chile",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 106
+  },
+  {
+   "code": "CHN",
+   "name": "China",
+   "region": "EAP",
+   "method": "R",
+   "answer": "draft",
+   "row": 109
+  },
+  {
+   "code": "COL",
+   "name": "Colombia",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 112
+  },
+  {
+   "code": "COM",
+   "name": "Comoros",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 115
+  },
+  {
+   "code": "COD",
+   "name": "Congo, Dem. Rep.",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 118
+  },
+  {
+   "code": "COG",
+   "name": "Congo, Rep.",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 121
+  },
+  {
+   "code": "CRI",
+   "name": "Costa Rica",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 124
+  },
+  {
+   "code": "HRV",
+   "name": "Croatia",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 130
+  },
+  {
+   "code": "CUB",
+   "name": "Cuba",
+   "region": "LCR",
+   "method": "R",
+   "answer": "no",
+   "row": 133
+  },
+  {
+   "code": "CYP",
+   "name": "Cyprus",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 136
+  },
+  {
+   "code": "CZE",
+   "name": "Czech Republic",
+   "region": "ECA",
+   "method": "S",
+   "answer": "draft",
+   "row": 139
+  },
+  {
+   "code": "CIV",
+   "name": "Côte d'Ivoire",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 127
+  },
+  {
+   "code": "DNK",
+   "name": "Denmark",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 142
+  },
+  {
+   "code": "DJI",
+   "name": "Djibouti",
+   "region": "MNA",
+   "method": "R",
+   "answer": "no",
+   "row": 145
+  },
+  {
+   "code": "DMA",
+   "name": "Dominica",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 148
+  },
+  {
+   "code": "DOM",
+   "name": "Dominican Republic",
+   "region": "LCR",
+   "method": "S",
+   "answer": "draft",
+   "row": 151
+  },
+  {
+   "code": "ECU",
+   "name": "Ecuador",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 154
+  },
+  {
+   "code": "EGY",
+   "name": "Egypt",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 157
+  },
+  {
+   "code": "SLV",
+   "name": "El Salvador",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 160
+  },
+  {
+   "code": "GNQ",
+   "name": "Equatorial Guinea",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 163
+  },
+  {
+   "code": "ERI",
+   "name": "Eritrea",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 166
+  },
+  {
+   "code": "EST",
+   "name": "Estonia",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 169
+  },
+  {
+   "code": "SWZ",
+   "name": "Eswatini",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 172
+  },
+  {
+   "code": "ETH",
+   "name": "Ethiopia",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 175
+  },
+  {
+   "code": "FJI",
+   "name": "Fiji",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 178
+  },
+  {
+   "code": "FIN",
+   "name": "Finland",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 181
+  },
+  {
+   "code": "FRA",
+   "name": "France",
+   "region": "ECA",
+   "method": "R",
+   "answer": "yes",
+   "row": 184
+  },
+  {
+   "code": "GAB",
+   "name": "Gabon",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 187
+  },
+  {
+   "code": "GMB",
+   "name": "Gambia",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 190
+  },
+  {
+   "code": "GEO",
+   "name": "Georgia",
+   "region": "ECA",
+   "method": "S",
+   "answer": "no",
+   "row": 193
+  },
+  {
+   "code": "DEU",
+   "name": "Germany",
+   "region": "ECA",
+   "method": "S",
+   "answer": "no",
+   "row": 196
+  },
+  {
+   "code": "GHA",
+   "name": "Ghana",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 199
+  },
+  {
+   "code": "GRC",
+   "name": "Greece",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 202
+  },
+  {
+   "code": "GRD",
+   "name": "Grenada",
+   "region": "LCR",
+   "method": "S",
+   "answer": "draft",
+   "row": 205
+  },
+  {
+   "code": "GTM",
+   "name": "Guatemala",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 208
+  },
+  {
+   "code": "GIN",
+   "name": "Guinea",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 211
+  },
+  {
+   "code": "GNB",
+   "name": "Guinea-Bissau",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 214
+  },
+  {
+   "code": "GUY",
+   "name": "Guyana",
+   "region": "LCR",
+   "method": "R",
+   "answer": "no",
+   "row": 217
+  },
+  {
+   "code": "HTI",
+   "name": "Haiti",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 220
+  },
+  {
+   "code": "HND",
+   "name": "Honduras",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 223
+  },
+  {
+   "code": "HKG",
+   "name": "Hong Kong SAR, China",
+   "region": "EAP",
+   "method": "R",
+   "answer": "draft",
+   "row": 226
+  },
+  {
+   "code": "HUN",
+   "name": "Hungary",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 229
+  },
+  {
+   "code": "ISL",
+   "name": "Iceland",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 232
+  },
+  {
+   "code": "IND",
+   "name": "India",
+   "region": "SAR",
+   "method": "S",
+   "answer": "yes",
+   "row": 235
+  },
+  {
+   "code": "IDN",
+   "name": "Indonesia",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 238
+  },
+  {
+   "code": "IRN",
+   "name": "Iran",
+   "region": "MNA",
+   "method": "S",
+   "answer": "no",
+   "row": 241
+  },
+  {
+   "code": "IRQ",
+   "name": "Iraq",
+   "region": "MNA",
+   "method": "S",
+   "answer": "draft",
+   "row": 244
+  },
+  {
+   "code": "IRL",
+   "name": "Ireland",
+   "region": "ECA",
+   "method": "S",
+   "answer": "draft",
+   "row": 247
+  },
+  {
+   "code": "ISR",
+   "name": "Israel",
+   "region": "MNA",
+   "method": "R",
+   "answer": "yes",
+   "row": 250
+  },
+  {
+   "code": "ITA",
+   "name": "Italy",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 253
+  },
+  {
+   "code": "JAM",
+   "name": "Jamaica",
+   "region": "LCR",
+   "method": "S",
+   "answer": "draft",
+   "row": 256
+  },
+  {
+   "code": "JPN",
+   "name": "Japan",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 259
+  },
+  {
+   "code": "JOR",
+   "name": "Jordan",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 262
+  },
+  {
+   "code": "KAZ",
+   "name": "Kazakhstan",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 265
+  },
+  {
+   "code": "KEN",
+   "name": "Kenya",
+   "region": "AFR",
+   "method": "S",
+   "answer": "yes",
+   "row": 268
+  },
+  {
+   "code": "KIR",
+   "name": "Kiribati",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 271
+  },
+  {
+   "code": "PRK",
+   "name": "Korea, DPR",
+   "region": "EAP",
+   "method": "R",
+   "answer": "no",
+   "row": 274
+  },
+  {
+   "code": "KOR",
+   "name": "Korea, Rep.",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 277
+  },
+  {
+   "code": "KSV",
+   "name": "Kosovo",
+   "region": "ECA",
+   "method": "S",
+   "answer": "no",
+   "row": 280
+  },
+  {
+   "code": "KWT",
+   "name": "Kuwait",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 283
+  },
+  {
+   "code": "KGZ",
+   "name": "Kyrgyz Republic",
+   "region": "ECA",
+   "method": "S",
+   "answer": "no",
+   "row": 286
+  },
+  {
+   "code": "LAO",
+   "name": "Lao PDR",
+   "region": "EAP",
+   "method": "S",
+   "answer": "draft",
+   "row": 289
+  },
+  {
+   "code": "LVA",
+   "name": "Latvia",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 292
+  },
+  {
+   "code": "LBN",
+   "name": "Lebanon",
+   "region": "MNA",
+   "method": "S",
+   "answer": "no",
+   "row": 295
+  },
+  {
+   "code": "LSO",
+   "name": "Lesotho",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 298
+  },
+  {
+   "code": "LBR",
+   "name": "Liberia",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 301
+  },
+  {
+   "code": "LBY",
+   "name": "Libya",
+   "region": "MNA",
+   "method": "R",
+   "answer": "no",
+   "row": 304
+  },
+  {
+   "code": "LIE",
+   "name": "Liechtenstein",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 307
+  },
+  {
+   "code": "LTU",
+   "name": "Lithuania",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 310
+  },
+  {
+   "code": "LUX",
+   "name": "Luxembourg",
+   "region": "ECA",
+   "method": "S",
+   "answer": "draft",
+   "row": 313
+  },
+  {
+   "code": "MAC",
+   "name": "Macao SAR, China",
+   "region": "EAP",
+   "method": "R",
+   "answer": "no",
+   "row": 316
+  },
+  {
+   "code": "MDG",
+   "name": "Madagascar",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 319
+  },
+  {
+   "code": "MWI",
+   "name": "Malawi",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 322
+  },
+  {
+   "code": "MYS",
+   "name": "Malaysia",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 325
+  },
+  {
+   "code": "MDV",
+   "name": "Maldives",
+   "region": "SAR",
+   "method": "S",
+   "answer": "no",
+   "row": 328
+  },
+  {
+   "code": "MLI",
+   "name": "Mali",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 331
+  },
+  {
+   "code": "MLT",
+   "name": "Malta",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 334
+  },
+  {
+   "code": "MHL",
+   "name": "Marshall Islands",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 337
+  },
+  {
+   "code": "MRT",
+   "name": "Mauritania",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 340
+  },
+  {
+   "code": "MUS",
+   "name": "Mauritius",
+   "region": "AFR",
+   "method": "S",
+   "answer": "yes",
+   "row": 343
+  },
+  {
+   "code": "MEX",
+   "name": "Mexico",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 346
+  },
+  {
+   "code": "FSM",
+   "name": "Micronesia, Fed. Sts.",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 349
+  },
+  {
+   "code": "MDA",
+   "name": "Moldova",
+   "region": "ECA",
+   "method": "S",
+   "answer": "draft",
+   "row": 352
+  },
+  {
+   "code": "MCO",
+   "name": "Monaco",
+   "region": "ECA",
+   "method": "R",
+   "answer": "no",
+   "row": 355
+  },
+  {
+   "code": "MNG",
+   "name": "Mongolia",
+   "region": "EAP",
+   "method": "S",
+   "answer": "draft",
+   "row": 358
+  },
+  {
+   "code": "MNE",
+   "name": "Montenegro",
+   "region": "ECA",
+   "method": "R",
+   "answer": "draft",
+   "row": 361
+  },
+  {
+   "code": "MAR",
+   "name": "Morocco",
+   "region": "MNA",
+   "method": "R",
+   "answer": "no",
+   "row": 364
+  },
+  {
+   "code": "MOZ",
+   "name": "Mozambique",
+   "region": "AFR",
+   "method": "S",
+   "answer": "yes",
+   "row": 367
+  },
+  {
+   "code": "MMR",
+   "name": "Myanmar",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 370
+  },
+  {
+   "code": "NAM",
+   "name": "Namibia",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 373
+  },
+  {
+   "code": "NRU",
+   "name": "Nauru",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 376
+  },
+  {
+   "code": "NPL",
+   "name": "Nepal",
+   "region": "SAR",
+   "method": "S",
+   "answer": "yes",
+   "row": 379
+  },
+  {
+   "code": "NLD",
+   "name": "Netherlands",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 382
+  },
+  {
+   "code": "NZL",
+   "name": "New Zealand",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 385
+  },
+  {
+   "code": "NER",
+   "name": "Niger",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 391
+  },
+  {
+   "code": "NGA",
+   "name": "Nigeria",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 394
+  },
+  {
+   "code": "MKD",
+   "name": "North Macedonia",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 397
+  },
+  {
+   "code": "NOR",
+   "name": "Norway",
+   "region": "ECA",
+   "method": "R",
+   "answer": "yes",
+   "row": 400
+  },
+  {
+   "code": "OMN",
+   "name": "Oman",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 403
+  },
+  {
+   "code": "PAK",
+   "name": "Pakistan",
+   "region": "MNA",
+   "method": "S",
+   "answer": "draft",
+   "row": 406
+  },
+  {
+   "code": "PLW",
+   "name": "Palau",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 409
+  },
+  {
+   "code": "PAN",
+   "name": "Panama",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 412
+  },
+  {
+   "code": "PNG",
+   "name": "Papua New Guinea",
+   "region": "EAP",
+   "method": "S",
+   "answer": "draft",
+   "row": 415
+  },
+  {
+   "code": "PRY",
+   "name": "Paraguay",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 418
+  },
+  {
+   "code": "PER",
+   "name": "Peru",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 421
+  },
+  {
+   "code": "PHL",
+   "name": "Philippines",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 424
+  },
+  {
+   "code": "POL",
+   "name": "Poland",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 427
+  },
+  {
+   "code": "PRT",
+   "name": "Portugal",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 430
+  },
+  {
+   "code": "QAT",
+   "name": "Qatar",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 433
+  },
+  {
+   "code": "ROU",
+   "name": "Romania",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 436
+  },
+  {
+   "code": "RUS",
+   "name": "Russian Federation",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 439
+  },
+  {
+   "code": "RWA",
+   "name": "Rwanda",
+   "region": "AFR",
+   "method": "S",
+   "answer": "yes",
+   "row": 442
+  },
+  {
+   "code": "WSM",
+   "name": "Samoa",
+   "region": "EAP",
+   "method": "R",
+   "answer": "no",
+   "row": 445
+  },
+  {
+   "code": "SMR",
+   "name": "San Marino",
+   "region": "ECA",
+   "method": "R",
+   "answer": "no",
+   "row": 448
+  },
+  {
+   "code": "SAU",
+   "name": "Saudi Arabia",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 454
+  },
+  {
+   "code": "SEN",
+   "name": "Senegal",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 457
+  },
+  {
+   "code": "SRB",
+   "name": "Serbia",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 460
+  },
+  {
+   "code": "SYC",
+   "name": "Seychelles",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 463
+  },
+  {
+   "code": "SLE",
+   "name": "Sierra Leone",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 466
+  },
+  {
+   "code": "SGP",
+   "name": "Singapore",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 469
+  },
+  {
+   "code": "SVK",
+   "name": "Slovak Republic",
+   "region": "ECA",
+   "method": "R",
+   "answer": "yes",
+   "row": 472
+  },
+  {
+   "code": "SVN",
+   "name": "Slovenia",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 475
+  },
+  {
+   "code": "SLB",
+   "name": "Solomon Islands",
+   "region": "EAP",
+   "method": "R",
+   "answer": "no",
+   "row": 478
+  },
+  {
+   "code": "SOM",
+   "name": "Somalia",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 481
+  },
+  {
+   "code": "ZAF",
+   "name": "South Africa",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 484
+  },
+  {
+   "code": "SSD",
+   "name": "South Sudan",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 487
+  },
+  {
+   "code": "ESP",
+   "name": "Spain",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 490
+  },
+  {
+   "code": "LKA",
+   "name": "Sri Lanka",
+   "region": "SAR",
+   "method": "S",
+   "answer": "yes",
+   "row": 493
+  },
+  {
+   "code": "KNA",
+   "name": "St. Kitts and Nevis",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 496
+  },
+  {
+   "code": "LCA",
+   "name": "St. Lucia",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 499
+  },
+  {
+   "code": "VCT",
+   "name": "St. Vincent and the Grenadines",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 502
+  },
+  {
+   "code": "SDN",
+   "name": "Sudan",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 505
+  },
+  {
+   "code": "SUR",
+   "name": "Suriname",
+   "region": "LCR",
+   "method": "R",
+   "answer": "no",
+   "row": 508
+  },
+  {
+   "code": "SWE",
+   "name": "Sweden",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 511
+  },
+  {
+   "code": "CHE",
+   "name": "Switzerland",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 514
+  },
+  {
+   "code": "SYR",
+   "name": "Syrian Arab Republic",
+   "region": "MNA",
+   "method": "R",
+   "answer": "no",
+   "row": 517
+  },
+  {
+   "code": "STP",
+   "name": "São Tomé and Principe",
+   "region": "AFR",
+   "method": "R",
+   "answer": "no",
+   "row": 451
+  },
+  {
+   "code": "TWN",
+   "name": "Taiwan, China",
+   "region": "EAP",
+   "method": "R",
+   "answer": "draft",
+   "row": 520
+  },
+  {
+   "code": "TJK",
+   "name": "Tajikistan",
+   "region": "ECA",
+   "method": "S",
+   "answer": "no",
+   "row": 523
+  },
+  {
+   "code": "TZA",
+   "name": "Tanzania",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 526
+  },
+  {
+   "code": "THA",
+   "name": "Thailand",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 529
+  },
+  {
+   "code": "TLS",
+   "name": "Timor-Leste",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 532
+  },
+  {
+   "code": "TGO",
+   "name": "Togo",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 535
+  },
+  {
+   "code": "TON",
+   "name": "Tonga",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 538
+  },
+  {
+   "code": "TTO",
+   "name": "Trinidad and Tobago",
+   "region": "LCR",
+   "method": "S",
+   "answer": "no",
+   "row": 541
+  },
+  {
+   "code": "TUN",
+   "name": "Tunisia",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 544
+  },
+  {
+   "code": "TKM",
+   "name": "Turkmenistan",
+   "region": "ECA",
+   "method": "R",
+   "answer": "no",
+   "row": 550
+  },
+  {
+   "code": "TUV",
+   "name": "Tuvalu",
+   "region": "EAP",
+   "method": "S",
+   "answer": "no",
+   "row": 553
+  },
+  {
+   "code": "TUR",
+   "name": "Türkiye",
+   "region": "ECA",
+   "method": "S",
+   "answer": "draft",
+   "row": 547
+  },
+  {
+   "code": "UGA",
+   "name": "Uganda",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 556
+  },
+  {
+   "code": "UKR",
+   "name": "Ukraine",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 559
+  },
+  {
+   "code": "ARE",
+   "name": "United Arab Emirates",
+   "region": "MNA",
+   "method": "S",
+   "answer": "yes",
+   "row": 562
+  },
+  {
+   "code": "GBR",
+   "name": "United Kingdom",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 565
+  },
+  {
+   "code": "USA",
+   "name": "United States of America",
+   "region": "NAM",
+   "method": "R",
+   "answer": "yes",
+   "row": 568
+  },
+  {
+   "code": "URY",
+   "name": "Uruguay",
+   "region": "LCR",
+   "method": "S",
+   "answer": "yes",
+   "row": 571
+  },
+  {
+   "code": "UZB",
+   "name": "Uzbekistan",
+   "region": "ECA",
+   "method": "S",
+   "answer": "yes",
+   "row": 574
+  },
+  {
+   "code": "VUT",
+   "name": "Vanuatu",
+   "region": "EAP",
+   "method": "S",
+   "answer": "draft",
+   "row": 577
+  },
+  {
+   "code": "VEN",
+   "name": "Venezuela, RB",
+   "region": "LCR",
+   "method": "R",
+   "answer": "no",
+   "row": 580
+  },
+  {
+   "code": "VNM",
+   "name": "Vietnam",
+   "region": "EAP",
+   "method": "S",
+   "answer": "yes",
+   "row": 583
+  },
+  {
+   "code": "WBG",
+   "name": "West Bank and Gaza",
+   "region": "MNA",
+   "method": "S",
+   "answer": "draft",
+   "row": 586
+  },
+  {
+   "code": "YEM",
+   "name": "Yemen",
+   "region": "MNA",
+   "method": "S",
+   "answer": "no",
+   "row": 589
+  },
+  {
+   "code": "ZMB",
+   "name": "Zambia",
+   "region": "AFR",
+   "method": "S",
+   "answer": "draft",
+   "row": 592
+  },
+  {
+   "code": "ZWE",
+   "name": "Zimbabwe",
+   "region": "AFR",
+   "method": "S",
+   "answer": "no",
+   "row": 595
+  }
+ ]
+}

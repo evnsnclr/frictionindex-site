@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Editions · Friction Index</title>
+<meta name="description" content="Recover a published edition, verify the original data files and reproduce the charts offline.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
+<link rel="stylesheet" href="assets/evidence.css?v=1ad84d1944906fab">
+<meta name="fi-manifest" content="13b590bb9df71c251a74bfe15b8c7a3df339411a95227881c1c4e1b429f33a78">
+<meta name="fi-day" content="2026-12-20">
+<meta name="fi-edition" content="edition-b516c99b09f2878fcbb4c0d749768afdd7f8594c">
+</head>
+<body data-page="editions">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead" id="top">
+  <p class="wordmark"><a href="./">Friction Index</a></p>
+  <nav class="site-nav" aria-label="Site">
+    <a href="./">Charts</a>
+    <a href="state.html">US</a>
+    <a href="world.html">World</a>
+    <a href="politics.html">Politics</a>
+    <a href="forecast.html">Forecasts</a>
+  </nav>
+  <div class="mast-rule" aria-hidden="true"></div>
+</header>
+<main id="main" class="page page-whole">
+  <div class="page-head">
+    <h1 class="page-title">Editions</h1>
+    <p class="page-aside"><a href="data.html">Data catalogue</a> · <a href="changes.html">Corrections</a></p>
+  </div>
+  <p id="load-error" class="notice" role="alert" hidden></p>
+  <p class="evidence-intro">A number can change after publication. Save the edition with your citation to keep the values, definitions, charts and source credits together.</p>
+  <div class="evidence-pair" id="edition-tools" hidden>
+    <section aria-labelledby="edition-title">
+      <h2 id="edition-title">This edition</h2>
+      <p id="edition-summary"></p>
+      <p class="evidence-links" id="edition-links"></p>
+      <details class="evidence-fold">
+        <summary>Check the download and reopen the charts</summary>
+        <p>Unzip the site, open a terminal in the extracted folder and run <code>shasum -a 256 -c SHA256SUMS</code> on macOS or <code>sha256sum -c SHA256SUMS</code> on Linux. Each listed file should pass.</p>
+        <p>To view the archived charts locally, run <code>python3 -m http.server 8000 --bind 127.0.0.1</code> there. Open <code>http://127.0.0.1:8000/</code>. Stop with Control+C.</p>
+        <p>On localhost, editions with checksums use the recorded data date for charts and freshness checks. The first two editions and the live site use your device clock. External sources can change. The archive contains the published data and site code. Private collectors, raw inputs and restricted records stay out.</p>
+      </details>
+    </section>
+    <section aria-labelledby="check-title">
+      <h2 id="check-title">Verify a file</h2>
+      <label for="edition-file">Original file from this edition</label>
+      <select id="edition-file"></select>
+      <p id="file-digest"></p>
+      <p class="evidence-links" id="file-links"></p>
+      <label class="file-choose" for="edition-input">Check a local copy <input type="file" id="edition-input"></label>
+      <p class="small" id="edition-result" role="status">Checked in this browser. Nothing is uploaded.</p>
+    </section>
+  </div>
+  <section class="sec" id="edition-history" hidden aria-labelledby="past-title">
+    <div class="sec-head"><h2 id="past-title" class="sec-name">Previous editions</h2></div>
+    <p class="evidence-intro">Times show when the public repository recorded a build, in UTC. An earlier chart can have several versions in one day. Choose a date to get the full site or compare files.</p>
+    <div class="evidence-choices">
+      <label for="edition-date">Public build <select id="edition-date"></select></label>
+      <p id="past-links" class="evidence-links"></p>
+    </div>
+    <p id="past-note" class="small"></p>
+    <p id="past-digest"></p>
+    <p class="small">The first two retained editions predate the full checksum list. Verify those downloads with the manifest hash and the per-file hashes in that manifest. Earlier chart snapshots cover selected values only.</p>
+  </section>
+  <section class="sec" id="reproduce" aria-labelledby="reproduce-title">
+    <div class="sec-head"><h2 class="sec-name" id="reproduce-title">Recalculate three results</h2></div>
+    <div class="reader-guide">
+      <p>In an unzipped edition, read <a href="reproduce.py">reproduce.py</a> and run <code>python3 -B reproduce.py</code> with Python 3.10 or later. It checks the listed files and recalculates three charts from their published rows. No packages, network calls or account are needed.</p>
+      <p>To compare the rows with source files, download any of these inputs, keep them compressed and pass the corresponding option after the command. Use your own filenames in place of the examples.</p>
+      <h3>Brazilian households</h3>
+      <p>Use <code>--brazil survey.zip</code> with the <a href="https://cetic.br/media/microdados/986/ict_households_2025_individuals_tables_ods_v1.0.zip">English survey tables</a>. The check reads estimates, sampling margins and weighted counts in M1 and compares them with our extraction from the Portuguese workbooks.</p>
+      <h3>Government guidelines</h3>
+      <p>Use <code>--govtech government.xlsx</code> with the <a href="https://datacatalogfiles.worldbank.org/ddh-published/0037889/DR0095721/WBG_GovTech_Dataset_Dec2025.xlsx">December 2025 World Bank workbook</a>. It compares the responses in three sheets. They share one underlying survey and desk review.</p>
+      <h3>General Debate speeches</h3>
+      <p>Use <code>--debate earlier.zip recent.csv</code> with the research copies for <a href="https://codeload.github.com/Phili17/Topics-in-UN-General-Debates/zip/a6370d0600ff42a8ec299854c7834d7d4cfddb2d">2010–24</a> and <a href="https://raw.githubusercontent.com/elena-urso/money-talks-ai-un/7b5ad35679d666d2e742c23df9f093195586531b/data/discorsi_2025.csv" download>2022–25</a>. The check matches the overlap and repeats the English text search. See the <a href="https://doi.org/10.7910/DVN/0TJX8Y">corpus and its authors</a>.</p>
+      <p>These checks use fixed file hashes. A changed upstream download needs investigation. To evaluate definitions or challenge an interpretation, <a href="review.html">check a result independently</a>.</p>
+    </div>
+  </section>
+  <section class="sec" aria-labelledby="limits-title">
+    <div class="sec-head"><h2 id="limits-title" class="sec-name">What can be reproduced?</h2></div>
+    <div class="reader-guide">
+      <p>These files show what Friction Index published, including any errors at that time. A matching hash establishes that the bytes match. Checking the result against the original survey or records is a separate step.</p>
+      <p>Use <a href="data.html">Data</a> for individual downloads and <a href="LICENSE-DATA.md">reuse terms</a> for each source. Source publishers retain their own rights. The <a href="https://github.com/evnsnclr/frictionindex-site/commits/main/">public history</a> starts with the oldest edition we could retain.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="colophon">
+  <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
+</footer>
+<div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<script src="assets/chart.js?v=dcb77df5b3c0e259"></script>
+<script src="assets/core.js?v=6cfc228bdf07c888"></script>
+<script src="assets/editions.js?v=60cd6d46725d5292"></script>
+</body>
+</html>

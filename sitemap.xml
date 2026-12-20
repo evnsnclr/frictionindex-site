@@ -7,6 +7,8 @@
   <url><loc>https://frictionindex.org/status.html</loc></url>
   <url><loc>https://frictionindex.org/about.html</loc></url>
   <url><loc>https://frictionindex.org/data.html</loc></url>
+  <url><loc>https://frictionindex.org/editions.html</loc></url>
+  <url><loc>https://frictionindex.org/review.html</loc></url>
   <url><loc>https://frictionindex.org/changes.html</loc></url>
   <url><loc>https://frictionindex.org/state.html</loc></url>
   <url><loc>https://frictionindex.org/politics.html</loc></url>
@@ -76,6 +78,7 @@
   <url><loc>https://frictionindex.org/s/imp_nvd_ai_cves.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_anthropic_aui.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_br_bills_ai.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_br_genai_use.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ca_business_ai_use.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_epoch_ai_dc_power_non_us.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_eu_datacentre_electricity_share.html</loc></url>
@@ -85,6 +88,7 @@
   <url><loc>https://frictionindex.org/s/intl_eurostat_genai_private.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_eurostat_genai_work.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_gov_releases_naming_ai.html</loc></url>
+  <url><loc>https://frictionindex.org/s/intl_govtech_ai_guidelines.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ie_datacentre_electricity_share.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ilo_clerks_employment.html</loc></url>
   <url><loc>https://frictionindex.org/s/intl_ilo_ict_employment.html</loc></url>

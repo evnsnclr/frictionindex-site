@@ -292,6 +292,7 @@
   }
 
   function updatedOf(d) {
+    if (d.history_date) { return C.parseDate(d.history_date); }
     var cc = FI.checkedChanged(id);
     if (cc && cc.changed != null) { return cc.changed; }
     return C.parseDate(FI.str(d.updated));
@@ -308,6 +309,7 @@
       if (up != null) { el.appendChild(document.createTextNode(' · ')); }
     }
     if (up != null) { el.appendChild(document.createTextNode('Updated ' + C.dateLabel(up))); }
+    if (!d.history_date) { FI.reviewLinks(el, meta.file); }
   }
 
   /* ---------- cite, share, export ---------- */
@@ -320,14 +322,18 @@
   function citation(d) {
     var src = FI.isObj(d.source) ? d.source : {};
     var site = store.site || {};
-    var link = asofLink() || (baseUrl() + '?id=' + encodeURIComponent(id));
+    var link = (asofInfo && asofInfo.vintage && asofLink()) || (baseUrl() + '?id=' + encodeURIComponent(id) +
+      (d._focus ? '&country=' + encodeURIComponent(d._focus) : '') + window.FIGeography.query(d));
     var parts = [FI.str(d.title) || id + '.'];
     parts[0] = parts[0].replace(/\.?$/, '.');
     parts.push('Friction Index' + (FI.str(site.maintainer) ? ' (maintainer ' + site.maintainer + ')' : '') + ', series ' + id + '.');
     if (FI.str(src.attribution) || FI.str(src.name)) { parts.push('Data: ' + (FI.str(src.attribution) || FI.str(src.name)).replace(/\.?$/, '.')); }
     if (FI.str(src.license)) { parts.push('License: ' + FI.str(src.license).replace(/\.?$/, '.')); }
     if (FI.str(src.retrieved)) { parts.push('Retrieved ' + src.retrieved + '.'); }
-    if (asofInfo && asofInfo.vintage) { parts.push('As of ' + asofInfo.vintage + '.'); }
+    if (asofInfo && asofInfo.vintage) { parts.push('Saved observations on ' + asofInfo.vintage + ' with present-day labels and source credit.'); }
+    var pin = FI.receipt(d.history_file || meta.file, d);
+    if (pin.archived_file) { parts.push('Original file ' + pin.archived_file); }
+    if (pin.original_file_sha256) { parts.push('Original file SHA-256 ' + pin.original_file_sha256 + '.'); }
     parts.push(link);
     return parts.join(' ');
   }
@@ -343,7 +349,7 @@
     var src = FI.isObj(d.source) ? d.source : {};
     return [
       'Source: ' + (FI.str(src.attribution) || FI.str(src.name)) + (FI.str(src.license) ? ' · License: ' + FI.str(src.license) : ''),
-      'Retrieved ' + FI.str(src.retrieved) + (asofInfo && asofInfo.vintage ? ' · as of ' + asofInfo.vintage : '') + ' · Friction Index · ' + (asofLink() || baseUrl() + '?id=' + id)
+      (d.history_date ? 'Saved values ' + d.history_date : 'Retrieved ' + FI.str(src.retrieved)) + ' · Friction Index · ' + (asofLink() || baseUrl() + '?id=' + id)
     ];
   }
   function copyText(text, what) {
@@ -360,18 +366,22 @@
 
   function renderShare(d, svgOf) {
     $('#citation').textContent = citation(d);
+    if (d.breakdown) {
+      document.addEventListener('geography-change', function () { $('#citation').textContent = citation(d); });
+    }
     var perm = function () {
       var focus = d._focus ? '&country=' + encodeURIComponent(d._focus) : '';
-      return baseUrl() + '?id=' + encodeURIComponent(id) + focus + FI.hashString(FI.hashExtra);
+      if (d.history_date) { return asofLink(); }
+      return baseUrl() + '?id=' + encodeURIComponent(id) + focus + window.FIGeography.query(d) + FI.hashString(FI.hashExtra);
     };
     var emb = function () {
-      var u = baseUrl().replace(/series\.html$/, 'embed.html') + '?id=' + encodeURIComponent(id) + (asofInfo && asofInfo.vintage ? '&asof=' + asofInfo.vintage : '') + FI.hashString(FI.hashExtra);
+      var u = baseUrl().replace(/series\.html$/, 'embed.html') + '?id=' + encodeURIComponent(id) + window.FIGeography.query(d) + (asofInfo && asofInfo.vintage ? '&asof=' + asofInfo.vintage : '') + FI.hashString(FI.hashExtra);
       return '<iframe src="' + u + '" width="100%" height="380" title="' + C.esc(FI.str(d.title) || id) + '" loading="lazy" style="border:0"></iframe>';
     };
     $('#act-link').onclick = function () { copyText(perm(), 'Link'); };
     $('#act-embed').onclick = function () { copyText(emb(), 'Embed code'); };
     $('#act-cite').onclick = function () { copyText(citation(d), 'Citation'); };
-    var info = function () { return { title: FI.str(d.title) || id, subtitle: FI.str(d.subtitle), lines: isSeriesLike(meta) ? exportLines() : [], credit: creditLines(d) }; };
+    var info = function () { return { title: FI.str(d.title) || id, subtitle: FI.str(d.subtitle), lines: isSeriesLike(meta) && !window.FIGeography.single(d) ? exportLines() : [], credit: creditLines(d) }; };
     var stamp = asofInfo && asofInfo.vintage ? '-asof-' + asofInfo.vintage : '';
     var png = $('#dl-png');
     png.onclick = function () { var el = svgOf(); if (el && window.FIExport) { window.FIExport.png(el, info(), id + stamp + '.png').catch(function () { FI.fail('PNG export failed in this browser.'); }); } };
@@ -395,6 +405,8 @@
       sv.onclick = function () { var el = svgOf(); if (el) { window.FIExport.svg(el, info(), id + stamp + '.svg'); } };
       links.push(sv);
     }
+    links.push(h('a', { href: 'editions.html?file=' + encodeURIComponent(d.history_file || meta.file), text: 'Verify original file' }));
+    if (!asof) { links.push(h('a', { href: 'review.html?file=' + encodeURIComponent(meta.file), text: 'Independent review' })); }
     var al = asofLink();
     if (al && !(asofInfo && asofInfo.vintage)) { links.push(h('a', { href: al, text: 'Earlier versions' })); }
     if (store.byId[id] && store.byId[id].kind === 'series') {
@@ -533,11 +545,24 @@
     el.hidden = false;
     el.textContent = '';
     if (asofInfo && asofInfo.points) {
-      el.appendChild(document.createTextNode('Earlier version: ' + C.dateLabel(C.parseDate(asofInfo.vintage)) + ' · '));
+      el.appendChild(document.createTextNode('Earlier version · ' + C.dateLabel(C.parseDate(asofInfo.vintage)) + ' · '));
       el.appendChild(h('a', { href: 'series.html?id=' + encodeURIComponent(id) + FI.hashString(FI.hashExtra), text: 'current version' }));
     } else {
-      el.appendChild(document.createTextNode('No earlier version on ' + asof + ' · '));
+      el.appendChild(document.createTextNode(asofInfo && asofInfo.invalid ? 'History could not be verified · ' : 'No earlier version on ' + asof + ' · '));
       el.appendChild(h('a', { href: 'series.html?id=' + encodeURIComponent(id), text: 'current version' }));
+    }
+    el.append(' · ', h('a', { href: 'editions.html', text: 'Full editions' }));
+    if (!FI.vintageYears(id).length) { return; }
+    var picker = h('input', { type: 'date', value: asof, id: 'history-date' });
+    var go = h('button', { type: 'button', class: 'btn', text: 'Show saved values' });
+    go.onclick = function () {
+      if (FI.realDay(picker.value)) {
+        location.assign('series.html?id=' + encodeURIComponent(id) + '&asof=' + picker.value + FI.hashString(FI.hashExtra));
+      }
+    };
+    el.append(h('span', { class: 'history-date' }, [h('label', { for: 'history-date', text: 'On or before' }), picker, go]));
+    if (asofInfo && asofInfo.points) {
+      el.append(h('span', { class: 'history-explain', text: 'Only the main values, counts, period flags and segments were saved. Labels, units and source credit come from the current catalogue. Use a full edition to recover all fields.' }));
     }
   }
 
@@ -565,19 +590,40 @@
     return load.then(function (d) {
       raw = d;
       if (!raw) { $('#title').textContent = meta.title || id; unavailable('This series is not available right now.'); return; }
+      if (!FI.sameEdition(meta.file, raw)) { editionError(); return; }
       var vp = asof ? FI.loadVintage(id, asof) : Promise.resolve(null);
       return vp.then(function (vi) {
         asofInfo = vi;
         doc = raw;
-        if (vi && vi.points) {
-          doc = {};
-          Object.keys(raw).forEach(function (k) { doc[k] = raw[k]; });
-          doc.points = vi.points;
-          doc.lines = [];
+        if (vi && !vi.points) {
+          $('#title').textContent = FI.str(raw.title) || id;
+          asofNote();
+          unavailable('No saved chart is available for this date. Choose another date or open a full edition.');
+          return;
+        }
+        if (vi) {
+          doc = FI.historicalData(raw, vi);
+          store.series[id] = doc;
+          store.releases = [];
+          state.rel = false;
+          $('#t-rel').hidden = true;
         }
         if (!store.byId[id]) { store.byId[id] = meta; }
         renderHead(doc);
+        if (!asof) { window.FIGeography.mount(doc, $('#geographic-detail')); }
         asofNote();
+        if (window.FIGeography.single(doc)) {
+          $('.series-layout').hidden = true;
+          $('#subtitle').hidden = true;
+          $('#geographic-detail').classList.add('single-wave');
+          sourceLine(doc);
+          sourceRows($('#meta'), doc);
+          renderTable();
+          renderShare(doc, function () { return window.FIGeography.snapshot(doc); });
+          $('#dl-csv').textContent = 'Overall CSV';
+          document.documentElement.classList.add('fi-ready');
+          return;
+        }
         syncViewToggle();
         FI.$$('[data-view]').forEach(function (b) {
           b.addEventListener('click', function () { state.view = b.getAttribute('data-view'); FI.writeHash(true, FI.hashExtra); redraw(); });
@@ -590,8 +636,7 @@
         var dl = $('#meta'); dl.textContent = ''; sourceRows(dl, doc);
         renderReadout(); renderTable();
         renderShare(doc, function () { return $('#main-chart svg'); });
-        nextLine();
-        relatedExtras();
+        if (!asof) { nextLine(); relatedExtras(); }
         FI.bindControls(redraw, FI.hashExtra);
         /* below the chart: the newest items of a link list from the same publishers, closed behind its heading so the
            words on the first screen do not depend on this week's titles */
@@ -601,12 +646,17 @@
     });
   }
 
+  function editionError() {
+    $('#title').textContent = meta.title || id;
+    unavailable('This file could not be verified against the page edition. Reload over HTTPS or open the archive on localhost.');
+  }
   /* geo, mix, windows, international: the file's own picture at page width (its own heading removed: the h1 names it) */
   function extraFlow() {
     FI.$$('.series-only').forEach(function (el) { el.hidden = true; });
     FI.$$('.ranges').forEach(function (el) { if (el.querySelector('[data-range]')) { el.parentNode.removeChild(el); } });
     return FI.loadJSON(FI.ROOT + meta.file).then(function (d) {
       if (!FI.isObj(d)) { $('#title').textContent = meta.title || id; unavailable('This file is not available right now.'); return; }
+      if (!FI.sameEdition(meta.file, d)) { editionError(); return; }
       doc = d;
       renderHead(d);
       var host = $('#intl-host');
@@ -691,11 +741,18 @@
       if (legacy && !id) { var it = store.items.filter(function (x) { return x.file === legacy; })[0]; if (it) { id = it.id; } }
       meta = FI.validId(id) ? FI.metaOf(id) : null;
       if (!meta) { $('#title').textContent = 'Not found'; unavailable('No series with this name.'); return; }
+      if ((new URLSearchParams(location.search).has('asof') && !FI.realDay(a)) || (asof && !isSeriesLike(meta))) {
+        $('#title').textContent = meta.title || id;
+        asof = asof || 'this date';
+        asofNote();
+        unavailable('This date or dataset has no saved series. Use a full edition for the original files.');
+        return;
+      }
       /* files with a page of their own */
       var own = { members: 'politics.html#members', forecast: 'forecast.html', forecast_grading: 'forecast.html#graded', forecast_compare: 'forecast.html' }[meta.kind];
       if (own) { location.replace(own); return; }
       var chart = isSeriesLike(meta) ? seriesFlow() : extraFlow();
-      var guide = FI.loadJSON(FI.ROOT + 'data/reading_notes.json').then(function (notes) {
+      var guide = asof ? Promise.resolve() : FI.loadJSON(FI.ROOT + 'data/reading_notes.json').then(function (notes) {
         if (!FI.isObj(notes) || !FI.isObj(notes.by_id) || typeof notes.by_id[id] !== 'string') { return; }
         $('#reading-text').textContent = notes.by_id[id];
         $('#reading-date').textContent = FI.str(notes.reviewed);

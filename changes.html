@@ -10,9 +10,12 @@
 <title>Changes · Friction Index</title>
 <meta name="description" content="Track AI use, work, public opinion and politics alongside frontier model releases, in the US and around the world.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=e729aeeb98488c22">
-<link rel="stylesheet" href="assets/extras.css?v=b6506da7e4151328">
+<link rel="stylesheet" href="assets/style.css?v=4de69bca74f7966b">
+<link rel="stylesheet" href="assets/extras.css?v=ceac190a58c6294e">
 <link rel="alternate" type="application/atom+xml" title="Friction Index: what changed" href="feed.xml">
+<meta name="fi-manifest" content="13b590bb9df71c251a74bfe15b8c7a3df339411a95227881c1c4e1b429f33a78">
+<meta name="fi-day" content="2026-12-20">
+<meta name="fi-edition" content="edition-b516c99b09f2878fcbb4c0d749768afdd7f8594c">
 </head>
 <body data-page="changes">
 <a class="skip" href="#main">Skip to content</a>
@@ -30,13 +33,14 @@
 <main id="main" class="page page-whole">
   <div class="page-head">
     <h1 class="page-title">Changes</h1>
+    <p class="page-aside"><a href="editions.html">Past editions and checksums</a></p>
   </div>
   <p id="load-error" class="notice" role="alert" hidden></p>
   <details class="more" id="corrections">
     <summary>Corrections · December 20, 2026</summary>
     <div class="reader-guide">
       <p>These examples compare the December 19 edition with our December 20 review. Source updates can revise the figures again. The daily feed below also includes routine updates.</p>
-      <p><a href="about.html#contribute">Report an error or suggest a source</a></p>
+      <p><a href="about.html#contribute">Report an error or suggest a source</a> · <a href="review.html">Independently check a result</a></p>
       <h3>Model scores and dates</h3>
       <p>Some charts used different editions of Epoch’s data. Using a single edition changed the November 2026 <a href="series.html?id=tl_eci_open_gap">open-weight gap</a> from 11.16 to 11.41 index points. The <a href="timeline.html">access timeline</a> now distinguishes rollout to a particular audience from the date in the model catalogue.</p>
       <h3>Registration and award counts</h3>
@@ -47,6 +51,74 @@
       <p>We removed a misleading percentage option for <a href="series.html?id=exp_ipeds_ai_degrees">degrees</a>. The second number is a count of institutions. When a true denominator is zero, a share is undefined.</p>
     </div>
   </details>
+  <details class="more" id="audit-differences">
+    <summary>What differed in the source check · December 20, 2026</summary>
+    <div class="reader-guide">
+      <p>We compared 40,353 values across 153 datasets and the model catalogue. We found 42 differences across eight datasets. A difference can reflect a revised source, an unfinished month or a collection error. The comparisons below are frozen in time.</p>
+      <p><strong>Published</strong> means the <a href="https://github.com/evnsnclr/frictionindex-site/tree/bb112572c5b0bb6ddb12a96695fcde6673c00116">first corrected edition</a>. <strong>Check</strong> means the separate input used for that calculation. Those inputs can be earlier or later. Links in the table open current charts.</p>
+      <p><a href="https://github.com/evnsnclr/frictionindex-site/tree/02775768110757562fa03ee036a305379579432e">Preceding site</a> · <a href="editions.html">Archived downloads</a> · <button class="btn" type="button" id="difference-export">Download all 42 comparisons</button></p>
+      <h3>Incomplete December records</h3>
+      <p>The two crawler measures use the same sample of news sites. The LeRobot comparison includes a count of repositories and the accounts or organizations that published them.</p>
+      <table class="audit-pairs" aria-label="Other differences, December 2026">
+        <thead><tr><th scope="col">Measure</th><th scope="col">Published</th><th scope="col">Check</th></tr></thead>
+        <tbody>
+          <tr data-id="law_federal_ai_bills" data-period="2026-12" data-field="v"><th scope="row"><a href="series.html?id=law_federal_ai_bills">Federal bills</a></th><td>16</td><td>15</td></tr>
+          <tr data-id="resp_crec_ai" data-period="2026-12" data-field="count"><th scope="row"><a href="series.html?id=resp_crec_ai">Congressional Record items</a></th><td>59</td><td>54</td></tr>
+          <tr data-id="imp_federal_register_ai_docs" data-period="2026-12" data-field="v"><th scope="row"><a href="series.html?id=imp_federal_register_ai_docs">Federal Register documents</a></th><td>15</td><td>13</td></tr>
+          <tr data-id="resp_news_sites_blocking_ai_crawlers" data-period="2026-12" data-field="n"><th scope="row"><a href="series.html?id=resp_news_sites_blocking_ai_crawlers">AI crawlers · sites checked</a></th><td>155</td><td>160</td></tr>
+          <tr data-id="resp_news_sites_blocking_ai_crawlers" data-period="2026-12" data-field="v"><th scope="row"><a href="series.html?id=resp_news_sites_blocking_ai_crawlers">AI crawlers · sites blocking</a></th><td>71.0%</td><td>71.2%</td></tr>
+          <tr data-id="resp_news_sites_blocking_gptbot" data-period="2026-12" data-field="n"><th scope="row"><a href="series.html?id=resp_news_sites_blocking_gptbot">GPTBot · sites checked</a></th><td>155</td><td>160</td></tr>
+          <tr data-id="resp_news_sites_blocking_gptbot" data-period="2026-12" data-field="v"><th scope="row"><a href="series.html?id=resp_news_sites_blocking_gptbot">GPTBot · sites blocking</a></th><td>57.4%</td><td>57.5%</td></tr>
+          <tr data-id="ctx_osm_alpr_mapped_us_ohsome" data-period="2026-12" data-field="v"><th scope="row"><a href="series.html?id=ctx_osm_alpr_mapped_us_ohsome">Mapped US plate readers</a></th><td>148,892</td><td>148,810</td></tr>
+          <tr data-id="exp_hf_lerobot_datasets" data-period="2026-12" data-field="repositories, namespaces"><th scope="row"><a href="series.html?id=exp_hf_lerobot_datasets">LeRobot repositories / namespaces</a></th><td>3,149 / 575</td><td>3,158 / 575</td></tr>
+        </tbody>
+      </table>
+      <h3>GitHub topic counts</h3>
+      <p>These <a href="series.html?id=exp_github_llm_genai_repos">repositories</a> are grouped by creation month. Searches count public repositories tagged “llm” or “generative-ai” at retrieval. Later changes to tags, visibility and the index can revise even a closed month.</p>
+      <p>The check matched an earlier saved history. A third search on December 20 found 16,691 repositories for the incomplete month. That later count is separate from this table.</p>
+      <table class="audit-pairs" aria-label="Differences in GitHub topic counts">
+        <thead><tr><th scope="col">Creation month</th><th scope="col">Published</th><th scope="col">Check</th></tr></thead>
+        <tbody>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2022-02" data-field="v"><th scope="row">2022-02</th><td>25</td><td>24</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2022-05" data-field="v"><th scope="row">2022-05</th><td>28</td><td>27</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2022-12" data-field="v"><th scope="row">2022-12</th><td>85</td><td>84</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2023-01" data-field="v"><th scope="row">2023-01</th><td>85</td><td>84</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2023-10" data-field="v"><th scope="row">2023-10</th><td>625</td><td>624</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2023-11" data-field="v"><th scope="row">2023-11</th><td>651</td><td>650</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2024-02" data-field="v"><th scope="row">2024-02</th><td>897</td><td>896</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2024-03" data-field="v"><th scope="row">2024-03</th><td>1,000</td><td>999</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2024-04" data-field="v"><th scope="row">2024-04</th><td>1,021</td><td>1,019</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2024-05" data-field="v"><th scope="row">2024-05</th><td>1,088</td><td>1,089</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2024-06" data-field="v"><th scope="row">2024-06</th><td>1,085</td><td>1,084</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2024-10" data-field="v"><th scope="row">2024-10</th><td>1,253</td><td>1,252</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2024-11" data-field="v"><th scope="row">2024-11</th><td>1,217</td><td>1,218</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2025-01" data-field="v"><th scope="row">2025-01</th><td>1,448</td><td>1,446</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2025-05" data-field="v"><th scope="row">2025-05</th><td>2,330</td><td>2,331</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2025-07" data-field="v"><th scope="row">2025-07</th><td>2,729</td><td>2,726</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2025-08" data-field="v"><th scope="row">2025-08</th><td>2,565</td><td>2,561</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2025-09" data-field="v"><th scope="row">2025-09</th><td>2,375</td><td>2,374</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2025-10" data-field="v"><th scope="row">2025-10</th><td>2,655</td><td>2,654</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2025-11" data-field="v"><th scope="row">2025-11</th><td>3,011</td><td>3,009</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2025-12" data-field="v"><th scope="row">2025-12</th><td>3,851</td><td>3,849</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-01" data-field="v"><th scope="row">2026-01</th><td>4,834</td><td>4,824</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-02" data-field="v"><th scope="row">2026-02</th><td>6,992</td><td>6,987</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-03" data-field="v"><th scope="row">2026-03</th><td>11,681</td><td>11,669</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-04" data-field="v"><th scope="row">2026-04</th><td>12,554</td><td>12,532</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-05" data-field="v"><th scope="row">2026-05</th><td>14,030</td><td>14,016</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-06" data-field="v"><th scope="row">2026-06</th><td>17,935</td><td>17,898</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-07" data-field="v"><th scope="row">2026-07</th><td>19,730</td><td>19,632</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-08" data-field="v"><th scope="row">2026-08</th><td>18,153</td><td>18,112</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-09" data-field="v"><th scope="row">2026-09</th><td>18,746</td><td>18,692</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-10" data-field="v"><th scope="row">2026-10</th><td>24,431</td><td>24,375</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-11" data-field="v"><th scope="row">2026-11</th><td>24,719</td><td>24,659</td></tr>
+          <tr data-id="exp_github_llm_genai_repos" data-period="2026-12" data-field="v"><th scope="row">2026-12</th><td>15,667</td><td>14,905</td></tr>
+        </tbody>
+      </table>
+      <h3>One missing comparison</h3>
+      <p>All 107 closed monthly counts of <a href="series.html?id=imp_nvd_ai_cves">public CVE records</a> matched. A separate cached December figure was unavailable. We could rerun the collector, so we recorded the missing check separately.</p>
+      <p>These calculations are automated. <a href="review.html">Independent human reviews</a> cover specific questions and file versions.</p>
+    </div>
+  </details>
   <div id="chg-days"></div>
   <p class="small"><a href="feed.xml" type="application/atom+xml">Atom feed</a></p>
 </main>
@@ -55,8 +127,8 @@
   <p><a href="about.html">About</a> · <a href="data.html">Data</a> · <a id="foot-updated" href="status.html">Updated</a> · <a href="changes.html">Changes</a><span id="foot-extra"></span></p>
 </footer>
 <div id="fi-live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<script src="assets/chart.js?v=c24aed29efb79ae7"></script>
-<script src="assets/core.js?v=2ee20d2039bb2d6a"></script>
-<script src="assets/changes.js?v=5216d2010176d408"></script>
+<script src="assets/chart.js?v=dcb77df5b3c0e259"></script>
+<script src="assets/core.js?v=6cfc228bdf07c888"></script>
+<script src="assets/changes.js?v=0512960423174da5"></script>
 </body>
 </html>

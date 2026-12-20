@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T03:48:10Z",
+ "generated": "2026-12-20T07:04:55Z",
  "series": [
   {
    "id": "tl_eci_frontier",
@@ -1954,16 +1954,68 @@
    "last_point": "2026-07-01",
    "points": 5,
    "kind": "intl_series"
+  },
+  {
+   "id": "intl_br_genai_use",
+   "stage": "exposure",
+   "tier": "A",
+   "ok": true,
+   "skipped": null,
+   "updated": "2026-12-20",
+   "error": null,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "last_point": "2025-01-01",
+   "points": 1,
+   "kind": "intl_series"
+  },
+  {
+   "id": "intl_govtech_ai_guidelines",
+   "stage": "response",
+   "tier": "A",
+   "ok": true,
+   "skipped": null,
+   "updated": "2026-12-20",
+   "error": null,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "last_point": "2025-01-01",
+   "points": 1,
+   "kind": "intl_series"
   }
  ],
  "pipelines": [
   {
-   "script": "pipelines/business_names_ai.py",
+   "script": "pipelines/intl_br_genai.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 30,
+   "seconds": 8,
    "ran": "2026-12-20",
-   "last_line": "wrote data/series/exp_state_business_names_ai.json (144 points; latest 2026-12-01 = 39 partial)",
+   "last_line": "wrote data/intl/intl_br_genai_use.json (1 units, 1 points)",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "key_env": null
+  },
+  {
+   "script": "pipelines/intl_govtech.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 5,
+   "ran": "2026-12-20",
+   "last_line": "wrote data/intl/intl_govtech_ai_guidelines.json (1 units, 1 points)",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "key_env": null
+  },
+  {
+   "script": "pipelines/intl_un_debate.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 4,
+   "ran": "2026-12-20",
+   "last_line": "wrote data/intl/intl_un_debate_ai.json (1 units, 16 points)",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",
@@ -2143,6 +2195,18 @@
    "seconds": 8,
    "ran": "2026-12-20",
    "last_line": "wrote data/series/exp_btos_genai_staff.json (4 points)",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "key_env": null
+  },
+  {
+   "script": "pipelines/business_names_ai.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 30,
+   "ran": "2026-12-20",
+   "last_line": "wrote data/series/exp_state_business_names_ai.json (144 points; latest 2026-12-01 = 39 partial)",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",
@@ -2757,18 +2821,6 @@
    "seconds": 31,
    "ran": "2026-12-20",
    "last_line": "by year (matches/all): {'2016': '2/46274', '2017': '28/46333', '2018': '42/52776', '2019': '70/43451', '2020': '61/61952', '2021': '124/59447', '2022': '82/6121",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-20",
-   "key_env": null
-  },
-  {
-   "script": "pipelines/intl_un_debate.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 3,
-   "ran": "2026-12-20",
-   "last_line": "wrote data/intl/intl_un_debate_ai.json (1 units, 16 points)",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",

@@ -8,7 +8,18 @@
   var ROOT = (document.documentElement.getAttribute('data-root') || './').replace(/[^A-Za-z0-9./_-]/g, '');
   var now = new Date();
   var TODAY = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  var printedOn = TODAY;
   var DAY = 864e5;
+  // Locally served copies replay the data edition. Live sites still use the
+  // reader's real day, so delayed updates continue to trigger freshness notices.
+  var savedDay = document.querySelector('meta[name="fi-day"]');
+  if (savedDay && ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname) && realDay(savedDay.content)) {
+    TODAY = C.parseDate(savedDay.content);
+    if (TODAY !== printedOn && document.querySelector('footer.colophon')) {
+      document.querySelector('footer.colophon').append(h('p', { class: 'replay-day',
+        text: 'Local edition · Charts and freshness checks as of ' + savedDay.content }));
+    }
+  }
 
   /* ---------- DOM helpers ---------- */
 
@@ -76,12 +87,30 @@
     el.textContent = (document.documentElement.classList.contains('fi-ready') && settled >= requested) ? loadedText() : 'loading data: ' + settled + ' of ' + requested + ' files';
   }
   function loadedText() { return settled + ' data files loaded'; }
+  // Keep the actual response digest separate from parsed data. Transient CDN
+  // skew must not put a newer file's receipt on an older chart or export.
+  var responseDigests = new WeakMap();
+  var pageManifest = $('meta[name="fi-manifest"]');
+  async function readJSON(r) {
+    if (!r.ok) { return null; }
+    if (!pageManifest || !window.crypto || !window.crypto.subtle) { return r.json(); }
+    var bytes = await r.arrayBuffer();
+    var value = JSON.parse(new TextDecoder().decode(bytes));
+    if (value && typeof value === 'object') { responseDigests.set(value, await sha256(bytes)); }
+    return value;
+  }
+  function sameEdition(path, value, manifest) {
+    if (!pageManifest) { return true; } // plain source preview, no release claim
+    var file = store.files[path];
+    return !!file && responseDigests.get(manifest || store.manifest) === pageManifest.content &&
+      responseDigests.get(value) === file.sha256;
+  }
   function pump() {
     while (active < 10 && queue.length) {
       var job = queue.shift();
       active++;
       fetch(job.url, { cache: 'no-cache', credentials: 'omit' })
-        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(readJSON)
         .catch(function () { return null; })
         .then((function (j) { return function (val) { active--; settled++; progress(); j.resolve(val); pump(); }; })(job));
     }
@@ -544,10 +573,10 @@
     return copy;
   }
 
-  /* checked (the pipeline looked) vs changed (the data differed): from data/vintages/index.json */
+  /* Successful collection from status, changed values from the snapshot log. */
   function checkedChanged(id) {
     var v = isObj(store.vint[id]) ? store.vint[id] : null;
-    return v ? { checked: C.parseDate(str(v.checked)), changed: C.parseDate(str(v.last_vintage)), vintages: C.toNum(v.vintages) } : null;
+    return v ? { checked: C.parseDate(str((store.status[id] || {}).last_ok)), changed: C.parseDate(str(v.last_vintage)), vintages: C.toNum(v.vintages) } : null;
   }
 
   /* lines key: swatch + label per declared line */
@@ -1054,7 +1083,7 @@
 
   /* ---------- shared bits ---------- */
 
-  /* "N of M series · k stale · checked <date> · c changed": checked = the latest date a pipeline looked (vintage index),
+  /* "N of M series · k stale · checked <date> · c changed": checked = the latest successful collector date,
      changed = series whose data differed at that check */
   function checkSummary(ids) {
     var checked = null, changed = 0;
@@ -1098,7 +1127,7 @@
       var r = $('#t-rel'); if (r) { r.setAttribute('aria-pressed', state.rel ? 'true' : 'false'); }
       document.documentElement.classList.toggle('rel-on', state.rel);
       var pr = $('#print-ctx');
-      if (pr) { pr.textContent = 'Range: ' + (state.range === 'all' ? 'All' : state.range.toUpperCase()) + ' · printed ' + C.dateLabel(TODAY); }
+      if (pr) { pr.textContent = 'Range: ' + (state.range === 'all' ? 'All' : state.range.toUpperCase()) + ' · printed ' + C.dateLabel(printedOn); }
       $$('.ranges').forEach(function (g) {
         if (!g.querySelector('[data-range]')) { return; }
         var scope = g.closest('[data-chart-scope]') || g.parentElement;
@@ -1121,6 +1150,52 @@
     return sync;
   }
 
+  /* The release tag pins all built files. The digest refers to the original
+     manifest file, never to the reformatted CSV/JSON sent to a reader. */
+  function editionRef() {
+    var meta = $('meta[name="fi-edition"]');
+    return meta && /^edition-[a-f0-9]{40}$/.test(meta.content) ? meta.content : null;
+  }
+  function reviewLinks(parent, path, model) {
+    var meta = $('meta[name="fi-checks"]');
+    if (!meta || !store.files[path]) { return; }
+    var labels = { open: 'Open for independent review', changed: 'Review needed after revision',
+      disputed: 'Independent reviewer found a discrepancy', unclear: 'Independent check inconclusive',
+      confirmed: 'One result independently confirmed' };
+    JSON.parse(meta.content).forEach(function (entry) {
+      if (entry.file === path && entry.file_sha256 === store.files[path].sha256 && entry.model === (model || null)) {
+        var label = labels[entry.status];
+        parent.append(' · ', h('a', { href: 'review.html?task=' + encodeURIComponent(entry.id) + '#review-task',
+          text: label, title: entry.title, 'aria-label': label + '. ' + entry.title }));
+      }
+    });
+  }
+  function receipt(path, value) {
+    var file = store.files[path], ref = editionRef();
+    var stamp = $('meta[name="fi-manifest"]');
+    if (!file || !relPath(path) || !/^[a-f0-9]{64}$/.test(file.sha256) || !sameEdition(path, value)) { return {}; }
+    return { original_file: path, original_file_sha256: file.sha256,
+      edition_manifest_sha256: stamp ? stamp.content : '',
+      archived_file: ref ? 'https://raw.githubusercontent.com/evnsnclr/frictionindex-site/' + ref + '/' + path : '' };
+  }
+  function realDay(day) {
+    var t = C.parseDate(day);
+    return t != null && C.isoDate(t) === day;
+  }
+  /* Historical logs retain the core observations. Only take current labels
+     and units needed to read them. Exclude new overlays, estimates and notes. */
+  function historicalData(raw, record) {
+    var doc = { points: record.points, lines: [], updated: record.vintage,
+      history_file: record.path, history_date: record.vintage, source: {},
+      subtitle: 'Saved observations. Labels, units and attribution follow the current catalogue.' };
+    ['id', 'title', 'cadence', 'format', 'population', 'measure_kind', 'denominator', 'n_role', 'default_view',
+      'sample', 'unit', 'stage', 'chain'].forEach(function (k) { if (raw[k] != null) { doc[k] = raw[k]; } });
+    ['name', 'attribution', 'url', 'license'].forEach(function (k) {
+      if (raw.source && raw.source[k]) { doc.source[k] = raw.source[k]; }
+    });
+    if (responseDigests.has(record)) { responseDigests.set(doc, responseDigests.get(record)); }
+    return doc;
+  }
   /* export header: title, subtitle, population, attribution, licence, retrieval date, citation (CSV comment lines / JSON object) */
   function exportMeta(id, s, extra) {
     s = s || {};
@@ -1131,6 +1206,7 @@
       attribution: str(src.attribution) || str(src.name), source_sha256: str(src.data_sha256), source_url: safeUrl(src.url) || '', licence: str(src.license),
       licence_ids: licenceIds(m.file || ''), retrieved: str(src.retrieved), updated: str(s.updated), id: id
     };
+    Object.assign(out, receipt(s.history_file || m.file, s));
     Object.keys(extra || {}).forEach(function (k) { out[k] = extra[k]; });
     return out;
   }
@@ -1160,7 +1236,7 @@
       groups.forEach(function (g) {
         (g.points || []).forEach(function (p) {
           Object.keys(p).forEach(function (k) {
-            if (/^[vnk]_[a-zA-Z0-9_]+$/.test(k) && fields.indexOf(k) < 0) { fields.push(k); }
+            if ((/^[vnk]_[a-zA-Z0-9_]+$/.test(k) || /^(moe|ci95_low|ci95_high|wave|field_start|field_end)$/.test(k)) && fields.indexOf(k) < 0) { fields.push(k); }
           });
         });
       });
@@ -1241,23 +1317,34 @@
     return out.sort();
   }
   function applyVintage(text, asof) {
-    var state = null, last = null, first = null;
-    String(text || '').split('\n').forEach(function (line) {
-      if (!line.trim()) { return; }
+    var state = null, last = null, first = null, previous = null;
+    var lines = String(text || '').split('\n');
+    for (var i = 0; i < lines.length; i++) {
+      if (!lines[i].trim()) { continue; }
       var rec;
-      try { rec = JSON.parse(line); } catch (e) { return; }
-      if (!isObj(rec) || rec.kind === 'obs' || typeof rec.vintage !== 'string') { return; }
+      try { rec = JSON.parse(lines[i]); } catch (e) { return { invalid: true }; }
+      if (!isObj(rec)) { return { invalid: true }; }
+      if (rec.kind === 'obs') { continue; }
+      if (!realDay(rec.vintage) || (previous && rec.vintage < previous) ||
+          (rec.kind !== 'base' && (rec.kind !== 'delta' || !previous)) || !Array.isArray(rec.set) ||
+          (rec.drop != null && !Array.isArray(rec.drop))) { return { invalid: true }; }
       if (first == null) { first = rec.vintage; }
-      if (rec.vintage > asof) { return; }
-      if (rec.kind === 'base' || !state) { state = {}; }
-      (Array.isArray(rec.set) ? rec.set : []).forEach(function (r) { if (Array.isArray(r) && typeof r[0] === 'string') { state[r[0]] = r; } });
-      (Array.isArray(rec.drop) ? rec.drop : []).forEach(function (t) { delete state[t]; });
+      previous = rec.vintage;
+      if (rec.vintage > asof) { continue; }
+      if (rec.kind === 'base') { state = Object.create(null); }
+      for (var t of rec.drop || []) {
+        if (!Object.prototype.hasOwnProperty.call(state, t)) { return { invalid: true }; }
+        delete state[t];
+      }
+      for (var row of rec.set) {
+        if (!Array.isArray(row) || !realDay(row[0]) || !isObj(row[2])) { return { invalid: true }; }
+        state[row[0]] = row;
+      }
       last = rec;
-    });
+    }
     if (!state || !last) { return { first: first }; }
     var pts = Object.keys(state).sort().map(function (t) {
-      var r = state[t], f = isObj(r[2]) ? r[2] : {};
-      var p = { t: t, v: r[1] };
+      var r = state[t], f = r[2], p = { t: t, v: r[1] };
       if (f.p) { p.partial = true; }
       if (f.n != null) { p.n = f.n; }
       if (f.s != null) { p.segment = f.s; }
@@ -1265,21 +1352,33 @@
     });
     return { points: pts, vintage: last.vintage, as_of: last.as_of || last.vintage, label: str(last.label), first: first };
   }
-  /* resolves {points, vintage, as_of, label} or {none: true, first} */
-  function loadVintage(id, asof) {
-    var years = vintageYears(id).filter(function (y) { return y <= +asof.slice(0, 4); }).reverse();
+  async function sha256(bytes) {
+    if (!window.crypto || !window.crypto.subtle) { return null; }
+    var digest = await window.crypto.subtle.digest('SHA-256', bytes);
+    return Array.from(new Uint8Array(digest), function (b) { return b.toString(16).padStart(2, '0'); }).join('');
+  }
+  async function loadVintage(id, asof) {
+    if (!sameEdition('data/vintages/index.json', store.vint)) { return { invalid: true }; }
     var all = vintageYears(id);
-    /* periods redefined (a cadence change): versions before that date are of other periods, not earlier versions of these */
     var rd = isObj(store.vint[id]) ? str(store.vint[id].redefined) : '';
-    if (rd && asof < rd) { return Promise.resolve({ none: true, first: all.length ? all[0] : null }); }
-    function tryYear(i) {
-      if (i >= years.length) { return Promise.resolve({ none: true, first: all.length ? all[0] : null }); }
-      return loadText(ROOT + 'data/vintages/' + id + '/' + years[i] + '.jsonl').then(function (txt) {
-        var r = applyVintage(txt, asof);
-        return r.points ? r : tryYear(i + 1);
-      });
+    if (!realDay(asof) || (rd && asof < rd)) { return { none: true }; }
+    for (var y of all.slice().reverse()) {
+      if (y > +asof.slice(0, 4)) { continue; }
+      var path = 'data/vintages/' + id + '/' + y + '.jsonl';
+      var txt = await loadText(ROOT + path);
+      if (!txt) { return { invalid: true }; }
+      var digest = await sha256(new TextEncoder().encode(txt));
+      if (!store.files[path] || (digest && store.files[path].sha256 !== digest) || (!digest && pageManifest)) { return { invalid: true }; }
+      var r = applyVintage(txt, asof);
+      if (r.invalid) { return r; }
+      if (r.points) {
+        if (rd && r.vintage < rd) { return { none: true }; }
+        r.path = path;
+        responseDigests.set(r, digest);
+        return r;
+      }
     }
-    return tryYear(0);
+    return { none: true };
   }
 
   /* plain short names: publisher before a colon / parenthesis / release tag; licence before its first qualifier */
@@ -1309,6 +1408,8 @@
   function stateHref(code) { return 'state.html' + (typeof code === 'string' && /^[A-Z]{2}$/.test(code) ? '?st=' + code : ''); }
 
   var FI = window.FI = {
+    editionRef: editionRef, receipt: receipt, sameEdition: sameEdition, reviewLinks: reviewLinks,
+    realDay: realDay, historicalData: historicalData, sha256: sha256,
     C: C, ROOT: ROOT, TODAY: TODAY, DAY: DAY, $: $, $$: $$, h: h, str: str, isObj: isObj, safeUrl: safeUrl, hostOf: hostOf,
     extLink: extLink, feedbackLink: feedbackLink, relPath: relPath, validId: validId, loadedText: loadedText, loadJSON: loadJSON, loadCore: loadCore, loadSeries: loadSeries,
     store: store, state: state, readHash: readHash, writeHash: writeHash, hashString: hashString, onState: onState, hashExtra: null,

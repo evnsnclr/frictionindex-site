@@ -120,14 +120,14 @@
 
   function saveTable(rows, focus, peer, annual) {
     var data = [['dataset_id', 'measure', 'country', 'period', 'value', 'unit', 'base_period', 'base_value',
-      'change', 'change_unit', 'notes', 'source', 'retrieved', 'attribution', 'licence']];
+      'change', 'change_unit', 'notes', 'source', 'retrieved', 'attribution', 'licence', 'original_file_sha256', 'archived_file']];
     rows.forEach(function (r) {
       var doc = r.doc, source = FI.exportMeta(doc.id, doc, {});
       function add(code, v, pair) {
         if (!code) { return; }
         data.push([doc.id, doc.title, code, r.t, pair ? pair.current : v, unit(doc, false),
           pair && pair.t, pair && pair.old, pair && pair.value, pair ? unit(doc, true) : '',
-          r.notes.join(' · '), source.source_url, source.retrieved, source.attribution, source.licence]);
+          r.notes.join(' · '), source.source_url, source.retrieved, source.attribution, source.licence, source.original_file_sha256, source.archived_file]);
       }
       add(focus, r.a, r.left);
       add(peer, r.b, r.right);
@@ -194,11 +194,27 @@
       var label = annual ? 'change' : 'measure';
       $('#country-desc').textContent = rows.length ? k + ' · ' + rows.length + ' ' + label + (rows.length === 1 ? '' : 's') +
         (other ? ' · ' + paired + ' with ' + other : '') : 'No comparable year for ' + k + '. Try Latest values.';
+      var missing = $('#country-missing');
+      var omitted = sets.filter(function (set) {
+        return !rows.some(function (r) { return r.doc.id === set.doc.id && (!other || r.b != null); });
+      });
+      missing.replaceChildren(h('p', { class: 'geo-caption', text: 'A missing value may reflect timing, survey design or coverage. It does not count as zero. Language audiences and single-country surveys are outside this table.' }));
+      var gaps = h('ul', { class: 'geo-gaps' });
+      omitted.forEach(function (set) {
+        var reason = [k, other].filter(Boolean).filter(function (code) {
+          return !set.dates.some(function (t) { return set.byDate[t][code]; });
+        }).map(function (code) { return names[code]; });
+        gaps.appendChild(h('li', null, [h('a', { href: '#' + set.doc.id, text: set.doc.title }), ' · ' +
+          (reason.length ? 'No complete value for ' + reason.join(' or ') : annual ? 'No comparable year' : 'No shared period or definition')]));
+      });
+      missing.appendChild(gaps);
+      $('#missing-coverage summary').textContent = omitted.length + ' of ' + sets.length + ' measures without ' + (other ? 'a comparable pair' : annual ? 'a comparable year' : 'a complete value');
       $('#country-gaps').textContent = k === 'EU' ? 'EU totals describe different populations across measures. European Commission releases describe one institution.' : '';
       if (writeUrl || params.has('country') || params.has('peer')) {
         document.querySelectorAll('#world .world-item .intl-card').forEach(function (art) { window.FIIntl.focus(art, k, other); });
       }
       if (writeUrl) {
+        params = new URLSearchParams(location.search);
         params.set('country', k); params.set('peer', other);
         if (annual) { params.set('view', 'change'); } else { params.delete('view'); }
         history.replaceState(null, '', location.pathname + '?' + params);
@@ -225,6 +241,7 @@
     });
     var national = $('#national-links');
     singles.filter(Boolean).forEach(function (doc) {
+      if (doc.id === window.FIGeography.policy) { return; }
       var pts = doc.points.filter(function (p) { return !p.partial && C.toNum(p.v) != null; });
       var last = pts[pts.length - 1];
       if (!last) { return; }
@@ -245,10 +262,12 @@
       var debate = items.find(function (x) { return x.id === window.FIDebate.id; });
       var singles = items.filter(function (x) { return x.kind === 'intl_series' && x !== debate; });
       var docs = [], jobs = [], national = [];
-      if (debate) { jobs.push(FI.loadJSON(FI.ROOT + debate.file).then(window.FIDebate.mount)); }
+      if (debate) { jobs.push(FI.loadJSON(FI.ROOT + debate.file).then(function (doc) {
+        window.FIDebate.mount(doc); window.FIGeography.mount(doc);
+      })); }
       singles.forEach(function (it, i) {
         jobs.push(FI.loadJSON(FI.ROOT + it.file).then(function (doc) {
-          if (FI.isObj(doc) && Array.isArray(doc.points)) { national[i] = doc; }
+          if (FI.isObj(doc) && Array.isArray(doc.points)) { national[i] = doc; window.FIGeography.mount(doc); }
         }));
       });
       var host = $('#world');

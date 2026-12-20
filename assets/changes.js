@@ -53,8 +53,20 @@
 
   function boot() {
     function openCorrections() {
-      if (location.hash === '#corrections') { $('#corrections').open = true; }
+      if (['#corrections', '#audit-differences'].includes(location.hash)) { $(location.hash).open = true; }
     }
+    $('#difference-export').addEventListener('click', function () {
+      var rows = [['edition', 'dataset_id', 'field', 'month', 'published', 'comparison', 'original_file']];
+      var revision = 'bb112572c5b0bb6ddb12a96695fcde6673c00116';
+      FI.$$('.audit-pairs tbody tr').forEach(function (tr) {
+        var id = tr.dataset.id;
+        rows.push([revision, id, tr.dataset.field, tr.dataset.period, tr.cells[1].textContent.replace(/,/g, ''),
+          tr.cells[2].textContent.replace(/,/g, ''), 'https://raw.githubusercontent.com/evnsnclr/frictionindex-site/' +
+          revision + '/data/series/' + id + '.json']);
+      });
+      var contents = rows.map(function (row) { return row.map(FI.csvCell).join(','); }).join('\r\n');
+      FI.download('source-comparisons-2026-12-20.csv', contents + '\r\n', 'text/csv');
+    });
     openCorrections();
     window.addEventListener('hashchange', openCorrections);
     FI.loadCore({ series: true, extras: false }).then(function (ok) {

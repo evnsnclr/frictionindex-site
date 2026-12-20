@@ -90,6 +90,7 @@
       if (FI.tabular(d)) {
         button = h('button', { type: 'button', class: 'btn', text: 'CSV', 'aria-label': 'CSV: ' + name });
         button.addEventListener('click', function () {
+          if (!FI.sameEdition(e.file, d)) { FI.fail('File and edition could not be matched. Reload before downloading.'); return; }
           var text = FI.csvOf(d, FI.exportMeta(e.id, d, {}));
           if (text) { FI.download(e.id + '.csv', text, 'text/csv'); }
           else { FI.fail('This measure has no tabular data. Use its JSON download.'); }
@@ -101,6 +102,9 @@
       ]);
       tb.appendChild(tr);
       var countries = d && (d.countries || []).map(function (c) { return c.name + ' ' + c.iso2; }).join(' ');
+      if (d && Array.isArray(d.breakdown)) {
+        countries += ' ' + d.breakdown.map(function (g) { return [g.name, g.iso2, g.code, g.label_pt].filter(Boolean).join(' '); }).join(' ');
+      }
       if (d && d.names) {
         countries += ' ' + Object.keys(d.names).map(function (code) { return code + ' ' + d.names[code]; }).join(' ');
       }

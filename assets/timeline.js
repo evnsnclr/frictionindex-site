@@ -320,6 +320,7 @@
     $('#tl-heading').textContent = current.name;
     $('#tl-scope').textContent = current.access;
     $('#tl-cite').replaceChildren(FI.extLink(current.source, current.provider + ' announcement ↗'));
+    FI.reviewLinks($('#tl-cite'), 'data/overlays/access.json', current.id);
     showDates();
     cursor = null;
     $('#tl-key').textContent = 'The ' + n + '-month averages use blue dots and omit the shaded month. ' +
@@ -373,6 +374,7 @@
       const entry = FI.store.byId[id] || FI.store.itemById[id];
       if (entry) { docs[id] = await FI.loadJSON(FI.ROOT + entry.file); }
     })]);
+    if (!FI.sameEdition('data/overlays/access.json', access)) { throw new Error('Access dates differ from this edition'); }
     milestones = access.milestones.filter(m => FI.validId(m.id) && FI.safeUrl(m.source) && C.parseDate(m.date) != null);
     if (!milestones.length) { throw new Error('No milestones'); }
     $('#tl-sources-heading').textContent = milestones.length + ' selected milestones · reviewed ' + C.dateLabel(C.parseDate(access.reviewed));
