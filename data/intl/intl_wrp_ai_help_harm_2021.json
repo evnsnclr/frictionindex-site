@@ -525,9 +525,9 @@
   "url": "https://github.com/lrfoundation/world_risk_poll_data/releases/tag/2021",
   "license": "CC BY-SA 4.0 (stated in the source repository); derived figures must be shared under the same licence",
   "attribution": "Lloyd's Register Foundation World Risk Poll 2021, conducted by Gallup",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-21"
  },
  "refresh": "static; re-run only if the 2021 release changes",
  "pipeline": "pipelines/intl_wrp_ai_attitudes.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

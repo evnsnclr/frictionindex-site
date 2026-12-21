@@ -194,18 +194,18 @@
   },
   {
    "t": "2026-10-01",
-   "v": 64.6,
+   "v": 64.3,
    "partial": true,
-   "n": 802,
-   "v_d": 62.9,
-   "v_r": 77.0,
-   "v_i": 60.0,
-   "n_d": 361,
-   "k_d": 227,
-   "n_r": 178,
-   "k_r": 137,
-   "n_i": 230,
-   "k_i": 138
+   "n": 824,
+   "v_d": 62.3,
+   "v_r": 77.2,
+   "v_i": 59.7,
+   "n_d": 369,
+   "k_d": 230,
+   "n_r": 184,
+   "k_r": 142,
+   "n_i": 238,
+   "k_i": 142
   }
  ],
  "breaks": [
@@ -213,15 +213,15 @@
    "t": "2024-04-01"
   }
  ],
- "data_through": "2026-12-18",
+ "data_through": "2026-12-20",
  "source": {
   "name": "AI Daily (Jason Jeffrey Jones Productions)",
   "url": "https://jasonjones.ninja/social-science-dashboard-inator/jjjp-ai-daily-dashboard/",
   "license": "CC BY, version not stated (the publisher: \"free for anyone to use under a Creative Commons Attribution license\")",
   "attribution": "Jason Jeffrey Jones, AI Daily by Jason Jeffrey Jones Productions",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-21"
  },
  "refresh": "weekly; the publisher adds answers every day; a quarter is partial until an answer dated after it arrives",
  "pipeline": "pipelines/pol_ai_support_by_party.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-21"
 }

@@ -9,11 +9,11 @@
  },
  "att_hn_ai_stories": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 62,
-  "hash": "1bf06e8ae0c159e3b77a4a55cd3343ad169d2c39",
-  "last_vintage": "2026-12-20",
-  "vintages": 9
+  "checked": "2026-12-21",
+  "checks": 63,
+  "hash": "09984faf5f0196bc8d484d1fcde678d0d3e4886b",
+  "last_vintage": "2026-12-21",
+  "vintages": 10
  },
  "att_mastodon_social_ai_tag": {
   "cadence": "daily",
@@ -225,8 +225,8 @@
  },
  "exp_exempt_orgs_naming_ai": {
   "cadence": "annual",
-  "checked": "2026-12-20",
-  "checks": 50,
+  "checked": "2026-12-21",
+  "checks": 51,
   "hash": "fc486d0f5b9324ba8652c1f357a8877b51f824fd",
   "last_vintage": "2026-12-17",
   "vintages": 1
@@ -393,11 +393,11 @@
  },
  "imp_court_ai_fabrications_us": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 62,
-  "hash": "cf46a6e3cee74afa85c54e10f89f0df908258689",
-  "last_vintage": "2026-12-18",
-  "vintages": 3
+  "checked": "2026-12-21",
+  "checks": 63,
+  "hash": "5b32273aa541666c7579d8e3a5f33ffc7c065adc",
+  "last_vintage": "2026-12-21",
+  "vintages": 4
  },
  "imp_epoch_ipsos_ai_job_tasks": {
   "cadence": "irregular",
@@ -417,8 +417,8 @@
  },
  "imp_federal_register_ai_docs": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 62,
+  "checked": "2026-12-21",
+  "checks": 63,
   "hash": "6f1c7b430c2e894c3f0671756a20268a7b7d7c6f",
   "last_vintage": "2026-12-19",
   "vintages": 5
@@ -457,16 +457,16 @@
  },
  "law_federal_ai_bills": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 62,
+  "checked": "2026-12-21",
+  "checks": 63,
   "hash": "ef4ed8643696b6c628654b350cdb9193f6cbd6e6",
   "last_vintage": "2026-12-20",
   "vintages": 7
  },
  "law_federal_ai_bills_title": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 62,
+  "checked": "2026-12-21",
+  "checks": 63,
   "hash": "ae304dfab3eb2536fa968642c77cd99a2928dc49",
   "last_vintage": "2026-12-19",
   "vintages": 4
@@ -497,40 +497,40 @@
  },
  "pol_ai_support_by_party": {
   "cadence": "quarterly",
-  "checked": "2026-12-20",
-  "checks": 18,
-  "hash": "b64f74485747c6021c32858c7604a2cd58d45bb9",
-  "last_vintage": "2026-12-19",
-  "vintages": 1
+  "checked": "2026-12-21",
+  "checks": 19,
+  "hash": "4a5afcd3fe94672905a363cf85f4d2b1af8cc3aa",
+  "last_vintage": "2026-12-21",
+  "vintages": 2
  },
  "pol_exec_orders_ai_share": {
   "cadence": "annual",
-  "checked": "2026-12-20",
-  "checks": 18,
+  "checked": "2026-12-21",
+  "checks": 19,
   "hash": "964b34400e1e3b9537a0b1e25e13bdd9ce7cdd10",
   "last_vintage": "2026-12-19",
   "vintages": 1
  },
  "pol_fed_ai_bills_bipartisan_share": {
   "cadence": "annual",
-  "checked": "2026-12-20",
-  "checks": 19,
+  "checked": "2026-12-21",
+  "checks": 20,
   "hash": "52e7d2d15b1ff53553d4192180a25df07639ae54",
   "last_vintage": "2026-12-19",
   "vintages": 1
  },
  "pol_fed_ai_bills_policy_area": {
   "cadence": "annual",
-  "checked": "2026-12-20",
-  "checks": 19,
+  "checked": "2026-12-21",
+  "checks": 20,
   "hash": "1403cfbb1ab4e433831c00eb31795c7bc44ebaea",
   "last_vintage": "2026-12-19",
   "vintages": 1
  },
  "pol_fed_ai_bills_sponsor_party": {
   "cadence": "annual",
-  "checked": "2026-12-20",
-  "checks": 19,
+  "checked": "2026-12-21",
+  "checks": 20,
   "hash": "1403cfbb1ab4e433831c00eb31795c7bc44ebaea",
   "last_vintage": "2026-12-19",
   "vintages": 1
@@ -666,8 +666,8 @@
  },
  "resp_regs_ai_dockets": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 60,
+  "checked": "2026-12-21",
+  "checks": 61,
   "hash": "1fce565757558f13fe309fd489351c83b9da3e7b",
   "last_vintage": "2026-12-18",
   "vintages": 2
@@ -906,16 +906,16 @@
  },
  "wiki_agi_views": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 62,
+  "checked": "2026-12-21",
+  "checks": 63,
   "hash": "33a01e4b4667a00c17a9edcd56f2d48e1613ed5a",
   "last_vintage": "2026-12-16",
   "vintages": 1
  },
  "wiki_ai_risk_views": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 62,
+  "checked": "2026-12-21",
+  "checks": 63,
   "hash": "5e4059a434adb78160a0a60a1d9163b3ed0a739c",
   "last_vintage": "2026-12-16",
   "vintages": 1

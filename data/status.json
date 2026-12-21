@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:23:53Z",
+ "generated": "2026-12-21T19:53:18Z",
  "series": [
   {
    "id": "tl_eci_frontier",
@@ -267,10 +267,10 @@
    "tier": "C",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-12-01",
    "points": 43
   },
@@ -345,10 +345,10 @@
    "tier": "A",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-12-01",
    "points": 239
   },
@@ -358,10 +358,10 @@
    "tier": "A",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-11-01",
    "points": 137
   },
@@ -371,10 +371,10 @@
    "tier": "A",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-11-01",
    "points": 131
   },
@@ -436,10 +436,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-12-01",
    "points": 408
   },
@@ -449,10 +449,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-12-01",
    "points": 120
   },
@@ -462,10 +462,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-01-01",
    "points": 10
   },
@@ -475,10 +475,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-01-01",
    "points": 6
   },
@@ -488,10 +488,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-01-01",
    "points": 10
   },
@@ -527,10 +527,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-18",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-18",
+   "last_ok": "2026-12-21",
    "last_point": "2026-12-01",
    "points": 96
   },
@@ -540,10 +540,10 @@
    "tier": "A",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-12-01",
    "points": 396
   },
@@ -876,11 +876,11 @@
    "id": "exp_sec_10k_naming_ai",
    "stage": "exposure",
    "tier": "C",
-   "ok": true,
+   "ok": false,
    "skipped": null,
    "updated": "2026-12-20",
-   "error": null,
-   "fail_streak": 0,
+   "error": "exit 2: FAILED (existing series left untouched): exp_sec_10k_naming_ai: 2 matches absent from the form index for 2026-10-01",
+   "fail_streak": 1,
    "last_ok": "2026-12-20",
    "last_point": "2026-10-01",
    "points": 32
@@ -889,11 +889,11 @@
    "id": "exp_sec_8k_naming_ai",
    "stage": "exposure",
    "tier": "C",
-   "ok": true,
+   "ok": false,
    "skipped": null,
    "updated": "2026-12-20",
-   "error": null,
-   "fail_streak": 0,
+   "error": "exit 2: FAILED (existing series left untouched): exp_sec_10k_naming_ai: 2 matches absent from the form index for 2026-10-01",
+   "fail_streak": 1,
    "last_ok": "2026-12-20",
    "last_point": "2026-12-01",
    "points": 96
@@ -902,11 +902,11 @@
    "id": "exp_sec_s1_naming_ai",
    "stage": "exposure",
    "tier": "C",
-   "ok": true,
+   "ok": false,
    "skipped": null,
    "updated": "2026-12-20",
-   "error": null,
-   "fail_streak": 0,
+   "error": "exit 2: FAILED (existing series left untouched): exp_sec_10k_naming_ai: 2 matches absent from the form index for 2026-10-01",
+   "fail_streak": 1,
    "last_ok": "2026-12-20",
    "last_point": "2026-10-01",
    "points": 32
@@ -930,10 +930,10 @@
    "tier": "A",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-01-01",
    "points": 9
   },
@@ -1242,10 +1242,10 @@
    "tier": "A",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "last_point": "2026-01-20",
    "points": 18
   },
@@ -1255,10 +1255,10 @@
    "tier": "C",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-19",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-19",
+   "last_ok": "2026-12-21",
    "last_point": "2026-10-01",
    "points": 12
   },
@@ -1358,7 +1358,7 @@
    "stage": "response",
    "tier": "B",
    "ok": false,
-   "skipped": "time budget",
+   "skipped": "waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)",
    "updated": "2026-12-18",
    "error": null,
    "fail_streak": 2,
@@ -1370,7 +1370,7 @@
    "stage": "response",
    "tier": "B",
    "ok": false,
-   "skipped": "time budget",
+   "skipped": "waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)",
    "updated": "2026-12-18",
    "error": null,
    "fail_streak": 2,
@@ -1625,10 +1625,10 @@
    "tier": "A",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "kind": "intl_cross_section"
   },
   {
@@ -1763,10 +1763,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "kind": "mix"
   },
   {
@@ -1775,10 +1775,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "kind": "geo"
   },
   {
@@ -1787,10 +1787,10 @@
    "tier": "B",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "kind": "members"
   },
   {
@@ -1823,7 +1823,7 @@
    "tier": "C",
    "ok": true,
    "skipped": null,
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "error": null,
    "fail_streak": 0,
    "last_ok": "2026-12-19",
@@ -2100,29 +2100,44 @@
  ],
  "pipelines": [
   {
-   "script": "pipelines/presidential_documents_ai.py",
+   "script": "pipelines/full_legiscan_ai_bills.py",
    "exit": 0,
-   "skipped": null,
-   "seconds": 75,
-   "ran": "2026-12-20",
-   "last_line": "GovInfo calls: 42",
+   "skipped": "waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)",
+   "seconds": 0,
+   "ran": "2026-12-21",
+   "last_line": "skipped: waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)",
    "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "fail_streak": 1,
+   "last_ok": "2026-12-18",
    "key_env": [
-    "DATA_GOV_API_KEY"
-   ]
+    "LEGISCAN_API_KEY"
+   ],
+   "note": "waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)"
+  },
+  {
+   "script": "pipelines/geo_legiscan_bills.py",
+   "exit": null,
+   "skipped": "waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)",
+   "seconds": 0,
+   "ran": "2026-12-21",
+   "last_line": "",
+   "fail_streak": 1,
+   "last_ok": "2026-12-18",
+   "key_env": [
+    "LEGISCAN_API_KEY"
+   ],
+   "note": "waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)"
   },
   {
    "script": "pipelines/full_hallucination_cases.py",
    "exit": 0,
    "skipped": null,
    "seconds": 2,
-   "ran": "2026-12-20",
+   "ran": "2026-12-21",
    "last_line": "wrote data/series/imp_court_ai_fabrications_us.json (43 points; partial ['2026-10-01', '2026-11-01', '2026-12-01'])",
    "attempts": 1,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": null
   },
   {
@@ -2130,126 +2145,164 @@
    "exit": 0,
    "skipped": null,
    "seconds": 4,
-   "ran": "2026-12-20",
+   "ran": "2026-12-21",
    "last_line": "wrote data/series/imp_federal_register_ai_docs.json (396 points, 1994-01-01..2026-12-01, total matches 1381; reworded-only 22; latest closed month 2026-11-01: s",
    "attempts": 1,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": null
   },
   {
-   "script": "pipelines/full_osm_alpr_ohsome.py",
+   "script": "pipelines/pol_ai_support_by_party.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 2,
+   "ran": "2026-12-21",
+   "last_line": "pol_ai_support_by_party: 12 points; latest 2026-10-01 = 64.3 partial",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-21",
+   "key_env": null
+  },
+  {
+   "script": "pipelines/pol_exec_orders_ai.py",
    "exit": 0,
    "skipped": null,
    "seconds": 4,
-   "ran": "2026-12-20",
-   "last_line": "wrote data/series/ctx_osm_alpr_mapped_us_ohsome.json (155 points 2014-02-01=1 .. 2026-12-01=149031)",
+   "ran": "2026-12-21",
+   "last_line": "pol_exec_orders_ai_share: 18 points; latest 2026-01-20 = 6 partial",
    "attempts": 1,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
-   "key_env": [
-    "OHSOME_API_KEY"
-   ]
-  },
-  {
-   "script": "pipelines/wikipedia.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 7,
-   "ran": "2026-12-20",
-   "last_line": "wrote data/series/wiki_ai_risk_views.json: 131 points, 2015-11-01..2026-11-01, 30,090 views · Nov 2026",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": null
   },
   {
    "script": "pipelines/govinfo_ai_bills.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 7,
-   "ran": "2026-12-20",
+   "seconds": 8,
+   "ran": "2026-12-21",
    "last_line": "wrote data/series/law_federal_ai_bills_title.json (120 points; latest 2026-12-01 = 12 partial)",
    "attempts": 1,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": [
     "DATA_GOV_API_KEY"
    ]
   },
   {
+   "script": "pipelines/wikipedia.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 6,
+   "ran": "2026-12-21",
+   "last_line": "wrote data/series/wiki_ai_risk_views.json: 131 points, 2015-11-01..2026-11-01, 30,090 views · Nov 2026",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-21",
+   "key_env": null
+  },
+  {
    "script": "pipelines/full_hn_ai_stories.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 10,
-   "ran": "2026-12-20",
+   "seconds": 11,
+   "ran": "2026-12-21",
    "last_line": "wrote data/series/att_hn_ai_stories.json (239 points)",
    "attempts": 1,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": null
   },
   {
    "script": "pipelines/pol_federal_ai_bills.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 11,
-   "ran": "2026-12-20",
-   "last_line": "check against law_federal_ai_bills_title (2026-12-20): 429 bills here, 429 there; yearly totals equal",
+   "seconds": 21,
+   "ran": "2026-12-21",
+   "last_line": "check against law_federal_ai_bills_title (2026-12-21): 429 bills here, 429 there; yearly totals equal",
    "attempts": 1,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": [
     "DATA_GOV_API_KEY"
    ]
+  },
+  {
+   "script": "pipelines/intl_wrp_ai_attitudes.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 2,
+   "ran": "2026-12-21",
+   "last_line": "unmapped: []",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-21",
+   "key_env": null
   },
   {
    "script": "pipelines/full_govinfo_ai_bills.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 28,
-   "ran": "2026-12-20",
+   "seconds": 30,
+   "ran": "2026-12-21",
    "last_line": "wrote data/series/law_federal_ai_bills.json (408 points; 1541 bills; partial months: ['2026-11-01', '2026-12-01'])",
    "attempts": 1,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": [
     "DATA_GOV_API_KEY"
    ]
   },
   {
-   "script": "pipelines/beigebook_ai.py",
+   "script": "pipelines/irs_exempt_orgs_ai.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 1,
-   "ran": "2026-12-20",
-   "last_line": "wrote data/series/att_beigebook_districts_naming_ai.json (80 points; latest 2026-11-01 = 9)",
+   "seconds": 9,
+   "ran": "2026-12-21",
+   "last_line": "wrote data/series/exp_exempt_orgs_naming_ai.json (9 points; latest 2026-01-01 = 191 partial)",
    "attempts": 1,
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": null
   },
   {
-   "script": "pipelines/github_llm_repos.py",
+   "script": "pipelines/regulations_ai_dockets.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 733,
-   "ran": "2026-12-20",
-   "last_line": "wrote data/series/exp_github_llm_genai_repos.json (84 points)",
+   "seconds": 52,
+   "ran": "2026-12-21",
+   "last_line": "wrote data/series/resp_regs_ai_dockets.json (96 points; latest 2026-12-01 = 21 partial)",
    "attempts": 1,
    "fail_streak": 0,
+   "last_ok": "2026-12-21",
+   "key_env": [
+    "DATA_GOV_API_KEY"
+   ]
+  },
+  {
+   "script": "pipelines/sec_ai_filings.py",
+   "exit": 2,
+   "skipped": null,
+   "seconds": 125,
+   "ran": "2026-12-21",
+   "last_line": "FAILED (existing series left untouched): exp_sec_10k_naming_ai: 2 matches absent from the form index for 2026-10-01",
+   "attempts": 1,
+   "fail_streak": 1,
    "last_ok": "2026-12-20",
-   "key_env": null
+   "key_env": [
+    "FRICTION_CONTACT"
+   ]
   },
   {
    "script": "pipelines/qa.py",
    "exit": 0,
    "skipped": null,
    "seconds": null,
-   "ran": "2026-12-20",
+   "ran": "2026-12-21",
    "last_line": "blocking failures 0",
    "fail_streak": 0,
-   "last_ok": "2026-12-20",
+   "last_ok": "2026-12-21",
    "key_env": null
   },
   {
@@ -2391,6 +2444,18 @@
    "seconds": 4,
    "ran": "2026-12-20",
    "last_line": "wrote data/series/imp_epoch_ipsos_ai_job_tasks.json (2 points)",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "key_env": null
+  },
+  {
+   "script": "pipelines/beigebook_ai.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 1,
+   "ran": "2026-12-20",
+   "last_line": "wrote data/series/att_beigebook_districts_naming_ai.json (80 points; latest 2026-11-01 = 9)",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",
@@ -2625,21 +2690,6 @@
    "key_env": null
   },
   {
-   "script": "pipelines/full_legiscan_ai_bills.py",
-   "exit": 0,
-   "skipped": "waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)",
-   "seconds": 0,
-   "ran": "2026-12-19",
-   "last_line": "skipped: waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)",
-   "attempts": 1,
-   "fail_streak": 1,
-   "last_ok": "2026-12-18",
-   "key_env": [
-    "LEGISCAN_API_KEY"
-   ],
-   "note": "waiting for source allowance (LegiScan's monthly allowance of 10,000 queries is used up; resets 1 January)"
-  },
-  {
    "script": "pipelines/full_localview_datacenters.py",
    "exit": 0,
    "skipped": null,
@@ -2690,6 +2740,20 @@
    "key_env": null
   },
   {
+   "script": "pipelines/full_osm_alpr_ohsome.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 4,
+   "ran": "2026-12-20",
+   "last_line": "wrote data/series/ctx_osm_alpr_mapped_us_ohsome.json (155 points 2014-02-01=1 .. 2026-12-01=149031)",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "key_env": [
+    "OHSOME_API_KEY"
+   ]
+  },
+  {
    "script": "pipelines/genai_tracker.py",
    "exit": 0,
    "skipped": null,
@@ -2726,17 +2790,16 @@
    "key_env": null
   },
   {
-   "script": "pipelines/geo_legiscan_bills.py",
-   "exit": null,
-   "skipped": "time budget",
-   "seconds": 0,
-   "ran": "2026-12-18",
-   "last_line": "",
-   "fail_streak": 1,
-   "last_ok": "2026-12-18",
-   "key_env": [
-    "LEGISCAN_API_KEY"
-   ]
+   "script": "pipelines/github_llm_repos.py",
+   "exit": 0,
+   "skipped": null,
+   "seconds": 733,
+   "ran": "2026-12-20",
+   "last_line": "wrote data/series/exp_github_llm_genai_repos.json (84 points)",
+   "attempts": 1,
+   "fail_streak": 0,
+   "last_ok": "2026-12-20",
+   "key_env": null
   },
   {
    "script": "pipelines/gov_releases_ai.py",
@@ -3077,30 +3140,6 @@
    "key_env": null
   },
   {
-   "script": "pipelines/intl_wrp_ai_attitudes.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 22,
-   "ran": "2026-12-20",
-   "last_line": "unmapped: []",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-20",
-   "key_env": null
-  },
-  {
-   "script": "pipelines/irs_exempt_orgs_ai.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 37,
-   "ran": "2026-12-20",
-   "last_line": "wrote data/series/exp_exempt_orgs_naming_ai.json (9 points; latest 2026-01-01 = 191 partial)",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-20",
-   "key_env": null
-  },
-  {
    "script": "pipelines/labor_actions_ai.py",
    "exit": 0,
    "skipped": null,
@@ -3210,30 +3249,6 @@
    "key_env": null
   },
   {
-   "script": "pipelines/pol_ai_support_by_party.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 4,
-   "ran": "2026-12-19",
-   "last_line": "pol_ai_support_by_party: 11324 answers (2 rows unusable), 10942 with a party group, 12 quarters, through 2026-12-18; 1 request",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-19",
-   "key_env": null
-  },
-  {
-   "script": "pipelines/pol_exec_orders_ai.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 4,
-   "ran": "2026-12-20",
-   "last_line": "pol_exec_orders_ai_share: 1580 executive orders, 45 naming AI, 18 periods; 4 requests",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-20",
-   "key_env": null
-  },
-  {
    "script": "pipelines/pol_naiom_by_party.py",
    "exit": 0,
    "skipped": null,
@@ -3246,31 +3261,17 @@
    "key_env": null
   },
   {
-   "script": "pipelines/regulations_ai_dockets.py",
+   "script": "pipelines/presidential_documents_ai.py",
    "exit": 0,
    "skipped": null,
-   "seconds": 56,
-   "ran": "2026-12-18",
-   "last_line": "wrote data/series/resp_regs_ai_dockets.json (96 points; latest 2026-12-01 = 21 partial)",
-   "attempts": 1,
-   "fail_streak": 0,
-   "last_ok": "2026-12-18",
-   "key_env": [
-    "DATA_GOV_API_KEY"
-   ]
-  },
-  {
-   "script": "pipelines/sec_ai_filings.py",
-   "exit": 0,
-   "skipped": null,
-   "seconds": 106,
+   "seconds": 75,
    "ran": "2026-12-20",
-   "last_line": "requests: 82",
+   "last_line": "GovInfo calls: 42",
    "attempts": 1,
    "fail_streak": 0,
    "last_ok": "2026-12-20",
    "key_env": [
-    "FRICTION_CONTACT"
+    "DATA_GOV_API_KEY"
    ]
   },
   {

@@ -511,9 +511,9 @@
   "url": "https://open.gsa.gov/api/regulationsgov/",
   "license": "US federal government data; comments are public submissions",
   "attribution": "Regulations.gov, GSA eRulemaking Program",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-21"
  },
  "refresh": "agencies post comments continuously; current month partial",
  "pipeline": "pipelines/regulations_ai_dockets.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-21"
 }

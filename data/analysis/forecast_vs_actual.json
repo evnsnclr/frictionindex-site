@@ -10,7 +10,7 @@
  "population": "forecast points of data/forecasts/ai2027.json dated on or before the run date",
  "measure_kind": "amount",
  "forecast": "ai2027",
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "inputs": [
   "ai2027",
   "tl_ai_chip_stock_h100e",
@@ -517,5 +517,5 @@
   }
  ],
  "pipeline": "pipelines/m_forecast_vs_actual.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }

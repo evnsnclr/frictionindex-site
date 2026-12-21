@@ -1,8 +1,25 @@
 {
  "id": "feed",
  "title": "What changed",
- "n": 42,
+ "n": 43,
  "items": [
+  {
+   "date": "2026-12-21",
+   "from": 103,
+   "id": "imp_court_ai_fabrications_us",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 2,
+   "t": "2026-04-01",
+   "to": 104,
+   "title": "US rulings on AI fabrications: Apr 2026 revised from 103 to 104; 2 periods revised",
+   "series_title": "US rulings on AI fabrications",
+   "stage": "impact",
+   "chain": true,
+   "uid": "urn:uuid:ae035302-41aa-5c11-8d14-b943d828a9ae"
+  },
   {
    "date": "2026-12-20",
    "from": 3.124,
@@ -785,5 +802,5 @@
   "tl_robot_papers_ai_share"
  ],
  "pipeline": "pipelines/m_build_feed.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-21"
 }
