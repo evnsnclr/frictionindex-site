@@ -1049,9 +1049,9 @@
   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
   "license": "US federal government work (public domain, 17 U.S.C. 105)",
   "attribution": "CISA; FBI IC3",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-22"
  },
  "refresh": "listings update daily; the current month is partial",
  "pipeline": "pipelines/us_cyber_agencies_ai.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-22"
 }

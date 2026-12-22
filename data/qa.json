@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:53:16Z",
+ "generated": "2026-12-22T18:03:51Z",
  "summary": {
   "series": 102,
   "series_by_worst_status": {
@@ -105,7 +105,7 @@
    "fail": 0
   },
   "blocking_failures": [],
-  "run_date": "2026-12-21",
+  "run_date": "2026-12-22",
   "computed_breaks": {
    "exp_nsf_ai_awards": [
     {
@@ -270,7 +270,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 50,
+      "days_since_last_period_end": 51,
       "max_lag_days": 450
      }
     },
@@ -514,7 +514,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -522,15 +522,15 @@
      "rule": "revisions",
      "status": "pass",
      "detail": {
-      "entries": 9,
+      "entries": 10,
       "revised_periods": 1,
-      "upward": 8,
+      "upward": 9,
       "downward": 0,
       "settling_periods": 0,
       "lag_unit": "months",
       "suggested_partial_periods": 1,
       "current_trailing_partial": 1,
-      "basis": "1 revised period(s) over 9 entries (2026-12-16..2026-12-20); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
+      "basis": "1 revised period(s) over 10 entries (2026-12-16..2026-12-21); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
       "revisions": [
        {
         "t": "2026-12-01",
@@ -624,6 +624,18 @@
         "pct": 2.77,
         "from_as_of": "2026-12-20",
         "to_as_of": "2026-12-20",
+        "lag_periods_min": 0,
+        "lag_periods_max": 0,
+        "tail_position_before": 0
+       },
+       {
+        "t": "2026-12-01",
+        "from": 2894,
+        "to": 3061,
+        "delta": 167.0,
+        "pct": 5.77,
+        "from_as_of": "2026-12-20",
+        "to_as_of": "2026-12-21",
         "lag_periods_min": 0,
         "lag_periods_max": 0,
         "tail_position_before": 0
@@ -837,7 +849,7 @@
      "detail": {
       "last_point": "2026-12-14",
       "last_complete": "2026-11-30",
-      "days_since_last_period_end": 1,
+      "days_since_last_period_end": 2,
       "max_lag_days": 21
      }
     },
@@ -1088,7 +1100,7 @@
      "detail": {
       "last_point": "2026-12-14",
       "last_complete": "2026-11-30",
-      "days_since_last_period_end": 1,
+      "days_since_last_period_end": 2,
       "max_lag_days": 21
      }
     },
@@ -1273,7 +1285,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -1436,7 +1448,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -1715,7 +1727,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -1914,7 +1926,7 @@
      "detail": {
       "last_point": "2026-05-01",
       "last_complete": "2026-05-01",
-      "days_since_last_period_end": 204,
+      "days_since_last_period_end": 205,
       "max_lag_days": 240
      }
     },
@@ -2127,7 +2139,7 @@
      "detail": {
       "last_point": "2026-05-01",
       "last_complete": "2026-05-01",
-      "days_since_last_period_end": 204,
+      "days_since_last_period_end": 205,
       "max_lag_days": 240
      }
     },
@@ -2326,7 +2338,7 @@
      "detail": {
       "last_point": "2026-05-01",
       "last_complete": "2026-05-01",
-      "days_since_last_period_end": 204,
+      "days_since_last_period_end": 205,
       "max_lag_days": 240
      }
     },
@@ -2465,7 +2477,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -2673,7 +2685,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -2835,7 +2847,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-09-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 120
      }
     },
@@ -3037,7 +3049,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -3244,7 +3256,7 @@
      "detail": {
       "last_point": "2026-09-01",
       "last_complete": "2026-09-01",
-      "days_since_last_period_end": 82,
+      "days_since_last_period_end": 83,
       "max_lag_days": 120
      }
     },
@@ -3390,7 +3402,7 @@
      "detail": {
       "last_point": "2025-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": 355,
+      "days_since_last_period_end": 356,
       "max_lag_days": 450
      }
     },
@@ -3555,7 +3567,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -3736,7 +3748,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -4153,7 +4165,7 @@
      "detail": {
       "last_point": "2026-11-16",
       "last_complete": "2026-11-16",
-      "days_since_last_period_end": 22,
+      "days_since_last_period_end": 23,
       "max_lag_days": 60
      }
     },
@@ -4328,7 +4340,7 @@
      "detail": {
       "last_point": "2026-11-16",
       "last_complete": "2026-11-16",
-      "days_since_last_period_end": 22,
+      "days_since_last_period_end": 23,
       "max_lag_days": 60
      }
     },
@@ -4467,7 +4479,7 @@
      "detail": {
       "last_point": "2026-11-16",
       "last_complete": "2026-11-16",
-      "days_since_last_period_end": 22,
+      "days_since_last_period_end": 23,
       "max_lag_days": 60
      }
     },
@@ -4662,7 +4674,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -4857,7 +4869,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -5001,7 +5013,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -5154,7 +5166,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -5541,7 +5553,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -5835,7 +5847,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -6544,7 +6556,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -6750,7 +6762,7 @@
      "detail": {
       "last_point": "2024-01-01",
       "last_complete": "2023-01-01",
-      "days_since_last_period_end": 720,
+      "days_since_last_period_end": 721,
       "max_lag_days": 450
      }
     },
@@ -6895,7 +6907,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -7073,7 +7085,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -7687,7 +7699,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-09-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -7951,7 +7963,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 200
      }
     },
@@ -8115,7 +8127,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-07-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -8336,7 +8348,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -8533,7 +8545,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-07-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -8700,7 +8712,7 @@
      "detail": {
       "last_point": "2025-10-01",
       "last_complete": "2025-10-01",
-      "days_since_last_period_end": 355,
+      "days_since_last_period_end": 356,
       "max_lag_days": 450
      }
     },
@@ -8844,7 +8856,7 @@
      "detail": {
       "last_point": "2026-06-23",
       "last_complete": "2026-06-23",
-      "days_since_last_period_end": 181,
+      "days_since_last_period_end": 182,
       "max_lag_days": 450
      }
     },
@@ -9001,7 +9013,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -9588,7 +9600,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -9846,7 +9858,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2025-12-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -10006,7 +10018,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-09-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -10014,15 +10026,15 @@
      "rule": "revisions",
      "status": "warn",
      "detail": {
-      "entries": 3,
-      "revised_periods": 1,
-      "upward": 1,
+      "entries": 4,
+      "revised_periods": 4,
+      "upward": 4,
       "downward": 0,
-      "settling_periods": 9,
+      "settling_periods": 11,
       "lag_unit": "months",
-      "suggested_partial_periods": 10,
+      "suggested_partial_periods": 12,
       "current_trailing_partial": 3,
-      "basis": "1 revised period(s) over 3 entries (2026-12-16..2026-12-18); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
+      "basis": "4 revised period(s) over 4 entries (2026-12-16..2026-12-21); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
       "revisions": [
        {
         "t": "2026-03-01",
@@ -10035,13 +10047,49 @@
         "lag_periods_min": 9,
         "lag_periods_max": 9,
         "tail_position_before": 9
+       },
+       {
+        "t": "2026-01-01",
+        "from": 92,
+        "to": 93,
+        "delta": 1.0,
+        "pct": 1.09,
+        "from_as_of": "2026-12-18",
+        "to_as_of": "2026-12-21",
+        "lag_periods_min": 11,
+        "lag_periods_max": 11,
+        "tail_position_before": 11
+       },
+       {
+        "t": "2026-04-01",
+        "from": 103,
+        "to": 104,
+        "delta": 1.0,
+        "pct": 0.97,
+        "from_as_of": "2026-12-18",
+        "to_as_of": "2026-12-21",
+        "lag_periods_min": 8,
+        "lag_periods_max": 8,
+        "tail_position_before": 8
+       },
+       {
+        "t": "2026-12-01",
+        "from": 26,
+        "to": 34,
+        "delta": 8.0,
+        "pct": 30.77,
+        "from_as_of": "2026-12-18",
+        "to_as_of": "2026-12-21",
+        "lag_periods_min": 0,
+        "lag_periods_max": 0,
+        "tail_position_before": 0
        }
       ]
      }
     }
    ],
    "computed_breaks": [],
-   "suggested_partial_periods": 10
+   "suggested_partial_periods": 12
   },
   {
    "id": "imp_epoch_ipsos_ai_job_tasks",
@@ -10163,7 +10211,7 @@
      "detail": {
       "last_point": "2026-11-13",
       "last_complete": "2026-11-13",
-      "days_since_last_period_end": 38,
+      "days_since_last_period_end": 39,
       "max_lag_days": 450
      }
     },
@@ -10308,7 +10356,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -10489,7 +10537,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -10696,7 +10744,7 @@
      "detail": {
       "last_point": "2026-07-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": 82,
+      "days_since_last_period_end": 83,
       "max_lag_days": 150
      }
     },
@@ -11134,7 +11182,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -11419,7 +11467,7 @@
        }
       ],
       "n_min": 0,
-      "n_median": 453.5
+      "n_median": 456.5
      }
     },
     {
@@ -11798,7 +11846,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -11996,7 +12044,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -12190,7 +12238,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -12335,7 +12383,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -12524,7 +12572,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-07-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -12532,20 +12580,34 @@
      "rule": "revisions",
      "status": "pass",
      "detail": {
-      "entries": 1,
-      "revised_periods": 0,
+      "entries": 2,
+      "revised_periods": 1,
       "upward": 0,
-      "downward": 0,
-      "settling_periods": null,
+      "downward": 1,
+      "settling_periods": 0,
       "lag_unit": "quarters",
-      "suggested_partial_periods": null,
+      "suggested_partial_periods": 1,
       "current_trailing_partial": 1,
-      "basis": "insufficient vintages (1 < 2)",
-      "revisions": []
+      "basis": "1 revised period(s) over 2 entries (2026-12-19..2026-12-21); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
+      "revisions": [
+       {
+        "t": "2026-10-01",
+        "from": 64.6,
+        "to": 64.3,
+        "delta": -0.29999999999999716,
+        "pct": -0.46,
+        "from_as_of": "2026-12-19",
+        "to_as_of": "2026-12-21",
+        "lag_periods_min": 0,
+        "lag_periods_max": 0,
+        "tail_position_before": 0
+       }
+      ]
      }
     }
    ],
-   "computed_breaks": []
+   "computed_breaks": [],
+   "suggested_partial_periods": 1
   },
   {
    "id": "pol_exec_orders_ai_share",
@@ -12705,7 +12767,7 @@
      "detail": {
       "last_point": "2026-01-20",
       "last_complete": "2025-01-20",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -12857,8 +12919,8 @@
        {
         "t": "2026-01-01",
         "n_prev": 91,
-        "n": 161,
-        "pct": 76.9
+        "n": 164,
+        "pct": 80.2
        }
       ],
       "n_moved": 3,
@@ -12872,7 +12934,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -13011,7 +13073,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -13150,7 +13212,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -13297,7 +13359,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -13444,7 +13506,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -13591,7 +13653,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -13738,7 +13800,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -13885,7 +13947,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -14024,7 +14086,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -14259,7 +14321,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -14630,7 +14692,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2024-07-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -15094,7 +15156,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -15334,7 +15396,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -15479,7 +15541,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -15686,7 +15748,7 @@
      "detail": {
       "last_point": "2026-07-01",
       "last_complete": "2026-06-01",
-      "days_since_last_period_end": 143,
+      "days_since_last_period_end": 144,
       "max_lag_days": 240
      }
     },
@@ -16115,7 +16177,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -16316,7 +16378,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -16617,7 +16679,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -16770,7 +16832,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -16946,7 +17008,7 @@
      "detail": {
       "last_point": "2024-12-01",
       "last_complete": "2024-12-01",
-      "days_since_last_period_end": 750,
+      "days_since_last_period_end": 751,
       "max_lag_days": 450
      }
     },
@@ -17312,7 +17374,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -17458,7 +17520,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -17652,7 +17714,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -17835,7 +17897,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -17992,7 +18054,7 @@
      "detail": {
       "last_point": "2026-11-13",
       "last_complete": "2026-11-13",
-      "days_since_last_period_end": 38,
+      "days_since_last_period_end": 39,
       "max_lag_days": 450
      }
     },
@@ -18139,7 +18201,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -18286,7 +18348,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -18427,7 +18489,7 @@
      "detail": {
       "last_point": "2025-10-01",
       "last_complete": "2025-10-01",
-      "days_since_last_period_end": 355,
+      "days_since_last_period_end": 356,
       "max_lag_days": 450
      }
     },
@@ -18571,7 +18633,7 @@
      "detail": {
       "last_point": "2026-06-23",
       "last_complete": "2026-06-23",
-      "days_since_last_period_end": 181,
+      "days_since_last_period_end": 182,
       "max_lag_days": 450
      }
     },
@@ -18747,7 +18809,7 @@
      "detail": {
       "last_point": "2024-12-01",
       "last_complete": "2024-12-01",
-      "days_since_last_period_end": 750,
+      "days_since_last_period_end": 751,
       "max_lag_days": 450
      }
     },
@@ -18888,7 +18950,7 @@
      "detail": {
       "last_point": "2026-06-07",
       "last_complete": "2026-06-07",
-      "days_since_last_period_end": 197,
+      "days_since_last_period_end": 198,
       "max_lag_days": 450
      }
     },
@@ -19064,7 +19126,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -19224,7 +19286,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -19400,7 +19462,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -19550,7 +19612,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -19799,7 +19861,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -19996,7 +20058,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -20172,7 +20234,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -20317,7 +20379,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -20870,7 +20932,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -21363,7 +21425,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -22038,7 +22100,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -22546,7 +22608,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -22685,7 +22747,7 @@
      "detail": {
       "last_point": "2025-01-01",
       "last_complete": "2024-01-01",
-      "days_since_last_period_end": 355,
+      "days_since_last_period_end": 356,
       "max_lag_days": 450
      }
     },
@@ -22829,7 +22891,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -23072,7 +23134,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -23309,7 +23371,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -23481,7 +23543,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -23663,7 +23725,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -23818,7 +23880,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 50,
+      "days_since_last_period_end": 51,
       "max_lag_days": 450
      }
     },
@@ -24062,7 +24124,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -24070,15 +24132,15 @@
      "rule": "revisions",
      "status": "pass",
      "detail": {
-      "entries": 9,
+      "entries": 10,
       "revised_periods": 1,
-      "upward": 8,
+      "upward": 9,
       "downward": 0,
       "settling_periods": 0,
       "lag_unit": "months",
       "suggested_partial_periods": 1,
       "current_trailing_partial": 1,
-      "basis": "1 revised period(s) over 9 entries (2026-12-16..2026-12-20); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
+      "basis": "1 revised period(s) over 10 entries (2026-12-16..2026-12-21); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
       "revisions": [
        {
         "t": "2026-12-01",
@@ -24172,6 +24234,18 @@
         "pct": 2.77,
         "from_as_of": "2026-12-20",
         "to_as_of": "2026-12-20",
+        "lag_periods_min": 0,
+        "lag_periods_max": 0,
+        "tail_position_before": 0
+       },
+       {
+        "t": "2026-12-01",
+        "from": 2894,
+        "to": 3061,
+        "delta": 167.0,
+        "pct": 5.77,
+        "from_as_of": "2026-12-20",
+        "to_as_of": "2026-12-21",
         "lag_periods_min": 0,
         "lag_periods_max": 0,
         "tail_position_before": 0
@@ -24385,7 +24459,7 @@
      "detail": {
       "last_point": "2026-12-14",
       "last_complete": "2026-11-30",
-      "days_since_last_period_end": 1,
+      "days_since_last_period_end": 2,
       "max_lag_days": 21
      }
     },
@@ -24636,7 +24710,7 @@
      "detail": {
       "last_point": "2026-12-14",
       "last_complete": "2026-11-30",
-      "days_since_last_period_end": 1,
+      "days_since_last_period_end": 2,
       "max_lag_days": 21
      }
     },
@@ -24821,7 +24895,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -24984,7 +25058,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -25263,7 +25337,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -25462,7 +25536,7 @@
      "detail": {
       "last_point": "2026-05-01",
       "last_complete": "2026-05-01",
-      "days_since_last_period_end": 204,
+      "days_since_last_period_end": 205,
       "max_lag_days": 240
      }
     },
@@ -25675,7 +25749,7 @@
      "detail": {
       "last_point": "2026-05-01",
       "last_complete": "2026-05-01",
-      "days_since_last_period_end": 204,
+      "days_since_last_period_end": 205,
       "max_lag_days": 240
      }
     },
@@ -25874,7 +25948,7 @@
      "detail": {
       "last_point": "2026-05-01",
       "last_complete": "2026-05-01",
-      "days_since_last_period_end": 204,
+      "days_since_last_period_end": 205,
       "max_lag_days": 240
      }
     },
@@ -26013,7 +26087,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -26221,7 +26295,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -26383,7 +26457,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-09-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 120
      }
     },
@@ -26585,7 +26659,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -26792,7 +26866,7 @@
      "detail": {
       "last_point": "2026-09-01",
       "last_complete": "2026-09-01",
-      "days_since_last_period_end": 82,
+      "days_since_last_period_end": 83,
       "max_lag_days": 120
      }
     },
@@ -26938,7 +27012,7 @@
      "detail": {
       "last_point": "2025-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": 355,
+      "days_since_last_period_end": 356,
       "max_lag_days": 450
      }
     },
@@ -27103,7 +27177,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -27284,7 +27358,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -27701,7 +27775,7 @@
      "detail": {
       "last_point": "2026-11-16",
       "last_complete": "2026-11-16",
-      "days_since_last_period_end": 22,
+      "days_since_last_period_end": 23,
       "max_lag_days": 60
      }
     },
@@ -27876,7 +27950,7 @@
      "detail": {
       "last_point": "2026-11-16",
       "last_complete": "2026-11-16",
-      "days_since_last_period_end": 22,
+      "days_since_last_period_end": 23,
       "max_lag_days": 60
      }
     },
@@ -28015,7 +28089,7 @@
      "detail": {
       "last_point": "2026-11-16",
       "last_complete": "2026-11-16",
-      "days_since_last_period_end": 22,
+      "days_since_last_period_end": 23,
       "max_lag_days": 60
      }
     },
@@ -28210,7 +28284,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -28405,7 +28479,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -28549,7 +28623,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -28702,7 +28776,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -29089,7 +29163,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -29383,7 +29457,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -30092,7 +30166,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -30298,7 +30372,7 @@
      "detail": {
       "last_point": "2024-01-01",
       "last_complete": "2023-01-01",
-      "days_since_last_period_end": 720,
+      "days_since_last_period_end": 721,
       "max_lag_days": 450
      }
     },
@@ -30443,7 +30517,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -30621,7 +30695,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -31235,7 +31309,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-09-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -31499,7 +31573,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 200
      }
     },
@@ -31663,7 +31737,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-07-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -31884,7 +31958,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -32081,7 +32155,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-07-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -32248,7 +32322,7 @@
      "detail": {
       "last_point": "2025-10-01",
       "last_complete": "2025-10-01",
-      "days_since_last_period_end": 355,
+      "days_since_last_period_end": 356,
       "max_lag_days": 450
      }
     },
@@ -32392,7 +32466,7 @@
      "detail": {
       "last_point": "2026-06-23",
       "last_complete": "2026-06-23",
-      "days_since_last_period_end": 181,
+      "days_since_last_period_end": 182,
       "max_lag_days": 450
      }
     },
@@ -32549,7 +32623,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -33136,7 +33210,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -33394,7 +33468,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2025-12-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -33554,7 +33628,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-09-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -33562,15 +33636,15 @@
      "rule": "revisions",
      "status": "warn",
      "detail": {
-      "entries": 3,
-      "revised_periods": 1,
-      "upward": 1,
+      "entries": 4,
+      "revised_periods": 4,
+      "upward": 4,
       "downward": 0,
-      "settling_periods": 9,
+      "settling_periods": 11,
       "lag_unit": "months",
-      "suggested_partial_periods": 10,
+      "suggested_partial_periods": 12,
       "current_trailing_partial": 3,
-      "basis": "1 revised period(s) over 3 entries (2026-12-16..2026-12-18); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
+      "basis": "4 revised period(s) over 4 entries (2026-12-16..2026-12-21); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
       "revisions": [
        {
         "t": "2026-03-01",
@@ -33583,13 +33657,49 @@
         "lag_periods_min": 9,
         "lag_periods_max": 9,
         "tail_position_before": 9
+       },
+       {
+        "t": "2026-01-01",
+        "from": 92,
+        "to": 93,
+        "delta": 1.0,
+        "pct": 1.09,
+        "from_as_of": "2026-12-18",
+        "to_as_of": "2026-12-21",
+        "lag_periods_min": 11,
+        "lag_periods_max": 11,
+        "tail_position_before": 11
+       },
+       {
+        "t": "2026-04-01",
+        "from": 103,
+        "to": 104,
+        "delta": 1.0,
+        "pct": 0.97,
+        "from_as_of": "2026-12-18",
+        "to_as_of": "2026-12-21",
+        "lag_periods_min": 8,
+        "lag_periods_max": 8,
+        "tail_position_before": 8
+       },
+       {
+        "t": "2026-12-01",
+        "from": 26,
+        "to": 34,
+        "delta": 8.0,
+        "pct": 30.77,
+        "from_as_of": "2026-12-18",
+        "to_as_of": "2026-12-21",
+        "lag_periods_min": 0,
+        "lag_periods_max": 0,
+        "tail_position_before": 0
        }
       ]
      }
     }
    ],
    "computed_breaks": [],
-   "suggested_partial_periods": 10
+   "suggested_partial_periods": 12
   },
   "imp_epoch_ipsos_ai_job_tasks": {
    "worst": "pass",
@@ -33711,7 +33821,7 @@
      "detail": {
       "last_point": "2026-11-13",
       "last_complete": "2026-11-13",
-      "days_since_last_period_end": 38,
+      "days_since_last_period_end": 39,
       "max_lag_days": 450
      }
     },
@@ -33856,7 +33966,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -34037,7 +34147,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -34244,7 +34354,7 @@
      "detail": {
       "last_point": "2026-07-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": 82,
+      "days_since_last_period_end": 83,
       "max_lag_days": 150
      }
     },
@@ -34682,7 +34792,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -34967,7 +35077,7 @@
        }
       ],
       "n_min": 0,
-      "n_median": 453.5
+      "n_median": 456.5
      }
     },
     {
@@ -35346,7 +35456,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -35544,7 +35654,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -35738,7 +35848,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -35883,7 +35993,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -36072,7 +36182,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-07-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -36080,20 +36190,34 @@
      "rule": "revisions",
      "status": "pass",
      "detail": {
-      "entries": 1,
-      "revised_periods": 0,
+      "entries": 2,
+      "revised_periods": 1,
       "upward": 0,
-      "downward": 0,
-      "settling_periods": null,
+      "downward": 1,
+      "settling_periods": 0,
       "lag_unit": "quarters",
-      "suggested_partial_periods": null,
+      "suggested_partial_periods": 1,
       "current_trailing_partial": 1,
-      "basis": "insufficient vintages (1 < 2)",
-      "revisions": []
+      "basis": "1 revised period(s) over 2 entries (2026-12-19..2026-12-21); settling = calendar lag from period start to the vintage that first showed the final value (q90; true value lies between the bounds because vintages are sparse); suggested_partial_periods = 1 + q90 of the revised periods' position from the series tail in the earlier vintage",
+      "revisions": [
+       {
+        "t": "2026-10-01",
+        "from": 64.6,
+        "to": 64.3,
+        "delta": -0.29999999999999716,
+        "pct": -0.46,
+        "from_as_of": "2026-12-19",
+        "to_as_of": "2026-12-21",
+        "lag_periods_min": 0,
+        "lag_periods_max": 0,
+        "tail_position_before": 0
+       }
+      ]
      }
     }
    ],
-   "computed_breaks": []
+   "computed_breaks": [],
+   "suggested_partial_periods": 1
   },
   "pol_exec_orders_ai_share": {
    "worst": "warn",
@@ -36253,7 +36377,7 @@
      "detail": {
       "last_point": "2026-01-20",
       "last_complete": "2025-01-20",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -36405,8 +36529,8 @@
        {
         "t": "2026-01-01",
         "n_prev": 91,
-        "n": 161,
-        "pct": 76.9
+        "n": 164,
+        "pct": 80.2
        }
       ],
       "n_moved": 3,
@@ -36420,7 +36544,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -36559,7 +36683,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -36698,7 +36822,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -36845,7 +36969,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -36992,7 +37116,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -37139,7 +37263,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -37286,7 +37410,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -37433,7 +37557,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -37572,7 +37696,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -37807,7 +37931,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -38178,7 +38302,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2024-07-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -38642,7 +38766,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -38882,7 +39006,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -39027,7 +39151,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -39234,7 +39358,7 @@
      "detail": {
       "last_point": "2026-07-01",
       "last_complete": "2026-06-01",
-      "days_since_last_period_end": 143,
+      "days_since_last_period_end": 144,
       "max_lag_days": 240
      }
     },
@@ -39663,7 +39787,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -39864,7 +39988,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-10-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -40165,7 +40289,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -40318,7 +40442,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -40494,7 +40618,7 @@
      "detail": {
       "last_point": "2024-12-01",
       "last_complete": "2024-12-01",
-      "days_since_last_period_end": 750,
+      "days_since_last_period_end": 751,
       "max_lag_days": 450
      }
     },
@@ -40860,7 +40984,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -41006,7 +41130,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -41200,7 +41324,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -41383,7 +41507,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -41540,7 +41664,7 @@
      "detail": {
       "last_point": "2026-11-13",
       "last_complete": "2026-11-13",
-      "days_since_last_period_end": 38,
+      "days_since_last_period_end": 39,
       "max_lag_days": 450
      }
     },
@@ -41687,7 +41811,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -41834,7 +41958,7 @@
      "detail": {
       "last_point": "2026-08-01",
       "last_complete": "2026-08-01",
-      "days_since_last_period_end": 142,
+      "days_since_last_period_end": 143,
       "max_lag_days": 450
      }
     },
@@ -41975,7 +42099,7 @@
      "detail": {
       "last_point": "2025-10-01",
       "last_complete": "2025-10-01",
-      "days_since_last_period_end": 355,
+      "days_since_last_period_end": 356,
       "max_lag_days": 450
      }
     },
@@ -42119,7 +42243,7 @@
      "detail": {
       "last_point": "2026-06-23",
       "last_complete": "2026-06-23",
-      "days_since_last_period_end": 181,
+      "days_since_last_period_end": 182,
       "max_lag_days": 450
      }
     },
@@ -42295,7 +42419,7 @@
      "detail": {
       "last_point": "2024-12-01",
       "last_complete": "2024-12-01",
-      "days_since_last_period_end": 750,
+      "days_since_last_period_end": 751,
       "max_lag_days": 450
      }
     },
@@ -42436,7 +42560,7 @@
      "detail": {
       "last_point": "2026-06-07",
       "last_complete": "2026-06-07",
-      "days_since_last_period_end": 197,
+      "days_since_last_period_end": 198,
       "max_lag_days": 450
      }
     },
@@ -42612,7 +42736,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -42772,7 +42896,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -42948,7 +43072,7 @@
      "detail": {
       "last_point": "2026-10-01",
       "last_complete": "2026-04-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 150
      }
     },
@@ -43098,7 +43222,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -43347,7 +43471,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -43544,7 +43668,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -43720,7 +43844,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -43865,7 +43989,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -44418,7 +44542,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -44911,7 +45035,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -45586,7 +45710,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -46094,7 +46218,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -46233,7 +46357,7 @@
      "detail": {
       "last_point": "2025-01-01",
       "last_complete": "2024-01-01",
-      "days_since_last_period_end": 355,
+      "days_since_last_period_end": 356,
       "max_lag_days": 450
      }
     },
@@ -46377,7 +46501,7 @@
      "detail": {
       "last_point": "2026-01-01",
       "last_complete": "2025-01-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 450
      }
     },
@@ -46620,7 +46744,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -46857,7 +46981,7 @@
      "detail": {
       "last_point": "2026-12-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": -10,
+      "days_since_last_period_end": -9,
       "max_lag_days": 75
      }
     },
@@ -47029,7 +47153,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },
@@ -47211,7 +47335,7 @@
      "detail": {
       "last_point": "2026-11-01",
       "last_complete": "2026-11-01",
-      "days_since_last_period_end": 21,
+      "days_since_last_period_end": 22,
       "max_lag_days": 75
      }
     },

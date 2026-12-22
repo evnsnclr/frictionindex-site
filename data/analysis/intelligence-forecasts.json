@@ -113,7 +113,7 @@
           "url": "https://manifold.markets/super61/will-ai-achieve-agi-artificial-gene"
         }
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-22"
     },
     {
       "family": "ASI",
@@ -144,9 +144,15 @@
           "timestamp_ms": 1797138171450,
           "probability": 0.2272550228132297,
           "url": "https://manifold.markets/RemNi/will-we-get-asi-before-2030"
+        },
+        {
+          "asof": "2026-12-22",
+          "timestamp_ms": 1797931178349,
+          "probability": 0.23910938316270106,
+          "url": "https://manifold.markets/RemNi/will-we-get-asi-before-2030"
         }
       ],
-      "checked": "2026-12-21"
+      "checked": "2026-12-22"
     }
   ]
 }

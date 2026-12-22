@@ -9,11 +9,11 @@
  },
  "att_hn_ai_stories": {
   "cadence": "monthly",
-  "checked": "2026-12-21",
-  "checks": 63,
-  "hash": "09984faf5f0196bc8d484d1fcde678d0d3e4886b",
-  "last_vintage": "2026-12-21",
-  "vintages": 10
+  "checked": "2026-12-22",
+  "checks": 64,
+  "hash": "02f9a7c40df123a32bd4dc91afa0d34a7c174f21",
+  "last_vintage": "2026-12-22",
+  "vintages": 11
  },
  "att_mastodon_social_ai_tag": {
   "cadence": "daily",
@@ -169,8 +169,8 @@
  },
  "ctx_sgo_fatal_crashes": {
   "cadence": "annual",
-  "checked": "2026-12-20",
-  "checks": 50,
+  "checked": "2026-12-22",
+  "checks": 51,
   "hash": "1205fecabe23ceee69845f473423f1cbd05950af",
   "last_vintage": "2026-12-17",
   "vintages": 1
@@ -265,16 +265,16 @@
  },
  "exp_ipeds_ai_degrees": {
   "cadence": "annual",
-  "checked": "2026-12-20",
-  "checks": 60,
+  "checked": "2026-12-22",
+  "checks": 61,
   "hash": "f027d7e5babbfa6e1926d59dd70353c5bd6f21b4",
   "last_vintage": "2026-12-17",
   "vintages": 1
  },
  "exp_nih_ai_new_awards": {
   "cadence": "annual",
-  "checked": "2026-12-20",
-  "checks": 60,
+  "checked": "2026-12-22",
+  "checks": 61,
   "hash": "399c0c49980713f6785e6021e174994f3d9e8557",
   "last_vintage": "2026-12-17",
   "vintages": 1
@@ -393,8 +393,8 @@
  },
  "imp_court_ai_fabrications_us": {
   "cadence": "monthly",
-  "checked": "2026-12-21",
-  "checks": 63,
+  "checked": "2026-12-22",
+  "checks": 64,
   "hash": "5b32273aa541666c7579d8e3a5f33ffc7c065adc",
   "last_vintage": "2026-12-21",
   "vintages": 4
@@ -417,11 +417,11 @@
  },
  "imp_federal_register_ai_docs": {
   "cadence": "monthly",
-  "checked": "2026-12-21",
-  "checks": 63,
-  "hash": "6f1c7b430c2e894c3f0671756a20268a7b7d7c6f",
-  "last_vintage": "2026-12-19",
-  "vintages": 5
+  "checked": "2026-12-22",
+  "checks": 64,
+  "hash": "54dd8795f403d6b1e1cd0863dfdb6778782588be",
+  "last_vintage": "2026-12-22",
+  "vintages": 6
  },
  "imp_lobbying_reports_naming_ai": {
   "cadence": "quarterly",
@@ -457,19 +457,19 @@
  },
  "law_federal_ai_bills": {
   "cadence": "monthly",
-  "checked": "2026-12-21",
-  "checks": 63,
-  "hash": "ef4ed8643696b6c628654b350cdb9193f6cbd6e6",
-  "last_vintage": "2026-12-20",
-  "vintages": 7
+  "checked": "2026-12-22",
+  "checks": 64,
+  "hash": "9cb780ff120d90dd326aa3d26ff5f5afa7c86f15",
+  "last_vintage": "2026-12-22",
+  "vintages": 8
  },
  "law_federal_ai_bills_title": {
   "cadence": "monthly",
-  "checked": "2026-12-21",
-  "checks": 63,
-  "hash": "ae304dfab3eb2536fa968642c77cd99a2928dc49",
-  "last_vintage": "2026-12-19",
-  "vintages": 4
+  "checked": "2026-12-22",
+  "checks": 64,
+  "hash": "d185926d100f4ece57067ac23959eb64abc3f886",
+  "last_vintage": "2026-12-22",
+  "vintages": 5
  },
  "law_sec_8k_205_ai": {
   "cadence": "monthly",
@@ -513,27 +513,27 @@
  },
  "pol_fed_ai_bills_bipartisan_share": {
   "cadence": "annual",
-  "checked": "2026-12-21",
-  "checks": 20,
-  "hash": "52e7d2d15b1ff53553d4192180a25df07639ae54",
-  "last_vintage": "2026-12-19",
-  "vintages": 1
+  "checked": "2026-12-22",
+  "checks": 21,
+  "hash": "f5c5df992e78d65c18166fa74b2fab1d8140649f",
+  "last_vintage": "2026-12-22",
+  "vintages": 2
  },
  "pol_fed_ai_bills_policy_area": {
   "cadence": "annual",
-  "checked": "2026-12-21",
-  "checks": 20,
-  "hash": "1403cfbb1ab4e433831c00eb31795c7bc44ebaea",
-  "last_vintage": "2026-12-19",
-  "vintages": 1
+  "checked": "2026-12-22",
+  "checks": 21,
+  "hash": "e87a8d21c3bf5d3e1940e824f02c60ed2d2a4ee9",
+  "last_vintage": "2026-12-22",
+  "vintages": 2
  },
  "pol_fed_ai_bills_sponsor_party": {
   "cadence": "annual",
-  "checked": "2026-12-21",
-  "checks": 20,
-  "hash": "1403cfbb1ab4e433831c00eb31795c7bc44ebaea",
-  "last_vintage": "2026-12-19",
-  "vintages": 1
+  "checked": "2026-12-22",
+  "checks": 21,
+  "hash": "e87a8d21c3bf5d3e1940e824f02c60ed2d2a4ee9",
+  "last_vintage": "2026-12-22",
+  "vintages": 2
  },
  "pol_naiom_ability_trust_by_party": {
   "cadence": "irregular",
@@ -690,8 +690,8 @@
  },
  "resp_us_cyber_agency_docs_ai": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 38,
+  "checked": "2026-12-22",
+  "checks": 39,
   "hash": "dd5d67307827f53e24a46b1eb1f5b1c5fb0ddd5e",
   "last_vintage": "2026-12-20",
   "vintages": 2
@@ -714,11 +714,11 @@
  },
  "sen_ai_daily_support_ai": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 23,
-  "hash": "8760ad0e5946f091c1f92d09b6d7531dbfc1e1d8",
-  "last_vintage": "2026-12-20",
-  "vintages": 2
+  "checked": "2026-12-22",
+  "checks": 24,
+  "hash": "b29a5e6bb5b8ae00a0971686e9bcdbc7ece89ff7",
+  "last_vintage": "2026-12-22",
+  "vintages": 3
  },
  "sen_epoch_ipsos_ai_concerned": {
   "cadence": "irregular",
@@ -778,8 +778,8 @@
  },
  "tl_ai_chip_power_gw": {
   "cadence": "quarterly",
-  "checked": "2026-12-20",
-  "checks": 18,
+  "checked": "2026-12-22",
+  "checks": 19,
   "hash": "9cbd7833708e1c31aab3f1e04835fb531876f2d0",
   "last_vintage": "2026-12-19",
   "vintages": 1
@@ -794,8 +794,8 @@
  },
  "tl_ai_chip_stock_h100e": {
   "cadence": "quarterly",
-  "checked": "2026-12-20",
-  "checks": 18,
+  "checked": "2026-12-22",
+  "checks": 19,
   "hash": "171812b58f60d58bb059bd07a255da011d4fd000",
   "last_vintage": "2026-12-19",
   "vintages": 1
@@ -890,32 +890,32 @@
  },
  "tl_top_lab_revenue": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 18,
+  "checked": "2026-12-22",
+  "checks": 19,
   "hash": "f6e20f9373af4a0b72ab665ac245f9ab4a3bd81b",
   "last_vintage": "2026-12-19",
   "vintages": 1
  },
  "tl_top_lab_valuation": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 18,
+  "checked": "2026-12-22",
+  "checks": 19,
   "hash": "c5496e2859211f916ef9f82ff8714d8519ad9cd8",
   "last_vintage": "2026-12-19",
   "vintages": 1
  },
  "wiki_agi_views": {
   "cadence": "monthly",
-  "checked": "2026-12-21",
-  "checks": 63,
+  "checked": "2026-12-22",
+  "checks": 64,
   "hash": "33a01e4b4667a00c17a9edcd56f2d48e1613ed5a",
   "last_vintage": "2026-12-16",
   "vintages": 1
  },
  "wiki_ai_risk_views": {
   "cadence": "monthly",
-  "checked": "2026-12-21",
-  "checks": 63,
+  "checked": "2026-12-22",
+  "checks": 64,
   "hash": "5e4059a434adb78160a0a60a1d9163b3ed0a739c",
   "last_vintage": "2026-12-16",
   "vintages": 1

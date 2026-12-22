@@ -621,7 +621,7 @@
   },
   {
    "t": "2026-12-01",
-   "v": 12,
+   "v": 15,
    "partial": true,
    "v_alt": 0
   }
@@ -632,9 +632,9 @@
   "url": "https://api.govinfo.gov/docs/",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov",
-  "retrieved": "2026-12-21"
+  "retrieved": "2026-12-22"
  },
  "refresh": "daily as GPO publishes bill texts; introduced texts typically appear days to a few weeks after introduction",
  "pipeline": "pipelines/govinfo_ai_bills.py",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

@@ -199,9 +199,9 @@
   "url": "https://www.damiencharlotin.com/hallucinations/",
   "license": "CC BY 4.0 (stated on the database page and in damiencharlotin.com/llms.txt)",
   "attribution": "AI Hallucination Cases Database, Damien Charlotin, https://www.damiencharlotin.com/hallucinations/",
-  "retrieved": "2026-12-21"
+  "retrieved": "2026-12-22"
  },
  "refresh": "daily; months within the measured 95th-percentile logging lag (68 days) of the latest decision are partial",
  "pipeline": "pipelines/full_hallucination_cases.py",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

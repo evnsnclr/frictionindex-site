@@ -448,7 +448,7 @@
    "rate_unit": null,
    "period": {
     "from": "2025-01-03",
-    "to": "2026-12-21",
+    "to": "2026-12-22",
     "partial": true
    },
    "rank_basis": "value",
@@ -675,5 +675,5 @@
   "rank": "1 = highest; ties share a rank; of = states with a non-null basis"
  },
  "pipeline": "pipelines/m_states.py",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

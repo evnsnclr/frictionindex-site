@@ -1,7 +1,7 @@
 {
  "id": "movers",
  "title": "Largest moves against each series' own history",
- "run_date": "2026-12-21",
+ "run_date": "2026-12-22",
  "rules": {
   "windows": {
    "1w": {
@@ -794,7 +794,7 @@
      "n_dir": 78,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 3 revised period(s) in 7 vintages",
+     "settling_basis": "q90 revision lag over 4 revised period(s) in 8 vintages",
      "text": "Federal bills mentioning AI: 21 (Oct 2026), −30 vs Sep 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 41 of 405",
      "rank": 6
     },
@@ -1403,7 +1403,7 @@
      "n_dir": 11,
      "segment_from": "2024-05-01",
      "settling_periods": 0,
-     "settling_basis": "insufficient vintages (2 < 3); partial flags only",
+     "settling_basis": "q90 revision lag over 1 revised period(s) in 3 vintages",
      "text": "Support further AI development: 66.7% (Nov 2026), +5.4 pp vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 10 of 18",
      "rank": 23
     },
@@ -1582,7 +1582,7 @@
      "n_dir": 46,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
+     "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
      "text": "Federal bills, AI in title: 7 (Oct 2026), −13 vs Sep 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 80 of 117",
      "rank": 28
     },
@@ -1833,7 +1833,7 @@
      "n_dir": 116,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 8 revised period(s) in 10 vintages",
+     "settling_basis": "q90 revision lag over 9 revised period(s) in 11 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), −428 vs Oct 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 227 of 237",
      "rank": 35
     },
@@ -2611,7 +2611,7 @@
      "n_dir": 3,
      "segment_from": "2024-05-01",
      "settling_periods": 0,
-     "settling_basis": "insufficient vintages (2 < 3); partial flags only",
+     "settling_basis": "q90 revision lag over 1 revised period(s) in 3 vintages",
      "text": "Support further AI development: 66.7% (Nov 2026), +6.6 pp vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 2 of 19",
      "rank": 13
     },
@@ -2647,7 +2647,7 @@
      "n_dir": 100,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 3 revised period(s) in 7 vintages",
+     "settling_basis": "q90 revision lag over 4 revised period(s) in 8 vintages",
      "text": "Federal bills mentioning AI: 21 (Oct 2026), +9 vs Oct 2025; rose more than usual (against its usual year-on-year move); deviation rank 104 of 394",
      "rank": 14
     },
@@ -3756,7 +3756,7 @@
      "n_dir": 166,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 8 revised period(s) in 10 vintages",
+     "settling_basis": "q90 revision lag over 9 revised period(s) in 11 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), +989 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 220 of 226",
      "rank": 45
     },
@@ -3986,5 +3986,5 @@
   }
  },
  "pipeline": "pipelines/m_movers.py",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

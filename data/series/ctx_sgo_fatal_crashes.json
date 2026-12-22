@@ -70,9 +70,9 @@
   "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
   "license": "U.S. government work (public domain)",
   "attribution": "National Highway Traffic Safety Administration",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-22"
  },
  "refresh": "NHTSA updates the files monthly; the current year is partial",
  "pipeline": "pipelines/nhtsa_sgo_fatal.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-22"
 }

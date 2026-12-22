@@ -10,7 +10,7 @@
  "measure_kind": "share",
  "period": {
   "from": "2025-01-03",
-  "to": "2026-12-21",
+  "to": "2026-12-22",
   "partial": true
  },
  "unit": "percent",
@@ -49,7 +49,7 @@
   "NJ": 71.4,
   "NM": 80.0,
   "NV": 83.3,
-  "NY": 75.0,
+  "NY": 78.6,
   "OH": 58.8,
   "OK": 42.9,
   "OR": 87.5,
@@ -155,7 +155,7 @@
   "NJ": 10,
   "NM": 4,
   "NV": 5,
-  "NY": 21,
+  "NY": 22,
   "OH": 10,
   "OK": 3,
   "OR": 7,
@@ -178,15 +178,15 @@
   "url": "https://github.com/unitedstates/congress-legislators",
   "license": "CC0 1.0 (public domain dedication)",
   "attribution": "@unitedstates project, congress-legislators",
-  "retrieved": "2026-12-21"
+  "retrieved": "2026-12-22"
  },
  "source": {
   "name": "US Government Publishing Office, GovInfo bulk data: Bill Status (Congress.gov data)",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-21"
+  "retrieved": "2026-12-22"
  },
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

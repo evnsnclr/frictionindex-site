@@ -355,9 +355,9 @@
   "url": "https://epoch.ai/data/ai-companies",
   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
   "attribution": "Epoch AI, 'Data on AI companies'",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-22"
  },
  "refresh": "Epoch adds reports as companies disclose or media report them; a month repeats the last report",
  "pipeline": "pipelines/epoch_ai_companies.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-22"
 }

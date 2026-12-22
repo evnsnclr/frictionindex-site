@@ -10,7 +10,7 @@
  "measure_kind": "count",
  "period": {
   "from": "2025-01-03",
-  "to": "2026-12-21",
+  "to": "2026-12-22",
   "partial": true
  },
  "field": "policyArea",
@@ -21,19 +21,19 @@
    "value": 78
   },
   {
+   "key": "armed_forces_and_national_security",
+   "label": "Armed Forces and National Security",
+   "value": 26
+  },
+  {
    "key": "commerce",
    "label": "Commerce",
    "value": 26
   },
   {
-   "key": "armed_forces_and_national_security",
-   "label": "Armed Forces and National Security",
-   "value": 25
-  },
-  {
    "key": "government_operations_and_politics",
    "label": "Government Operations and Politics",
-   "value": 22
+   "value": 23
   },
   {
    "key": "finance_and_financial_sector",
@@ -66,6 +66,11 @@
    "value": 7
   },
   {
+   "key": "law",
+   "label": "Law",
+   "value": 6
+  },
+  {
    "key": "crime_and_law_enforcement",
    "label": "Crime and Law Enforcement",
    "value": 5
@@ -73,11 +78,6 @@
   {
    "key": "energy",
    "label": "Energy",
-   "value": 5
-  },
-  {
-   "key": "law",
-   "label": "Law",
    "value": 5
   },
   {
@@ -121,7 +121,7 @@
    "value": 11
   }
  ],
- "n": 252,
+ "n": 255,
  "table": [
   {
    "t": "2017-01-03",
@@ -181,10 +181,10 @@
   },
   {
    "t": "2025-01-03",
-   "n": 252,
+   "n": 255,
    "values": {
     "agriculture_and_food": 2,
-    "armed_forces_and_national_security": 25,
+    "armed_forces_and_national_security": 26,
     "commerce": 26,
     "congress": 1,
     "crime_and_law_enforcement": 5,
@@ -193,12 +193,12 @@
     "environmental_protection": 3,
     "finance_and_financial_sector": 12,
     "foreign_trade_and_international_finance": 7,
-    "government_operations_and_politics": 22,
+    "government_operations_and_politics": 23,
     "health": 12,
     "immigration": 2,
     "international_affairs": 10,
     "labor_and_employment": 11,
-    "law": 5,
+    "law": 6,
     "public_lands_and_natural_resources": 1,
     "science_technology_communications": 78,
     "taxation": 5,
@@ -213,8 +213,8 @@
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-21"
+  "retrieved": "2026-12-22"
  },
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }

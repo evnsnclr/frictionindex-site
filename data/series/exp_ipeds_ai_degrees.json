@@ -96,9 +96,9 @@
   "url": "https://nces.ed.gov/Ipeds/help/complete-data-files",
   "license": "US federal government data, public domain (17 U.S.C. 105)",
   "attribution": "U.S. Department of Education, National Center for Education Statistics, IPEDS",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-22"
  },
  "refresh": "NCES releases provisional completions about 18 months after the academic year ends and revised files a year later; years without a revised file are partial",
  "pipeline": "pipelines/api_ipeds_ai_degrees.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-22"
 }

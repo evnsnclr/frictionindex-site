@@ -166,9 +166,9 @@
   "url": "https://api.reporter.nih.gov/",
   "license": "US federal government data, public domain (17 U.S.C. 105); NIH RePORTER terms of use ask for attribution to NIH RePORTER (https://report.nih.gov/faqs)",
   "attribution": "NIH RePORTER",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-22"
  },
  "refresh": "RePORTER is updated weekly; the current fiscal year and any fiscal year that ended less than 120 days before retrieval are partial",
  "pipeline": "pipelines/api_nih_reporter_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-22"
 }
