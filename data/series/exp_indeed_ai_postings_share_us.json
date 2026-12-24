@@ -499,10 +499,10 @@
   "url": "https://github.com/hiring-lab/ai-tracker",
   "license": "CC BY 4.0",
   "attribution": "Indeed Hiring Lab. Monthly averages by Friction Index.",
-  "retrieved": "2026-12-20",
+  "retrieved": "2026-12-24",
   "data_sha256": "36b74436d77e8efbc4c86707c8834a295d3156bc4b93ce41ad33449d584194bc"
  },
  "refresh": "Daily observations published roughly monthly. Incomplete months are marked partial.",
  "pipeline": "pipelines/indeed_ai_postings.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

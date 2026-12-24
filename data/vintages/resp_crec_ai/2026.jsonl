@@ -5,3 +5,4 @@
 {"vintage":"2026-12-18","as_of":"2026-12-18","label":"scheduled update","hash":"3733bafc35b2ef3a1033adea08bf9149fed7fe7a","kind":"delta","set":[["2026-12-01",2.161,{"p":1,"n":2591}]],"drop":[]}
 {"vintage":"2026-12-18","as_of":"2026-12-18","label":"scheduled update","hash":"a6503746b7d1deb0b6395416b11156f9f99c4f59","kind":"delta","set":[["2026-12-01",2.084,{"p":1,"n":2591}]],"drop":[]}
 {"vintage":"2026-12-19","as_of":"2026-12-19","label":"scheduled update","hash":"809ede23ece23d2fbe98a835220443b22497575d","kind":"delta","set":[["2026-12-01",2.1,{"p":1,"n":2810}]],"drop":[]}
+{"vintage":"2026-12-24","as_of":"2026-12-24","label":"scheduled update","hash":"09e94a7f5864ea6b52a19a07c439c11b0460e91a","kind":"delta","set":[["2026-12-01",2.076,{"p":1,"n":3228}]],"drop":[]}

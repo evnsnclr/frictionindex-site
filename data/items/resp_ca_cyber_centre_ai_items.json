@@ -188,9 +188,9 @@
   "url": "https://www.cyber.gc.ca/en/alerts-advisories",
   "license": "Crown copyright, non-commercial use (Government of Canada terms, canada.ca, linked from cyber.gc.ca: reproduction for non-commercial purposes with attribution; commercial redistribution needs written permission)",
   "attribution": "Canadian Centre for Cyber Security, Communications Security Establishment Canada",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "weekly; agencies publish several times a week",
  "pipeline": "pipelines/cyber_agency_ai_items.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

@@ -210,18 +210,18 @@
   },
   {
    "t": "2026-01-01",
-   "v": 164,
+   "v": 170,
    "partial": true,
-   "v_d": 97,
-   "v_r": 65,
+   "v_d": 99,
+   "v_r": 69,
    "v_other": 2,
-   "v_both": 86,
-   "v_house": 98,
-   "v_senate": 66,
-   "v_house_d": 57,
-   "v_house_r": 41,
+   "v_both": 89,
+   "v_house": 102,
+   "v_senate": 68,
+   "v_house_d": 59,
+   "v_house_r": 43,
    "v_senate_d": 40,
-   "v_senate_r": 24
+   "v_senate_r": 26
   }
  ],
  "breaks": [],
@@ -230,9 +230,9 @@
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-22"
+  "retrieved": "2026-12-24"
  },
  "refresh": "daily; a year is partial until it ends; sponsor lists of the current Congress keep growing",
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

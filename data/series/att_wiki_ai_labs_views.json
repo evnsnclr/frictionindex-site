@@ -719,11 +719,11 @@
   },
   {
    "t": "2021-10-01",
-   "v": 63902,
+   "v": 63891,
    "v_anthropic": 0,
    "v_openai": 37150,
    "v_deepseek": 0,
-   "v_google_deepmind": 26752,
+   "v_google_deepmind": 26741,
    "v_mistral_ai": 0
   },
   {
@@ -1283,9 +1283,9 @@
   "url": "https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/",
   "license": "CC0 1.0 (Wikimedia Analytics API access policy)",
   "attribution": "Wikimedia Foundation",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "AQS publishes a month in the first days of the next month",
  "pipeline": "pipelines/wiki_ai_labs_views.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

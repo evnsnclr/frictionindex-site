@@ -111,15 +111,15 @@
   },
   {
    "t": "2025-05-01",
-   "v": 27
+   "v": 28
   },
   {
    "t": "2025-06-01",
-   "v": 25
+   "v": 26
   },
   {
    "t": "2025-07-01",
-   "v": 53
+   "v": 55
   },
   {
    "t": "2025-08-01",
@@ -127,7 +127,7 @@
   },
   {
    "t": "2025-09-01",
-   "v": 64
+   "v": 65
   },
   {
    "t": "2025-10-01",
@@ -143,7 +143,7 @@
   },
   {
    "t": "2026-01-01",
-   "v": 93
+   "v": 94
   },
   {
    "t": "2026-02-01",
@@ -151,7 +151,7 @@
   },
   {
    "t": "2026-03-01",
-   "v": 136
+   "v": 137
   },
   {
    "t": "2026-04-01",
@@ -163,7 +163,7 @@
   },
   {
    "t": "2026-06-01",
-   "v": 95
+   "v": 96
   },
   {
    "t": "2026-07-01",
@@ -199,9 +199,9 @@
   "url": "https://www.damiencharlotin.com/hallucinations/",
   "license": "CC BY 4.0 (stated on the database page and in damiencharlotin.com/llms.txt)",
   "attribution": "AI Hallucination Cases Database, Damien Charlotin, https://www.damiencharlotin.com/hallucinations/",
-  "retrieved": "2026-12-22"
+  "retrieved": "2026-12-24"
  },
- "refresh": "daily; months within the measured 95th-percentile logging lag (68 days) of the latest decision are partial",
+ "refresh": "daily; months within the measured 95th-percentile logging lag (70 days) of the latest decision are partial",
  "pipeline": "pipelines/full_hallucination_cases.py",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

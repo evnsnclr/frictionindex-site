@@ -360,9 +360,9 @@
   "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
   "license": "U.S. government work (public domain)",
   "attribution": "National Highway Traffic Safety Administration, Standing General Order 2021-01 incident report data",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-24"
  },
  "refresh": "NHTSA updates the current file monthly; the latest two incident months are partial",
  "pipeline": "pipelines/full_nhtsa_sgo_ads.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-24"
 }

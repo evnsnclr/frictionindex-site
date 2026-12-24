@@ -18,15 +18,15 @@
  ],
  "period": {
   "from": "2017-12-12",
-  "to": "2026-12-22",
+  "to": "2026-12-24",
   "partial": true
  },
  "order": "state, chamber, district, surname",
  "withdrawn_cosponsorships_excluded": true,
  "n_withdrawn_excluded": 1,
- "n_bills": 432,
- "n_members": 489,
- "n_acts": 2175,
+ "n_bills": 438,
+ "n_members": 491,
+ "n_acts": 2187,
  "bills": {
   "115-hr-4625": {
    "congress": 115,
@@ -1846,6 +1846,15 @@
    "chamber": "house",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10981"
   },
+  "119-hr-11046": {
+   "congress": 119,
+   "number": "H.R. 11046",
+   "title": "ROOT CAUSE Act",
+   "official_title": "To amend the Homeland Security Act of 2002 to establish within the Cybersecurity and Infrastructure Security Agency the National Cyber and AI Investigations Board to investigate significant cyber incidents, cyber incidents involving terrorism, and cyber incidents involving artificial intelligence, to determine root causes and develop recommendations to prevent similar incidents and address terrorism threats to the United States, including threats relating to the malicious use of information systems or artificial intelligence by covered foreign adversaries, including terrorist organizations, and for other purposes.",
+   "introduced": "2026-11-17",
+   "chamber": "house",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11046"
+  },
   "119-hr-11048": {
    "congress": 119,
    "number": "H.R. 11048",
@@ -1918,6 +1927,15 @@
    "chamber": "house",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11312"
   },
+  "119-hr-11406": {
+   "congress": 119,
+   "number": "H.R. 11406",
+   "title": "International Artificial Intelligence Safety Act of 2026",
+   "official_title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes.",
+   "introduced": "2026-12-14",
+   "chamber": "house",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11406"
+  },
   "119-hr-11453": {
    "congress": 119,
    "number": "H.R. 11453",
@@ -1935,6 +1953,15 @@
    "introduced": "2026-12-15",
    "chamber": "house",
    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11462"
+  },
+  "119-hr-11497": {
+   "congress": 119,
+   "number": "H.R. 11497",
+   "title": "Federal AI Regulator Act",
+   "official_title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
+   "introduced": "2026-12-16",
+   "chamber": "house",
+   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11497"
   },
   "119-hr-11554": {
    "congress": 119,
@@ -2944,6 +2971,15 @@
    "chamber": "house",
    "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1694"
   },
+  "119-hres-1710": {
+   "congress": 119,
+   "number": "H.Res. 1710",
+   "title": "Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.",
+   "official_title": "Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.",
+   "introduced": "2026-12-21",
+   "chamber": "house",
+   "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1710"
+  },
   "119-hres-694": {
    "congress": 119,
    "number": "H.Res. 694",
@@ -3844,6 +3880,24 @@
    "chamber": "senate",
    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889"
   },
+  "119-s-5894": {
+   "congress": 119,
+   "number": "S. 5894",
+   "title": "Assist Act of 2026",
+   "official_title": "A bill to require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes.",
+   "introduced": "2026-12-10",
+   "chamber": "senate",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5894"
+  },
+  "119-s-5896": {
+   "congress": 119,
+   "number": "S. 5896",
+   "title": "Open-Source AI Leadership Act",
+   "official_title": "A bill to direct the Secretary of Commerce to support the adoption and use of open artificial intelligence models developed by the United States persons, and for other purposes.",
+   "introduced": "2026-12-10",
+   "chamber": "senate",
+   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5896"
+  },
   "119-s-5927": {
    "congress": 119,
    "number": "S. 5927",
@@ -3926,7 +3980,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001323",
    "counts": {
     "current": {
@@ -3974,7 +4028,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001153",
    "counts": {
     "current": {
@@ -4040,7 +4094,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001212",
    "counts": {
     "current": {
@@ -4073,7 +4127,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000481",
    "counts": {
     "current": {
@@ -4101,7 +4155,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000609",
    "counts": {
     "current": {
@@ -4129,7 +4183,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001185",
    "counts": {
     "current": {
@@ -4162,7 +4216,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001319",
    "counts": {
     "current": {
@@ -4195,7 +4249,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001087",
    "counts": {
     "current": {
@@ -4238,7 +4292,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001072",
    "counts": {
     "current": {
@@ -4271,15 +4325,15 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001095",
    "counts": {
     "current": {
-     "sponsored": 0,
+     "sponsored": 1,
      "cosponsored": 5
     },
     "all": {
-     "sponsored": 0,
+     "sponsored": 1,
      "cosponsored": 5
     }
    },
@@ -4308,6 +4362,11 @@
      "bill": "119-s-4683",
      "role": "cosponsor",
      "date": "2026-06-04"
+    },
+    {
+     "bill": "119-s-5896",
+     "role": "sponsor",
+     "date": "2026-12-10"
     }
    ]
   },
@@ -4319,7 +4378,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000600",
    "counts": {
     "current": {
@@ -4347,7 +4406,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001183",
    "counts": {
     "current": {
@@ -4425,7 +4484,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001132",
    "counts": {
     "current": {
@@ -4453,16 +4512,16 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/A000381",
    "counts": {
     "current": {
      "sponsored": 0,
-     "cosponsored": 4
+     "cosponsored": 5
     },
     "all": {
      "sponsored": 0,
-     "cosponsored": 4
+     "cosponsored": 5
     }
    },
    "acts": [
@@ -4485,6 +4544,11 @@
      "bill": "119-hr-10841",
      "role": "cosponsor",
      "date": "2026-10-19"
+    },
+    {
+     "bill": "119-hr-11406",
+     "role": "cosponsor",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -4496,7 +4560,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001211",
    "counts": {
     "current": {
@@ -4539,7 +4603,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001133",
    "counts": {
     "current": {
@@ -4635,7 +4699,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000606",
    "counts": {
     "current": {
@@ -4703,7 +4767,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001098",
    "counts": {
     "current": {
@@ -4731,7 +4795,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000574",
    "counts": {
     "current": {
@@ -4764,7 +4828,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000377",
    "counts": {
     "current": {
@@ -4885,7 +4949,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000607",
    "counts": {
     "current": {
@@ -4946,7 +5010,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001068",
    "counts": {
     "current": {
@@ -5009,16 +5073,16 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000401",
    "counts": {
     "current": {
      "sponsored": 0,
-     "cosponsored": 0
+     "cosponsored": 1
     },
     "all": {
      "sponsored": 0,
-     "cosponsored": 2
+     "cosponsored": 3
     }
    },
    "acts": [
@@ -5031,6 +5095,11 @@
      "bill": "118-hr-10125",
      "role": "cosponsor",
      "date": "2024-11-14"
+    },
+    {
+     "bill": "119-hr-11406",
+     "role": "cosponsor",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -5042,7 +5111,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000460",
    "counts": {
     "current": {
@@ -5070,7 +5139,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001287",
    "counts": {
     "current": {
@@ -5158,7 +5227,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001163",
    "counts": {
     "current": {
@@ -5211,7 +5280,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000559",
    "counts": {
     "current": {
@@ -5244,7 +5313,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001090",
    "counts": {
     "current": {
@@ -5380,7 +5449,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000623",
    "counts": {
     "current": {
@@ -5461,7 +5530,7 @@
    "chamber": "house",
    "district": 12,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001231",
    "counts": {
     "current": {
@@ -5489,7 +5558,7 @@
    "chamber": "house",
    "district": 13,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000605",
    "counts": {
     "current": {
@@ -5550,7 +5619,7 @@
    "chamber": "house",
    "district": 15,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001225",
    "counts": {
     "current": {
@@ -5711,15 +5780,15 @@
    "chamber": "house",
    "district": 16,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000607",
    "counts": {
     "current": {
-     "sponsored": 0,
+     "sponsored": 1,
      "cosponsored": 5
     },
     "all": {
-     "sponsored": 0,
+     "sponsored": 1,
      "cosponsored": 5
     }
    },
@@ -5748,6 +5817,11 @@
      "bill": "119-hr-9914",
      "role": "cosponsor",
      "date": "2026-09-16"
+    },
+    {
+     "bill": "119-hr-11406",
+     "role": "sponsor",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -5759,7 +5833,7 @@
    "chamber": "house",
    "district": 17,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000389",
    "counts": {
     "current": {
@@ -5862,7 +5936,7 @@
    "chamber": "house",
    "district": 18,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000397",
    "counts": {
     "current": {
@@ -5915,7 +5989,7 @@
    "chamber": "house",
    "district": 19,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000613",
    "counts": {
     "current": {
@@ -5948,7 +6022,7 @@
    "chamber": "house",
    "district": 20,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000480",
    "counts": {
     "current": {
@@ -5991,7 +6065,7 @@
    "chamber": "house",
    "district": 21,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001059",
    "counts": {
     "current": {
@@ -6044,7 +6118,7 @@
    "chamber": "house",
    "district": 22,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000129",
    "counts": {
     "current": {
@@ -6077,7 +6151,7 @@
    "chamber": "house",
    "district": 23,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/O000019",
    "counts": {
     "current": {
@@ -6235,7 +6309,7 @@
    "chamber": "house",
    "district": 24,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001112",
    "counts": {
     "current": {
@@ -6278,7 +6352,7 @@
    "chamber": "house",
    "district": 26,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001285",
    "counts": {
     "current": {
@@ -6311,7 +6385,7 @@
    "chamber": "house",
    "district": 27,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000830",
    "counts": {
     "current": {
@@ -6384,7 +6458,7 @@
    "chamber": "house",
    "district": 28,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001080",
    "counts": {
     "current": {
@@ -6455,7 +6529,7 @@
    "chamber": "house",
    "district": 29,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000620",
    "counts": {
     "current": {
@@ -6493,7 +6567,7 @@
    "chamber": "house",
    "district": 30,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000483",
    "counts": {
     "current": {
@@ -6526,7 +6600,7 @@
    "chamber": "house",
    "district": 31,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001123",
    "counts": {
     "current": {
@@ -6579,7 +6653,7 @@
    "chamber": "house",
    "district": 32,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S000344",
    "counts": {
     "current": {
@@ -6642,7 +6716,7 @@
    "chamber": "house",
    "district": 35,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000474",
    "counts": {
     "current": {
@@ -6675,7 +6749,7 @@
    "chamber": "house",
    "district": 36,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000582",
    "counts": {
     "current": {
@@ -6858,7 +6932,7 @@
    "chamber": "house",
    "district": 37,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000400",
    "counts": {
     "current": {
@@ -6896,7 +6970,7 @@
    "chamber": "house",
    "district": 38,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001156",
    "counts": {
     "current": {
@@ -6924,7 +6998,7 @@
    "chamber": "house",
    "district": 39,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000472",
    "counts": {
     "current": {
@@ -6962,7 +7036,7 @@
    "chamber": "house",
    "district": 40,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000397",
    "counts": {
     "current": {
@@ -7005,7 +7079,7 @@
    "chamber": "house",
    "district": 42,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000598",
    "counts": {
     "current": {
@@ -7038,7 +7112,7 @@
    "chamber": "house",
    "district": 43,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000187",
    "counts": {
     "current": {
@@ -7091,7 +7165,7 @@
    "chamber": "house",
    "district": 44,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001300",
    "counts": {
     "current": {
@@ -7154,7 +7228,7 @@
    "chamber": "house",
    "district": 45,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000491",
    "counts": {
     "current": {
@@ -7197,7 +7271,7 @@
    "chamber": "house",
    "district": 46,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001110",
    "counts": {
     "current": {
@@ -7230,7 +7304,7 @@
    "chamber": "house",
    "district": 47,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001241",
    "counts": {
     "current": {
@@ -7273,7 +7347,7 @@
    "chamber": "house",
    "district": 48,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/I000056",
    "counts": {
     "current": {
@@ -7329,7 +7403,7 @@
    "chamber": "house",
    "district": 49,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000593",
    "counts": {
     "current": {
@@ -7415,7 +7489,7 @@
    "chamber": "house",
    "district": 50,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000608",
    "counts": {
     "current": {
@@ -7458,7 +7532,7 @@
    "chamber": "house",
    "district": 51,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000305",
    "counts": {
     "current": {
@@ -7546,7 +7620,7 @@
    "chamber": "house",
    "district": 52,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000130",
    "counts": {
     "current": {
@@ -7612,7 +7686,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000145",
    "counts": {
     "current": {
@@ -7665,7 +7739,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001150",
    "counts": {
     "current": {
@@ -7783,7 +7857,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/N000191",
    "counts": {
     "current": {
@@ -7826,7 +7900,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001100",
    "counts": {
     "current": {
@@ -7948,7 +8022,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000620",
    "counts": {
     "current": {
@@ -8074,7 +8148,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/E000300",
    "counts": {
     "current": {
@@ -8112,7 +8186,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001267",
    "counts": {
     "current": {
@@ -8188,7 +8262,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H000273",
    "counts": {
     "current": {
@@ -8251,7 +8325,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000557",
    "counts": {
     "current": {
@@ -8284,7 +8358,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001069",
    "counts": {
     "current": {
@@ -8312,7 +8386,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001047",
    "counts": {
     "current": {
@@ -8340,7 +8414,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001081",
    "counts": {
     "current": {
@@ -8383,7 +8457,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001277",
    "counts": {
     "current": {
@@ -8436,7 +8510,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001169",
    "counts": {
     "current": {
@@ -8469,7 +8543,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/N000147",
    "counts": {
     "current": {
@@ -8527,7 +8601,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001238",
    "counts": {
     "current": {
@@ -8580,7 +8654,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001303",
    "counts": {
     "current": {
@@ -8683,7 +8757,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001088",
    "counts": {
     "current": {
@@ -8751,7 +8825,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000622",
    "counts": {
     "current": {
@@ -8779,7 +8853,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000628",
    "counts": {
     "current": {
@@ -8832,7 +8906,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001314",
    "counts": {
     "current": {
@@ -8870,7 +8944,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000609",
    "counts": {
     "current": {
@@ -8903,7 +8977,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000484",
    "counts": {
     "current": {
@@ -8969,7 +9043,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001099",
    "counts": {
     "current": {
@@ -9012,7 +9086,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001200",
    "counts": {
     "current": {
@@ -9100,7 +9174,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000476",
    "counts": {
     "current": {
@@ -9143,7 +9217,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000806",
    "counts": {
     "current": {
@@ -9176,7 +9250,7 @@
    "chamber": "house",
    "district": 12,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001257",
    "counts": {
     "current": {
@@ -9237,7 +9311,7 @@
    "chamber": "house",
    "district": 14,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001066",
    "counts": {
     "current": {
@@ -9270,7 +9344,7 @@
    "chamber": "house",
    "district": 15,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000597",
    "counts": {
     "current": {
@@ -9298,7 +9372,7 @@
    "chamber": "house",
    "district": 16,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001260",
    "counts": {
     "current": {
@@ -9331,7 +9405,7 @@
    "chamber": "house",
    "district": 18,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000472",
    "counts": {
     "current": {
@@ -9432,7 +9506,7 @@
    "chamber": "house",
    "district": 21,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001199",
    "counts": {
     "current": {
@@ -9465,7 +9539,7 @@
    "chamber": "house",
    "district": 22,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000462",
    "counts": {
     "current": {
@@ -9493,7 +9567,7 @@
    "chamber": "house",
    "district": 23,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001217",
    "counts": {
     "current": {
@@ -9526,7 +9600,7 @@
    "chamber": "house",
    "district": 24,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000808",
    "counts": {
     "current": {
@@ -9569,7 +9643,7 @@
    "chamber": "house",
    "district": 25,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000797",
    "counts": {
     "current": {
@@ -9602,7 +9676,7 @@
    "chamber": "house",
    "district": 27,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S000168",
    "counts": {
     "current": {
@@ -9683,7 +9757,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001217",
    "counts": {
     "current": {
@@ -9741,7 +9815,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001103",
    "counts": {
     "current": {
@@ -9789,7 +9863,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B000490",
    "counts": {
     "current": {
@@ -9855,7 +9929,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000288",
    "counts": {
     "current": {
@@ -9883,7 +9957,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000788",
    "counts": {
     "current": {
@@ -9931,7 +10005,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001208",
    "counts": {
     "current": {
@@ -9959,7 +10033,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001218",
    "counts": {
     "current": {
@@ -10002,7 +10076,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001189",
    "counts": {
     "current": {
@@ -10030,7 +10104,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001116",
    "counts": {
     "current": {
@@ -10058,7 +10132,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001129",
    "counts": {
     "current": {
@@ -10119,7 +10193,7 @@
    "chamber": "house",
    "district": 12,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/A000372",
    "counts": {
     "current": {
@@ -10152,7 +10226,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000790",
    "counts": {
     "current": {
@@ -10185,7 +10259,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001219",
    "counts": {
     "current": {
@@ -10248,7 +10322,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001055",
    "counts": {
     "current": {
@@ -10296,7 +10370,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000487",
    "counts": {
     "current": {
@@ -10349,7 +10423,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001042",
    "counts": {
     "current": {
@@ -10407,7 +10481,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001194",
    "counts": {
     "current": {
@@ -10485,7 +10559,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001215",
    "counts": {
     "current": {
@@ -10518,7 +10592,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001091",
    "counts": {
     "current": {
@@ -10584,7 +10658,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/N000193",
    "counts": {
     "current": {
@@ -10707,7 +10781,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000446",
    "counts": {
     "current": {
@@ -10740,7 +10814,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/E000295",
    "counts": {
     "current": {
@@ -10778,7 +10852,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000386",
    "counts": {
     "current": {
@@ -10806,7 +10880,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C000880",
    "counts": {
     "current": {
@@ -10839,7 +10913,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000584",
    "counts": {
     "current": {
@@ -10872,7 +10946,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000309",
    "counts": {
     "current": {
@@ -10943,7 +11017,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000385",
    "counts": {
     "current": {
@@ -11054,7 +11128,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000617",
    "counts": {
     "current": {
@@ -11097,7 +11171,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000586",
    "counts": {
     "current": {
@@ -11140,7 +11214,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/Q000023",
    "counts": {
     "current": {
@@ -11183,7 +11257,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001117",
    "counts": {
     "current": {
@@ -11216,7 +11290,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000096",
    "counts": {
     "current": {
@@ -11249,7 +11323,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000391",
    "counts": {
     "current": {
@@ -11347,7 +11421,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001145",
    "counts": {
     "current": {
@@ -11380,7 +11454,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001190",
    "counts": {
     "current": {
@@ -11418,7 +11492,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000454",
    "counts": {
     "current": {
@@ -11506,7 +11580,7 @@
    "chamber": "house",
    "district": 15,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001211",
    "counts": {
     "current": {
@@ -11534,7 +11608,7 @@
    "chamber": "house",
    "district": 16,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000585",
    "counts": {
     "current": {
@@ -11577,7 +11651,7 @@
    "chamber": "house",
    "district": 17,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001225",
    "counts": {
     "current": {
@@ -11615,7 +11689,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000622",
    "counts": {
     "current": {
@@ -11653,7 +11727,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000563",
    "counts": {
     "current": {
@@ -11701,7 +11775,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001214",
    "counts": {
     "current": {
@@ -11729,7 +11803,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001307",
    "counts": {
     "current": {
@@ -11820,7 +11894,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001229",
    "counts": {
     "current": {
@@ -11858,7 +11932,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001072",
    "counts": {
     "current": {
@@ -11984,7 +12058,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001093",
    "counts": {
     "current": {
@@ -12032,7 +12106,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001299",
    "counts": {
     "current": {
@@ -12128,7 +12202,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/Y000064",
    "counts": {
     "current": {
@@ -12241,7 +12315,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M000871",
    "counts": {
     "current": {
@@ -12269,7 +12343,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001198",
    "counts": {
     "current": {
@@ -12307,7 +12381,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M000934",
    "counts": {
     "current": {
@@ -12360,7 +12434,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001108",
    "counts": {
     "current": {
@@ -12388,7 +12462,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000558",
    "counts": {
     "current": {
@@ -12436,7 +12510,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001220",
    "counts": {
     "current": {
@@ -12474,7 +12548,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001282",
    "counts": {
     "current": {
@@ -12507,7 +12581,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001125",
    "counts": {
     "current": {
@@ -12555,7 +12629,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001077",
    "counts": {
     "current": {
@@ -12583,7 +12657,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000110",
    "counts": {
     "current": {
@@ -12616,7 +12690,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001075",
    "counts": {
     "current": {
@@ -12654,7 +12728,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000393",
    "counts": {
     "current": {
@@ -12697,7 +12771,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M000312",
    "counts": {
     "current": {
@@ -12770,7 +12844,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000482",
    "counts": {
     "current": {
@@ -12828,7 +12902,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/A000148",
    "counts": {
     "current": {
@@ -12881,7 +12955,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001196",
    "counts": {
     "current": {
@@ -12959,7 +13033,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000617",
    "counts": {
     "current": {
@@ -12997,7 +13071,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000562",
    "counts": {
     "current": {
@@ -13050,7 +13124,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M000133",
    "counts": {
     "current": {
@@ -13138,7 +13212,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000817",
    "counts": {
     "current": {
@@ -13196,7 +13270,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/O000176",
    "counts": {
     "current": {
@@ -13224,7 +13298,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/E000301",
    "counts": {
     "current": {
@@ -13252,7 +13326,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/I000058",
    "counts": {
     "current": {
@@ -13313,7 +13387,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001232",
    "counts": {
     "current": {
@@ -13404,7 +13478,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M000687",
    "counts": {
     "current": {
@@ -13442,7 +13516,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000606",
    "counts": {
     "current": {
@@ -13470,7 +13544,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/A000382",
    "counts": {
     "current": {
@@ -13503,7 +13577,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000128",
    "counts": {
     "current": {
@@ -13541,7 +13615,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000597",
    "counts": {
     "current": {
@@ -13569,7 +13643,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001035",
    "counts": {
     "current": {
@@ -13607,7 +13681,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000383",
    "counts": {
     "current": {
@@ -13640,7 +13714,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001194",
    "counts": {
     "current": {
@@ -13698,7 +13772,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001221",
    "counts": {
     "current": {
@@ -13776,15 +13850,15 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001058",
    "counts": {
     "current": {
-     "sponsored": 1,
+     "sponsored": 2,
      "cosponsored": 4
     },
     "all": {
-     "sponsored": 1,
+     "sponsored": 2,
      "cosponsored": 4
     }
    },
@@ -13813,6 +13887,11 @@
      "bill": "119-hr-9914",
      "role": "cosponsor",
      "date": "2026-09-16"
+    },
+    {
+     "bill": "119-hres-1710",
+     "role": "sponsor",
+     "date": "2026-12-21"
     }
    ]
   },
@@ -13824,7 +13903,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000798",
    "counts": {
     "current": {
@@ -13852,7 +13931,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000624",
    "counts": {
     "current": {
@@ -13938,7 +14017,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001321",
    "counts": {
     "current": {
@@ -14014,7 +14093,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001237",
    "counts": {
     "current": {
@@ -14057,7 +14136,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000307",
    "counts": {
     "current": {
@@ -14118,7 +14197,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001215",
    "counts": {
     "current": {
@@ -14166,7 +14245,7 @@
    "chamber": "house",
    "district": 12,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000481",
    "counts": {
     "current": {
@@ -14229,7 +14308,7 @@
    "chamber": "house",
    "district": 13,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000488",
    "counts": {
     "current": {
@@ -14345,7 +14424,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000595",
    "counts": {
     "current": {
@@ -14438,7 +14517,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001208",
    "counts": {
     "current": {
@@ -14511,7 +14590,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000475",
    "counts": {
     "current": {
@@ -14539,7 +14618,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001119",
    "counts": {
     "current": {
@@ -14592,7 +14671,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001234",
    "counts": {
     "current": {
@@ -14718,7 +14797,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001143",
    "counts": {
     "current": {
@@ -14756,7 +14835,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/O000173",
    "counts": {
     "current": {
@@ -14784,7 +14863,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001212",
    "counts": {
     "current": {
@@ -14812,7 +14891,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000367",
    "counts": {
     "current": {
@@ -14873,6 +14952,34 @@
    ]
   },
   {
+   "bioguide": "S001203",
+   "name": "Sen. Smith, Tina",
+   "party": "d",
+   "state": "MN",
+   "chamber": "senate",
+   "district": null,
+   "serving": true,
+   "seat_as_of": "2026-12-24",
+   "url": "https://bioguide.congress.gov/search/bio/S001203",
+   "counts": {
+    "current": {
+     "sponsored": 0,
+     "cosponsored": 1
+    },
+    "all": {
+     "sponsored": 0,
+     "cosponsored": 1
+    }
+   },
+   "acts": [
+    {
+     "bill": "119-s-5894",
+     "role": "cosponsor",
+     "date": "2026-12-10"
+    }
+   ]
+  },
+  {
    "bioguide": "B001324",
    "name": "Rep. Bell, Wesley",
    "party": "d",
@@ -14880,7 +14987,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001324",
    "counts": {
     "current": {
@@ -14913,7 +15020,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000812",
    "counts": {
     "current": {
@@ -14941,7 +15048,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/O000177",
    "counts": {
     "current": {
@@ -14969,7 +15076,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/A000379",
    "counts": {
     "current": {
@@ -15002,7 +15109,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001061",
    "counts": {
     "current": {
@@ -15050,7 +15157,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001316",
    "counts": {
     "current": {
@@ -15083,7 +15190,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001089",
    "counts": {
     "current": {
@@ -15146,7 +15253,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001227",
    "counts": {
     "current": {
@@ -15179,7 +15286,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000404",
    "counts": {
     "current": {
@@ -15207,7 +15314,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000193",
    "counts": {
     "current": {
@@ -15260,7 +15367,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000591",
    "counts": {
     "current": {
@@ -15288,7 +15395,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/E000235",
    "counts": {
     "current": {
@@ -15316,7 +15423,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000437",
    "counts": {
     "current": {
@@ -15392,7 +15499,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000634",
    "counts": {
     "current": {
@@ -15430,7 +15537,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001232",
    "counts": {
     "current": {
@@ -15501,7 +15608,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000230",
    "counts": {
     "current": {
@@ -15554,7 +15661,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000305",
    "counts": {
     "current": {
@@ -15607,7 +15714,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001210",
    "counts": {
     "current": {
@@ -15640,7 +15747,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000477",
    "counts": {
     "current": {
@@ -15778,7 +15885,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001240",
    "counts": {
     "current": {
@@ -15811,7 +15918,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001067",
    "counts": {
     "current": {
@@ -15839,7 +15946,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001101",
    "counts": {
     "current": {
@@ -15935,7 +16042,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/E000246",
    "counts": {
     "current": {
@@ -15963,7 +16070,7 @@
    "chamber": "house",
    "district": 12,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/A000370",
    "counts": {
     "current": {
@@ -16067,7 +16174,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001305",
    "counts": {
     "current": {
@@ -16150,7 +16257,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000476",
    "counts": {
     "current": {
@@ -16188,7 +16295,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000482",
    "counts": {
     "current": {
@@ -16216,7 +16323,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000474",
    "counts": {
     "current": {
@@ -16254,7 +16361,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001298",
    "counts": {
     "current": {
@@ -16302,7 +16409,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001172",
    "counts": {
     "current": {
@@ -16330,7 +16437,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000463",
    "counts": {
     "current": {
@@ -16358,7 +16465,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000618",
    "counts": {
     "current": {
@@ -16396,7 +16503,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000614",
    "counts": {
     "current": {
@@ -16439,7 +16546,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000604",
    "counts": {
     "current": {
@@ -16500,7 +16607,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001076",
    "counts": {
     "current": {
@@ -16548,7 +16655,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001181",
    "counts": {
     "current": {
@@ -16586,7 +16693,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000133",
    "counts": {
     "current": {
@@ -16629,7 +16736,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001136",
    "counts": {
     "current": {
@@ -16657,7 +16764,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000583",
    "counts": {
     "current": {
@@ -16910,7 +17017,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000398",
    "counts": {
     "current": {
@@ -16973,7 +17080,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001226",
    "counts": {
     "current": {
@@ -17016,7 +17123,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001229",
    "counts": {
     "current": {
@@ -17049,7 +17156,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001246",
    "counts": {
     "current": {
@@ -17120,7 +17227,7 @@
    "chamber": "house",
    "district": 12,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000822",
    "counts": {
     "current": {
@@ -17173,7 +17280,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001288",
    "counts": {
     "current": {
@@ -17251,7 +17358,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000394",
    "counts": {
     "current": {
@@ -17329,7 +17436,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001218",
    "counts": {
     "current": {
@@ -17387,7 +17494,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000136",
    "counts": {
     "current": {
@@ -17430,7 +17537,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001046",
    "counts": {
     "current": {
@@ -17543,7 +17650,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000570",
    "counts": {
     "current": {
@@ -17621,7 +17728,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000468",
    "counts": {
     "current": {
@@ -17664,7 +17771,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000590",
    "counts": {
     "current": {
@@ -17707,7 +17814,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001066",
    "counts": {
     "current": {
@@ -17745,7 +17852,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001113",
    "counts": {
     "current": {
@@ -17798,7 +17905,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000608",
    "counts": {
     "current": {
@@ -17841,7 +17948,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000598",
    "counts": {
     "current": {
@@ -17874,7 +17981,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000597",
    "counts": {
     "current": {
@@ -17912,7 +18019,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001201",
    "counts": {
     "current": {
@@ -17988,7 +18095,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000602",
    "counts": {
     "current": {
@@ -18064,7 +18171,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001137",
    "counts": {
     "current": {
@@ -18112,7 +18219,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001188",
    "counts": {
     "current": {
@@ -18145,7 +18252,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000081",
    "counts": {
     "current": {
@@ -18173,7 +18280,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001067",
    "counts": {
     "current": {
@@ -18231,7 +18338,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000599",
    "counts": {
     "current": {
@@ -18294,7 +18401,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M000317",
    "counts": {
     "current": {
@@ -18370,7 +18477,7 @@
    "chamber": "house",
    "district": 12,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/N000002",
    "counts": {
     "current": {
@@ -18398,7 +18505,7 @@
    "chamber": "house",
    "district": 13,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/E000297",
    "counts": {
     "current": {
@@ -18466,7 +18573,7 @@
    "chamber": "house",
    "district": 14,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/O000172",
    "counts": {
     "current": {
@@ -18529,16 +18636,16 @@
    "chamber": "house",
    "district": 15,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000486",
    "counts": {
     "current": {
      "sponsored": 0,
-     "cosponsored": 1
+     "cosponsored": 2
     },
     "all": {
      "sponsored": 1,
-     "cosponsored": 3
+     "cosponsored": 4
     }
    },
    "acts": [
@@ -18561,6 +18668,11 @@
      "bill": "119-hr-4801",
      "role": "cosponsor",
      "date": "2025-07-29"
+    },
+    {
+     "bill": "119-hr-11046",
+     "role": "cosponsor",
+     "date": "2026-11-17"
     }
    ]
   },
@@ -18605,7 +18717,7 @@
    "chamber": "house",
    "district": 16,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000606",
    "counts": {
     "current": {
@@ -18643,7 +18755,7 @@
    "chamber": "house",
    "district": 17,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000599",
    "counts": {
     "current": {
@@ -18756,7 +18868,7 @@
    "chamber": "house",
    "district": 18,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000579",
    "counts": {
     "current": {
@@ -18872,7 +18984,7 @@
    "chamber": "house",
    "district": 20,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000469",
    "counts": {
     "current": {
@@ -18930,7 +19042,7 @@
    "chamber": "house",
    "district": 21,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001196",
    "counts": {
     "current": {
@@ -19044,7 +19156,7 @@
    "chamber": "house",
    "district": 23,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000600",
    "counts": {
     "current": {
@@ -19105,7 +19217,7 @@
    "chamber": "house",
    "district": 24,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000478",
    "counts": {
     "current": {
@@ -19148,7 +19260,7 @@
    "chamber": "house",
    "district": 25,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001206",
    "counts": {
     "current": {
@@ -19186,7 +19298,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000555",
    "counts": {
     "current": {
@@ -19234,7 +19346,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S000148",
    "counts": {
     "current": {
@@ -19325,15 +19437,15 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000601",
    "counts": {
     "current": {
-     "sponsored": 2,
+     "sponsored": 3,
      "cosponsored": 3
     },
     "all": {
-     "sponsored": 2,
+     "sponsored": 3,
      "cosponsored": 5
     }
    },
@@ -19372,6 +19484,11 @@
      "bill": "119-hr-9914",
      "role": "cosponsor",
      "date": "2026-11-24"
+    },
+    {
+     "bill": "119-hr-11497",
+     "role": "sponsor",
+     "date": "2026-12-16"
     }
    ]
   },
@@ -19383,7 +19500,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000490",
    "counts": {
     "current": {
@@ -19439,7 +19556,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001281",
    "counts": {
     "current": {
@@ -19472,7 +19589,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000566",
    "counts": {
     "current": {
@@ -19510,7 +19627,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001222",
    "counts": {
     "current": {
@@ -19543,7 +19660,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000626",
    "counts": {
     "current": {
@@ -19591,7 +19708,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000009",
    "counts": {
     "current": {
@@ -19619,7 +19736,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001313",
    "counts": {
     "current": {
@@ -19695,7 +19812,7 @@
    "chamber": "house",
    "district": 13,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001223",
    "counts": {
     "current": {
@@ -19854,7 +19971,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001242",
    "counts": {
     "current": {
@@ -19955,7 +20072,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000491",
    "counts": {
     "current": {
@@ -20018,7 +20135,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B000740",
    "counts": {
     "current": {
@@ -20074,7 +20191,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001082",
    "counts": {
     "current": {
@@ -20102,7 +20219,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000575",
    "counts": {
     "current": {
@@ -20163,7 +20280,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001278",
    "counts": {
     "current": {
@@ -20284,7 +20401,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000635",
    "counts": {
     "current": {
@@ -20312,7 +20429,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001094",
    "counts": {
     "current": {
@@ -20365,7 +20482,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001326",
    "counts": {
     "current": {
@@ -20426,7 +20543,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001226",
    "counts": {
     "current": {
@@ -20474,7 +20591,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001176",
    "counts": {
     "current": {
@@ -20517,7 +20634,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000779",
    "counts": {
     "current": {
@@ -20555,7 +20672,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000466",
    "counts": {
     "current": {
@@ -20718,7 +20835,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001296",
    "counts": {
     "current": {
@@ -20746,7 +20863,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/E000296",
    "counts": {
     "current": {
@@ -20779,7 +20896,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000631",
    "counts": {
     "current": {
@@ -20827,7 +20944,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001205",
    "counts": {
     "current": {
@@ -20855,7 +20972,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001085",
    "counts": {
     "current": {
@@ -20923,7 +21040,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001230",
    "counts": {
     "current": {
@@ -20989,7 +21106,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001327",
    "counts": {
     "current": {
@@ -21027,7 +21144,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001204",
    "counts": {
     "current": {
@@ -21055,7 +21172,7 @@
    "chamber": "house",
    "district": 12,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000602",
    "counts": {
     "current": {
@@ -21108,7 +21225,7 @@
    "chamber": "house",
    "district": 13,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000302",
    "counts": {
     "current": {
@@ -21169,7 +21286,7 @@
    "chamber": "house",
    "district": 14,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000610",
    "counts": {
     "current": {
@@ -21197,7 +21314,7 @@
    "chamber": "house",
    "district": 16,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000376",
    "counts": {
     "current": {
@@ -21225,7 +21342,7 @@
    "chamber": "house",
    "district": 17,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000530",
    "counts": {
     "current": {
@@ -21336,7 +21453,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001243",
    "counts": {
     "current": {
@@ -21419,7 +21536,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001103",
    "counts": {
     "current": {
@@ -21467,7 +21584,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/A000380",
    "counts": {
     "current": {
@@ -21543,7 +21660,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001223",
    "counts": {
     "current": {
@@ -21606,7 +21723,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000122",
    "counts": {
     "current": {
@@ -21639,7 +21756,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000802",
    "counts": {
     "current": {
@@ -21677,7 +21794,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M000194",
    "counts": {
     "current": {
@@ -21710,7 +21827,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000795",
    "counts": {
     "current": {
@@ -21743,7 +21860,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001325",
    "counts": {
     "current": {
@@ -21776,7 +21893,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000480",
    "counts": {
     "current": {
@@ -21804,7 +21921,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/N000190",
    "counts": {
     "current": {
@@ -21837,7 +21954,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C000537",
    "counts": {
     "current": {
@@ -21865,7 +21982,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000478",
    "counts": {
     "current": {
@@ -21893,7 +22010,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001184",
    "counts": {
     "current": {
@@ -21926,16 +22043,16 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000605",
    "counts": {
     "current": {
-     "sponsored": 4,
-     "cosponsored": 8
+     "sponsored": 5,
+     "cosponsored": 9
     },
     "all": {
-     "sponsored": 12,
-     "cosponsored": 13
+     "sponsored": 13,
+     "cosponsored": 14
     }
    },
    "acts": [
@@ -22060,6 +22177,16 @@
      "date": "2026-11-19"
     },
     {
+     "bill": "119-s-5894",
+     "role": "sponsor",
+     "date": "2026-12-10"
+    },
+    {
+     "bill": "119-s-5896",
+     "role": "cosponsor",
+     "date": "2026-12-10"
+    },
+    {
      "bill": "119-s-5932",
      "role": "sponsor",
      "date": "2026-12-11"
@@ -22074,7 +22201,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/T000250",
    "counts": {
     "current": {
@@ -22112,7 +22239,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001086",
    "counts": {
     "current": {
@@ -22140,7 +22267,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000459",
    "counts": {
     "current": {
@@ -22178,7 +22305,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000139",
    "counts": {
     "current": {
@@ -22226,7 +22353,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001068",
    "counts": {
     "current": {
@@ -22264,7 +22391,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001243",
    "counts": {
     "current": {
@@ -22362,7 +22489,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H000601",
    "counts": {
     "current": {
@@ -22390,16 +22517,16 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001224",
    "counts": {
     "current": {
      "sponsored": 1,
-     "cosponsored": 9
+     "cosponsored": 10
     },
     "all": {
      "sponsored": 1,
-     "cosponsored": 10
+     "cosponsored": 11
     }
    },
    "acts": [
@@ -22457,6 +22584,11 @@
      "bill": "119-hr-11157",
      "role": "cosponsor",
      "date": "2026-11-24"
+    },
+    {
+     "bill": "119-hr-11406",
+     "role": "cosponsor",
+     "date": "2026-12-14"
     }
    ]
   },
@@ -22468,7 +22600,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001120",
    "counts": {
     "current": {
@@ -22496,7 +22628,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001224",
    "counts": {
     "current": {
@@ -22552,7 +22684,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000246",
    "counts": {
     "current": {
@@ -22590,7 +22722,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000589",
    "counts": {
     "current": {
@@ -22618,7 +22750,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/F000468",
    "counts": {
     "current": {
@@ -22639,6 +22771,34 @@
    ]
   },
   {
+   "bioguide": "L000603",
+   "name": "Rep. Luttrell, Morgan",
+   "party": "r",
+   "state": "TX",
+   "chamber": "house",
+   "district": 8,
+   "serving": true,
+   "seat_as_of": "2026-12-24",
+   "url": "https://bioguide.congress.gov/search/bio/L000603",
+   "counts": {
+    "current": {
+     "sponsored": 1,
+     "cosponsored": 0
+    },
+    "all": {
+     "sponsored": 1,
+     "cosponsored": 0
+    }
+   },
+   "acts": [
+    {
+     "bill": "119-hr-11046",
+     "role": "sponsor",
+     "date": "2026-11-17"
+    }
+   ]
+  },
+  {
    "bioguide": "G000553",
    "name": "Rep. Green, Al",
    "party": "d",
@@ -22646,7 +22806,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000553",
    "counts": {
     "current": {
@@ -22699,7 +22859,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001157",
    "counts": {
     "current": {
@@ -22752,7 +22912,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000048",
    "counts": {
     "current": {
@@ -22795,7 +22955,7 @@
    "chamber": "house",
    "district": 13,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000304",
    "counts": {
     "current": {
@@ -22823,7 +22983,7 @@
    "chamber": "house",
    "district": 14,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000814",
    "counts": {
     "current": {
@@ -22866,7 +23026,7 @@
    "chamber": "house",
    "district": 16,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/E000299",
    "counts": {
     "current": {
@@ -22927,7 +23087,7 @@
    "chamber": "house",
    "district": 17,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S000250",
    "counts": {
     "current": {
@@ -23008,7 +23168,7 @@
    "chamber": "house",
    "district": 20,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001091",
    "counts": {
     "current": {
@@ -23036,7 +23196,7 @@
    "chamber": "house",
    "district": 22,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/N000026",
    "counts": {
     "current": {
@@ -23135,7 +23295,7 @@
    "chamber": "house",
    "district": 25,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000816",
    "counts": {
     "current": {
@@ -23206,7 +23366,7 @@
    "chamber": "house",
    "district": 27,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001115",
    "counts": {
     "current": {
@@ -23239,7 +23399,7 @@
    "chamber": "house",
    "district": 28,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001063",
    "counts": {
     "current": {
@@ -23267,7 +23427,7 @@
    "chamber": "house",
    "district": 30,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001130",
    "counts": {
     "current": {
@@ -23391,7 +23551,7 @@
    "chamber": "house",
    "district": 32,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000310",
    "counts": {
     "current": {
@@ -23424,7 +23584,7 @@
    "chamber": "house",
    "district": 33,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000131",
    "counts": {
     "current": {
@@ -23505,7 +23665,7 @@
    "chamber": "house",
    "district": 35,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001131",
    "counts": {
     "current": {
@@ -23568,7 +23728,7 @@
    "chamber": "house",
    "district": 36,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001291",
    "counts": {
     "current": {
@@ -23601,7 +23761,7 @@
    "chamber": "house",
    "district": 38,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001095",
    "counts": {
     "current": {
@@ -23629,7 +23789,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001056",
    "counts": {
     "current": {
@@ -23672,7 +23832,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001098",
    "counts": {
     "current": {
@@ -23710,7 +23870,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001213",
    "counts": {
     "current": {
@@ -23753,7 +23913,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001228",
    "counts": {
     "current": {
@@ -23814,7 +23974,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000403",
    "counts": {
     "current": {
@@ -23847,7 +24007,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/O000086",
    "counts": {
     "current": {
@@ -23875,7 +24035,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001114",
    "counts": {
     "current": {
@@ -23938,7 +24098,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000577",
    "counts": {
     "current": {
@@ -23994,7 +24154,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000804",
    "counts": {
     "current": {
@@ -24027,7 +24187,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000399",
    "counts": {
     "current": {
@@ -24070,7 +24230,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S000185",
    "counts": {
     "current": {
@@ -24098,7 +24258,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/M001227",
    "counts": {
     "current": {
@@ -24141,7 +24301,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001118",
    "counts": {
     "current": {
@@ -24242,7 +24402,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000138",
    "counts": {
     "current": {
@@ -24355,7 +24515,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001292",
    "counts": {
     "current": {
@@ -24503,7 +24663,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/G000568",
    "counts": {
     "current": {
@@ -24564,7 +24724,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001230",
    "counts": {
     "current": {
@@ -24655,7 +24815,7 @@
    "chamber": "house",
    "district": 11,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000831",
    "counts": {
     "current": {
@@ -24708,7 +24868,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/K000384",
    "counts": {
     "current": {
@@ -24746,7 +24906,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000805",
    "counts": {
     "current": {
@@ -24869,7 +25029,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000610",
    "counts": {
     "current": {
@@ -24897,7 +25057,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001318",
    "counts": {
     "current": {
@@ -24935,7 +25095,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S000033",
    "counts": {
     "current": {
@@ -24983,7 +25143,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/W000800",
    "counts": {
     "current": {
@@ -25096,7 +25256,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/D000617",
    "counts": {
     "current": {
@@ -25149,7 +25309,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000560",
    "counts": {
     "current": {
@@ -25217,7 +25377,7 @@
    "chamber": "house",
    "district": 4,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/N000189",
    "counts": {
     "current": {
@@ -25255,7 +25415,7 @@
    "chamber": "house",
    "district": 5,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001322",
    "counts": {
     "current": {
@@ -25359,7 +25519,7 @@
    "chamber": "house",
    "district": 6,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/R000621",
    "counts": {
     "current": {
@@ -25387,7 +25547,7 @@
    "chamber": "house",
    "district": 7,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000298",
    "counts": {
     "current": {
@@ -25435,7 +25595,7 @@
    "chamber": "house",
    "district": 8,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001216",
    "counts": {
     "current": {
@@ -25473,7 +25633,7 @@
    "chamber": "house",
    "district": 9,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S000510",
    "counts": {
     "current": {
@@ -25506,7 +25666,7 @@
    "chamber": "house",
    "district": 10,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001159",
    "counts": {
     "current": {
@@ -25539,7 +25699,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C000127",
    "counts": {
     "current": {
@@ -25612,7 +25772,7 @@
    "chamber": "house",
    "district": 1,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/S001213",
    "counts": {
     "current": {
@@ -25645,7 +25805,7 @@
    "chamber": "house",
    "district": 2,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/P000607",
    "counts": {
     "current": {
@@ -25698,7 +25858,7 @@
    "chamber": "house",
    "district": 3,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/V000135",
    "counts": {
     "current": {
@@ -25779,7 +25939,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001230",
    "counts": {
     "current": {
@@ -25835,7 +25995,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/C001047",
    "counts": {
     "current": {
@@ -25878,7 +26038,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/J000312",
    "counts": {
     "current": {
@@ -25944,7 +26104,7 @@
    "chamber": "house",
    "district": 0,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/H001096",
    "counts": {
     "current": {
@@ -25982,7 +26142,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/B001261",
    "counts": {
     "current": {
@@ -26010,7 +26170,7 @@
    "chamber": "senate",
    "district": null,
    "serving": true,
-   "seat_as_of": "2026-12-22",
+   "seat_as_of": "2026-12-24",
    "url": "https://bioguide.congress.gov/search/bio/L000571",
    "counts": {
     "current": {
@@ -26091,11 +26251,11 @@
    }
   },
   "CA": {
-   "n": 54,
-   "k": 44,
+   "n": 53,
+   "k": 45,
    "by_party": {
     "d": {
-     "n": 45,
+     "n": 44,
      "k": 38
     },
     "r": {
@@ -26104,12 +26264,12 @@
     },
     "i": {
      "n": 1,
-     "k": 0
+     "k": 1
     }
    }
   },
   "CO": {
-   "n": 10,
+   "n": 9,
    "k": 4,
    "by_party": {
     "d": {
@@ -26117,7 +26277,7 @@
      "k": 2
     },
     "r": {
-     "n": 4,
+     "n": 3,
      "k": 2
     }
    }
@@ -26338,11 +26498,11 @@
   },
   "MN": {
    "n": 10,
-   "k": 6,
+   "k": 7,
    "by_party": {
     "d": {
      "n": 6,
-     "k": 4
+     "k": 5
     },
     "r": {
      "n": 4,
@@ -26586,7 +26746,7 @@
   },
   "TX": {
    "n": 39,
-   "k": 23,
+   "k": 24,
    "by_party": {
     "d": {
      "n": 13,
@@ -26594,7 +26754,7 @@
     },
     "r": {
      "n": 26,
-     "k": 15
+     "k": 16
     }
    }
   },
@@ -26691,17 +26851,17 @@
    "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
    "license": "Works of the US federal government (17 U.S.C. 105)",
    "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-   "retrieved": "2026-12-22"
+   "retrieved": "2026-12-24"
   },
   {
    "name": "congress-legislators (the @unitedstates project): current members of Congress",
    "url": "https://github.com/unitedstates/congress-legislators",
    "license": "CC0 1.0 (public domain dedication)",
    "attribution": "@unitedstates project, congress-legislators",
-   "retrieved": "2026-12-22"
+   "retrieved": "2026-12-24"
   }
  ],
  "refresh": "daily; sponsor lists of the current Congress keep growing",
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

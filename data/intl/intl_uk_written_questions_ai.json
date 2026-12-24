@@ -789,10 +789,10 @@
   },
   {
    "t": "2026-12-01",
-   "v": 1.92,
+   "v": 2.09,
    "partial": true,
    "n": 7095,
-   "count": 136
+   "count": 148
   }
  ],
  "breaks": [],
@@ -801,9 +801,9 @@
   "url": "https://questions-statements-api.parliament.uk/index.html",
   "license": "Open Parliament Licence v3.0",
   "attribution": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "Weekly. Months ending in the last 120 days are rechecked for late answers. Use --backfill to rebuild all years.",
  "pipeline": "pipelines/intl_uk_parliament_ai.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

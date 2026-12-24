@@ -260,9 +260,9 @@
   "url": "https://epoch.ai/data/ai-research-use",
   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
   "attribution": "Epoch AI, 'AI use in research', epoch.ai/data/ai-research-use",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-24"
  },
  "refresh": "Epoch updates the CSV roughly monthly; latest month may be incomplete",
  "pipeline": "pipelines/epoch_dev_series.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-24"
 }

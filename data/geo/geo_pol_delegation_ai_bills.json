@@ -10,7 +10,7 @@
  "measure_kind": "share",
  "period": {
   "from": "2025-01-03",
-  "to": "2026-12-22",
+  "to": "2026-12-24",
   "partial": true
  },
  "unit": "percent",
@@ -19,8 +19,8 @@
   "AL": 55.6,
   "AR": 50.0,
   "AZ": 81.8,
-  "CA": 81.5,
-  "CO": 40.0,
+  "CA": 84.9,
+  "CO": 44.4,
   "CT": 71.4,
   "DC": 100.0,
   "DE": 100.0,
@@ -38,7 +38,7 @@
   "MD": 60.0,
   "ME": 75.0,
   "MI": 86.7,
-  "MN": 60.0,
+  "MN": 70.0,
   "MO": 60.0,
   "MS": 66.7,
   "MT": 50.0,
@@ -58,7 +58,7 @@
   "SC": 55.6,
   "SD": 33.3,
   "TN": 54.5,
-  "TX": 59.0,
+  "TX": 61.5,
   "UT": 100.0,
   "VA": 76.9,
   "VT": 100.0,
@@ -72,8 +72,8 @@
   "AL": 9,
   "AR": 6,
   "AZ": 11,
-  "CA": 54,
-  "CO": 10,
+  "CA": 53,
+  "CO": 9,
   "CT": 7,
   "DC": 1,
   "DE": 3,
@@ -125,7 +125,7 @@
   "AL": 5,
   "AR": 3,
   "AZ": 9,
-  "CA": 44,
+  "CA": 45,
   "CO": 4,
   "CT": 5,
   "DC": 1,
@@ -144,7 +144,7 @@
   "MD": 6,
   "ME": 3,
   "MI": 13,
-  "MN": 6,
+  "MN": 7,
   "MO": 6,
   "MS": 4,
   "MT": 2,
@@ -164,7 +164,7 @@
   "SC": 5,
   "SD": 1,
   "TN": 6,
-  "TX": 23,
+  "TX": 24,
   "UT": 6,
   "VA": 10,
   "VT": 3,
@@ -178,15 +178,15 @@
   "url": "https://github.com/unitedstates/congress-legislators",
   "license": "CC0 1.0 (public domain dedication)",
   "attribution": "@unitedstates project, congress-legislators",
-  "retrieved": "2026-12-22"
+  "retrieved": "2026-12-24"
  },
  "source": {
   "name": "US Government Publishing Office, GovInfo bulk data: Bill Status (Congress.gov data)",
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-22"
+  "retrieved": "2026-12-24"
  },
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

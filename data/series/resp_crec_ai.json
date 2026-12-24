@@ -1027,11 +1027,11 @@
   },
   {
    "t": "2026-12-01",
-   "v": 2.1,
+   "v": 2.076,
    "partial": true,
-   "n": 2810,
-   "count": 59,
-   "v_alt": 0.036
+   "n": 3228,
+   "count": 67,
+   "v_alt": 0.062
   }
  ],
  "breaks": [],
@@ -1040,9 +1040,9 @@
   "url": "https://api.govinfo.gov/docs/",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-24"
  },
  "refresh": "GovInfo publishes each daily Record within about a day; current month partial",
  "pipeline": "pipelines/govinfo_congress_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-24"
 }

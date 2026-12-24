@@ -1265,9 +1265,9 @@
   "url": "https://hansard-api.parliament.uk/swagger/ui/index",
   "license": "Open Parliament Licence v3.0",
   "attribution": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "weekly",
  "pipeline": "pipelines/intl_uk_hansard_ai.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

@@ -72,8 +72,8 @@
   "url": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/US/State_Rankings_2026Q1.csv",
   "license": "MIT (stated in the source repository)",
   "attribution": "Microsoft AI Economy Institute, Measuring AI Diffusion Across U.S. Geographies (2026)",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "pipeline": "pipelines/intl_ms_ai_diffusion.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

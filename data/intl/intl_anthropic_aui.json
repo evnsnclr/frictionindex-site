@@ -18568,9 +18568,9 @@
   "url": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
   "license": "CC BY (the dataset's release notes: 'Data released under CC-BY'); its Hugging Face page lists MIT",
   "attribution": "Anthropic Economic Index (Anthropic), release 2026-10",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "Weekly check for a new publication.",
  "pipeline": "pipelines/intl_anthropic_aei.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

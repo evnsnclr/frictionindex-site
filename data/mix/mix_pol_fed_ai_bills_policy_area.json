@@ -10,7 +10,7 @@
  "measure_kind": "count",
  "period": {
   "from": "2025-01-03",
-  "to": "2026-12-22",
+  "to": "2026-12-24",
   "partial": true
  },
  "field": "policyArea",
@@ -18,17 +18,17 @@
   {
    "key": "science_technology_communications",
    "label": "Science, Technology, Communications",
-   "value": 78
+   "value": 80
   },
   {
    "key": "armed_forces_and_national_security",
    "label": "Armed Forces and National Security",
-   "value": 26
+   "value": 29
   },
   {
    "key": "commerce",
    "label": "Commerce",
-   "value": 26
+   "value": 27
   },
   {
    "key": "government_operations_and_politics",
@@ -71,6 +71,11 @@
    "value": 6
   },
   {
+   "key": "taxation",
+   "label": "Taxation",
+   "value": 6
+  },
+  {
    "key": "crime_and_law_enforcement",
    "label": "Crime and Law Enforcement",
    "value": 5
@@ -78,11 +83,6 @@
   {
    "key": "energy",
    "label": "Energy",
-   "value": 5
-  },
-  {
-   "key": "taxation",
-   "label": "Taxation",
    "value": 5
   },
   {
@@ -118,10 +118,10 @@
   {
    "key": "unassigned",
    "label": "No policy area assigned yet",
-   "value": 11
+   "value": 10
   }
  ],
- "n": 255,
+ "n": 261,
  "table": [
   {
    "t": "2017-01-03",
@@ -181,11 +181,11 @@
   },
   {
    "t": "2025-01-03",
-   "n": 255,
+   "n": 261,
    "values": {
     "agriculture_and_food": 2,
-    "armed_forces_and_national_security": 26,
-    "commerce": 26,
+    "armed_forces_and_national_security": 29,
+    "commerce": 27,
     "congress": 1,
     "crime_and_law_enforcement": 5,
     "education": 8,
@@ -200,10 +200,10 @@
     "labor_and_employment": 11,
     "law": 6,
     "public_lands_and_natural_resources": 1,
-    "science_technology_communications": 78,
-    "taxation": 5,
+    "science_technology_communications": 80,
+    "taxation": 6,
     "transportation_and_public_works": 1,
-    "unassigned": 11
+    "unassigned": 10
    },
    "partial": true
   }
@@ -213,8 +213,8 @@
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-22"
+  "retrieved": "2026-12-24"
  },
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

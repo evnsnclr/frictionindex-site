@@ -446,10 +446,10 @@
   "url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table",
   "license": "Eurostat statistical data reuse with attribution. Third-party and geographic exceptions apply. https://ec.europa.eu/eurostat/help/copyright-notice",
   "attribution": "Eurostat, isoc_ai_iaiu, I_IUAI, PC_IND, IND_TOTAL. Friction Index selected and reformatted the data. Eurostat is not responsible for the resulting analysis or presentation.",
-  "retrieved": "2026-12-20",
+  "retrieved": "2026-12-24",
   "data_sha256": "878134ad7e5bcaebcd21c2319664d9c7cac5090962eab29870ad56952966a09e"
  },
  "refresh": "Annual survey, checked monthly. EU and EFTA countries with data are shown.",
  "pipeline": "pipelines/intl_eurostat_genai.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

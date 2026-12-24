@@ -221,9 +221,9 @@
   "url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
   "license": "US federal government work, Open Government Licence v3.0 or CC BY 4.0, by publisher",
   "attribution": "CISA; FBI IC3; National Cyber Security Centre (UK), Open Government Licence v3.0; National Cyber Security Centre (New Zealand), CC BY 4.0",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "weekly; agencies publish several times a week",
  "pipeline": "pipelines/cyber_agency_ai_items.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

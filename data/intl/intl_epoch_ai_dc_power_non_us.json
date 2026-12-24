@@ -616,7 +616,7 @@
     },
     {
      "t": "2026-12-01",
-     "v": 1301.2,
+     "v": 1359.3,
      "partial": true,
      "n": 7
     }
@@ -2678,7 +2678,7 @@
   "ID",
   "FI"
  ],
- "data_through": "2026-12-20",
+ "data_through": "2026-12-24",
  "unmapped": [],
  "breaks": [],
  "source": {
@@ -2686,9 +2686,9 @@
   "url": "https://epoch.ai/data/ai-data-centers",
   "license": "CC BY 4.0 (Epoch AI licensing note in the dataset download)",
   "attribution": "Epoch AI, 'AI data centers', epoch.ai/data/ai-data-centers",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "Epoch updates the dataset as sites are added or reach milestones",
  "pipeline": "pipelines/epoch_ai_dc_power_world.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

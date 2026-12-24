@@ -2463,16 +2463,15 @@
   },
   {
    "t": "2026-11-01",
-   "v": 17,
-   "partial": true,
-   "n": 399,
+   "v": 18,
+   "n": 402,
    "v_alt": 0
   },
   {
    "t": "2026-12-01",
-   "v": 20,
+   "v": 26,
    "partial": true,
-   "n": 503,
+   "n": 577,
    "v_alt": 0
   }
  ],
@@ -2482,9 +2481,9 @@
   "url": "https://api.govinfo.gov/docs/",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov",
-  "retrieved": "2026-12-22"
+  "retrieved": "2026-12-24"
  },
  "refresh": "daily as GPO publishes bill texts; introduced texts typically appear days to a few weeks after introduction",
  "pipeline": "pipelines/full_govinfo_ai_bills.py",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

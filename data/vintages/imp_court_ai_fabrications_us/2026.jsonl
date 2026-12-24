@@ -2,3 +2,4 @@
 {"vintage":"2026-12-17","as_of":"2026-12-17","label":"scheduled update","hash":"e3cf5bd1d326f24d8b240946a952c54992bb9eff","kind":"delta","set":[["2026-09-01",79,{}]],"drop":[]}
 {"vintage":"2026-12-18","as_of":"2026-12-18","label":"scheduled update","hash":"cf46a6e3cee74afa85c54e10f89f0df908258689","kind":"delta","set":[["2026-03-01",136,{}]],"drop":[]}
 {"vintage":"2026-12-21","as_of":"2026-12-21","label":"scheduled update","hash":"5b32273aa541666c7579d8e3a5f33ffc7c065adc","kind":"delta","set":[["2026-01-01",93,{}],["2026-04-01",104,{}],["2026-12-01",34,{"p":1}]],"drop":[]}
+{"vintage":"2026-12-24","as_of":"2026-12-24","label":"scheduled update","hash":"739f2f6c70be8634ceeead994f3d3cbada1df49e","kind":"delta","set":[["2025-05-01",28,{}],["2025-06-01",26,{}],["2025-07-01",55,{}],["2025-09-01",65,{}],["2026-01-01",94,{}],["2026-03-01",137,{}],["2026-06-01",96,{}]],"drop":[]}

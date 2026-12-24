@@ -1,8 +1,94 @@
 {
  "id": "feed",
  "title": "What changed",
- "n": 43,
+ "n": 48,
  "items": [
+  {
+   "date": "2026-12-24",
+   "from": 26.32,
+   "id": "resp_congress_hearings_ai",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 2,
+   "t": "2023-07-01",
+   "to": 26.22,
+   "title": "Congressional hearings mentioning AI: Q3 2023 revised from 26.3% to 26.2%; 2 periods revised",
+   "series_title": "Congressional hearings mentioning AI",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:f2cf6465-6dac-5d4d-9381-cf6e9c7ce55a"
+  },
+  {
+   "date": "2026-12-24",
+   "from": 21,
+   "id": "law_federal_ai_bills",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-11-01",
+   "t_from": "2026-10-01",
+   "to": 18,
+   "title": "Federal bills mentioning AI: 18 (Nov 2026), −3 vs Oct 2026",
+   "series_title": "Federal bills mentioning AI",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:fc5e1966-0360-5495-9fc6-3d77d3db0254"
+  },
+  {
+   "date": "2026-12-24",
+   "from": 53,
+   "id": "imp_court_ai_fabrications_us",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 7,
+   "t": "2025-07-01",
+   "to": 55,
+   "title": "US rulings on AI fabrications: Jul 2025 revised from 53 to 55; 7 periods revised",
+   "series_title": "US rulings on AI fabrications",
+   "stage": "impact",
+   "chain": true,
+   "uid": "urn:uuid:9d901cba-9d7f-593b-9033-2ff87fb3fee6"
+  },
+  {
+   "date": "2026-12-24",
+   "from": 721,
+   "id": "ctx_stackoverflow_questions",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 25,
+   "t": "2026-11-01",
+   "to": 717,
+   "title": "New Stack Overflow questions: Nov 2026 revised from 721 to 717; 25 periods revised",
+   "series_title": "New Stack Overflow questions",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:4caf5740-2b44-5005-9471-b259a7f7da0f"
+  },
+  {
+   "date": "2026-12-24",
+   "from": 63902,
+   "id": "att_wiki_ai_labs_views",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 1,
+   "t": "2021-10-01",
+   "to": 63891,
+   "title": "Wikipedia views: top AI labs: Oct 2021 revised from 63.9k to 63.9k",
+   "series_title": "Wikipedia views: top AI labs",
+   "stage": "attention",
+   "chain": true,
+   "uid": "urn:uuid:3d0f9b75-5501-5ad2-a30d-85c556e15890"
+  },
   {
    "date": "2026-12-21",
    "from": 103,
@@ -773,6 +859,7 @@
   "att_mc_datacenter_protest_articles",
   "att_mc_flock_camera_damage_articles",
   "att_openalex_ai_ethics_works",
+  "att_wiki_ai_labs_views",
   "ctx_nhtsa_ads_crash_reports",
   "ctx_osm_alpr_mapped_us_ohsome",
   "ctx_residential_electricity_price",
@@ -794,6 +881,7 @@
   "law_state_ai_bills_enacted",
   "law_state_ai_bills_introduced",
   "resp_cn_notes_name_ai_media",
+  "resp_congress_hearings_ai",
   "resp_local_dc_moratoria_adopted",
   "resp_meetings_mentioning_datacenters",
   "sen_so_dev_ai_favorable",
@@ -802,5 +890,5 @@
   "tl_robot_papers_ai_share"
  ],
  "pipeline": "pipelines/m_build_feed.py",
- "updated": "2026-12-21"
+ "updated": "2026-12-24"
 }

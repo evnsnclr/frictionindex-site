@@ -446,9 +446,9 @@
   "url": "https://epoch.ai/data/ai-models",
   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
   "attribution": "Epoch AI, 'Data on AI models', epoch.ai/data/ai-models",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-24"
  },
  "refresh": "Epoch updates the zip several times a month; recent months fill in as models are catalogued",
  "pipeline": "pipelines/epoch_dev_series.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-24"
 }

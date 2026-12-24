@@ -47,8 +47,8 @@
   "url": "https://www.census.gov/hfp/btos/data_downloads",
   "license": "US federal government work (not subject to US copyright, 17 U.S.C. 105); Census asks users to cite 'U.S. Census Bureau' as the source (https://www.census.gov/about/policies/citation.html)",
   "attribution": "U.S. Census Bureau, Business Trends and Outlook Survey (BTOS)",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "pipeline": "pipelines/btos_ai.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

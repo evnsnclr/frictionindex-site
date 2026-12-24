@@ -59,9 +59,9 @@
   },
   {
    "t": "2026-12-01",
-   "v": 558,
+   "v": 3043,
    "partial": true,
-   "n": 4830
+   "n": 10268
   }
  ],
  "breaks": [],
@@ -70,9 +70,9 @@
   "url": "https://en.wikipedia.org/wiki/Wikipedia:LLMPROD",
   "license": "Wikimedia Terms of Use; Wikipedia content CC BY-SA 4.0; counts derived from public log metadata",
   "attribution": "Wikipedia contributors, English Wikipedia deletion log",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "log is real-time; current month partial, refetched with the previous month each run",
  "pipeline": "pipelines/wiki_g15_deletions.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }

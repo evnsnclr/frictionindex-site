@@ -807,5 +807,5 @@
   "intl_itu_internet_use"
  ],
  "pipeline": "pipelines/m_intl_rank.py",
- "updated": "2026-12-22"
+ "updated": "2026-12-24"
 }

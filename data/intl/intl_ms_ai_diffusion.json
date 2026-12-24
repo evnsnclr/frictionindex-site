@@ -3861,9 +3861,9 @@
   "url": "https://github.com/microsoft/ai-diffusion-report/blob/main/data/AI_Diffusion_Q22026_Update.csv",
   "license": "MIT (stated in the source repository)",
   "attribution": "Microsoft AI Economy Institute, AI Diffusion Report; Misra et al. (2025), arXiv:2511.02781",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-24"
  },
  "refresh": "Weekly check. Source publishes about every 3–6 months.",
  "pipeline": "pipelines/intl_ms_ai_diffusion.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-24"
 }
