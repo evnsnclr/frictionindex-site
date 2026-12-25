@@ -400,7 +400,7 @@
   {
    "t": "2024-05-01",
    "v": 9,
-   "n": 4999
+   "n": 4998
   },
   {
    "t": "2024-06-01",
@@ -495,7 +495,7 @@
   {
    "t": "2025-12-01",
    "v": 16,
-   "n": 5491
+   "n": 5490
   },
   {
    "t": "2026-01-01",
@@ -525,7 +525,7 @@
   {
    "t": "2026-06-01",
    "v": 84,
-   "n": 7942
+   "n": 7941
   },
   {
    "t": "2026-07-01",
@@ -540,7 +540,7 @@
   {
    "t": "2026-09-01",
    "v": 53,
-   "n": 14923
+   "n": 14920
   },
   {
    "t": "2026-10-01",
@@ -550,13 +550,13 @@
   {
    "t": "2026-11-01",
    "v": 84,
-   "n": 17228
+   "n": 17226
   },
   {
    "t": "2026-12-01",
-   "v": 69,
+   "v": 112,
    "partial": true,
-   "n": 14724
+   "n": 18483
   }
  ],
  "breaks": [],
@@ -565,9 +565,9 @@
   "url": "https://nvd.nist.gov/developers/vulnerabilities",
   "license": "US-Government-Work (NIST); CVE records (c) MITRE, CVE Terms of Use permit reproduction with attribution. This product uses data from the NVD API but is not endorsed or certified by the NVD.",
   "attribution": "NIST National Vulnerability Database (NVD)",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-25"
  },
  "refresh": "NVD publishes CVEs daily; the current month is partial",
  "pipeline": "pipelines/nvd_ai_cves.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-25"
 }

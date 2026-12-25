@@ -1,8 +1,44 @@
 {
  "id": "feed",
  "title": "What changed",
- "n": 48,
+ "n": 50,
  "items": [
+  {
+   "date": "2026-12-25",
+   "from": 3,
+   "id": "att_mc_flock_camera_damage_articles",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-12-07",
+   "t_from": "2026-11-30",
+   "to": 0,
+   "title": "Flock camera damage/removal news: 0 (Dec 7, 2026), −3 vs Nov 30, 2026",
+   "series_title": "Flock camera damage/removal news",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:336b49c8-7a7c-569f-a10c-250bc44d53fa"
+  },
+  {
+   "date": "2026-12-25",
+   "from": 45,
+   "id": "att_mc_datacenter_protest_articles",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-12-07",
+   "t_from": "2026-11-30",
+   "to": 51,
+   "title": "Data center protest/moratorium news: 51 (Dec 7, 2026), +6 vs Nov 30, 2026",
+   "series_title": "Data center protest/moratorium news",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:2b2289d6-77e8-5559-acf5-47f1c9dc3efb"
+  },
   {
    "date": "2026-12-24",
    "from": 26.32,
@@ -890,5 +926,5 @@
   "tl_robot_papers_ai_share"
  ],
  "pipeline": "pipelines/m_build_feed.py",
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }

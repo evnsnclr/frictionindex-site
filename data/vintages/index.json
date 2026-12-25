@@ -25,19 +25,19 @@
  },
  "att_mc_datacenter_protest_articles": {
   "cadence": "weekly",
-  "checked": "2026-12-20",
-  "checks": 61,
-  "hash": "3300adb098ecb20757668de19ff6de9bafef003e",
-  "last_vintage": "2026-12-18",
-  "vintages": 3
+  "checked": "2026-12-25",
+  "checks": 62,
+  "hash": "a8ff5cff887c343733a0478240984bc5a23c6009",
+  "last_vintage": "2026-12-25",
+  "vintages": 4
  },
  "att_mc_flock_camera_damage_articles": {
   "cadence": "weekly",
-  "checked": "2026-12-20",
-  "checks": 61,
-  "hash": "6ba66825087532713717ddeb2f7dfa5ad0464943",
-  "last_vintage": "2026-12-18",
-  "vintages": 3
+  "checked": "2026-12-25",
+  "checks": 62,
+  "hash": "a16f763e45134dc2b9181d644b073ae2feb1e9bb",
+  "last_vintage": "2026-12-25",
+  "vintages": 4
  },
  "att_mc_us_ai_cyber_headlines": {
   "cadence": "monthly",
@@ -377,11 +377,11 @@
  },
  "exp_usaspending_ai_awards": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 60,
-  "hash": "0bd066ef2390a9dba9920b7f33b8a7eb8316b7dd",
-  "last_vintage": "2026-12-20",
-  "vintages": 5
+  "checked": "2026-12-25",
+  "checks": 61,
+  "hash": "f5d0081813666ee731dc0e02c25126bab0cf6360",
+  "last_vintage": "2026-12-25",
+  "vintages": 6
  },
  "imp_aiid_incidents": {
   "cadence": "monthly",
@@ -441,11 +441,11 @@
  },
  "imp_nvd_ai_cves": {
   "cadence": "monthly",
-  "checked": "2026-12-20",
-  "checks": 50,
-  "hash": "1b70a3f440860269427581360c87f651c987067d",
-  "last_vintage": "2026-12-20",
-  "vintages": 4
+  "checked": "2026-12-25",
+  "checks": 51,
+  "hash": "2591ef48ed8c70d03fbdebd7304393e628964b89",
+  "last_vintage": "2026-12-25",
+  "vintages": 5
  },
  "law_court_ai_opinions": {
   "cadence": "monthly",

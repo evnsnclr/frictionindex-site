@@ -2,11 +2,27 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://frictionindex.org/">
   <title>Friction Index: what changed</title>
   <id>urn:uuid:fd85933a-c2c6-51be-a204-ee7cbdc661c3</id>
-  <updated>2026-12-24T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>Evan Smith</name></author>
   <link rel="self" href="https://frictionindex.org/feed.xml"/>
   <link rel="alternate" href="https://frictionindex.org/"/>
   <generator>pipelines/m_build_feed.py</generator>
+  <entry>
+    <title>Flock camera damage/removal news: 0 (Dec 7, 2026), −3 vs Nov 30, 2026</title>
+    <id>urn:uuid:336b49c8-7a7c-569f-a10c-250bc44d53fa</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=att_mc_flock_camera_damage_articles"/>
+    <category term="new_point"/>
+    <summary>Flock camera damage/removal news: 0 (Dec 7, 2026), −3 vs Nov 30, 2026</summary>
+  </entry>
+  <entry>
+    <title>Data center protest/moratorium news: 51 (Dec 7, 2026), +6 vs Nov 30, 2026</title>
+    <id>urn:uuid:2b2289d6-77e8-5559-acf5-47f1c9dc3efb</id>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=att_mc_datacenter_protest_articles"/>
+    <category term="new_point"/>
+    <summary>Data center protest/moratorium news: 51 (Dec 7, 2026), +6 vs Nov 30, 2026</summary>
+  </entry>
   <entry>
     <title>Congressional hearings mentioning AI: Q3 2023 revised from 26.3% to 26.2%; 2 periods revised</title>
     <id>urn:uuid:f2cf6465-6dac-5d4d-9381-cf6e9c7ce55a</id>

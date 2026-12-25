@@ -1317,13 +1317,13 @@
   {
    "t": "2025-12-01",
    "v": 44,
-   "n": 691014,
+   "n": 691015,
    "v_alt": 0
   },
   {
    "t": "2026-01-01",
    "v": 62,
-   "n": 748763,
+   "n": 748765,
    "v_alt": 0
   },
   {
@@ -1335,66 +1335,66 @@
   {
    "t": "2026-03-01",
    "v": 101,
-   "n": 751100,
+   "n": 751102,
    "v_alt": 1
   },
   {
    "t": "2026-04-01",
    "v": 173,
-   "n": 1229770,
+   "n": 1229782,
    "v_alt": 0
   },
   {
    "t": "2026-05-01",
    "v": 262,
-   "n": 864988,
+   "n": 865009,
    "v_alt": 0
   },
   {
    "t": "2026-06-01",
    "v": 326,
-   "n": 635842,
+   "n": 635847,
    "v_alt": 0
   },
   {
    "t": "2026-07-01",
    "v": 784,
-   "n": 693508,
+   "n": 693687,
    "v_alt": 0
   },
   {
    "t": "2026-08-01",
    "v": 856,
-   "n": 785641,
+   "n": 785672,
    "v_alt": 0
   },
   {
    "t": "2026-09-01",
-   "v": 374,
+   "v": 396,
    "partial": true,
-   "n": 712435,
+   "n": 817884,
    "v_alt": 0
   },
   {
    "t": "2026-10-01",
-   "v": 41,
+   "v": 40,
    "partial": true,
-   "n": 4052364,
+   "n": 4052224,
    "v_alt": 0
   },
   {
    "t": "2026-11-01",
-   "v": 31,
+   "v": 29,
    "partial": true,
-   "n": 190264,
+   "n": 365044,
    "v_alt": 0
   },
   {
    "t": "2026-12-01",
-   "v": 10,
+   "v": 48,
    "partial": true,
-   "n": 83361,
-   "v_alt": 2
+   "n": 112091,
+   "v_alt": 3
   }
  ],
  "breaks": [],
@@ -1403,9 +1403,9 @@
   "url": "https://api.usaspending.gov/docs/endpoints",
   "license": "US federal government data, public domain (17 U.S.C. 105)",
   "attribution": "USAspending.gov",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-25"
  },
  "refresh": "The current month and the 3 before it are partial. Weekly checks cover the last 12 months. Older filings are rechecked in rotation and may be revised.",
  "pipeline": "pipelines/usaspending_ai_awards.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-25"
 }
