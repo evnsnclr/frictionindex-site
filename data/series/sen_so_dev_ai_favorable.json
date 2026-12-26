@@ -47,8 +47,8 @@
   "url": "https://survey.stackoverflow.co/",
   "license": "ODbL 1.0 (database) / DbCL 1.0 (contents); aggregates only are published here",
   "attribution": "Stack Overflow Developer Survey, 2023-2026",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-26"
  },
  "pipeline": "pipelines/so_survey_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-26"
 }

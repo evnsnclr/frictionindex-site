@@ -1013,7 +1013,7 @@
    "licenses": [
     {
      "name": "US-Government-Work",
-     "title": "U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Latest retrieval from LDA.gov on 2026-12-20. Previously collected quarters are retained. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
+     "title": "U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Latest retrieval from LDA.gov on 2026-12-26. Previously collected quarters are retained. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.",
      "path": "https://www.copyright.gov/title17/92chap1.html#105"
     }
    ],
@@ -2734,11 +2734,11 @@
     },
     {
      "title": "Wikimedia Foundation, Wikipedia pageviews (daily)",
-     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026121900"
+     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026122500"
     },
     {
      "title": "Wikimedia Foundation, Wikipedia pageviews (daily)",
-     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026121900"
+     "path": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026122500"
     }
    ]
   },
@@ -5191,6 +5191,10 @@
     {
      "name": "ODbL-1.0",
      "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+     "name": "CC-BY-SA",
+     "path": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
     {
      "name": "CC-BY-4.0",

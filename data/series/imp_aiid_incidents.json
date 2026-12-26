@@ -606,7 +606,7 @@
   },
   {
    "t": "2024-09-01",
-   "v": 28,
+   "v": 29,
    "v_misuse": 17
   },
   {
@@ -646,8 +646,8 @@
   },
   {
    "t": "2025-05-01",
-   "v": 36,
-   "v_misuse": 17
+   "v": 37,
+   "v_misuse": 18
   },
   {
    "t": "2025-06-01",
@@ -704,21 +704,21 @@
   },
   {
    "t": "2026-04-01",
-   "v": 30,
+   "v": 31,
    "partial": true,
-   "v_misuse": 12
+   "v_misuse": 13
   },
   {
    "t": "2026-05-01",
-   "v": 43,
+   "v": 44,
    "partial": true,
    "v_misuse": 19
   },
   {
    "t": "2026-06-01",
-   "v": 34,
+   "v": 35,
    "partial": true,
-   "v_misuse": 13
+   "v_misuse": 14
   },
   {
    "t": "2026-07-01",
@@ -728,45 +728,45 @@
   },
   {
    "t": "2026-08-01",
-   "v": 18,
+   "v": 19,
    "partial": true,
    "v_misuse": 12
   },
   {
    "t": "2026-09-01",
-   "v": 31,
+   "v": 32,
    "partial": true,
-   "v_misuse": 17
+   "v_misuse": 18
   },
   {
    "t": "2026-10-01",
-   "v": 32,
+   "v": 33,
    "partial": true,
-   "v_misuse": 14
+   "v_misuse": 15
   },
   {
    "t": "2026-11-01",
-   "v": 23,
+   "v": 25,
    "partial": true,
-   "v_misuse": 7
+   "v_misuse": 8
   },
   {
    "t": "2026-12-01",
-   "v": 7,
+   "v": 14,
    "partial": true,
-   "v_misuse": 6
+   "v_misuse": 12
   }
  ],
  "breaks": [],
- "data_through": "2026-12-14",
+ "data_through": "2026-12-21",
  "source": {
   "name": "Responsible AI Collaborative, AI Incident Database",
   "url": "https://incidentdatabase.ai/research/snapshots/",
   "license": "CC BY-SA, share-alike (version not stated; AI Incident Database Terms of Use, Data License: incidents and classifications collections)",
   "attribution": "AI Incident Database, Responsible AI Collaborative",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-26"
  },
  "refresh": "AIID publishes a new export every Monday; the latest twelve months are partial",
  "pipeline": "pipelines/aiid_incidents.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-26"
 }

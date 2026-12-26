@@ -143,6 +143,11 @@
    "label": "Claude Fable 5.2",
    "date": "2026-11-09",
    "org": "Anthropic"
+  },
+  {
+   "label": "GPT-6.3 Astra",
+   "date": "2026-12-11",
+   "org": "OpenAI"
   }
  ],
  "series": [
@@ -152,9 +157,9 @@
    "card": "att_hn_ai_stories",
    "subtitle": "Stories submitted to Hacker News per UTC day whose title contains the word AI (exact word, title only), worldwide",
    "effect_kind": "log_ratio",
-   "first": "2015-01-05",
-   "last": "2026-12-16",
-   "n_obs": 4364,
+   "first": "2015-01-22",
+   "last": "2026-12-25",
+   "n_obs": 4095,
    "source": {
     "name": "Hacker News Search by Algolia",
     "url": "https://hn.algolia.com/api",
@@ -169,11 +174,11 @@
    "subtitle": "Daily user pageviews, English Wikipedia article 'Artificial general intelligence', worldwide",
    "effect_kind": "log_ratio",
    "first": "2015-07-01",
-   "last": "2026-12-18",
-   "n_obs": 4189,
+   "last": "2026-12-25",
+   "n_obs": 4196,
    "source": {
     "name": "Wikimedia Foundation, Wikipedia pageviews (daily)",
-    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026121900",
+    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Artificial_general_intelligence/daily/2015070100/2026122500",
     "license": "CC0 1.0 (Wikimedia pageview data)",
     "attribution": "Wikimedia Foundation pageview statistics"
    }
@@ -185,11 +190,11 @@
    "subtitle": "Daily user pageviews, English Wikipedia article 'Existential risk from artificial intelligence' plus its former title 'Existential risk from artificial general intelligence', worldwide",
    "effect_kind": "log_ratio",
    "first": "2015-11-06",
-   "last": "2026-12-18",
-   "n_obs": 3979,
+   "last": "2026-12-25",
+   "n_obs": 3986,
    "source": {
     "name": "Wikimedia Foundation, Wikipedia pageviews (daily)",
-    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026121900",
+    "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/Existential_risk_from_artificial_intelligence/daily/2015070100/2026122500",
     "license": "CC0 1.0 (Wikimedia pageview data)",
     "attribution": "Wikimedia Foundation pageview statistics"
    }
@@ -2015,8 +2020,8 @@
     {
      "d": 3,
      "t": "2024-02-18",
-     "v": 78.0,
-     "raw": 39.0
+     "v": 76.0,
+     "raw": 38.0
     },
     {
      "d": 4,
@@ -2086,9 +2091,9 @@
     }
    ],
    "pre_mean": 50.0,
-   "post_mean": 63.5,
+   "post_mean": 63.428571,
    "effect_kind": "log_ratio",
-   "effect": 0.239017,
+   "effect": 0.237891,
    "percentile": 91.0,
    "n_pre": 14,
    "n_post": 14,
@@ -2217,8 +2222,8 @@
     {
      "d": 5,
      "t": "2024-03-09",
-     "v": 50.82,
-     "raw": 31.0
+     "v": 49.18,
+     "raw": 30.0
     },
     {
      "d": 6,
@@ -2276,9 +2281,9 @@
     }
    ],
    "pre_mean": 61.0,
-   "post_mean": 57.357143,
+   "post_mean": 57.285714,
    "effect_kind": "log_ratio",
-   "effect": -0.061576,
+   "effect": -0.062823,
    "percentile": 55.6,
    "n_pre": 14,
    "n_post": 14,
@@ -4373,6 +4378,196 @@
    "n_pre": 14,
    "n_post": 14,
    "n_placebo_pool": 34,
+   "n_placebo_draws": 1000,
+   "coverage_drop": false
+  },
+  {
+   "release": "GPT-6.3 Astra",
+   "series": "hn_ai_stories_daily",
+   "days": [
+    {
+     "d": -14,
+     "t": "2026-11-27",
+     "v": 79.94,
+     "raw": 111.0
+    },
+    {
+     "d": -13,
+     "t": "2026-11-28",
+     "v": 59.05,
+     "raw": 82.0
+    },
+    {
+     "d": -12,
+     "t": "2026-11-29",
+     "v": 59.77,
+     "raw": 83.0
+    },
+    {
+     "d": -11,
+     "t": "2026-11-30",
+     "v": 118.11,
+     "raw": 164.0
+    },
+    {
+     "d": -10,
+     "t": "2026-12-01",
+     "v": 122.43,
+     "raw": 170.0
+    },
+    {
+     "d": -9,
+     "t": "2026-12-02",
+     "v": 108.74,
+     "raw": 151.0
+    },
+    {
+     "d": -8,
+     "t": "2026-12-03",
+     "v": 112.35,
+     "raw": 156.0
+    },
+    {
+     "d": -7,
+     "t": "2026-12-04",
+     "v": 105.86,
+     "raw": 147.0
+    },
+    {
+     "d": -6,
+     "t": "2026-12-05",
+     "v": 69.86,
+     "raw": 97.0
+    },
+    {
+     "d": -5,
+     "t": "2026-12-06",
+     "v": 66.26,
+     "raw": 92.0
+    },
+    {
+     "d": -4,
+     "t": "2026-12-07",
+     "v": 115.23,
+     "raw": 160.0
+    },
+    {
+     "d": -3,
+     "t": "2026-12-08",
+     "v": 123.87,
+     "raw": 172.0
+    },
+    {
+     "d": -2,
+     "t": "2026-12-09",
+     "v": 129.63,
+     "raw": 180.0
+    },
+    {
+     "d": -1,
+     "t": "2026-12-10",
+     "v": 128.91,
+     "raw": 179.0
+    },
+    {
+     "d": 0,
+     "t": "2026-12-11",
+     "v": 119.55,
+     "raw": 166.0
+    },
+    {
+     "d": 1,
+     "t": "2026-12-12",
+     "v": 72.02,
+     "raw": 100.0
+    },
+    {
+     "d": 2,
+     "t": "2026-12-13",
+     "v": 69.86,
+     "raw": 97.0
+    },
+    {
+     "d": 3,
+     "t": "2026-12-14",
+     "v": 126.75,
+     "raw": 176.0
+    },
+    {
+     "d": 4,
+     "t": "2026-12-15",
+     "v": 128.19,
+     "raw": 178.0
+    },
+    {
+     "d": 5,
+     "t": "2026-12-16",
+     "v": 123.15,
+     "raw": 171.0
+    },
+    {
+     "d": 6,
+     "t": "2026-12-17",
+     "v": 113.79,
+     "raw": 158.0
+    },
+    {
+     "d": 7,
+     "t": "2026-12-18",
+     "v": 102.98,
+     "raw": 143.0
+    },
+    {
+     "d": 8,
+     "t": "2026-12-19",
+     "v": 84.26,
+     "raw": 117.0
+    },
+    {
+     "d": 9,
+     "t": "2026-12-20",
+     "v": 77.78,
+     "raw": 108.0
+    },
+    {
+     "d": 10,
+     "t": "2026-12-21",
+     "v": 126.75,
+     "raw": 176.0
+    },
+    {
+     "d": 11,
+     "t": "2026-12-22",
+     "v": 110.91,
+     "raw": 154.0
+    },
+    {
+     "d": 12,
+     "t": "2026-12-23",
+     "v": 114.51,
+     "raw": 159.0
+    },
+    {
+     "d": 13,
+     "t": "2026-12-24",
+     "v": 92.9,
+     "raw": 129.0
+    },
+    {
+     "d": 14,
+     "t": "2026-12-25",
+     "v": 60.49,
+     "raw": 84.0
+    }
+   ],
+   "pre_mean": 138.857143,
+   "post_mean": 145.142857,
+   "effect_kind": "log_ratio",
+   "effect": 0.044273,
+   "percentile": 64.7,
+   "n_pre": 14,
+   "n_post": 14,
+   "n_placebo_pool": 36,
    "n_placebo_draws": 1000,
    "coverage_drop": false
   },
@@ -8557,6 +8752,196 @@
    "coverage_drop": false
   },
   {
+   "release": "GPT-6.3 Astra",
+   "series": "wiki_agi_views_daily",
+   "days": [
+    {
+     "d": -14,
+     "t": "2026-11-27",
+     "v": 98.34,
+     "raw": 1392.0
+    },
+    {
+     "d": -13,
+     "t": "2026-11-28",
+     "v": 91.14,
+     "raw": 1290.0
+    },
+    {
+     "d": -12,
+     "t": "2026-11-29",
+     "v": 96.65,
+     "raw": 1368.0
+    },
+    {
+     "d": -11,
+     "t": "2026-11-30",
+     "v": 106.19,
+     "raw": 1503.0
+    },
+    {
+     "d": -10,
+     "t": "2026-12-01",
+     "v": 93.05,
+     "raw": 1317.0
+    },
+    {
+     "d": -9,
+     "t": "2026-12-02",
+     "v": 109.15,
+     "raw": 1545.0
+    },
+    {
+     "d": -8,
+     "t": "2026-12-03",
+     "v": 99.69,
+     "raw": 1411.0
+    },
+    {
+     "d": -7,
+     "t": "2026-12-04",
+     "v": 97.57,
+     "raw": 1381.0
+    },
+    {
+     "d": -6,
+     "t": "2026-12-05",
+     "v": 86.83,
+     "raw": 1229.0
+    },
+    {
+     "d": -5,
+     "t": "2026-12-06",
+     "v": 84.07,
+     "raw": 1190.0
+    },
+    {
+     "d": -4,
+     "t": "2026-12-07",
+     "v": 94.39,
+     "raw": 1336.0
+    },
+    {
+     "d": -3,
+     "t": "2026-12-08",
+     "v": 103.15,
+     "raw": 1460.0
+    },
+    {
+     "d": -2,
+     "t": "2026-12-09",
+     "v": 124.49,
+     "raw": 1762.0
+    },
+    {
+     "d": -1,
+     "t": "2026-12-10",
+     "v": 115.3,
+     "raw": 1632.0
+    },
+    {
+     "d": 0,
+     "t": "2026-12-11",
+     "v": 101.38,
+     "raw": 1435.0
+    },
+    {
+     "d": 1,
+     "t": "2026-12-12",
+     "v": 91.0,
+     "raw": 1288.0
+    },
+    {
+     "d": 2,
+     "t": "2026-12-13",
+     "v": 101.31,
+     "raw": 1434.0
+    },
+    {
+     "d": 3,
+     "t": "2026-12-14",
+     "v": 123.35,
+     "raw": 1746.0
+    },
+    {
+     "d": 4,
+     "t": "2026-12-15",
+     "v": 122.08,
+     "raw": 1728.0
+    },
+    {
+     "d": 5,
+     "t": "2026-12-16",
+     "v": 135.72,
+     "raw": 1921.0
+    },
+    {
+     "d": 6,
+     "t": "2026-12-17",
+     "v": 136.28,
+     "raw": 1929.0
+    },
+    {
+     "d": 7,
+     "t": "2026-12-18",
+     "v": 118.76,
+     "raw": 1681.0
+    },
+    {
+     "d": 8,
+     "t": "2026-12-19",
+     "v": 120.1,
+     "raw": 1700.0
+    },
+    {
+     "d": 9,
+     "t": "2026-12-20",
+     "v": 103.5,
+     "raw": 1465.0
+    },
+    {
+     "d": 10,
+     "t": "2026-12-21",
+     "v": 129.64,
+     "raw": 1835.0
+    },
+    {
+     "d": 11,
+     "t": "2026-12-22",
+     "v": 122.79,
+     "raw": 1738.0
+    },
+    {
+     "d": 12,
+     "t": "2026-12-23",
+     "v": 106.26,
+     "raw": 1504.0
+    },
+    {
+     "d": 13,
+     "t": "2026-12-24",
+     "v": 90.36,
+     "raw": 1279.0
+    },
+    {
+     "d": 14,
+     "t": "2026-12-25",
+     "v": 92.62,
+     "raw": 1311.0
+    }
+   ],
+   "pre_mean": 1415.428571,
+   "post_mean": 1620.214286,
+   "effect_kind": "log_ratio",
+   "effect": 0.135126,
+   "percentile": 86.9,
+   "n_pre": 14,
+   "n_post": 14,
+   "n_placebo_pool": 36,
+   "n_placebo_draws": 1000,
+   "coverage_drop": false
+  },
+  {
    "release": "GPT-3.5 (davinci-002)",
    "series": "wiki_ai_risk_views_daily",
    "days": [
@@ -12735,6 +13120,196 @@
    "n_placebo_pool": 31,
    "n_placebo_draws": 1000,
    "coverage_drop": false
+  },
+  {
+   "release": "GPT-6.3 Astra",
+   "series": "wiki_ai_risk_views_daily",
+   "days": [
+    {
+     "d": -14,
+     "t": "2026-11-27",
+     "v": 67.19,
+     "raw": 1114.0
+    },
+    {
+     "d": -13,
+     "t": "2026-11-28",
+     "v": 67.61,
+     "raw": 1121.0
+    },
+    {
+     "d": -12,
+     "t": "2026-11-29",
+     "v": 72.67,
+     "raw": 1205.0
+    },
+    {
+     "d": -11,
+     "t": "2026-11-30",
+     "v": 94.39,
+     "raw": 1565.0
+    },
+    {
+     "d": -10,
+     "t": "2026-12-01",
+     "v": 95.71,
+     "raw": 1587.0
+    },
+    {
+     "d": -9,
+     "t": "2026-12-02",
+     "v": 89.02,
+     "raw": 1476.0
+    },
+    {
+     "d": -8,
+     "t": "2026-12-03",
+     "v": 86.67,
+     "raw": 1437.0
+    },
+    {
+     "d": -7,
+     "t": "2026-12-04",
+     "v": 75.33,
+     "raw": 1249.0
+    },
+    {
+     "d": -6,
+     "t": "2026-12-05",
+     "v": 191.67,
+     "raw": 3178.0
+    },
+    {
+     "d": -5,
+     "t": "2026-12-06",
+     "v": 106.45,
+     "raw": 1765.0
+    },
+    {
+     "d": -4,
+     "t": "2026-12-07",
+     "v": 89.98,
+     "raw": 1492.0
+    },
+    {
+     "d": -3,
+     "t": "2026-12-08",
+     "v": 114.17,
+     "raw": 1893.0
+    },
+    {
+     "d": -2,
+     "t": "2026-12-09",
+     "v": 130.45,
+     "raw": 2163.0
+    },
+    {
+     "d": -1,
+     "t": "2026-12-10",
+     "v": 118.69,
+     "raw": 1968.0
+    },
+    {
+     "d": 0,
+     "t": "2026-12-11",
+     "v": 117.73,
+     "raw": 1952.0
+    },
+    {
+     "d": 1,
+     "t": "2026-12-12",
+     "v": 93.78,
+     "raw": 1555.0
+    },
+    {
+     "d": 2,
+     "t": "2026-12-13",
+     "v": 92.64,
+     "raw": 1536.0
+    },
+    {
+     "d": 3,
+     "t": "2026-12-14",
+     "v": 126.35,
+     "raw": 2095.0
+    },
+    {
+     "d": 4,
+     "t": "2026-12-15",
+     "v": 168.27,
+     "raw": 2790.0
+    },
+    {
+     "d": 5,
+     "t": "2026-12-16",
+     "v": 163.99,
+     "raw": 2719.0
+    },
+    {
+     "d": 6,
+     "t": "2026-12-17",
+     "v": 155.54,
+     "raw": 2579.0
+    },
+    {
+     "d": 7,
+     "t": "2026-12-18",
+     "v": 128.46,
+     "raw": 2130.0
+    },
+    {
+     "d": 8,
+     "t": "2026-12-19",
+     "v": 123.58,
+     "raw": 2049.0
+    },
+    {
+     "d": 9,
+     "t": "2026-12-20",
+     "v": 128.76,
+     "raw": 2135.0
+    },
+    {
+     "d": 10,
+     "t": "2026-12-21",
+     "v": 166.22,
+     "raw": 2756.0
+    },
+    {
+     "d": 11,
+     "t": "2026-12-22",
+     "v": 154.64,
+     "raw": 2564.0
+    },
+    {
+     "d": 12,
+     "t": "2026-12-23",
+     "v": 129.67,
+     "raw": 2150.0
+    },
+    {
+     "d": 13,
+     "t": "2026-12-24",
+     "v": 109.28,
+     "raw": 1812.0
+    },
+    {
+     "d": 14,
+     "t": "2026-12-25",
+     "v": 86.67,
+     "raw": 1437.0
+    }
+   ],
+   "pre_mean": 1658.071429,
+   "post_mean": 2201.571429,
+   "effect_kind": "log_ratio",
+   "effect": 0.283516,
+   "percentile": 96.9,
+   "n_pre": 14,
+   "n_post": 14,
+   "n_placebo_pool": 32,
+   "n_placebo_draws": 1000,
+   "coverage_drop": false
   }
  ],
  "date_comparisons": [
@@ -12833,7 +13408,7 @@
      ],
      "access": [
       731.0,
-      765.0
+      764.0
      ]
     },
     "wiki_agi_views_daily": {
@@ -12869,7 +13444,7 @@
     "hn_ai_stories_daily": {
      "catalog": [
       700.0,
-      889.0
+      888.0
      ],
      "access": [
       794.0,
@@ -12980,5 +13555,5 @@
   }
  ],
  "pipeline": "pipelines/event_study_cards.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-26"
 }

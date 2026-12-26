@@ -38,9 +38,9 @@
   "url": "https://www.federalreserve.gov/consumerscommunities/shed_data.htm",
   "license": "Public domain: 'information on Board's website is in the public domain and may be copied and distributed without permission' (federalreserve.gov/disclaimer.htm); cite the Board as source",
   "attribution": "Board of Governors of the Federal Reserve System, SHED",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-26"
  },
  "refresh": "one wave a year (fielded in October); public data released the following spring",
  "pipeline": "pipelines/shed_genai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-26"
 }

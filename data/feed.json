@@ -1,8 +1,95 @@
 {
  "id": "feed",
  "title": "What changed",
- "n": 50,
+ "n": 55,
  "items": [
+  {
+   "date": "2026-12-26",
+   "from": 5333,
+   "id": "resp_cn_notes_name_ai_media",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 14,
+   "t": "2026-11-01",
+   "to": 5330,
+   "title": "Community Notes on AI-made media: Nov 2026 revised from 5,333 to 5,330; 14 periods revised",
+   "series_title": "Community Notes on AI-made media",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:7c8affb1-9778-5c43-bae6-232d4464ba17"
+  },
+  {
+   "date": "2026-12-26",
+   "from": 36,
+   "id": "imp_aiid_incidents",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 2,
+   "t": "2025-05-01",
+   "to": 37,
+   "title": "Incidents in the AI Incident Database: May 2025 revised from 36 to 37; 2 periods revised",
+   "series_title": "Incidents in the AI Incident Database",
+   "stage": "impact",
+   "chain": true,
+   "uid": "urn:uuid:71611ec2-1410-55f2-8796-2eab554499f4"
+  },
+  {
+   "date": "2026-12-26",
+   "from": 628,
+   "id": "exp_sec_8k_naming_ai",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 1,
+   "t": "2026-11-01",
+   "to": 625,
+   "title": "8-K current reports naming AI: Nov 2026 revised from 628 to 625",
+   "series_title": "8-K current reports naming AI",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:96397bae-0317-5450-8a95-c2a1dc74b495"
+  },
+  {
+   "date": "2026-12-26",
+   "from": 60.81,
+   "id": "exp_rps_genai_adults",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-11-01",
+   "t_from": "2026-08-01",
+   "to": 61.04,
+   "title": "Adults 18-64 using generative AI: 61.0% (Nov 1, 2026), +0.2 pp vs Aug 1, 2026",
+   "series_title": "Adults 18-64 using generative AI",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:e4109afa-e835-5006-ba77-48eb97612541"
+  },
+  {
+   "date": "2026-12-26",
+   "from": 18.17,
+   "id": "ctx_residential_electricity_price",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-10-01",
+   "t_from": "2026-09-01",
+   "to": 18.64,
+   "title": "US residential electricity price: 18.64 ¢/kWh (Oct 2026), +0.47 ¢/kWh vs Sep 2026",
+   "series_title": "US residential electricity price",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:9cb57e77-8585-5594-b7d2-3c4772695088"
+  },
   {
    "date": "2026-12-25",
    "from": 3,
@@ -907,9 +994,12 @@
   "exp_hf_lerobot_datasets",
   "exp_hf_lerobot_models",
   "exp_nsf_ai_awards",
+  "exp_rps_genai_adults",
   "exp_sec_10k_naming_ai",
+  "exp_sec_8k_naming_ai",
   "exp_state_business_names_ai",
   "exp_usaspending_ai_awards",
+  "imp_aiid_incidents",
   "imp_court_ai_fabrications_us",
   "imp_federal_register_ai_docs",
   "imp_lobbying_reports_naming_ai",
@@ -926,5 +1016,5 @@
   "tl_robot_papers_ai_share"
  ],
  "pipeline": "pipelines/m_build_feed.py",
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }

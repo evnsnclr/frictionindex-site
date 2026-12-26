@@ -2,3 +2,4 @@
 {"vintage":"2026-12-17","as_of":"2026-12-17","label":"scheduled update","hash":"7b929443a5b416bfcd78dcc647540b3f71312491","kind":"delta","set":[["2026-12-01",447132139,{"p":1,"s":"sum of openai, @anthropic-ai/sdk, @google/genai"}]],"drop":[]}
 {"vintage":"2026-12-19","as_of":"2026-12-19","label":"scheduled update","hash":"3279cec6bd2046008078d5ac19685e81f886b3ed","kind":"delta","set":[["2026-12-01",477626122,{"p":1,"s":"sum of openai, @anthropic-ai/sdk, @google/genai"}]],"drop":[]}
 {"vintage":"2026-12-20","as_of":"2026-12-20","label":"scheduled update","hash":"7ed138695f783877edd3f4257ed1a6f7f4475157","kind":"delta","set":[["2026-12-01",505966216,{"p":1,"s":"sum of openai, @anthropic-ai/sdk, @google/genai"}]],"drop":[]}
+{"vintage":"2026-12-26","as_of":"2026-12-26","label":"scheduled update","hash":"a1db59f5b426eb90889c8e00d5c9841906573faf","kind":"delta","set":[["2026-12-01",683367760,{"p":1,"s":"sum of openai, @anthropic-ai/sdk, @google/genai"}]],"drop":[]}

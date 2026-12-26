@@ -70,10 +70,10 @@
   "url": "https://www.ons.gov.uk/economy/economicoutputandproductivity/output/datasets/businessinsightsandimpactontheukeconomyconfidenceintervals",
   "license": "Open Government Licence v3.0",
   "attribution": "Office for National Statistics, BICS Wave 165, AI Impact on Headcount. Contains public sector information licensed under the Open Government Licence v3.0.",
-  "retrieved": "2026-12-20",
+  "retrieved": "2026-12-26",
   "data_sha256": "4a3518839ae73c284929f53b4036470372e7029ce061d3b565fb5bd766893587"
  },
  "refresh": "Monthly check of a rotating quarterly module. Survey estimates weighted by business count. Official statistics in development.",
  "pipeline": "pipelines/intl_uk_bics_headcount.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-26"
 }

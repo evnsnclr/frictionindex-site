@@ -2,11 +2,51 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://frictionindex.org/">
   <title>Friction Index: what changed</title>
   <id>urn:uuid:fd85933a-c2c6-51be-a204-ee7cbdc661c3</id>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <author><name>Evan Smith</name></author>
   <link rel="self" href="https://frictionindex.org/feed.xml"/>
   <link rel="alternate" href="https://frictionindex.org/"/>
   <generator>pipelines/m_build_feed.py</generator>
+  <entry>
+    <title>Community Notes on AI-made media: Nov 2026 revised from 5,333 to 5,330; 14 periods revised</title>
+    <id>urn:uuid:7c8affb1-9778-5c43-bae6-232d4464ba17</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=resp_cn_notes_name_ai_media"/>
+    <category term="revision"/>
+    <summary>Community Notes on AI-made media: Nov 2026 revised from 5,333 to 5,330; 14 periods revised</summary>
+  </entry>
+  <entry>
+    <title>Incidents in the AI Incident Database: May 2025 revised from 36 to 37; 2 periods revised</title>
+    <id>urn:uuid:71611ec2-1410-55f2-8796-2eab554499f4</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=imp_aiid_incidents"/>
+    <category term="revision"/>
+    <summary>Incidents in the AI Incident Database: May 2025 revised from 36 to 37; 2 periods revised</summary>
+  </entry>
+  <entry>
+    <title>8-K current reports naming AI: Nov 2026 revised from 628 to 625</title>
+    <id>urn:uuid:96397bae-0317-5450-8a95-c2a1dc74b495</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_sec_8k_naming_ai"/>
+    <category term="revision"/>
+    <summary>8-K current reports naming AI: Nov 2026 revised from 628 to 625</summary>
+  </entry>
+  <entry>
+    <title>Adults 18-64 using generative AI: 61.0% (Nov 1, 2026), +0.2 pp vs Aug 1, 2026</title>
+    <id>urn:uuid:e4109afa-e835-5006-ba77-48eb97612541</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_rps_genai_adults"/>
+    <category term="new_point"/>
+    <summary>Adults 18-64 using generative AI: 61.0% (Nov 1, 2026), +0.2 pp vs Aug 1, 2026</summary>
+  </entry>
+  <entry>
+    <title>US residential electricity price: 18.64 ¢/kWh (Oct 2026), +0.47 ¢/kWh vs Sep 2026</title>
+    <id>urn:uuid:9cb57e77-8585-5594-b7d2-3c4772695088</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=ctx_residential_electricity_price"/>
+    <category term="new_point"/>
+    <summary>US residential electricity price: 18.64 ¢/kWh (Oct 2026), +0.47 ¢/kWh vs Sep 2026</summary>
+  </entry>
   <entry>
     <title>Flock camera damage/removal news: 0 (Dec 7, 2026), −3 vs Nov 30, 2026</title>
     <id>urn:uuid:336b49c8-7a7c-569f-a10c-250bc44d53fa</id>

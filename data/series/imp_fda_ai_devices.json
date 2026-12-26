@@ -152,9 +152,9 @@
   "url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices",
   "license": "US federal government work; public domain in the US (17 U.S.C. 105)",
   "attribution": "US Food and Drug Administration",
-  "retrieved": "2026-12-20",
+  "retrieved": "2026-12-26",
   "data_sha256": "3fc7963e003a2fffaa27d23282fb757fb22d773c1cef3bd1b74b568ab5109f1e"
  },
  "pipeline": "pipelines/fda_ai_devices.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-26"
 }

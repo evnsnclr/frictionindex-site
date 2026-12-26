@@ -115,10 +115,10 @@
   },
   {
    "t": "2026-12-01",
-   "v": 71.0,
+   "v": 70.8,
    "partial": true,
    "segment": "checked directly",
-   "n": 155
+   "n": 154
   }
  ],
  "breaks": [
@@ -131,9 +131,9 @@
   "url": "https://commoncrawl.org/",
   "license": "Derived statistics; Common Crawl Terms of Use (crawled content remains its owners')",
   "attribution": "Common Crawl; domain list from Wikidata (CC0) and the Tranco list",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-26"
  },
  "refresh": "robots.txt checked directly each run, one point per month (accumulating since 2026-12-01); history from Common Crawl, one crawl per quarter since 2023",
  "pipeline": "pipelines/news_robots_ai.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-26"
 }

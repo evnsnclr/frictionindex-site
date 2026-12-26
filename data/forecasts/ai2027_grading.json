@@ -270,8 +270,8 @@
   "url": "https://docs.google.com/spreadsheets/d/1Ncol1SYIeLhGKdOUHKSYPxCTjkUwQVxkIbp393hveyA/edit?gid=145629229",
   "license": "No licence stated (https://docs.google.com/spreadsheets/d/1Ncol1SYIeLhGKdOUHKSYPxCTjkUwQVxkIbp393hveyA/ and https://blog.aifutures.org/p/grading-ai-2027s-2025-predictions: no licence or reuse terms on the sheet or the post that links it)",
   "attribution": "AI Futures Project",
-  "retrieved": "2026-12-19"
+  "retrieved": "2026-12-26"
  },
  "pipeline": "pipelines/ai2027_grading.py",
- "updated": "2026-12-19"
+ "updated": "2026-12-26"
 }

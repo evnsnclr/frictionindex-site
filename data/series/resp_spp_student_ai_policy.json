@@ -43,9 +43,9 @@
   "url": "https://nces.ed.gov/surveys/spp/results.asp",
   "license": "US federal government work (not subject to US copyright, 17 U.S.C. 105); cite NCES School Pulse Panel",
   "attribution": "U.S. Department of Education, IES, NCES, School Pulse Panel",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-26"
  },
  "refresh": "monthly SPP collections; AI items asked in some months only; tables appear 1-3 months later",
  "pipeline": "pipelines/spp_ai.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-26"
 }

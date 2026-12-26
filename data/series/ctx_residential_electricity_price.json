@@ -1780,6 +1780,10 @@
   {
    "t": "2026-09-01",
    "v": 18.17
+  },
+  {
+   "t": "2026-10-01",
+   "v": 18.64
   }
  ],
  "breaks": [],
@@ -1793,9 +1797,9 @@
   "url": "https://www.eia.gov/electricity/data/eia861m/",
   "license": "Public domain (U.S. government work); EIA asks users to acknowledge EIA as the source with the publication date (https://www.eia.gov/about/copyrights_reuse.php)",
   "attribution": "U.S. Energy Information Administration, Form EIA-861M",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-26"
  },
  "refresh": "monthly; recent months are EIA preliminary estimates and are revised",
  "pipeline": "pipelines/full_eia_residential_price.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-26"
 }

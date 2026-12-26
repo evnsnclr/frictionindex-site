@@ -4,7 +4,7 @@
   "url": "https://epoch.ai/data/ai-models",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "attribution": "Epoch AI, Data on AI models. Dates refer to publication. ChatGPT uses OpenAI’s announcement.",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-26"
  },
  "counts": {
   "frontier": 35,
@@ -392,5 +392,5 @@
   }
  ],
  "pipeline": "pipelines/epoch.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-26"
 }

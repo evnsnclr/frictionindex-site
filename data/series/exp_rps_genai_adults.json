@@ -60,6 +60,11 @@
    "t": "2026-08-01",
    "v": 60.81,
    "segment": "RPS working-age adults"
+  },
+  {
+   "t": "2026-11-01",
+   "v": 61.04,
+   "segment": "RPS working-age adults"
   }
  ],
  "breaks": [],
@@ -68,8 +73,8 @@
   "url": "https://www.genaiadoptiontracker.com/",
   "license": "Copyrighted, citation required (FRED tags the mirrored series 'Copyrighted: Citation Required'; the site is (c) President and Fellows of Harvard College). Only the published aggregate shares are republished here, with attribution.",
   "attribution": "Bick, A., Blandin, A. and Deming, D. (2026), 'The Rapid Adoption of Generative AI', Management Science, doi:10.1287/mnsc.2025.02523; GenAI Adoption Tracker, genaiadoptiontracker.com",
-  "retrieved": "2026-12-18"
+  "retrieved": "2026-12-26"
  },
  "pipeline": "pipelines/genai_tracker.py",
- "updated": "2026-12-18"
+ "updated": "2026-12-26"
 }

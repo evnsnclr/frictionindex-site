@@ -91,13 +91,13 @@
   },
   {
    "t": "2026-01-01",
-   "v": 52.4,
+   "v": 52.0,
    "partial": true,
-   "n": 170,
+   "n": 171,
    "count": 89,
-   "v_house": 52.0,
+   "v_house": 51.5,
    "v_senate": 52.9,
-   "n_house": 102,
+   "n_house": 103,
    "k_house": 53,
    "n_senate": 68,
    "k_senate": 36
@@ -109,9 +109,9 @@
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-24"
+  "retrieved": "2026-12-26"
  },
  "refresh": "daily; a year is partial until it ends; sponsor lists of the current Congress keep growing",
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-24"
+ "updated": "2026-12-26"
 }

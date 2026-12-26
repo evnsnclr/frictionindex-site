@@ -10,7 +10,7 @@
 | CC-BY-NC-4.0 | 9 | https://creativecommons.org/licenses/by-nc/4.0/ |
 | Canada-Crown-Copyright-NC | 2 | https://www.canada.ca/en/transparency/terms.html |
 | CC-BY-SA-4.0 | 7 | https://creativecommons.org/licenses/by-sa/4.0/ |
-| CC-BY-SA | 3 | https://creativecommons.org/licenses/by-sa/4.0/ |
+| CC-BY-SA | 4 | https://creativecommons.org/licenses/by-sa/4.0/ |
 | ODbL-1.0 | 8 | https://opendatacommons.org/licenses/odbl/1-0/ |
 | CC-BY-4.0 | 128 | https://creativecommons.org/licenses/by/4.0/ |
 | CC-BY | 60 | https://creativecommons.org/licenses/ |
@@ -55,6 +55,7 @@
 | `data/series/resp_wiki_llmprod_deletions.json` | English Wikipedia, deletion log | Wikimedia Terms of Use; Wikipedia content CC BY-SA 4.0; counts derived from public log metadata |
 | `data/vintages/resp_wiki_g15_llm_deletions/2026.jsonl` | vintage snapshots of `resp_wiki_g15_llm_deletions` (licence of that series) | as assigned in data/manifest.json |
 | `data/vintages/resp_wiki_llmprod_deletions/2026.jsonl` | vintage snapshots of `resp_wiki_llmprod_deletions` (licence of that series) | as assigned in data/manifest.json |
+| `data/feed.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | `data/series/imp_aiid_incidents.json` | Responsible AI Collaborative, AI Incident Database | CC BY-SA, share-alike (version not stated; AI Incident Database Terms of Use, Data License: incidents and classifications collections) |
 | `data/vintages/imp_aiid_incidents/2026.jsonl` | vintage snapshots of `imp_aiid_incidents` (licence of that series) | as assigned in data/manifest.json |
 
@@ -169,6 +170,7 @@
 | CC-BY-SA-4.0 | `data/vintages/resp_wiki_g15_llm_deletions/2026.jsonl` | vintage snapshots of `resp_wiki_g15_llm_deletions` (licence of that series) | as assigned in data/manifest.json |
 | CC-BY-SA-4.0 | `data/vintages/resp_wiki_llmprod_deletions/2026.jsonl` | vintage snapshots of `resp_wiki_llmprod_deletions` (licence of that series) | as assigned in data/manifest.json |
 | CC-BY-SA | `data/analysis/movers.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
+| CC-BY-SA | `data/feed.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
 | CC-BY-SA | `data/series/imp_aiid_incidents.json` | Responsible AI Collaborative, AI Incident Database | CC BY-SA, share-alike (version not stated; AI Incident Database Terms of Use, Data License: incidents and classifications collections) |
 | CC-BY-SA | `data/vintages/imp_aiid_incidents/2026.jsonl` | vintage snapshots of `imp_aiid_incidents` (licence of that series) | as assigned in data/manifest.json |
 | ODbL-1.0 | `data/analysis/movers.json` | computed from live files (union of their licences) | as assigned in data/manifest.json |
@@ -561,7 +563,7 @@
 | US-Government-Work | `data/series/exp_usaspending_ai_awards.json` | USAspending.gov (US Department of the Treasury, Bureau of the Fiscal Service) | US federal government data, public domain (17 U.S.C. 105) |
 | US-Government-Work | `data/series/imp_fda_ai_devices.json` | US Food and Drug Administration, List of Super Intelligence-Enabled (formerly Artificial Intelligence-Enabled) Medical Devices | US federal government work; public domain in the US (17 U.S.C. 105) |
 | US-Government-Work | `data/series/imp_federal_register_ai_docs.json` | FederalRegister.gov (Office of the Federal Register, National Archives and Records Administration) | Works of the U.S. federal government (17 U.S.C. 105; not copyrighted). FederalRegister.gov is not the official legal edition of the Federal Register. |
-| US-Government-Work | `data/series/imp_lobbying_reports_naming_ai.json` | LDA.gov, Lobbying Disclosure Act filings (U.S. Senate Office of Public Records) | U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Latest retrieval from LDA.gov on 2026-12-20. Previously collected quarters are retained. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov. |
+| US-Government-Work | `data/series/imp_lobbying_reports_naming_ai.json` | LDA.gov, Lobbying Disclosure Act filings (U.S. Senate Office of Public Records) | U.S. federal government public disclosure data; LDA.gov API Terms of Service (https://lda.gov/api/tos/) set no end-use controls but require citing the retrieval date and a disclaimer. Latest retrieval from LDA.gov on 2026-12-26. Previously collected quarters are retained. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov. |
 | US-Government-Work | `data/series/law_federal_ai_bills.json` | US Government Publishing Office, GovInfo Congressional Bills | Works of the US federal government (17 U.S.C. 105) |
 | US-Government-Work | `data/series/law_federal_ai_bills_title.json` | US Government Publishing Office, GovInfo Congressional Bills | Works of the US federal government (17 U.S.C. 105) |
 | US-Government-Work | `data/series/pol_exec_orders_ai_share.json` | FederalRegister.gov API v1 (Office of the Federal Register, National Archives and Records Administration) | Works of the U.S. federal government (17 U.S.C. 105; not copyrighted). |
