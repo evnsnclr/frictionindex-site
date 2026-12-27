@@ -2,11 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://frictionindex.org/">
   <title>Friction Index: what changed</title>
   <id>urn:uuid:fd85933a-c2c6-51be-a204-ee7cbdc661c3</id>
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>Evan Smith</name></author>
   <link rel="self" href="https://frictionindex.org/feed.xml"/>
   <link rel="alternate" href="https://frictionindex.org/"/>
   <generator>pipelines/m_build_feed.py</generator>
+  <entry>
+    <title>Robotics papers naming AI models: 2021 revised from 0.0% to 0.0%; 4 periods revised</title>
+    <id>urn:uuid:8e9ba1da-84d9-5684-afca-8dfe443b40d3</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=tl_robot_papers_ai_share"/>
+    <category term="revision"/>
+    <summary>Robotics papers naming AI models: 2021 revised from 0.0% to 0.0%; 4 periods revised</summary>
+  </entry>
+  <entry>
+    <title>AI in Colorado and Connecticut firm names: Mar 2026 revised from 88 to 89; 4 periods revised</title>
+    <id>urn:uuid:03d955b2-917b-5d75-9b64-9b57209834e6</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_state_business_names_ai"/>
+    <category term="revision"/>
+    <summary>AI in Colorado and Connecticut firm names: Mar 2026 revised from 88 to 89; 4 periods revised</summary>
+  </entry>
+  <entry>
+    <title>New LeRobot datasets: Oct 2026 revised from 5,166 to 4,903; 16 periods revised</title>
+    <id>urn:uuid:34d9c0e6-3ce9-5e4e-8592-cca7bdcdb708</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=exp_hf_lerobot_datasets"/>
+    <category term="revision"/>
+    <summary>New LeRobot datasets: Oct 2026 revised from 5,166 to 4,903; 16 periods revised</summary>
+  </entry>
+  <entry>
+    <title>2 series: history revised (New GitHub repos tagged LLM/GenAI, New LeRobot models)</title>
+    <id>urn:uuid:cb71c538-f275-51cd-a1ee-e73a12ff573d</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link href="https://frictionindex.org/changes.html"/>
+    <category term="revision"/>
+    <summary>2 series: history revised (New GitHub repos tagged LLM/GenAI, New LeRobot models)</summary>
+  </entry>
   <entry>
     <title>Community Notes on AI-made media: Nov 2026 revised from 5,333 to 5,330; 14 periods revised</title>
     <id>urn:uuid:7c8affb1-9778-5c43-bae6-232d4464ba17</id>

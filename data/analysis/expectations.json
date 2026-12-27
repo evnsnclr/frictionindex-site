@@ -5062,10 +5062,25 @@
     "Intelligence": 1,
     "Risk": 1
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-20",
+     "n": 3093,
+     "groups": {
+      "Governance": 3,
+      "Intelligence": 1,
+      "Risk": 1
+     },
+     "terms": {
+      "AI safety": 1,
+      "frontier AI": 1,
+      "regulation of artificial intelligence": 2,
+      "superintelligence": 1
+     }
+    },
+    {
+     "date": "2026-12-27",
      "n": 3093,
      "groups": {
       "Governance": 3,
@@ -5084,7 +5099,7 @@
   {
    "name": "US bill titles",
    "url": "https://www.govinfo.gov/app/collection/BILLS",
-   "n": 1541,
+   "n": 1554,
    "terms": {
     "artificial general intelligence": 1,
     "artificial superintelligence": 2,
@@ -5093,12 +5108,24 @@
    "groups": {
     "Intelligence": 3
    },
-   "checked": "2026-12-20",
-   "retrieved": "2026-12-20",
+   "checked": "2026-12-27",
+   "retrieved": "2026-12-27",
    "history": [
     {
      "date": "2026-12-20",
      "n": 1541,
+     "groups": {
+      "Intelligence": 3
+     },
+     "terms": {
+      "artificial general intelligence": 1,
+      "artificial superintelligence": 2,
+      "superintelligence": 2
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "n": 1554,
      "groups": {
       "Intelligence": 3
      },
@@ -5118,13 +5145,13 @@
     "AI alignment": 1,
     "AI safety": 4,
     "alignment": 1,
-    "artificial general intelligence": 2
+    "artificial general intelligence": 1
    },
    "groups": {
-    "Intelligence": 2,
+    "Intelligence": 1,
     "Risk": 5
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-27",
    "years": [
     2022,
     2025
@@ -5142,6 +5169,20 @@
       "AI safety": 4,
       "alignment": 1,
       "artificial general intelligence": 2
+     }
+    },
+    {
+     "date": "2026-12-27",
+     "n": 400,
+     "groups": {
+      "Intelligence": 1,
+      "Risk": 5
+     },
+     "terms": {
+      "AI alignment": 1,
+      "AI safety": 4,
+      "alignment": 1,
+      "artificial general intelligence": 1
      }
     }
    ]
@@ -5161,10 +5202,25 @@
     "Intelligence": 2,
     "Risk": 3
    },
-   "checked": "2026-12-20",
+   "checked": "2026-12-27",
    "history": [
     {
      "date": "2026-12-20",
+     "n": 480,
+     "groups": {
+      "Governance": 4,
+      "Intelligence": 2,
+      "Risk": 3
+     },
+     "terms": {
+      "AI regulation": 3,
+      "AI safety": 3,
+      "frontier AI": 1,
+      "superintelligence": 2
+     }
+    },
+    {
+     "date": "2026-12-27",
      "n": 480,
      "groups": {
       "Governance": 4,
@@ -5217,6 +5273,11 @@
    },
    {
     "checked": "2026-12-26T16:45+00:00",
+    "n": 10,
+    "terms": {}
+   },
+   {
+    "checked": "2026-12-27T17:15+00:00",
     "n": 10,
     "terms": {}
    }

@@ -249,7 +249,7 @@
   {
    "t": "2017-08-01",
    "v": 5,
-   "n": 12808,
+   "n": 12807,
    "v_co": 3,
    "v_ct": 2
   },
@@ -528,9 +528,9 @@
   },
   {
    "t": "2020-12-01",
-   "v": 9,
+   "v": 10,
    "n": 14719,
-   "v_co": 6,
+   "v_co": 7,
    "v_ct": 3
   },
   {
@@ -612,9 +612,9 @@
   },
   {
    "t": "2021-12-01",
-   "v": 6,
+   "v": 7,
    "n": 15684,
-   "v_co": 5,
+   "v_co": 6,
    "v_ct": 1
   },
   {
@@ -955,9 +955,9 @@
   },
   {
    "t": "2026-01-01",
-   "v": 67,
-   "n": 23578,
-   "v_co": 60,
+   "v": 66,
+   "n": 23580,
+   "v_co": 59,
    "v_ct": 7
   },
   {
@@ -969,9 +969,9 @@
   },
   {
    "t": "2026-03-01",
-   "v": 88,
+   "v": 89,
    "n": 26372,
-   "v_co": 72,
+   "v_co": 73,
    "v_ct": 16
   },
   {
@@ -998,7 +998,7 @@
   {
    "t": "2026-07-01",
    "v": 68,
-   "n": 21803,
+   "n": 21802,
    "v_co": 48,
    "v_ct": 20
   },
@@ -1019,36 +1019,36 @@
   {
    "t": "2026-10-01",
    "v": 58,
-   "n": 20233,
+   "n": 20234,
    "v_co": 46,
    "v_ct": 12
   },
   {
    "t": "2026-11-01",
    "v": 54,
-   "n": 18635,
+   "n": 18632,
    "v_co": 43,
    "v_ct": 11
   },
   {
    "t": "2026-12-01",
-   "v": 39,
+   "v": 51,
    "partial": true,
-   "n": 12731,
-   "v_co": 30,
-   "v_ct": 9
+   "n": 16277,
+   "v_co": 39,
+   "v_ct": 12
   }
  ],
  "breaks": [],
- "data_through": "2026-12-18",
+ "data_through": "2026-12-26",
  "source": {
   "name": "Colorado Department of State; Connecticut Secretary of the State",
   "url": "https://data.colorado.gov/Business/Business-Entities-in-Colorado/4ykn-tg5h",
   "license": "Public Domain (both datasets' metadata); Colorado data terms require this disclaimer: \"The data made available here has been modified for use from its original source, which is the State of Colorado. THE STATE OF COLORADO MAKES NO REPRESENTATIONS OR WARRANTY AS TO THE COMPLETENESS, ACCURACY, TIMELINESS, OR CONTENT OF ANY DATA MADE AVAILABLE THROUGH THIS SITE. THE STATE OF COLORADO EXPRESSLY DISCLAIMS ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. The data is subject to change as modifications and updates are complete. It is understood that the information contained in the Web feed is being used at one's own risk.\"",
   "attribution": "Colorado Department of State; Connecticut Secretary of the State",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-27"
  },
  "refresh": "both registries refresh daily; the current month is partial",
  "pipeline": "pipelines/business_names_ai.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-27"
 }

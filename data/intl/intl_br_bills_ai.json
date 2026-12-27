@@ -62,11 +62,11 @@
   },
   {
    "t": "2026-01-01",
-   "v": 1.254,
+   "v": 1.34,
    "partial": true,
    "quality": "1 missing summaries excluded",
-   "n": 5903,
-   "count": 74
+   "n": 6345,
+   "count": 85
   }
  ],
  "breaks": [],
@@ -75,9 +75,9 @@
   "url": "https://dadosabertos.camara.leg.br/swagger/api.html?tab=staticfiles",
   "license": "Câmara dos Deputados open data. See https://dadosabertos.camara.leg.br/howtouse/sobre-dados-abertos.html",
   "attribution": "Câmara dos Deputados, Brazil. Friction Index counted matches in the ementa field.",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-27"
  },
  "refresh": "Checked monthly. The previous numbering year is also refreshed in January through March.",
  "pipeline": "pipelines/intl_br_bills.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-27"
 }

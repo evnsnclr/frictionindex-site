@@ -1,8 +1,95 @@
 {
  "id": "feed",
  "title": "What changed",
- "n": 55,
+ "n": 60,
  "items": [
+  {
+   "date": "2026-12-27",
+   "from": 0.028,
+   "id": "tl_robot_papers_ai_share",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 4,
+   "t": "2021-01-01",
+   "to": 0.032,
+   "title": "Robotics papers naming AI models: 2021 revised from 0.0% to 0.0%; 4 periods revised",
+   "series_title": "Robotics papers naming AI models",
+   "stage": "timeline",
+   "chain": true,
+   "uid": "urn:uuid:8e9ba1da-84d9-5684-afca-8dfe443b40d3"
+  },
+  {
+   "date": "2026-12-27",
+   "from": 88,
+   "id": "exp_state_business_names_ai",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 4,
+   "t": "2026-03-01",
+   "to": 89,
+   "title": "AI in Colorado and Connecticut firm names: Mar 2026 revised from 88 to 89; 4 periods revised",
+   "series_title": "AI in Colorado and Connecticut firm names",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:03d955b2-917b-5d75-9b64-9b57209834e6"
+  },
+  {
+   "date": "2026-12-27",
+   "from": 2550,
+   "id": "exp_hf_lerobot_models",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 14,
+   "rebase": true,
+   "t": "2026-10-01",
+   "to": 2434,
+   "title": "New LeRobot models: history revised (14 periods changed)",
+   "series_title": "New LeRobot models",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:094902c6-3362-5647-84c7-0e16adb9d31d"
+  },
+  {
+   "date": "2026-12-27",
+   "from": 5166,
+   "id": "exp_hf_lerobot_datasets",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 16,
+   "t": "2026-10-01",
+   "to": 4903,
+   "title": "New LeRobot datasets: Oct 2026 revised from 5,166 to 4,903; 16 periods revised",
+   "series_title": "New LeRobot datasets",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:34d9c0e6-3ce9-5e4e-8592-cca7bdcdb708"
+  },
+  {
+   "date": "2026-12-27",
+   "from": 24851,
+   "id": "exp_github_llm_genai_repos",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 55,
+   "rebase": true,
+   "t": "2026-11-01",
+   "to": 25260,
+   "title": "New GitHub repos tagged LLM/GenAI: history revised (55 periods changed)",
+   "series_title": "New GitHub repos tagged LLM/GenAI",
+   "stage": "exposure",
+   "chain": true,
+   "uid": "urn:uuid:18bfdd26-7a80-599e-abfa-8337e52bb79f"
+  },
   {
    "date": "2026-12-26",
    "from": 5333,
@@ -1016,5 +1103,5 @@
   "tl_robot_papers_ai_share"
  ],
  "pipeline": "pipelines/m_build_feed.py",
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

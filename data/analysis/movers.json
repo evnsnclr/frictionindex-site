@@ -1,7 +1,7 @@
 {
  "id": "movers",
  "title": "Largest moves against each series' own history",
- "run_date": "2026-12-26",
+ "run_date": "2026-12-27",
  "rules": {
   "windows": {
    "1w": {
@@ -794,7 +794,7 @@
      "n_dir": 42,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "no revisions of at least 1.0% in 6 vintages",
+     "settling_basis": "no revisions of at least 1.0% in 7 vintages",
      "text": "US plate readers on OpenStreetMap: 147,387 (Nov 2026), +2,328 vs Oct 2026; rose less than usual (against its usual monthly move in the same month of other years); deviation rank 47 of 153",
      "rank": 6
     },
@@ -1659,42 +1659,6 @@
      "rank": 30
     },
     {
-     "id": "exp_hf_lerobot_datasets",
-     "title": "New LeRobot datasets",
-     "stage": "exposure",
-     "chain": true,
-     "cadence": "monthly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-11-01",
-     "t_prev": "2026-10-01",
-     "value": 4971,
-     "prev_value": 5166,
-     "change": -195,
-     "change_unit": "level",
-     "change_pct": -3.77,
-     "direction": "down",
-     "transform": "log1p",
-     "method": "seasonal",
-     "move": 0.094307,
-     "history_median": -0.155036,
-     "history_scale": 0.926391,
-     "z": 0.27,
-     "k": 19,
-     "n": 24,
-     "k_dir": 9,
-     "n_dir": 10,
-     "segment_from": null,
-     "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 1 revised period(s) in 4 vintages",
-     "text": "New LeRobot datasets: 4,971 (Nov 2026), −195 vs Oct 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 19 of 24",
-     "rank": 31
-    },
-    {
      "id": "att_mc_us_ai_cyber_headlines",
      "title": "US headlines naming AI and cyber",
      "stage": "attention",
@@ -1727,7 +1691,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "US headlines naming AI and cyber: 127 (Nov 2026), +36 vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 48 of 58",
-     "rank": 32
+     "rank": 31
     },
     {
      "id": "resp_cn_notes_name_ai_media",
@@ -1763,7 +1727,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "Community Notes on AI-made media: 5,330 (Nov 2026), −360 vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 49 of 58",
-     "rank": 33
+     "rank": 32
     },
     {
      "id": "exp_cn_ai_writer_notes",
@@ -1799,6 +1763,42 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "Community Notes written by AI: 58,602 (Nov 2026), −2,223 vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 19 of 58",
+     "rank": 33
+    },
+    {
+     "id": "exp_hf_lerobot_datasets",
+     "title": "New LeRobot datasets",
+     "stage": "exposure",
+     "chain": true,
+     "cadence": "monthly",
+     "measure_kind": "count",
+     "format": {
+      "kind": "number",
+      "decimals": 0,
+      "suffix": ""
+     },
+     "t": "2026-08-01",
+     "t_prev": "2026-07-01",
+     "value": 5549,
+     "prev_value": 6562,
+     "change": -1013,
+     "change_unit": "level",
+     "change_pct": -15.44,
+     "direction": "down",
+     "transform": "log1p",
+     "method": "seasonal",
+     "move": -0.001708,
+     "history_median": -0.158719,
+     "history_scale": 1.196163,
+     "z": 0.13,
+     "k": 13,
+     "n": 15,
+     "k_dir": 9,
+     "n_dir": 9,
+     "segment_from": null,
+     "settling_periods": 3,
+     "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
+     "text": "New LeRobot datasets: 5,549 (Aug 2026), −1,013 vs Jul 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 13 of 15",
      "rank": 34
     },
     {
@@ -1869,7 +1869,7 @@
      "n_dir": 116,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 11 revised period(s) in 13 vintages",
+     "settling_basis": "q90 revision lag over 12 revised period(s) in 14 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), −428 vs Oct 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 227 of 237",
      "rank": 36
     },
@@ -1977,7 +1977,7 @@
     },
     {
      "id": "exp_github_llm_genai_repos",
-     "reason": "latest settled period (2022-01-01) is older than the window allows"
+     "reason": "latest settled period (2020-10-01) is older than the window allows"
     },
     {
      "id": "exp_usaspending_ai_awards",
@@ -2101,7 +2101,7 @@
     },
     {
      "id": "exp_hf_lerobot_models",
-     "reason": "history of 8 moves in the current segment (< 12)"
+     "reason": "latest settled period (2025-04-01) is older than the window allows"
     },
     {
      "id": "exp_sec_10k_naming_ai",
@@ -2170,51 +2170,15 @@
    "days": 365,
    "summary": {
     "n_live": 92,
-    "n_scored": 45,
-    "n_excluded": 47,
+    "n_scored": 43,
+    "n_excluded": 49,
     "z_threshold": 2.0,
-    "n_abs_z_ge": 11,
-    "expected_abs_z_ge": 2.05,
-    "text": "45 of 92 series scored; 11 with |z| >= 2; about 2.0 expected by chance if moves were normal",
+    "n_abs_z_ge": 9,
+    "expected_abs_z_ge": 1.96,
+    "text": "43 of 92 series scored; 9 with |z| >= 2; about 2.0 expected by chance if moves were normal",
     "definition": "move = change over one year-on-year step (log scale for amount, count, price; level otherwise), minus the median of the same months' moves in other years when at least 2 exist; z = (move − median of the series' past moves) / (1.4826 × their median absolute deviation); a series is scored when it has 8 or more past moves in its current segment, else listed as not scored with the reason"
    },
    "ranked": [
-    {
-     "id": "tl_robot_papers_ai_share",
-     "title": "Robotics papers naming AI models",
-     "stage": "timeline",
-     "chain": true,
-     "cadence": "annual",
-     "measure_kind": "share",
-     "format": {
-      "kind": "percent",
-      "decimals": 1,
-      "suffix": "%"
-     },
-     "t": "2025-01-01",
-     "t_prev": "2024-01-01",
-     "value": 3.103,
-     "prev_value": 1.628,
-     "change": 1.475,
-     "change_unit": "pp",
-     "change_pct": null,
-     "direction": "up",
-     "transform": "level",
-     "method": "plain",
-     "move": 1.475,
-     "history_median": 0.009,
-     "history_scale": 0.029652,
-     "z": 49.44,
-     "k": 1,
-     "n": 10,
-     "k_dir": 1,
-     "n_dir": 6,
-     "segment_from": null,
-     "settling_periods": 0,
-     "settling_basis": "insufficient vintages (2 < 3); partial flags only",
-     "text": "Robotics papers naming AI models: 3.1% (2025), +1.5 pp vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 1 of 10",
-     "rank": 1
-    },
     {
      "id": "exp_epoch_arxiv_llm_ack_share",
      "title": "arXiv preprints acknowledging LLM use",
@@ -2249,7 +2213,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "arXiv preprints acknowledging LLM use: 34.1% (Oct 2026), +32.2 pp vs Oct 2025; rose more than usual (against its usual year-on-year move); deviation rank 1 of 34",
-     "rank": 2
+     "rank": 1
     },
     {
      "id": "att_openalex_ai_ethics_works",
@@ -2285,7 +2249,7 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 5 vintages",
      "text": "US research on AI ethics: 0.33% (2025), +0.08 pp vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 1 of 23",
-     "rank": 3
+     "rank": 2
     },
     {
      "id": "ctx_stackoverflow_questions",
@@ -2321,7 +2285,7 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 7 vintages",
      "text": "New Stack Overflow questions: 717 (Nov 2026), −4.5k vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 2 of 208",
-     "rank": 4
+     "rank": 3
     },
     {
      "id": "resp_local_dc_moratoria_adopted",
@@ -2357,7 +2321,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Local data center moratoria adopted: 143 (Aug 2026), +139 vs Aug 2025; rose more than usual (against its usual year-on-year move); deviation rank 5 of 91",
-     "rank": 5
+     "rank": 4
     },
     {
      "id": "exp_npm_ai_sdk_downloads",
@@ -2393,7 +2357,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
      "text": "npm downloads: AI provider JS SDKs: 690.8M (Nov 2026), +639.3M vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 1 of 9",
-     "rank": 6
+     "rank": 5
     },
     {
      "id": "exp_indeed_ai_postings_share_us",
@@ -2429,7 +2393,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "US job postings mentioning AI terms: 7.9% (Nov 2026), +3.7 pp vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 1 of 83",
-     "rank": 7
+     "rank": 6
     },
     {
      "id": "ctx_sec_top10_capex",
@@ -2465,43 +2429,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Top 10 SEC filers' capex: $527.3 bn (2025), +$185.0 bn vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 1 of 13",
-     "rank": 8
-    },
-    {
-     "id": "exp_hf_lerobot_models",
-     "title": "New LeRobot models",
-     "stage": "exposure",
-     "chain": true,
-     "cadence": "monthly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-11-01",
-     "t_prev": "2025-11-01",
-     "value": 2130,
-     "prev_value": 1379,
-     "change": 751,
-     "change_unit": "level",
-     "change_pct": 54.46,
-     "direction": "up",
-     "transform": "log1p",
-     "method": "plain",
-     "move": 0.434508,
-     "history_median": 3.331212,
-     "history_scale": 1.237925,
-     "z": -2.34,
-     "k": 1,
-     "n": 16,
-     "k_dir": 16,
-     "n_dir": 16,
-     "segment_from": null,
-     "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 2 revised period(s) in 4 vintages",
-     "text": "New LeRobot models: 2,130 (Nov 2026), +751 vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 1 of 16",
-     "rank": 9
+     "rank": 7
     },
     {
      "id": "law_state_ai_bills_introduced",
@@ -2537,7 +2465,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "State bills naming AI, introduced: 33 (Nov 2026), +19 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 27 of 191",
-     "rank": 10
+     "rank": 8
     },
     {
      "id": "wiki_agi_views",
@@ -2573,7 +2501,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Wikipedia views: AGI article: 42.5k (Nov 2026), −20.5k vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 24 of 125",
-     "rank": 11
+     "rank": 9
     },
     {
      "id": "tl_arxiv_ai_ml_nlp_share",
@@ -2609,7 +2537,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 1 revised period(s) in 3 vintages",
      "text": "AI, ML, NLP arXiv papers: 26.9% (Nov 2026), −1.9 pp vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 6 of 95",
-     "rank": 12
+     "rank": 10
     },
     {
      "id": "sen_ai_daily_support_ai",
@@ -2645,7 +2573,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 1 revised period(s) in 3 vintages",
      "text": "Support further AI development: 66.7% (Nov 2026), +6.6 pp vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 2 of 19",
-     "rank": 13
+     "rank": 11
     },
     {
      "id": "law_federal_ai_bills",
@@ -2681,7 +2609,7 @@
      "settling_periods": 1,
      "settling_basis": "q90 revision lag over 7 revised period(s) in 10 vintages",
      "text": "Federal bills mentioning AI: 21 (Oct 2026), +9 vs Oct 2025; rose more than usual (against its usual year-on-year move); deviation rank 104 of 394",
-     "rank": 14
+     "rank": 12
     },
     {
      "id": "resp_crec_ai",
@@ -2717,7 +2645,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 5 revised period(s) in 8 vintages",
      "text": "Congressional Record mentioning AI: 1.5% (Nov 2026), −0.5 pp vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 32 of 131",
-     "rank": 15
+     "rank": 13
     },
     {
      "id": "imp_nvd_ai_cves",
@@ -2752,7 +2680,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 1 revised period(s) in 5 vintages",
      "text": "Public CVE records mentioning AI terms: 84 (Nov 2026), +64 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 28 of 95",
-     "rank": 16
+     "rank": 14
     },
     {
      "id": "tl_epoch_large_scale_models_cum",
@@ -2788,7 +2716,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "AI models over 10^23 FLOP: 540 (Nov 2026), +51 vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 5 of 71",
-     "rank": 17
+     "rank": 15
     },
     {
      "id": "tl_eci_frontier",
@@ -2824,7 +2752,7 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 3 vintages",
      "text": "AI capability frontier: 173 (Nov 2026), +20 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 11 of 34",
-     "rank": 18
+     "rank": 16
     },
     {
      "id": "tl_bench_gpqa_diamond",
@@ -2860,7 +2788,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Best GPQA Diamond score: 96.8% (Nov 2026), +4.2 pp vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 9 of 33",
-     "rank": 19
+     "rank": 17
     },
     {
      "id": "resp_regs_ai_dockets",
@@ -2896,43 +2824,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Federal dockets, comments naming AI: 31 (Nov 2026), +17 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 26 of 81",
-     "rank": 20
-    },
-    {
-     "id": "exp_hf_lerobot_datasets",
-     "title": "New LeRobot datasets",
-     "stage": "exposure",
-     "chain": true,
-     "cadence": "monthly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-11-01",
-     "t_prev": "2025-11-01",
-     "value": 4971,
-     "prev_value": 3831,
-     "change": 1140,
-     "change_unit": "level",
-     "change_pct": 29.76,
-     "direction": "up",
-     "transform": "log1p",
-     "method": "plain",
-     "move": 0.260435,
-     "history_median": 2.262283,
-     "history_scale": 1.914333,
-     "z": -1.05,
-     "k": 4,
-     "n": 21,
-     "k_dir": 21,
-     "n_dir": 21,
-     "segment_from": null,
-     "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 1 revised period(s) in 4 vintages",
-     "text": "New LeRobot datasets: 4,971 (Nov 2026), +1,140 vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 4 of 21",
-     "rank": 21
+     "rank": 18
     },
     {
      "id": "tl_eci_open_lag_months",
@@ -2968,7 +2860,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Months open-weights AI trails closed: 6.0 mo (Nov 2026), −0.7 mo vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 7 of 18",
-     "rank": 22
+     "rank": 19
     },
     {
      "id": "tl_top_lab_revenue",
@@ -3004,7 +2896,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Top AI lab revenue: $81,000,000,000 (Nov 2026), +$68,000,000,000 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 7 of 33",
-     "rank": 23
+     "rank": 20
     },
     {
      "id": "ctx_eto_us_ai_investment",
@@ -3040,7 +2932,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Disclosed US private AI investment: $275.0 bn (2025), +$146.2 bn vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 4 of 9",
-     "rank": 24
+     "rank": 21
     },
     {
      "id": "exp_cn_ai_writer_notes",
@@ -3076,7 +2968,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "Community Notes written by AI: 58,602 (Nov 2026), +56,226 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 15 of 47",
-     "rank": 25
+     "rank": 22
     },
     {
      "id": "law_state_ai_bills_enacted",
@@ -3112,7 +3004,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "State bills naming AI, enacted: 65 (2025), +21 vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 5 of 15",
-     "rank": 26
+     "rank": 23
     },
     {
      "id": "tl_bench_frontiermath",
@@ -3148,7 +3040,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Best FrontierMath score: 95.1% (Nov 2026), +39.3 pp vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 11 of 23",
-     "rank": 27
+     "rank": 24
     },
     {
      "id": "ctx_residential_electricity_price",
@@ -3184,7 +3076,43 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 3 vintages",
      "text": "US residential electricity price: 18.64 ¢/kWh (Oct 2026), +0.69 ¢/kWh vs Oct 2025; rose more than usual (against its usual year-on-year move); deviation rank 198 of 430",
-     "rank": 28
+     "rank": 25
+    },
+    {
+     "id": "exp_hf_lerobot_datasets",
+     "title": "New LeRobot datasets",
+     "stage": "exposure",
+     "chain": true,
+     "cadence": "monthly",
+     "measure_kind": "count",
+     "format": {
+      "kind": "number",
+      "decimals": 0,
+      "suffix": ""
+     },
+     "t": "2026-08-01",
+     "t_prev": "2025-08-01",
+     "value": 5549,
+     "prev_value": 2083,
+     "change": 3466,
+     "change_unit": "level",
+     "change_pct": 166.39,
+     "direction": "up",
+     "transform": "log1p",
+     "method": "plain",
+     "move": 0.979509,
+     "history_median": 2.49368,
+     "history_scale": 2.035051,
+     "z": -0.74,
+     "k": 8,
+     "n": 18,
+     "k_dir": 16,
+     "n_dir": 18,
+     "segment_from": null,
+     "settling_periods": 3,
+     "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
+     "text": "New LeRobot datasets: 5,549 (Aug 2026), +3,466 vs Aug 2025; rose less than usual (against its usual year-on-year move); deviation rank 8 of 18",
+     "rank": 26
     },
     {
      "id": "tl_epoch_us_ai_dc_power_mw",
@@ -3220,7 +3148,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Tracked US AI data center power: 17,077 MW (Nov 2026), +10,475 MW vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 28 of 59",
-     "rank": 29
+     "rank": 27
     },
     {
      "id": "tl_eci_open_gap",
@@ -3256,7 +3184,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Gap: closed vs open-weights AI: 11.4 pts (Nov 2026), +4.0 pts vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 17 of 33",
-     "rank": 30
+     "rank": 28
     },
     {
      "id": "imp_aiid_incidents",
@@ -3291,7 +3219,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Incidents in the AI Incident Database: 46 (Dec 2025), +20 vs Dec 2024; rose more than usual (against its usual year-on-year move); deviation rank 73 of 120",
-     "rank": 31
+     "rank": 29
     },
     {
      "id": "ctx_eto_us_share_ai_investment",
@@ -3327,7 +3255,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "US share, disclosed AI investment: 76.7% (2025), +6.7 pp vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 6 of 9",
-     "rank": 32
+     "rank": 30
     },
     {
      "id": "exp_sec_10k_naming_ai",
@@ -3362,7 +3290,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 2 revised period(s) in 4 vintages",
      "text": "10-K annual reports naming AI: 199 (Q3 2026), +22 vs Q3 2025; rose less than usual (against its usual year-on-year move); deviation rank 16 of 27",
-     "rank": 33
+     "rank": 31
     },
     {
      "id": "att_wiki_ai_labs_views",
@@ -3397,7 +3325,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Wikipedia views: top AI labs: 944.9k (Nov 2026), +344.4k vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 75 of 125",
-     "rank": 34
+     "rank": 32
     },
     {
      "id": "exp_sec_s1_naming_ai",
@@ -3432,7 +3360,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 5 vintages",
      "text": "S-1 registration statements naming AI: 131 (Q3 2026), +3 vs Q3 2025; rose less than usual (against its usual year-on-year move); deviation rank 20 of 27",
-     "rank": 35
+     "rank": 33
     },
     {
      "id": "imp_fda_ai_devices",
@@ -3468,7 +3396,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "FDA decisions on AI medical devices: 335 (2025), +100 vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 23 of 30",
-     "rank": 36
+     "rank": 34
     },
     {
      "id": "exp_nih_ai_new_awards",
@@ -3504,7 +3432,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "New NIH awards naming AI: 294 (2025), +22 vs 2024; rose less than usual (against its usual year-on-year move); deviation rank 18 of 25",
-     "rank": 37
+     "rank": 35
     },
     {
      "id": "wiki_ai_risk_views",
@@ -3540,7 +3468,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Wikipedia views: AI existential risk: 30.1k (Nov 2026), +6.9k vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 92 of 119",
-     "rank": 38
+     "rank": 36
     },
     {
      "id": "ctx_osm_alpr_mapped_us_ohsome",
@@ -3574,9 +3502,9 @@
      "n_dir": 114,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "no revisions of at least 1.0% in 6 vintages",
+     "settling_basis": "no revisions of at least 1.0% in 7 vintages",
      "text": "US plate readers on OpenStreetMap: 147,387 (Nov 2026), +94,580 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 124 of 142",
-     "rank": 39
+     "rank": 37
     },
     {
      "id": "resp_cn_notes_name_ai_media",
@@ -3612,7 +3540,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "Community Notes on AI-made media: 5,330 (Nov 2026), +3,615 vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 39 of 47",
-     "rank": 40
+     "rank": 38
     },
     {
      "id": "att_mc_datacenter_protest_articles",
@@ -3648,7 +3576,7 @@
      "settling_periods": 1,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "Data center protest/moratorium news: 51 (Dec 7, 2026), +31 vs Dec 8, 2025; rose more than usual (against its usual year-on-year move); deviation rank 177 of 206",
-     "rank": 41
+     "rank": 39
     },
     {
      "id": "exp_sec_8k_naming_ai",
@@ -3683,7 +3611,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 5 vintages",
      "text": "8-K current reports naming AI: 625 (Nov 2026), +198 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 69 of 83",
-     "rank": 42
+     "rank": 40
     },
     {
      "id": "att_mc_us_ai_cyber_headlines",
@@ -3718,7 +3646,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "US headlines naming AI and cyber: 127 (Nov 2026), +65 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 42 of 47",
-     "rank": 43
+     "rank": 41
     },
     {
      "id": "att_hn_ai_stories",
@@ -3752,9 +3680,9 @@
      "n_dir": 166,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 11 revised period(s) in 13 vintages",
+     "settling_basis": "q90 revision lag over 12 revised period(s) in 14 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), +989 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 220 of 226",
-     "rank": 44
+     "rank": 42
     },
     {
      "id": "tl_top_lab_valuation",
@@ -3790,7 +3718,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Top AI lab valuation: $1,500,000,000,000 (Nov 2026), +$1,000,000,000,000 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 47 of 53",
-     "rank": 45
+     "rank": 43
     }
    ],
    "excluded": [
@@ -3824,7 +3752,7 @@
     },
     {
      "id": "exp_github_llm_genai_repos",
-     "reason": "latest settled period (2022-01-01) is older than the window allows"
+     "reason": "latest settled point has no comparable point one window earlier in its segment"
     },
     {
      "id": "exp_usaspending_ai_awards",
@@ -3931,6 +3859,10 @@
      "reason": "latest settled point has no comparable point one window earlier in its segment"
     },
     {
+     "id": "exp_hf_lerobot_models",
+     "reason": "latest settled point has no comparable point one window earlier in its segment"
+    },
+    {
      "id": "exp_state_business_names_ai",
      "reason": "latest settled period (2019-09-01) is older than the window allows"
     },
@@ -3953,6 +3885,10 @@
     {
      "id": "tl_bench_swe_bench_verified",
      "reason": "denominator n below 30"
+    },
+    {
+     "id": "tl_robot_papers_ai_share",
+     "reason": "latest settled period (2017-01-01) is older than the window allows"
     },
     {
      "id": "sen_epoch_ipsos_ai_concerned",
@@ -3986,5 +3922,5 @@
   }
  },
  "pipeline": "pipelines/m_movers.py",
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }

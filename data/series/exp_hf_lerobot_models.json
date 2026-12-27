@@ -72,18 +72,18 @@
   },
   {
    "t": "2025-05-01",
-   "v": 16,
-   "v_accounts": 9
+   "v": 17,
+   "v_accounts": 10
   },
   {
    "t": "2025-06-01",
-   "v": 140,
-   "v_accounts": 51
+   "v": 142,
+   "v_accounts": 52
   },
   {
    "t": "2025-07-01",
-   "v": 614,
-   "v_accounts": 228
+   "v": 613,
+   "v_accounts": 227
   },
   {
    "t": "2025-08-01",
@@ -102,8 +102,8 @@
   },
   {
    "t": "2025-11-01",
-   "v": 1379,
-   "v_accounts": 380
+   "v": 1378,
+   "v_accounts": 379
   },
   {
    "t": "2025-12-01",
@@ -117,59 +117,59 @@
   },
   {
    "t": "2026-02-01",
-   "v": 1852,
-   "v_accounts": 450
+   "v": 1848,
+   "v_accounts": 449
   },
   {
    "t": "2026-03-01",
-   "v": 2327,
+   "v": 2324,
    "v_accounts": 545
   },
   {
    "t": "2026-04-01",
-   "v": 2062,
+   "v": 2061,
    "v_accounts": 572
   },
   {
    "t": "2026-05-01",
-   "v": 3099,
+   "v": 3092,
    "v_accounts": 656
   },
   {
    "t": "2026-06-01",
-   "v": 2308,
-   "v_accounts": 602
+   "v": 2327,
+   "v_accounts": 603
   },
   {
    "t": "2026-07-01",
-   "v": 2199,
-   "v_accounts": 683
+   "v": 2200,
+   "v_accounts": 684
   },
   {
    "t": "2026-08-01",
-   "v": 2341,
+   "v": 2340,
    "v_accounts": 625
   },
   {
    "t": "2026-09-01",
-   "v": 2386,
+   "v": 2377,
    "v_accounts": 531
   },
   {
    "t": "2026-10-01",
-   "v": 2550,
-   "v_accounts": 623
+   "v": 2434,
+   "v_accounts": 621
   },
   {
    "t": "2026-11-01",
-   "v": 2130,
-   "v_accounts": 583
+   "v": 2111,
+   "v_accounts": 579
   },
   {
    "t": "2026-12-01",
-   "v": 1059,
+   "v": 1374,
    "partial": true,
-   "v_accounts": 403
+   "v_accounts": 486
   }
  ],
  "breaks": [],
@@ -178,9 +178,9 @@
   "url": "https://huggingface.co/models?other=lerobot",
   "license": "Hugging Face Hub terms of service; repository metadata (ids, creation dates) only",
   "attribution": "Hugging Face",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-27"
  },
  "refresh": "live listing; counts for past months shrink slightly as repositories are deleted",
  "pipeline": "pipelines/hf_lerobot.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-27"
 }

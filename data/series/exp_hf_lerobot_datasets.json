@@ -97,8 +97,8 @@
   },
   {
    "t": "2025-05-01",
-   "v": 1685,
-   "v_accounts": 331
+   "v": 1687,
+   "v_accounts": 332
   },
   {
    "t": "2025-06-01",
@@ -107,13 +107,13 @@
   },
   {
    "t": "2025-07-01",
-   "v": 2504,
-   "v_accounts": 527
+   "v": 2498,
+   "v_accounts": 526
   },
   {
    "t": "2025-08-01",
-   "v": 2085,
-   "v_accounts": 457
+   "v": 2083,
+   "v_accounts": 456
   },
   {
    "t": "2025-09-01",
@@ -122,53 +122,53 @@
   },
   {
    "t": "2025-10-01",
-   "v": 2684,
-   "v_accounts": 498
+   "v": 2681,
+   "v_accounts": 497
   },
   {
    "t": "2025-11-01",
-   "v": 3831,
-   "v_accounts": 648
+   "v": 3828,
+   "v_accounts": 647
   },
   {
    "t": "2025-12-01",
-   "v": 4008,
-   "v_accounts": 679
+   "v": 4006,
+   "v_accounts": 678
   },
   {
    "t": "2026-01-01",
-   "v": 4679,
+   "v": 4670,
    "v_accounts": 719
   },
   {
    "t": "2026-02-01",
-   "v": 5505,
-   "v_accounts": 762
+   "v": 5501,
+   "v_accounts": 761
   },
   {
    "t": "2026-03-01",
-   "v": 5797,
-   "v_accounts": 906
+   "v": 5780,
+   "v_accounts": 903
   },
   {
    "t": "2026-04-01",
-   "v": 4747,
-   "v_accounts": 929
+   "v": 4730,
+   "v_accounts": 926
   },
   {
    "t": "2026-05-01",
-   "v": 7245,
-   "v_accounts": 989
+   "v": 7228,
+   "v_accounts": 988
   },
   {
    "t": "2026-06-01",
-   "v": 5776,
+   "v": 5770,
    "v_accounts": 912
   },
   {
    "t": "2026-07-01",
-   "v": 6565,
-   "v_accounts": 1074
+   "v": 6562,
+   "v_accounts": 1071
   },
   {
    "t": "2026-08-01",
@@ -177,24 +177,24 @@
   },
   {
    "t": "2026-09-01",
-   "v": 5271,
-   "v_accounts": 914
+   "v": 5181,
+   "v_accounts": 912
   },
   {
    "t": "2026-10-01",
-   "v": 5166,
-   "v_accounts": 934
+   "v": 4903,
+   "v_accounts": 927
   },
   {
    "t": "2026-11-01",
-   "v": 4971,
-   "v_accounts": 910
+   "v": 4948,
+   "v_accounts": 904
   },
   {
    "t": "2026-12-01",
-   "v": 3149,
+   "v": 3781,
    "partial": true,
-   "v_accounts": 575
+   "v_accounts": 663
   }
  ],
  "breaks": [],
@@ -203,9 +203,9 @@
   "url": "https://huggingface.co/datasets?other=LeRobot",
   "license": "Hugging Face Hub terms of service; repository metadata (ids, creation dates) only",
   "attribution": "Hugging Face",
-  "retrieved": "2026-12-20"
+  "retrieved": "2026-12-27"
  },
  "refresh": "live listing; counts for past months shrink slightly as repositories are deleted",
  "pipeline": "pipelines/hf_lerobot.py",
- "updated": "2026-12-20"
+ "updated": "2026-12-27"
 }
