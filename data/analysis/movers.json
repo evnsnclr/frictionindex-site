@@ -1,7 +1,7 @@
 {
  "id": "movers",
  "title": "Largest moves against each series' own history",
- "run_date": "2026-12-27",
+ "run_date": "2026-12-28",
  "rules": {
   "windows": {
    "1w": {
@@ -1152,7 +1152,7 @@
      "n_dir": 47,
      "segment_from": "2019-03-01",
      "settling_periods": 0,
-     "settling_basis": "insufficient vintages (2 < 3); partial flags only",
+     "settling_basis": "q90 revision lag over 2 revised period(s) in 3 vintages",
      "text": "Federal dockets, comments naming AI: 31 (Nov 2026), +8 vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 25 of 92",
      "rank": 16
     },
@@ -1869,7 +1869,7 @@
      "n_dir": 116,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 12 revised period(s) in 14 vintages",
+     "settling_basis": "q90 revision lag over 13 revised period(s) in 15 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), −428 vs Oct 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 227 of 237",
      "rank": 36
     },
@@ -2822,7 +2822,7 @@
      "n_dir": 50,
      "segment_from": "2019-03-01",
      "settling_periods": 0,
-     "settling_basis": "insufficient vintages (2 < 3); partial flags only",
+     "settling_basis": "q90 revision lag over 2 revised period(s) in 3 vintages",
      "text": "Federal dockets, comments naming AI: 31 (Nov 2026), +17 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 26 of 81",
      "rank": 18
     },
@@ -3680,7 +3680,7 @@
      "n_dir": 166,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 12 revised period(s) in 14 vintages",
+     "settling_basis": "q90 revision lag over 13 revised period(s) in 15 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), +989 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 220 of 226",
      "rank": 42
     },
@@ -3922,5 +3922,5 @@
   }
  },
  "pipeline": "pipelines/m_movers.py",
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }

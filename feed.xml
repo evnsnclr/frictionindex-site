@@ -2,11 +2,19 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://frictionindex.org/">
   <title>Friction Index: what changed</title>
   <id>urn:uuid:fd85933a-c2c6-51be-a204-ee7cbdc661c3</id>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author><name>Evan Smith</name></author>
   <link rel="self" href="https://frictionindex.org/feed.xml"/>
   <link rel="alternate" href="https://frictionindex.org/"/>
   <generator>pipelines/m_build_feed.py</generator>
+  <entry>
+    <title>US rulings on AI fabrications: Aug 2026 revised from 94 to 93; 3 periods revised</title>
+    <id>urn:uuid:737707d0-47fe-5f45-851c-fb83b136c275</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=imp_court_ai_fabrications_us"/>
+    <category term="revision"/>
+    <summary>US rulings on AI fabrications: Aug 2026 revised from 94 to 93; 3 periods revised</summary>
+  </entry>
   <entry>
     <title>Robotics papers naming AI models: 2021 revised from 0.0% to 0.0%; 4 periods revised</title>
     <id>urn:uuid:8e9ba1da-84d9-5684-afca-8dfe443b40d3</id>
