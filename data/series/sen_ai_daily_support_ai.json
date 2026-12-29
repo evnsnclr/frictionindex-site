@@ -271,11 +271,11 @@
   },
   {
    "t": "2026-12-01",
-   "v": 66.96,
+   "v": 65.26,
    "partial": true,
-   "n": 230,
-   "v_neither": 9.57,
-   "v_disagree": 23.48
+   "n": 285,
+   "v_neither": 9.12,
+   "v_disagree": 25.61
   }
  ],
  "breaks": [
@@ -283,15 +283,15 @@
    "t": "2024-05-01"
   }
  ],
- "data_through": "2026-12-21",
+ "data_through": "2026-12-26",
  "source": {
   "name": "AI Daily (Jason Jeffrey Jones Productions)",
   "url": "https://jasonjones.ninja/social-science-dashboard-inator/jjjp-ai-daily-dashboard/",
   "license": "CC BY, version not stated (the publisher: \"free for anyone to use under a Creative Commons Attribution license\")",
   "attribution": "Jason Jeffrey Jones, AI Daily by Jason Jeffrey Jones Productions",
-  "retrieved": "2026-12-22"
+  "retrieved": "2026-12-29"
  },
  "refresh": "weekly; the publisher adds answers every day; a month is partial until an answer dated after it arrives",
  "pipeline": "pipelines/ai_daily_support.py",
- "updated": "2026-12-22"
+ "updated": "2026-12-29"
 }

@@ -1,12 +1,18 @@
 {
  "schema": 1,
  "current": {
-  "ref": "edition-070728b3061b3ad6381c771cf13d171c464d016a",
-  "generated": "2026-12-28",
+  "ref": "edition-1ae24def8181c34341d39d1ea6f7bc22c5f851cc",
+  "generated": "2026-12-29",
   "files": 335,
-  "manifest": "658e36503e3305cbfc30eab24277d5922bb9bf546c08901665e6cb69e395e2bb"
+  "manifest": "7cc38fc43f4b58abb15c64c81655269bcd984f94b9ad1b2d21f25588d698cc7f"
  },
  "previous": [
+  {
+   "ref": "4cded5bbd9524c2af9208d5a06a37b0bf444ff60",
+   "published": "2026-12-28T20:58:23Z",
+   "manifest": "658e36503e3305cbfc30eab24277d5922bb9bf546c08901665e6cb69e395e2bb",
+   "checksums": "ee886f7f8325830784aad6bcf41c18245b82c1bbeb607dd14932f4acd97f44a5"
+  },
   {
    "ref": "c9a61f76fa343b16db8d2b1757d7b0e1cea294d6",
    "published": "2026-12-27T17:19:36Z",

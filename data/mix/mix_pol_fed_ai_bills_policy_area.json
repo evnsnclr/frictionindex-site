@@ -10,7 +10,7 @@
  "measure_kind": "count",
  "period": {
   "from": "2025-01-03",
-  "to": "2026-12-28",
+  "to": "2026-12-29",
   "partial": true
  },
  "field": "policyArea",
@@ -118,10 +118,10 @@
   {
    "key": "unassigned",
    "label": "No policy area assigned yet",
-   "value": 11
+   "value": 12
   }
  ],
- "n": 262,
+ "n": 263,
  "table": [
   {
    "t": "2017-01-03",
@@ -181,7 +181,7 @@
   },
   {
    "t": "2025-01-03",
-   "n": 262,
+   "n": 263,
    "values": {
     "agriculture_and_food": 2,
     "armed_forces_and_national_security": 29,
@@ -203,7 +203,7 @@
     "science_technology_communications": 80,
     "taxation": 6,
     "transportation_and_public_works": 1,
-    "unassigned": 11
+    "unassigned": 12
    },
    "partial": true
   }
@@ -213,8 +213,8 @@
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-28"
+  "retrieved": "2026-12-29"
  },
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
