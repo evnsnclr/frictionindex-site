@@ -34,12 +34,12 @@
  "points": [
   {
    "t": "2020-01-01",
-   "v": 80.0,
-   "n": 20,
-   "count": 16,
-   "v_house": 75.0,
-   "n_house": 12,
-   "k_house": 9,
+   "v": 77.8,
+   "n": 18,
+   "count": 14,
+   "v_house": 70.0,
+   "n_house": 10,
+   "k_house": 7,
    "n_senate": 8,
    "k_senate": 7
   },
@@ -68,39 +68,39 @@
   {
    "t": "2024-01-01",
    "v": 58.8,
-   "n": 85,
-   "count": 50,
-   "v_house": 57.1,
-   "v_senate": 61.1,
-   "n_house": 49,
-   "k_house": 28,
-   "n_senate": 36,
-   "k_senate": 22
+   "n": 80,
+   "count": 47,
+   "v_house": 55.3,
+   "v_senate": 63.6,
+   "n_house": 47,
+   "k_house": 26,
+   "n_senate": 33,
+   "k_senate": 21
   },
   {
    "t": "2025-01-01",
-   "v": 64.8,
-   "n": 91,
-   "count": 59,
-   "v_house": 57.7,
-   "v_senate": 74.4,
-   "n_house": 52,
-   "k_house": 30,
-   "n_senate": 39,
-   "k_senate": 29
+   "v": 65.1,
+   "n": 86,
+   "count": 56,
+   "v_house": 57.1,
+   "v_senate": 75.7,
+   "n_house": 49,
+   "k_house": 28,
+   "n_senate": 37,
+   "k_senate": 28
   },
   {
    "t": "2026-01-01",
-   "v": 51.7,
+   "v": 51.2,
    "partial": true,
-   "n": 172,
-   "count": 89,
-   "v_house": 51.0,
-   "v_senate": 52.9,
-   "n_house": 104,
-   "k_house": 53,
-   "n_senate": 68,
-   "k_senate": 36
+   "n": 162,
+   "count": 83,
+   "v_house": 50.0,
+   "v_senate": 53.2,
+   "n_house": 100,
+   "k_house": 50,
+   "n_senate": 62,
+   "k_senate": 33
   }
  ],
  "breaks": [],
@@ -109,9 +109,9 @@
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "refresh": "daily; a year is partial until it ends; sponsor lists of the current Congress keep growing",
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

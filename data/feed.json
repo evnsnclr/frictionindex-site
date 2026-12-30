@@ -1,8 +1,164 @@
 {
  "id": "feed",
  "title": "What changed",
- "n": 61,
+ "n": 70,
  "items": [
+  {
+   "date": "2026-12-30",
+   "from": 14,
+   "id": "resp_labor_actions_ai",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-07-01",
+   "t_from": "2026-04-01",
+   "to": 10,
+   "title": "Strikes and labor protests naming AI: 10 (Q3 2026), −4 vs Q2 2026",
+   "series_title": "Strikes and labor protests naming AI",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:d744b2a0-7c76-5bfe-a7a0-2900cb21c2d5"
+  },
+  {
+   "date": "2026-12-30",
+   "from": 91,
+   "id": "pol_fed_ai_bills_sponsor_party",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 3,
+   "t": "2025-01-01",
+   "to": 86,
+   "title": "Federal AI bills by party: 2025 revised from 91 to 86; 3 periods revised",
+   "series_title": "Federal AI bills by party",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:4e73a959-dfbc-5202-8cc4-5cb29217fb2b"
+  },
+  {
+   "date": "2026-12-30",
+   "from": 91,
+   "id": "pol_fed_ai_bills_policy_area",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 3,
+   "t": "2025-01-01",
+   "to": 86,
+   "title": "Federal AI bills by policy area: 2025 revised from 91 to 86; 3 periods revised",
+   "series_title": "Federal AI bills by policy area",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:0f417ecb-9568-5f2d-a7f2-bf79ce9d854b"
+  },
+  {
+   "date": "2026-12-30",
+   "from": 80.0,
+   "id": "pol_fed_ai_bills_bipartisan_share",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 2,
+   "t": "2020-01-01",
+   "to": 77.8,
+   "title": "Federal AI bills with both parties: 2020 revised from 80.0% to 77.8%; 2 periods revised",
+   "series_title": "Federal AI bills with both parties",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:b5957ee7-3829-50bb-85df-6f9b1f75fe19"
+  },
+  {
+   "date": "2026-12-30",
+   "from": 11,
+   "id": "law_federal_ai_bills_title",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 16,
+   "t": "2026-08-01",
+   "to": 8,
+   "title": "Federal bills, AI in title: Aug 2026 revised from 11 to 8; 16 periods revised",
+   "series_title": "Federal bills, AI in title",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:992efa23-e961-528a-a7b7-4fea474aa4a8"
+  },
+  {
+   "date": "2026-12-30",
+   "from": 51,
+   "id": "law_federal_ai_bills",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 80,
+   "t": "2026-09-01",
+   "to": 42,
+   "title": "Federal bills mentioning AI: Sep 2026 revised from 51 to 42; 80 periods revised",
+   "series_title": "Federal bills mentioning AI",
+   "stage": "response",
+   "chain": true,
+   "uid": "urn:uuid:6938e129-ac29-5391-af2b-682034905c1f"
+  },
+  {
+   "date": "2026-12-30",
+   "from": 717,
+   "id": "ctx_stackoverflow_questions",
+   "kind": "revision",
+   "kinds": [
+    "revision"
+   ],
+   "n_revised": 2,
+   "t": "2026-11-01",
+   "to": 711,
+   "title": "New Stack Overflow questions: Nov 2026 revised from 717 to 711; 2 periods revised",
+   "series_title": "New Stack Overflow questions",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:7d093e01-cdef-50f5-bd36-a3fb7d857662"
+  },
+  {
+   "date": "2026-12-30",
+   "from": 0,
+   "id": "att_mc_flock_camera_damage_articles",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-12-14",
+   "t_from": "2026-12-07",
+   "to": 0,
+   "title": "Flock camera damage/removal news: 0 (Dec 14, 2026), ±0 vs Dec 7, 2026",
+   "series_title": "Flock camera damage/removal news",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:2a9bd92f-68db-5e28-98d8-6bddbc336569"
+  },
+  {
+   "date": "2026-12-30",
+   "from": 51,
+   "id": "att_mc_datacenter_protest_articles",
+   "kind": "new_point",
+   "kinds": [
+    "new_point"
+   ],
+   "n_new": 1,
+   "t": "2026-12-14",
+   "t_from": "2026-12-07",
+   "to": 49,
+   "title": "Data center protest/moratorium news: 49 (Dec 14, 2026), −2 vs Dec 7, 2026",
+   "series_title": "Data center protest/moratorium news",
+   "stage": "context",
+   "chain": false,
+   "uid": "urn:uuid:7f5c9595-9c11-571d-a481-38aa4a42f453"
+  },
   {
    "date": "2026-12-28",
    "from": 94,
@@ -1108,10 +1264,15 @@
   "imp_federal_register_ai_docs",
   "imp_lobbying_reports_naming_ai",
   "law_federal_ai_bills",
+  "law_federal_ai_bills_title",
   "law_state_ai_bills_enacted",
   "law_state_ai_bills_introduced",
+  "pol_fed_ai_bills_bipartisan_share",
+  "pol_fed_ai_bills_policy_area",
+  "pol_fed_ai_bills_sponsor_party",
   "resp_cn_notes_name_ai_media",
   "resp_congress_hearings_ai",
+  "resp_labor_actions_ai",
   "resp_local_dc_moratoria_adopted",
   "resp_meetings_mentioning_datacenters",
   "sen_so_dev_ai_favorable",
@@ -1120,5 +1281,5 @@
   "tl_robot_papers_ai_share"
  ],
  "pipeline": "pipelines/m_build_feed.py",
- "updated": "2026-12-28"
+ "updated": "2026-12-30"
 }

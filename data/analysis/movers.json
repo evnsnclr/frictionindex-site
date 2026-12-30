@@ -1,7 +1,7 @@
 {
  "id": "movers",
  "title": "Largest moves against each series' own history",
- "run_date": "2026-12-29",
+ "run_date": "2026-12-30",
  "rules": {
   "windows": {
    "1w": {
@@ -176,28 +176,28 @@
       "decimals": 0,
       "suffix": ""
      },
-     "t": "2026-12-07",
-     "t_prev": "2026-11-30",
-     "value": 51,
-     "prev_value": 45,
-     "change": 6,
+     "t": "2026-12-14",
+     "t_prev": "2026-12-07",
+     "value": 49,
+     "prev_value": 51,
+     "change": -2,
      "change_unit": "level",
-     "change_pct": 13.33,
-     "direction": "up",
+     "change_pct": -3.92,
+     "direction": "down",
      "transform": "log1p",
      "method": "seasonal",
-     "move": -0.392207,
+     "move": -0.164878,
      "history_median": 0.0,
-     "history_scale": 0.766724,
-     "z": -0.51,
-     "k": 152,
-     "n": 257,
-     "k_dir": 75,
-     "n_dir": 118,
+     "history_scale": 0.764284,
+     "z": -0.22,
+     "k": 189,
+     "n": 258,
+     "k_dir": 95,
+     "n_dir": 119,
      "segment_from": "2022-01-03",
      "settling_periods": 1,
-     "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
-     "text": "Data center protest/moratorium news: 51 (Dec 7, 2026), +6 vs Nov 30, 2026; rose less than usual (against its usual weekly move in the same week of other years); deviation rank 152 of 257",
+     "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
+     "text": "Data center protest/moratorium news: 49 (Dec 14, 2026), −2 vs Dec 7, 2026; fell more than usual (against its usual weekly move in the same week of other years); deviation rank 189 of 258",
      "rank": 1
     }
    ],
@@ -573,12 +573,12 @@
    "days": 30,
    "summary": {
     "n_live": 92,
-    "n_scored": 38,
-    "n_excluded": 54,
+    "n_scored": 36,
+    "n_excluded": 56,
     "z_threshold": 2.0,
-    "n_abs_z_ge": 9,
-    "expected_abs_z_ge": 1.73,
-    "text": "38 of 92 series scored; 9 with |z| >= 2; about 1.7 expected by chance if moves were normal",
+    "n_abs_z_ge": 8,
+    "expected_abs_z_ge": 1.64,
+    "text": "36 of 92 series scored; 8 with |z| >= 2; about 1.6 expected by chance if moves were normal",
     "definition": "move = change over one monthly step (log scale for amount, count, price; level otherwise), minus the median of the same months' moves in other years when at least 2 exist; z = (move − median of the series' past moves) / (1.4826 × their median absolute deviation); a series is scored when it has 12 or more past moves in its current segment, else listed as not scored with the reason"
    },
    "ranked": [
@@ -619,42 +619,6 @@
      "rank": 1
     },
     {
-     "id": "att_mc_flock_camera_damage_articles",
-     "title": "Flock camera damage/removal news",
-     "stage": "context",
-     "chain": false,
-     "cadence": "weekly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-12-07",
-     "t_prev": "2026-11-09",
-     "value": 0,
-     "prev_value": 12,
-     "change": -12,
-     "change_unit": "level",
-     "change_pct": -100.0,
-     "direction": "down",
-     "transform": "log1p",
-     "method": "seasonal",
-     "move": -2.564949,
-     "history_median": 0.0,
-     "history_scale": 0.283817,
-     "z": -9.04,
-     "k": 1,
-     "n": 254,
-     "k_dir": 1,
-     "n_dir": 34,
-     "segment_from": "2022-01-03",
-     "settling_periods": 0,
-     "settling_basis": "no revisions of at least 1.0% in 4 vintages",
-     "text": "Flock camera damage/removal news: 0 (Dec 7, 2026), −12 vs Nov 9, 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 1 of 254",
-     "rank": 2
-    },
-    {
      "id": "tl_bench_gpqa_diamond",
      "title": "Best GPQA Diamond score",
      "stage": "timeline",
@@ -688,7 +652,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Best GPQA Diamond score: 96.8% (Nov 2026), +0.4 pp vs Oct 2026; rose less than usual (against its usual monthly move in the same month of other years); deviation rank 7 of 44",
-     "rank": 3
+     "rank": 2
     },
     {
      "id": "tl_top_lab_valuation",
@@ -724,7 +688,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Top AI lab valuation: $1,500,000,000,000 (Nov 2026), +$535,000,000,000 vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 7 of 64",
-     "rank": 4
+     "rank": 3
     },
     {
      "id": "ctx_residential_electricity_price",
@@ -760,7 +724,7 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 3 vintages",
      "text": "US residential electricity price: 18.64 ¢/kWh (Oct 2026), +0.47 ¢/kWh vs Sep 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 7 of 441",
-     "rank": 5
+     "rank": 4
     },
     {
      "id": "ctx_osm_alpr_mapped_us_ohsome",
@@ -796,7 +760,7 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 7 vintages",
      "text": "US plate readers on OpenStreetMap: 147,387 (Nov 2026), +2,328 vs Oct 2026; rose less than usual (against its usual monthly move in the same month of other years); deviation rank 47 of 153",
-     "rank": 6
+     "rank": 5
     },
     {
      "id": "tl_eci_open_gap",
@@ -832,43 +796,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Gap: closed vs open-weights AI: 11.4 pts (Nov 2026), +3.4 pts vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 11 of 44",
-     "rank": 7
-    },
-    {
-     "id": "law_federal_ai_bills",
-     "title": "Federal bills mentioning AI",
-     "stage": "response",
-     "chain": true,
-     "cadence": "monthly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-10-01",
-     "t_prev": "2026-09-01",
-     "value": 21,
-     "prev_value": 51,
-     "change": -30,
-     "change_unit": "level",
-     "change_pct": -58.82,
-     "direction": "down",
-     "transform": "log1p",
-     "method": "seasonal",
-     "move": -0.860201,
-     "history_median": 0.0,
-     "history_scale": 0.338819,
-     "z": -2.54,
-     "k": 41,
-     "n": 405,
-     "k_dir": 21,
-     "n_dir": 78,
-     "segment_from": null,
-     "settling_periods": 1,
-     "settling_basis": "q90 revision lag over 8 revised period(s) in 11 vintages",
-     "text": "Federal bills mentioning AI: 21 (Oct 2026), −30 vs Sep 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 41 of 405",
-     "rank": 8
+     "rank": 6
     },
     {
      "id": "exp_indeed_ai_postings_share_us",
@@ -904,7 +832,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "US job postings mentioning AI terms: 7.9% (Nov 2026), +0.3 pp vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 14 of 94",
-     "rank": 9
+     "rank": 7
     },
     {
      "id": "ctx_stackoverflow_questions",
@@ -920,27 +848,27 @@
      },
      "t": "2026-11-01",
      "t_prev": "2026-10-01",
-     "value": 717,
-     "prev_value": 826,
-     "change": -109,
+     "value": 711,
+     "prev_value": 825,
+     "change": -114,
      "change_unit": "level",
-     "change_pct": -13.2,
+     "change_pct": -13.82,
      "direction": "down",
      "transform": "log1p",
      "method": "seasonal",
-     "move": -0.120671,
+     "move": -0.127853,
      "history_median": -0.000483,
      "history_scale": 0.061797,
-     "z": -1.94,
-     "k": 28,
+     "z": -2.06,
+     "k": 23,
      "n": 219,
-     "k_dir": 20,
+     "k_dir": 17,
      "n_dir": 111,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "no revisions of at least 1.0% in 7 vintages",
-     "text": "New Stack Overflow questions: 717 (Nov 2026), −109 vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 28 of 219",
-     "rank": 10
+     "settling_basis": "no revisions of at least 1.0% in 8 vintages",
+     "text": "New Stack Overflow questions: 711 (Nov 2026), −114 vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 23 of 219",
+     "rank": 8
     },
     {
      "id": "resp_presdocs_ai",
@@ -975,7 +903,7 @@
      "settling_periods": 2,
      "settling_basis": "q90 revision lag over 2 revised period(s) in 3 vintages",
      "text": "Presidential documents naming AI: 5 (Aug 2026), −5 vs Jul 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 56 of 210",
-     "rank": 11
+     "rank": 9
     },
     {
      "id": "tl_eci_frontier",
@@ -1011,7 +939,7 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 3 vintages",
      "text": "AI capability frontier: 173 (Nov 2026), +3 vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 8 of 45",
-     "rank": 12
+     "rank": 10
     },
     {
      "id": "law_state_ai_bills_introduced",
@@ -1047,7 +975,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "State bills naming AI, introduced: 33 (Nov 2026), +17 vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 31 of 202",
-     "rank": 13
+     "rank": 11
     },
     {
      "id": "att_wiki_ai_labs_views",
@@ -1082,7 +1010,43 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Wikipedia views: top AI labs: 944.9k (Nov 2026), +269.7k vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 23 of 136",
-     "rank": 14
+     "rank": 12
+    },
+    {
+     "id": "att_mc_datacenter_protest_articles",
+     "title": "Data center protest/moratorium news",
+     "stage": "context",
+     "chain": false,
+     "cadence": "weekly",
+     "measure_kind": "count",
+     "format": {
+      "kind": "number",
+      "decimals": 0,
+      "suffix": ""
+     },
+     "t": "2026-12-14",
+     "t_prev": "2026-11-16",
+     "value": 49,
+     "prev_value": 94,
+     "change": -45,
+     "change_unit": "level",
+     "change_pct": -47.87,
+     "direction": "down",
+     "transform": "log1p",
+     "method": "seasonal",
+     "move": -1.081568,
+     "history_median": 0.0,
+     "history_scale": 0.742235,
+     "z": -1.46,
+     "k": 41,
+     "n": 255,
+     "k_dir": 22,
+     "n_dir": 104,
+     "segment_from": "2022-01-03",
+     "settling_periods": 1,
+     "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
+     "text": "Data center protest/moratorium news: 49 (Dec 14, 2026), −45 vs Nov 16, 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 41 of 255",
+     "rank": 13
     },
     {
      "id": "tl_bench_frontiermath",
@@ -1118,7 +1082,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Best FrontierMath score: 95.1% (Nov 2026), +1.4 pp vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 13 of 30",
-     "rank": 15
+     "rank": 14
     },
     {
      "id": "resp_regs_ai_dockets",
@@ -1154,43 +1118,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 2 revised period(s) in 3 vintages",
      "text": "Federal dockets, comments naming AI: 31 (Nov 2026), +8 vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 25 of 92",
-     "rank": 16
-    },
-    {
-     "id": "att_mc_datacenter_protest_articles",
-     "title": "Data center protest/moratorium news",
-     "stage": "context",
-     "chain": false,
-     "cadence": "weekly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-12-07",
-     "t_prev": "2026-11-09",
-     "value": 51,
-     "prev_value": 81,
-     "change": -30,
-     "change_unit": "level",
-     "change_pct": -37.04,
-     "direction": "down",
-     "transform": "log1p",
-     "method": "seasonal",
-     "move": -0.89519,
-     "history_median": 0.0,
-     "history_scale": 0.72712,
-     "z": -1.23,
-     "k": 58,
-     "n": 254,
-     "k_dir": 30,
-     "n_dir": 103,
-     "segment_from": "2022-01-03",
-     "settling_periods": 1,
-     "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
-     "text": "Data center protest/moratorium news: 51 (Dec 7, 2026), −30 vs Nov 9, 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 58 of 254",
-     "rank": 17
+     "rank": 15
     },
     {
      "id": "ctx_nhtsa_ads_crash_reports",
@@ -1226,7 +1154,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Automated-driving crash reports: 163 (Sep 2026), +33 vs Aug 2026; rose more than usual (against its usual monthly move); deviation rank 5 of 15",
-     "rank": 18
+     "rank": 16
     },
     {
      "id": "exp_npm_ai_sdk_downloads",
@@ -1262,7 +1190,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
      "text": "npm downloads: AI provider JS SDKs: 690.8M (Nov 2026), +62.7M vs Oct 2026; rose less than usual (against its usual monthly move); deviation rank 3 of 20",
-     "rank": 19
+     "rank": 17
     },
     {
      "id": "exp_sec_8k_naming_ai",
@@ -1297,7 +1225,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 5 vintages",
      "text": "8-K current reports naming AI: 625 (Nov 2026), +65 vs Oct 2026; rose less than usual (against its usual monthly move in the same month of other years); deviation rank 42 of 94",
-     "rank": 20
+     "rank": 18
     },
     {
      "id": "resp_crec_ai",
@@ -1333,7 +1261,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 5 revised period(s) in 8 vintages",
      "text": "Congressional Record mentioning AI: 1.5% (Nov 2026), +0.7 pp vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 72 of 142",
-     "rank": 21
+     "rank": 19
     },
     {
      "id": "wiki_ai_risk_views",
@@ -1369,7 +1297,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Wikipedia views: AI existential risk: 30.1k (Nov 2026), −1.6k vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 71 of 129",
-     "rank": 22
+     "rank": 20
     },
     {
      "id": "wiki_agi_views",
@@ -1405,7 +1333,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Wikipedia views: AGI article: 42.5k (Nov 2026), −1.9k vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 80 of 136",
-     "rank": 23
+     "rank": 21
     },
     {
      "id": "tl_arxiv_ai_ml_nlp_share",
@@ -1441,7 +1369,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 1 revised period(s) in 3 vintages",
      "text": "AI, ML, NLP arXiv papers: 26.9% (Nov 2026), −3.8 pp vs Oct 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 69 of 106",
-     "rank": 24
+     "rank": 22
     },
     {
      "id": "sen_ai_daily_support_ai",
@@ -1477,7 +1405,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 2 revised period(s) in 4 vintages",
      "text": "Support further AI development: 66.7% (Nov 2026), +5.4 pp vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 10 of 18",
-     "rank": 25
+     "rank": 23
     },
     {
      "id": "tl_eci_open_lag_months",
@@ -1513,7 +1441,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Months open-weights AI trails closed: 6.0 mo (Nov 2026), ±0.0 mo vs Oct 2026; usually it moves little (against its usual monthly move in the same month of other years); deviation rank 11 of 15",
-     "rank": 26
+     "rank": 24
     },
     {
      "id": "resp_local_dc_moratoria_adopted",
@@ -1549,7 +1477,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Local data center moratoria adopted: 143 (Aug 2026), −24 vs Jul 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 44 of 102",
-     "rank": 27
+     "rank": 25
     },
     {
      "id": "tl_epoch_us_ai_dc_power_mw",
@@ -1583,9 +1511,9 @@
      "n_dir": 32,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "insufficient vintages (1 < 3); partial flags only",
+     "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Tracked US AI data center power: 17,077 MW (Nov 2026), +610 MW vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 42 of 70",
-     "rank": 28
+     "rank": 26
     },
     {
      "id": "imp_nvd_ai_cves",
@@ -1620,43 +1548,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 1 revised period(s) in 5 vintages",
      "text": "Public CVE records mentioning AI terms: 84 (Nov 2026), −21 vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 70 of 106",
-     "rank": 29
-    },
-    {
-     "id": "law_federal_ai_bills_title",
-     "title": "Federal bills, AI in title",
-     "stage": "response",
-     "chain": true,
-     "cadence": "monthly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-10-01",
-     "t_prev": "2026-09-01",
-     "value": 7,
-     "prev_value": 20,
-     "change": -13,
-     "change_unit": "level",
-     "change_pct": -65.0,
-     "direction": "down",
-     "transform": "log1p",
-     "method": "seasonal",
-     "move": -0.271934,
-     "history_median": 0.0,
-     "history_scale": 0.75735,
-     "z": -0.36,
-     "k": 80,
-     "n": 117,
-     "k_dir": 40,
-     "n_dir": 46,
-     "segment_from": null,
-     "settling_periods": 1,
-     "settling_basis": "q90 revision lag over 8 revised period(s) in 8 vintages",
-     "text": "Federal bills, AI in title: 7 (Oct 2026), −13 vs Sep 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 80 of 117",
-     "rank": 30
+     "rank": 27
     },
     {
      "id": "att_mc_us_ai_cyber_headlines",
@@ -1691,7 +1583,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "US headlines naming AI and cyber: 127 (Nov 2026), +36 vs Oct 2026; rose more than usual (against its usual monthly move in the same month of other years); deviation rank 48 of 58",
-     "rank": 31
+     "rank": 28
     },
     {
      "id": "resp_cn_notes_name_ai_media",
@@ -1727,7 +1619,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "Community Notes on AI-made media: 5,330 (Nov 2026), −360 vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 49 of 58",
-     "rank": 32
+     "rank": 29
     },
     {
      "id": "exp_cn_ai_writer_notes",
@@ -1763,7 +1655,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "Community Notes written by AI: 58,602 (Nov 2026), −2,223 vs Oct 2026; fell more than usual (against its usual monthly move in the same month of other years); deviation rank 19 of 58",
-     "rank": 33
+     "rank": 30
     },
     {
      "id": "exp_hf_lerobot_datasets",
@@ -1799,7 +1691,7 @@
      "settling_periods": 3,
      "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
      "text": "New LeRobot datasets: 5,549 (Aug 2026), −1,013 vs Jul 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 13 of 15",
-     "rank": 34
+     "rank": 31
     },
     {
      "id": "tl_epoch_large_scale_models_cum",
@@ -1835,7 +1727,43 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "AI models over 10^23 FLOP: 540 (Nov 2026), +3 vs Oct 2026; rose less than usual (against its usual monthly move in the same month of other years); deviation rank 78 of 82",
-     "rank": 35
+     "rank": 32
+    },
+    {
+     "id": "exp_usaspending_ai_awards",
+     "title": "New federal awards mentioning AI",
+     "stage": "exposure",
+     "chain": true,
+     "cadence": "monthly",
+     "measure_kind": "count",
+     "format": {
+      "kind": "number",
+      "decimals": 0,
+      "suffix": ""
+     },
+     "t": "2026-08-01",
+     "t_prev": "2026-07-01",
+     "value": 856,
+     "prev_value": 784,
+     "change": 72,
+     "change_unit": "level",
+     "change_pct": 9.18,
+     "direction": "up",
+     "transform": "log1p",
+     "method": "seasonal",
+     "move": -0.0373,
+     "history_median": 0.0,
+     "history_scale": 0.722395,
+     "z": -0.05,
+     "k": 206,
+     "n": 223,
+     "k_dir": 102,
+     "n_dir": 105,
+     "segment_from": null,
+     "settling_periods": 3,
+     "settling_basis": "q90 revision lag over 11 revised period(s) in 7 vintages",
+     "text": "New federal awards mentioning AI: 856 (Aug 2026), +72 vs Jul 2026; rose less than usual (against its usual monthly move in the same month of other years); deviation rank 206 of 223",
+     "rank": 33
     },
     {
      "id": "att_hn_ai_stories",
@@ -1869,9 +1797,9 @@
      "n_dir": 116,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 14 revised period(s) in 16 vintages",
+     "settling_basis": "q90 revision lag over 15 revised period(s) in 17 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), −428 vs Oct 2026; fell less than usual (against its usual monthly move in the same month of other years); deviation rank 227 of 237",
-     "rank": 36
+     "rank": 34
     },
     {
      "id": "tl_bench_swe_bench_verified",
@@ -1907,7 +1835,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Best SWE-bench Verified score: 83.5% (Nov 2026), ±0.0 pp vs Oct 2026; usually it moves little (against its usual monthly move); deviation rank 8 of 24",
-     "rank": 37
+     "rank": 35
     },
     {
      "id": "tl_top_lab_revenue",
@@ -1943,7 +1871,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Top AI lab revenue: $81,000,000,000 (Nov 2026), ±$0 vs Oct 2026; usually it moves little (against its usual monthly move in the same month of other years); deviation rank 29 of 44",
-     "rank": 38
+     "rank": 36
     }
    ],
    "excluded": [
@@ -1978,10 +1906,6 @@
     {
      "id": "exp_github_llm_genai_repos",
      "reason": "latest settled period (2020-10-01) is older than the window allows"
-    },
-    {
-     "id": "exp_usaspending_ai_awards",
-     "reason": "latest settled period (2025-07-01) is older than the window allows"
     },
     {
      "id": "exp_nsf_ai_awards",
@@ -2030,6 +1954,14 @@
     {
      "id": "law_state_ai_bills_enacted",
      "reason": "cadence annual has no 1m step"
+    },
+    {
+     "id": "law_federal_ai_bills",
+     "reason": "latest settled period (2018-05-01) is older than the window allows"
+    },
+    {
+     "id": "law_federal_ai_bills_title",
+     "reason": "latest settled period (2024-02-01) is older than the window allows"
     },
     {
      "id": "resp_congress_hearings_ai",
@@ -2082,6 +2014,10 @@
     {
      "id": "resp_meetings_mentioning_datacenters",
      "reason": "latest settled point has no comparable point one window earlier in its segment"
+    },
+    {
+     "id": "att_mc_flock_camera_damage_articles",
+     "reason": "counts below 10"
     },
     {
      "id": "ctx_eto_us_ai_investment",
@@ -2265,26 +2201,26 @@
      },
      "t": "2026-11-01",
      "t_prev": "2025-11-01",
-     "value": 717,
+     "value": 711,
      "prev_value": 5265,
-     "change": -4548,
+     "change": -4554,
      "change_unit": "level",
-     "change_pct": -86.38,
+     "change_pct": -86.5,
      "direction": "down",
      "transform": "log1p",
      "method": "plain",
-     "move": -1.992557,
+     "move": -2.000948,
      "history_median": -0.049725,
      "history_scale": 0.346879,
-     "z": -5.6,
+     "z": -5.63,
      "k": 2,
      "n": 208,
      "k_dir": 1,
      "n_dir": 124,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "no revisions of at least 1.0% in 7 vintages",
-     "text": "New Stack Overflow questions: 717 (Nov 2026), −4.5k vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 2 of 208",
+     "settling_basis": "no revisions of at least 1.0% in 8 vintages",
+     "text": "New Stack Overflow questions: 711 (Nov 2026), −4.6k vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 2 of 208",
      "rank": 3
     },
     {
@@ -2576,42 +2512,6 @@
      "rank": 11
     },
     {
-     "id": "law_federal_ai_bills",
-     "title": "Federal bills mentioning AI",
-     "stage": "response",
-     "chain": true,
-     "cadence": "monthly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-10-01",
-     "t_prev": "2025-10-01",
-     "value": 21,
-     "prev_value": 12,
-     "change": 9,
-     "change_unit": "level",
-     "change_pct": 75.0,
-     "direction": "up",
-     "transform": "log1p",
-     "method": "plain",
-     "move": 0.526093,
-     "history_median": 0.0,
-     "history_scale": 0.336892,
-     "z": 1.56,
-     "k": 104,
-     "n": 394,
-     "k_dir": 73,
-     "n_dir": 100,
-     "segment_from": null,
-     "settling_periods": 1,
-     "settling_basis": "q90 revision lag over 8 revised period(s) in 11 vintages",
-     "text": "Federal bills mentioning AI: 21 (Oct 2026), +9 vs Oct 2025; rose more than usual (against its usual year-on-year move); deviation rank 104 of 394",
-     "rank": 12
-    },
-    {
      "id": "resp_crec_ai",
      "title": "Congressional Record mentioning AI",
      "stage": "response",
@@ -2645,7 +2545,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 5 revised period(s) in 8 vintages",
      "text": "Congressional Record mentioning AI: 1.5% (Nov 2026), −0.5 pp vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 32 of 131",
-     "rank": 13
+     "rank": 12
     },
     {
      "id": "imp_nvd_ai_cves",
@@ -2680,7 +2580,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 1 revised period(s) in 5 vintages",
      "text": "Public CVE records mentioning AI terms: 84 (Nov 2026), +64 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 28 of 95",
-     "rank": 14
+     "rank": 13
     },
     {
      "id": "tl_epoch_large_scale_models_cum",
@@ -2716,7 +2616,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "AI models over 10^23 FLOP: 540 (Nov 2026), +51 vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 5 of 71",
-     "rank": 15
+     "rank": 14
     },
     {
      "id": "tl_eci_frontier",
@@ -2752,7 +2652,7 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 3 vintages",
      "text": "AI capability frontier: 173 (Nov 2026), +20 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 11 of 34",
-     "rank": 16
+     "rank": 15
     },
     {
      "id": "tl_bench_gpqa_diamond",
@@ -2788,7 +2688,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Best GPQA Diamond score: 96.8% (Nov 2026), +4.2 pp vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 9 of 33",
-     "rank": 17
+     "rank": 16
     },
     {
      "id": "resp_regs_ai_dockets",
@@ -2824,7 +2724,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 2 revised period(s) in 3 vintages",
      "text": "Federal dockets, comments naming AI: 31 (Nov 2026), +17 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 26 of 81",
-     "rank": 18
+     "rank": 17
     },
     {
      "id": "tl_eci_open_lag_months",
@@ -2860,7 +2760,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Months open-weights AI trails closed: 6.0 mo (Nov 2026), −0.7 mo vs Nov 2025; fell more than usual (against its usual year-on-year move); deviation rank 7 of 18",
-     "rank": 19
+     "rank": 18
     },
     {
      "id": "tl_top_lab_revenue",
@@ -2896,7 +2796,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Top AI lab revenue: $81,000,000,000 (Nov 2026), +$68,000,000,000 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 7 of 33",
-     "rank": 20
+     "rank": 19
     },
     {
      "id": "ctx_eto_us_ai_investment",
@@ -2932,7 +2832,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Disclosed US private AI investment: $275.0 bn (2025), +$146.2 bn vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 4 of 9",
-     "rank": 21
+     "rank": 20
     },
     {
      "id": "exp_cn_ai_writer_notes",
@@ -2968,7 +2868,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
      "text": "Community Notes written by AI: 58,602 (Nov 2026), +56,226 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 15 of 47",
-     "rank": 22
+     "rank": 21
     },
     {
      "id": "law_state_ai_bills_enacted",
@@ -3004,7 +2904,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "State bills naming AI, enacted: 65 (2025), +21 vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 5 of 15",
-     "rank": 23
+     "rank": 22
     },
     {
      "id": "tl_bench_frontiermath",
@@ -3040,7 +2940,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Best FrontierMath score: 95.1% (Nov 2026), +39.3 pp vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 11 of 23",
-     "rank": 24
+     "rank": 23
     },
     {
      "id": "ctx_residential_electricity_price",
@@ -3076,7 +2976,7 @@
      "settling_periods": 0,
      "settling_basis": "no revisions of at least 1.0% in 3 vintages",
      "text": "US residential electricity price: 18.64 ¢/kWh (Oct 2026), +0.69 ¢/kWh vs Oct 2025; rose more than usual (against its usual year-on-year move); deviation rank 198 of 430",
-     "rank": 25
+     "rank": 24
     },
     {
      "id": "exp_hf_lerobot_datasets",
@@ -3112,7 +3012,7 @@
      "settling_periods": 3,
      "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
      "text": "New LeRobot datasets: 5,549 (Aug 2026), +3,466 vs Aug 2025; rose less than usual (against its usual year-on-year move); deviation rank 8 of 18",
-     "rank": 26
+     "rank": 25
     },
     {
      "id": "tl_epoch_us_ai_dc_power_mw",
@@ -3146,9 +3046,9 @@
      "n_dir": 47,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "insufficient vintages (1 < 3); partial flags only",
+     "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Tracked US AI data center power: 17,077 MW (Nov 2026), +10,475 MW vs Nov 2025; rose less than usual (against its usual year-on-year move); deviation rank 28 of 59",
-     "rank": 27
+     "rank": 26
     },
     {
      "id": "tl_eci_open_gap",
@@ -3184,7 +3084,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Gap: closed vs open-weights AI: 11.4 pts (Nov 2026), +4.0 pts vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 17 of 33",
-     "rank": 28
+     "rank": 27
     },
     {
      "id": "imp_aiid_incidents",
@@ -3219,7 +3119,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Incidents in the AI Incident Database: 46 (Dec 2025), +20 vs Dec 2024; rose more than usual (against its usual year-on-year move); deviation rank 73 of 120",
-     "rank": 29
+     "rank": 28
     },
     {
      "id": "ctx_eto_us_share_ai_investment",
@@ -3255,7 +3155,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "US share, disclosed AI investment: 76.7% (2025), +6.7 pp vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 6 of 9",
-     "rank": 30
+     "rank": 29
     },
     {
      "id": "exp_sec_10k_naming_ai",
@@ -3290,7 +3190,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 2 revised period(s) in 4 vintages",
      "text": "10-K annual reports naming AI: 199 (Q3 2026), +22 vs Q3 2025; rose less than usual (against its usual year-on-year move); deviation rank 16 of 27",
-     "rank": 31
+     "rank": 30
     },
     {
      "id": "att_wiki_ai_labs_views",
@@ -3325,7 +3225,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "Wikipedia views: top AI labs: 944.9k (Nov 2026), +344.4k vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 75 of 125",
-     "rank": 32
+     "rank": 31
     },
     {
      "id": "exp_sec_s1_naming_ai",
@@ -3360,7 +3260,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 5 vintages",
      "text": "S-1 registration statements naming AI: 131 (Q3 2026), +3 vs Q3 2025; rose less than usual (against its usual year-on-year move); deviation rank 20 of 27",
-     "rank": 33
+     "rank": 32
     },
     {
      "id": "imp_fda_ai_devices",
@@ -3396,7 +3296,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "FDA decisions on AI medical devices: 335 (2025), +100 vs 2024; rose more than usual (against its usual year-on-year move); deviation rank 23 of 30",
-     "rank": 34
+     "rank": 33
     },
     {
      "id": "exp_nih_ai_new_awards",
@@ -3432,7 +3332,7 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "New NIH awards naming AI: 294 (2025), +22 vs 2024; rose less than usual (against its usual year-on-year move); deviation rank 18 of 25",
-     "rank": 35
+     "rank": 34
     },
     {
      "id": "wiki_ai_risk_views",
@@ -3468,6 +3368,42 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (1 < 3); partial flags only",
      "text": "Wikipedia views: AI existential risk: 30.1k (Nov 2026), +6.9k vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 92 of 119",
+     "rank": 35
+    },
+    {
+     "id": "exp_usaspending_ai_awards",
+     "title": "New federal awards mentioning AI",
+     "stage": "exposure",
+     "chain": true,
+     "cadence": "monthly",
+     "measure_kind": "count",
+     "format": {
+      "kind": "number",
+      "decimals": 0,
+      "suffix": ""
+     },
+     "t": "2026-08-01",
+     "t_prev": "2025-08-01",
+     "value": 856,
+     "prev_value": 591,
+     "change": 265,
+     "change_unit": "level",
+     "change_pct": 44.84,
+     "direction": "up",
+     "transform": "log1p",
+     "method": "plain",
+     "move": 0.369931,
+     "history_median": 0.185311,
+     "history_scale": 0.70126,
+     "z": 0.26,
+     "k": 185,
+     "n": 212,
+     "k_dir": 91,
+     "n_dir": 118,
+     "segment_from": null,
+     "settling_periods": 3,
+     "settling_basis": "q90 revision lag over 11 revised period(s) in 7 vintages",
+     "text": "New federal awards mentioning AI: 856 (Aug 2026), +265 vs Aug 2025; rose more than usual (against its usual year-on-year move); deviation rank 185 of 212",
      "rank": 36
     },
     {
@@ -3543,42 +3479,6 @@
      "rank": 38
     },
     {
-     "id": "att_mc_datacenter_protest_articles",
-     "title": "Data center protest/moratorium news",
-     "stage": "context",
-     "chain": false,
-     "cadence": "weekly",
-     "measure_kind": "count",
-     "format": {
-      "kind": "number",
-      "decimals": 0,
-      "suffix": ""
-     },
-     "t": "2026-12-07",
-     "t_prev": "2025-12-08",
-     "value": 51,
-     "prev_value": 20,
-     "change": 31,
-     "change_unit": "level",
-     "change_pct": 155.0,
-     "direction": "up",
-     "transform": "log1p",
-     "method": "plain",
-     "move": 0.906721,
-     "history_median": 0.693147,
-     "history_scale": 1.02766,
-     "z": 0.21,
-     "k": 177,
-     "n": 206,
-     "k_dir": 92,
-     "n_dir": 131,
-     "segment_from": "2022-01-03",
-     "settling_periods": 1,
-     "settling_basis": "q90 revision lag over 3 revised period(s) in 4 vintages",
-     "text": "Data center protest/moratorium news: 51 (Dec 7, 2026), +31 vs Dec 8, 2025; rose more than usual (against its usual year-on-year move); deviation rank 177 of 206",
-     "rank": 39
-    },
-    {
      "id": "exp_sec_8k_naming_ai",
      "title": "8-K current reports naming AI",
      "stage": "exposure",
@@ -3611,7 +3511,7 @@
      "settling_periods": 0,
      "settling_basis": "q90 revision lag over 3 revised period(s) in 5 vintages",
      "text": "8-K current reports naming AI: 625 (Nov 2026), +198 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 69 of 83",
-     "rank": 40
+     "rank": 39
     },
     {
      "id": "att_mc_us_ai_cyber_headlines",
@@ -3646,6 +3546,42 @@
      "settling_periods": 0,
      "settling_basis": "insufficient vintages (2 < 3); partial flags only",
      "text": "US headlines naming AI and cyber: 127 (Nov 2026), +65 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 42 of 47",
+     "rank": 40
+    },
+    {
+     "id": "att_mc_datacenter_protest_articles",
+     "title": "Data center protest/moratorium news",
+     "stage": "context",
+     "chain": false,
+     "cadence": "weekly",
+     "measure_kind": "count",
+     "format": {
+      "kind": "number",
+      "decimals": 0,
+      "suffix": ""
+     },
+     "t": "2026-12-14",
+     "t_prev": "2025-12-15",
+     "value": 49,
+     "prev_value": 26,
+     "change": 23,
+     "change_unit": "level",
+     "change_pct": 88.46,
+     "direction": "up",
+     "transform": "log1p",
+     "method": "plain",
+     "move": 0.616186,
+     "history_median": 0.693147,
+     "history_scale": 1.02766,
+     "z": -0.07,
+     "k": 182,
+     "n": 207,
+     "k_dir": 119,
+     "n_dir": 132,
+     "segment_from": "2022-01-03",
+     "settling_periods": 1,
+     "settling_basis": "q90 revision lag over 4 revised period(s) in 5 vintages",
+     "text": "Data center protest/moratorium news: 49 (Dec 14, 2026), +23 vs Dec 15, 2025; rose less than usual (against its usual year-on-year move); deviation rank 182 of 207",
      "rank": 41
     },
     {
@@ -3680,7 +3616,7 @@
      "n_dir": 166,
      "segment_from": null,
      "settling_periods": 0,
-     "settling_basis": "q90 revision lag over 14 revised period(s) in 16 vintages",
+     "settling_basis": "q90 revision lag over 15 revised period(s) in 17 vintages",
      "text": "'AI' in Hacker News titles: 3.8k (Nov 2026), +989 vs Nov 2025; rose more than usual (against its usual year-on-year move); deviation rank 220 of 226",
      "rank": 42
     },
@@ -3755,10 +3691,6 @@
      "reason": "latest settled point has no comparable point one window earlier in its segment"
     },
     {
-     "id": "exp_usaspending_ai_awards",
-     "reason": "latest settled period (2025-07-01) is older than the window allows"
-    },
-    {
      "id": "exp_nsf_ai_awards",
      "reason": "latest settled period (2024-09-01) is older than the window allows"
     },
@@ -3791,8 +3723,12 @@
      "reason": "cadence irregular has no 1y step"
     },
     {
+     "id": "law_federal_ai_bills",
+     "reason": "latest settled period (2018-05-01) is older than the window allows"
+    },
+    {
      "id": "law_federal_ai_bills_title",
-     "reason": "counts below 10"
+     "reason": "latest settled period (2024-02-01) is older than the window allows"
     },
     {
      "id": "resp_congress_hearings_ai",
@@ -3916,11 +3852,11 @@
     },
     {
      "id": "resp_labor_actions_ai",
-     "reason": "history of 4 moves in the current segment (< 8)"
+     "reason": "history of 5 moves in the current segment (< 8)"
     }
    ]
   }
  },
  "pipeline": "pipelines/m_movers.py",
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

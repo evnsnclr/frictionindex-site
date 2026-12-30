@@ -355,28 +355,28 @@
   {
    "t": "2026-08-01",
    "v": 14982,
-   "n": 79
+   "n": 80
   },
   {
    "t": "2026-09-01",
    "v": 15916,
-   "n": 79
+   "n": 80
   },
   {
    "t": "2026-10-01",
    "v": 16467,
-   "n": 79
+   "n": 80
   },
   {
    "t": "2026-11-01",
    "v": 17077,
-   "n": 79
+   "n": 80
   },
   {
    "t": "2026-12-01",
-   "v": 17376,
+   "v": 17620,
    "partial": true,
-   "n": 79
+   "n": 80
   }
  ],
  "breaks": [],
@@ -385,9 +385,9 @@
   "url": "https://epoch.ai/data/ai-data-centers",
   "license": "CC BY 4.0 (Epoch AI: free to use, distribute and reproduce with credit)",
   "attribution": "Epoch AI, 'AI data centers', epoch.ai/data/ai-data-centers",
-  "retrieved": "2026-12-24"
+  "retrieved": "2026-12-30"
  },
  "refresh": "Epoch updates the zip roughly weekly to monthly as new satellite imagery is assessed",
  "pipeline": "pipelines/epoch_dev_series.py",
- "updated": "2026-12-24"
+ "updated": "2026-12-30"
 }

@@ -890,11 +890,11 @@
   },
   {
    "t": "2026-10-01",
-   "v": 826
+   "v": 825
   },
   {
    "t": "2026-11-01",
-   "v": 717
+   "v": 711
   }
  ],
  "breaks": [],
@@ -908,8 +908,8 @@
   "url": "https://api.stackexchange.com/docs/questions",
   "license": "Stack Exchange API terms of use (https://stackoverflow.com/legal/api-terms-of-use): applications must visibly credit the Stack Exchange Network as the source; aggregate counts only, no post content",
   "attribution": "Stack Overflow / Stack Exchange",
-  "retrieved": "2026-12-24"
+  "retrieved": "2026-12-30"
  },
  "pipeline": "pipelines/stackoverflow_questions.py",
- "updated": "2026-12-24"
+ "updated": "2026-12-30"
 }

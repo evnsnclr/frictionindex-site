@@ -10,7 +10,7 @@
  "measure_kind": "count",
  "period": {
   "from": "2025-01-03",
-  "to": "2026-12-29",
+  "to": "2026-12-30",
   "partial": true
  },
  "field": "policyArea",
@@ -18,27 +18,22 @@
   {
    "key": "science_technology_communications",
    "label": "Science, Technology, Communications",
-   "value": 80
+   "value": 73
   },
   {
    "key": "armed_forces_and_national_security",
    "label": "Armed Forces and National Security",
-   "value": 29
+   "value": 27
   },
   {
    "key": "commerce",
    "label": "Commerce",
-   "value": 27
+   "value": 26
   },
   {
    "key": "government_operations_and_politics",
    "label": "Government Operations and Politics",
-   "value": 23
-  },
-  {
-   "key": "finance_and_financial_sector",
-   "label": "Finance and Financial Sector",
-   "value": 12
+   "value": 22
   },
   {
    "key": "health",
@@ -46,13 +41,13 @@
    "value": 12
   },
   {
-   "key": "labor_and_employment",
-   "label": "Labor and Employment",
+   "key": "finance_and_financial_sector",
+   "label": "Finance and Financial Sector",
    "value": 11
   },
   {
-   "key": "international_affairs",
-   "label": "International Affairs",
+   "key": "labor_and_employment",
+   "label": "Labor and Employment",
    "value": 10
   },
   {
@@ -63,6 +58,11 @@
   {
    "key": "foreign_trade_and_international_finance",
    "label": "Foreign Trade and International Finance",
+   "value": 7
+  },
+  {
+   "key": "international_affairs",
+   "label": "International Affairs",
    "value": 7
   },
   {
@@ -96,13 +96,13 @@
    "value": 2
   },
   {
-   "key": "immigration",
-   "label": "Immigration",
-   "value": 2
-  },
-  {
    "key": "congress",
    "label": "Congress",
+   "value": 1
+  },
+  {
+   "key": "immigration",
+   "label": "Immigration",
    "value": 1
   },
   {
@@ -118,10 +118,10 @@
   {
    "key": "unassigned",
    "label": "No policy area assigned yet",
-   "value": 12
+   "value": 14
   }
  ],
- "n": 263,
+ "n": 248,
  "table": [
   {
    "t": "2017-01-03",
@@ -133,14 +133,14 @@
   },
   {
    "t": "2019-01-03",
-   "n": 26,
+   "n": 24,
    "values": {
     "armed_forces_and_national_security": 4,
     "commerce": 5,
     "education": 1,
     "finance_and_financial_sector": 1,
     "labor_and_employment": 1,
-    "science_technology_communications": 14
+    "science_technology_communications": 12
    }
   },
   {
@@ -160,14 +160,13 @@
   },
   {
    "t": "2023-01-03",
-   "n": 124,
+   "n": 119,
    "values": {
     "agriculture_and_food": 1,
     "armed_forces_and_national_security": 16,
     "commerce": 9,
     "crime_and_law_enforcement": 2,
     "education": 3,
-    "energy": 1,
     "environmental_protection": 2,
     "finance_and_financial_sector": 9,
     "foreign_trade_and_international_finance": 1,
@@ -175,35 +174,35 @@
     "health": 9,
     "international_affairs": 1,
     "labor_and_employment": 1,
-    "science_technology_communications": 46,
+    "science_technology_communications": 42,
     "taxation": 2
    }
   },
   {
    "t": "2025-01-03",
-   "n": 263,
+   "n": 248,
    "values": {
     "agriculture_and_food": 2,
-    "armed_forces_and_national_security": 29,
-    "commerce": 27,
+    "armed_forces_and_national_security": 27,
+    "commerce": 26,
     "congress": 1,
     "crime_and_law_enforcement": 5,
     "education": 8,
     "energy": 5,
     "environmental_protection": 3,
-    "finance_and_financial_sector": 12,
+    "finance_and_financial_sector": 11,
     "foreign_trade_and_international_finance": 7,
-    "government_operations_and_politics": 23,
+    "government_operations_and_politics": 22,
     "health": 12,
-    "immigration": 2,
-    "international_affairs": 10,
-    "labor_and_employment": 11,
+    "immigration": 1,
+    "international_affairs": 7,
+    "labor_and_employment": 10,
     "law": 6,
     "public_lands_and_natural_resources": 1,
-    "science_technology_communications": 80,
+    "science_technology_communications": 73,
     "taxation": 6,
     "transportation_and_public_works": 1,
-    "unassigned": 12
+    "unassigned": 14
    },
    "partial": true
   }
@@ -213,8 +212,8 @@
   "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
   "license": "Works of the US federal government (17 U.S.C. 105)",
   "attribution": "US Government Publishing Office, govinfo.gov; Library of Congress, Congress.gov",
-  "retrieved": "2026-12-29"
+  "retrieved": "2026-12-30"
  },
  "pipeline": "pipelines/pol_federal_ai_bills.py",
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

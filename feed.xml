@@ -2,11 +2,83 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:base="https://frictionindex.org/">
   <title>Friction Index: what changed</title>
   <id>urn:uuid:fd85933a-c2c6-51be-a204-ee7cbdc661c3</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <author><name>Evan Smith</name></author>
   <link rel="self" href="https://frictionindex.org/feed.xml"/>
   <link rel="alternate" href="https://frictionindex.org/"/>
   <generator>pipelines/m_build_feed.py</generator>
+  <entry>
+    <title>Strikes and labor protests naming AI: 10 (Q3 2026), −4 vs Q2 2026</title>
+    <id>urn:uuid:d744b2a0-7c76-5bfe-a7a0-2900cb21c2d5</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=resp_labor_actions_ai"/>
+    <category term="new_point"/>
+    <summary>Strikes and labor protests naming AI: 10 (Q3 2026), −4 vs Q2 2026</summary>
+  </entry>
+  <entry>
+    <title>Federal AI bills by party: 2025 revised from 91 to 86; 3 periods revised</title>
+    <id>urn:uuid:4e73a959-dfbc-5202-8cc4-5cb29217fb2b</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=pol_fed_ai_bills_sponsor_party"/>
+    <category term="revision"/>
+    <summary>Federal AI bills by party: 2025 revised from 91 to 86; 3 periods revised</summary>
+  </entry>
+  <entry>
+    <title>Federal AI bills by policy area: 2025 revised from 91 to 86; 3 periods revised</title>
+    <id>urn:uuid:0f417ecb-9568-5f2d-a7f2-bf79ce9d854b</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=pol_fed_ai_bills_policy_area"/>
+    <category term="revision"/>
+    <summary>Federal AI bills by policy area: 2025 revised from 91 to 86; 3 periods revised</summary>
+  </entry>
+  <entry>
+    <title>Federal AI bills with both parties: 2020 revised from 80.0% to 77.8%; 2 periods revised</title>
+    <id>urn:uuid:b5957ee7-3829-50bb-85df-6f9b1f75fe19</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=pol_fed_ai_bills_bipartisan_share"/>
+    <category term="revision"/>
+    <summary>Federal AI bills with both parties: 2020 revised from 80.0% to 77.8%; 2 periods revised</summary>
+  </entry>
+  <entry>
+    <title>Federal bills, AI in title: Aug 2026 revised from 11 to 8; 16 periods revised</title>
+    <id>urn:uuid:992efa23-e961-528a-a7b7-4fea474aa4a8</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=law_federal_ai_bills_title"/>
+    <category term="revision"/>
+    <summary>Federal bills, AI in title: Aug 2026 revised from 11 to 8; 16 periods revised</summary>
+  </entry>
+  <entry>
+    <title>Federal bills mentioning AI: Sep 2026 revised from 51 to 42; 80 periods revised</title>
+    <id>urn:uuid:6938e129-ac29-5391-af2b-682034905c1f</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=law_federal_ai_bills"/>
+    <category term="revision"/>
+    <summary>Federal bills mentioning AI: Sep 2026 revised from 51 to 42; 80 periods revised</summary>
+  </entry>
+  <entry>
+    <title>New Stack Overflow questions: Nov 2026 revised from 717 to 711; 2 periods revised</title>
+    <id>urn:uuid:7d093e01-cdef-50f5-bd36-a3fb7d857662</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=ctx_stackoverflow_questions"/>
+    <category term="revision"/>
+    <summary>New Stack Overflow questions: Nov 2026 revised from 717 to 711; 2 periods revised</summary>
+  </entry>
+  <entry>
+    <title>Flock camera damage/removal news: 0 (Dec 14, 2026), ±0 vs Dec 7, 2026</title>
+    <id>urn:uuid:2a9bd92f-68db-5e28-98d8-6bddbc336569</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=att_mc_flock_camera_damage_articles"/>
+    <category term="new_point"/>
+    <summary>Flock camera damage/removal news: 0 (Dec 14, 2026), ±0 vs Dec 7, 2026</summary>
+  </entry>
+  <entry>
+    <title>Data center protest/moratorium news: 49 (Dec 14, 2026), −2 vs Dec 7, 2026</title>
+    <id>urn:uuid:7f5c9595-9c11-571d-a481-38aa4a42f453</id>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <link href="https://frictionindex.org/series.html?id=att_mc_datacenter_protest_articles"/>
+    <category term="new_point"/>
+    <summary>Data center protest/moratorium news: 49 (Dec 14, 2026), −2 vs Dec 7, 2026</summary>
+  </entry>
   <entry>
     <title>US rulings on AI fabrications: Aug 2026 revised from 94 to 93; 3 periods revised</title>
     <id>urn:uuid:737707d0-47fe-5f45-851c-fb83b136c275</id>
